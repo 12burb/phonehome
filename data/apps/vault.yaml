@@ -1,0 +1,17 @@
+id: vault
+name: HashiCorp Vault (Community)
+category: Infrastructure
+repo: https://github.com/hashicorp/vault
+images:
+- hashicorp/vault
+- vault
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/hashicorp/vault/main/go.mod
+- https://raw.githubusercontent.com/hashicorp/vault/main/command/server.go
+- https://developer.hashicorp.com/vault/docs/license/utilization/manual-reporting
+notes: Unlike Consul and Nomad, Vault does not import go-checkpoint and server.go has no update-check code, so the Community
+  build makes no version or usage calls. Vault Enterprise sends automated license utilization reports to reporting.hashicorp.services
+  (about every 24 h); opt out with `reporting { license { enabled = false } }` or OPTOUT_LICENSE_REPORTING=true. Based on
+  a code search, not a network capture.

@@ -1,0 +1,27 @@
+id: rancher
+name: Rancher
+category: Infrastructure
+repo: https://github.com/rancher/rancher
+images:
+- rancher/rancher
+verified: '2026-11-29'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - releases.rancher.com
+  sends: GET of the kontainer-driver-metadata data.json for the configured KDM branch (Kubernetes version metadata); plain
+    download, no payload beyond the request
+  frequency: every 1440 minutes by default (rke-metadata-config refresh-interval-minutes)
+  optout:
+    ui: 'Global Settings > rke-metadata-config: set refresh-interval-minutes to 0 (manual refresh only) or point url at an
+      internal copy'
+    config: 'rke-metadata-config setting JSON: {"url": "<your mirror>/data.json", "refresh-interval-minutes": "0"}'
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/rancher/rancher/main/pkg/settings/setting.go
+  - https://ranchermanager.docs.rancher.com/getting-started/installation-and-upgrade/upgrade-kubernetes-without-upgrading-rancher
+notes: 'No usage-telemetry setting exists in current pkg/settings (the old telemetry-opt setting is gone); SCC/Prime telemetry
+  is tied to the commercial Rancher Prime registration and is not covered. Besides KDM, Rancher reaches releases.rancher.com
+  and github.com for CLI/install-script downloads only when those features are used. Do not block releases.rancher.com: air-gapped
+  installs must mirror it instead. Based on source and docs, not a network capture.'

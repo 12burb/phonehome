@@ -1,0 +1,29 @@
+id: posthog
+name: PostHog (self-hosted hobby)
+category: Analytics
+repo: https://github.com/PostHog/posthog
+images:
+- posthog/posthog
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: 'Server-side product analytics and exception autocapture from the PostHog backend itself, sent with PostHog''s own
+    US project key (sTMFPsFhdP1Ssg): instance region/service/environment super-properties, backend events and captured exceptions
+    (frame locals are suppressed; a before_send hook strips some fields for self-hosted installs)'
+  frequency: continuous (batched by the posthog-python client)
+  optout:
+    env:
+    - OPT_OUT_CAPTURE=true
+    config: SELF_CAPTURE=true routes the events into your own instance instead
+  sources:
+  - https://raw.githubusercontent.com/PostHog/posthog/master/posthog/apps.py
+  - https://raw.githubusercontent.com/PostHog/posthog/master/posthog/ph_client.py
+  - https://raw.githubusercontent.com/PostHog/posthog/master/posthog/settings/base_variables.py
+notes: This is about the PostHog server's own telemetry, not the analytics you collect with it. apps.py sets the posthoganalytics
+  client to PostHog's US project key and only disables it for TEST, OPT_OUT_CAPTURE or DEBUG/SELF_CAPTURE; ph_client.self_hosted_capture_reaches_posthog()
+  confirms hobby installs capture to PostHog US by default. The nightly organization usage report is only posted to the billing
+  service when an EE license is present and only captured as an event on PostHog Cloud (report_utils.capture_event checks
+  is_cloud()). Based on source, not a network capture.

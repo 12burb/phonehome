@@ -1,0 +1,19 @@
+id: teleport
+name: Teleport (Community Edition)
+category: Infrastructure
+repo: https://github.com/gravitational/teleport
+images:
+- public.ecr.aws/gravitational/teleport-distroless
+- public.ecr.aws/gravitational/teleport
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/gravitational/teleport/master/lib/auth/auth.go
+- https://raw.githubusercontent.com/gravitational/teleport/master/lib/usagereporter/teleport/aggregating/submitter.go
+- https://raw.githubusercontent.com/gravitational/teleport/master/docs/pages/usage-billing.mdx
+- https://raw.githubusercontent.com/gravitational/teleport/master/lib/autoupdate/tools/updater.go
+notes: 'The anonymized usage reporter (prehog, default endpoint reporting-teleport.teleportinfra.sh) is wired only in the
+  commercial editions: the open-source auth server defaults to DiscardUsageReporter and the docs state that commercial editions
+  send the data, anonymized with a key embedded in the license file. The tsh/tctl client tools have a managed-update check
+  that can be turned off with TELEPORT_TOOLS_VERSION=off. Based on a code search, not a network capture; Enterprise/Cloud
+  not covered.'

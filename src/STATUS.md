@@ -18,3 +18,7 @@
 - 260 apps. phpIPAM: version check fetches github.com/phpipam/phpipam/releases.atom (class.Tools.php check_latest_phpipam_version); trigger/default/opt-out not yet read, so not added. ZincSearch: Segment client is created with an empty write key and endpoint (pkg/meta/telemetry.go), so not added.
 - 265 apps (2026-11-20, end of pass). Still open, need more source reading: Rancher (pkg/telemetry SCC payload; appears to require SUSE registration), Teleport (prehog usage reporting with anonymizer; default/destination for self-hosted unverified), Vault (checkpoint code path not located), ArangoDB (telemetrics API option obsolete; destination unknown), ZincSearch (Segment client created with empty key — effectively off), PostHog self-hosted.
 - Portainer CE added as clean (code search). Rancher SCC telemetry is tied to rancher-prime (commercial) registration; Teleport prehog reporting destination not found in OSS tree — both still excluded.
+
+
+## 2026-11-29
+- 272 apps. Resolved the six open candidates from source: Teleport CE (clean; prehog is commercial-only), Vault Community (clean; Enterprise license reporting to reporting.hashicorp.services), ArangoDB (telemetry on in 3.11-3.12.9 via arangosh to telemetrics.arangodb.com, removed in 3.12.10), PostHog self-hosted hobby (server captures to us.i.posthog.com with PostHog's key; OPT_OUT_CAPTURE=true), ZincSearch (clean: Segment client has empty key/endpoint), Rancher (KDM update check to releases.rancher.com every 24 h; no usage-telemetry setting left).

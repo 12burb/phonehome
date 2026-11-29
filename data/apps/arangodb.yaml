@@ -1,0 +1,27 @@
+id: arangodb
+name: ArangoDB
+category: Database
+repo: https://github.com/arangodb/arangodb
+images:
+- arangodb
+- arangodb/arangodb
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetrics.arangodb.com
+  sends: 'Collected by the server''s /_admin/telemetrics API and transmitted by arangosh: OS, platform, CPU cores, memory,
+    license type (Community/Enterprise), deployment mode and persisted deployment id, startup mode, counts of agents/DB-servers/coordinators,
+    per-server version/build/role/endpoint, collection and shard statistics'
+  frequency: background thread in arangosh; server rate-limits how often it answers
+  optout:
+    config: --server.telemetrics-api false (arangod startup option; default true). Removed entirely in 3.12.10 and later.
+    cli: arangod --server.telemetrics-api false
+  sources:
+  - https://raw.githubusercontent.com/arangodb/arangodb/v3.12.9/client-tools/Shell/TelemetricsHandler.cpp
+  - https://docs.arangodb.com/stable/operations/administration/telemetrics/
+  - https://raw.githubusercontent.com/arangodb/arangodb/devel/arangod/GeneralServer/GeneralServerOptionsProvider.cpp
+notes: 'Applies to 3.11 through 3.12.9: the server exposes the data on /_admin/telemetrics and every arangosh session posts
+  it to https://telemetrics.arangodb.com/v1/collect. The telemetrics API and the option were removed in 3.12.10 (the option
+  is now accepted but ignored), so current releases do not phone home. Based on source, not a network capture.'

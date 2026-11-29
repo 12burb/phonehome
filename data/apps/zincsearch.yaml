@@ -1,0 +1,16 @@
+id: zincsearch
+name: ZincSearch
+category: Search
+repo: https://github.com/zincsearch/zincsearch
+images:
+- public.ecr.aws/zinclabs/zincsearch
+- zinclabs/zincsearch
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/zincsearch/zincsearch/main/pkg/meta/telemetry.go
+- https://raw.githubusercontent.com/zincsearch/zincsearch/main/pkg/core/telemetry.go
+- https://raw.githubusercontent.com/zincsearch/zincsearch/main/pkg/config/config.go
+notes: Segment-based telemetry code exists (instance identify, events, heartbeat cron, gated by ZINC_TELEMETRY) but the Segment
+  client is created with an empty write key and an empty endpoint (the e1.zinclabs.dev URL is commented out), so nothing is
+  delivered in the shipped source. Set ZINC_TELEMETRY=false to be safe. Based on a code search, not a network capture.
