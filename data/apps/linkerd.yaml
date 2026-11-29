@@ -1,0 +1,24 @@
+id: linkerd
+name: Linkerd
+category: Infrastructure
+repo: https://github.com/linkerd/linkerd2
+images:
+- cr.l5d.io/linkerd/controller
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - versioncheck.linkerd.io
+  sends: 'Heartbeat CronJob GET with query parameters: install uuid, install time, Kubernetes version, Linkerd version, which
+    extensions are installed, service-profile count and, when linkerd-viz Prometheus is present, total RPS, meshed pod count,
+    p99 proxy latency, proxy-injector injection count and container resource stats'
+  frequency: daily (CronJob scheduled at install time + 10 min)
+  optout:
+    config: 'Helm value disableHeartBeat: true (linkerd-control-plane chart)'
+    cli: linkerd install --set disableHeartBeat=true
+  sources:
+  - https://raw.githubusercontent.com/linkerd/linkerd2/main/controller/heartbeat/heartbeat.go
+  - https://raw.githubusercontent.com/linkerd/linkerd2/main/charts/linkerd-control-plane/templates/heartbeat.yaml
+  - https://raw.githubusercontent.com/linkerd/linkerd2/main/charts/linkerd-control-plane/values.yaml
+notes: The same endpoint answers the CLI's version check; the heartbeat is the only recurring call from the cluster.

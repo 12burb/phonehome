@@ -1,0 +1,26 @@
+id: grafana-alloy
+name: Grafana Alloy
+category: Monitoring
+repo: https://github.com/grafana/alloy
+images:
+- grafana/alloy
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.grafana.org
+  sends: 'POST to /alloy-usage-report: random anonymous UUID and its creation time, report interval, Alloy version, OS, architecture,
+    deployment mode and the list of enabled component types'
+  frequency: every 4 hours
+  optout:
+    cli: alloy run --disable-reporting
+    config: --disable-reporting flag (set in the container command/args)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/grafana/alloy/main/docs/sources/data-collection.md
+  - https://raw.githubusercontent.com/grafana/alloy/main/internal/usagestats/stats.go
+  - https://raw.githubusercontent.com/grafana/alloy/main/internal/usagestats/reporter.go
+  - https://raw.githubusercontent.com/grafana/alloy/main/internal/alloycli/cmd_run.go
+notes: stats.grafana.org is shared by Grafana, Loki, Mimir, Tempo, Pyroscope and OnCall; it is left off the blocklists because
+  the Grafana entry already documents the trade-off.

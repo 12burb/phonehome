@@ -1,0 +1,24 @@
+id: grafana-oncall
+name: Grafana OnCall (OSS)
+category: Monitoring
+repo: https://github.com/grafana/oncall
+images:
+- grafana/oncall
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.grafana.org
+  sends: 'POST to /oncall-usage-report: installation id (uuid), OnCall version, OS, architecture, active user count and total
+    alert-group count'
+  frequency: daily at a random minute past midnight (Celery beat)
+  optout:
+    env:
+    - SEND_ANONYMOUS_USAGE_STATS=false
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/grafana/oncall/dev/engine/settings/base.py
+  - https://raw.githubusercontent.com/grafana/oncall/dev/engine/apps/oss_installation/usage_stats.py
+  - https://raw.githubusercontent.com/grafana/oncall/dev/engine/apps/oss_installation/tasks.py
+notes: Grafana OnCall OSS is in maintenance mode; the setting is also editable as a live setting in the UI.

@@ -743,6 +743,18 @@
   "fp": "e2882cf90a57fcbb",
   "lines": 2
  },
+ "https://raw.githubusercontent.com/getlago/lago-api/main/app/jobs/segment_track_job.rb": {
+  "fp": "7468bb26311ab7e9",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/getlago/lago-api/main/config/initializers/analytics_ruby.rb": {
+  "fp": "47bf2f2ca9c37aee",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/getlago/lago/main/docker-compose.yml": {
+  "fp": "0acc33b88faac921",
+  "lines": 14
+ },
  "https://raw.githubusercontent.com/getsentry/sentry/master/src/sentry/conf/server.py": {
   "fp": "51fd6d361b08dc1f",
   "lines": 62
@@ -783,6 +795,22 @@
   "fp": "7651b0438ffacf03",
   "lines": 1
  },
+ "https://raw.githubusercontent.com/grafana/alloy/main/docs/sources/data-collection.md": {
+  "fp": "3bc0e46c4b4aae34",
+  "lines": 28
+ },
+ "https://raw.githubusercontent.com/grafana/alloy/main/internal/alloycli/cmd_run.go": {
+  "fp": "e77cfe94399ae5dc",
+  "lines": 28
+ },
+ "https://raw.githubusercontent.com/grafana/alloy/main/internal/usagestats/reporter.go": {
+  "fp": "a8f25d6c9ad59cf3",
+  "lines": 46
+ },
+ "https://raw.githubusercontent.com/grafana/alloy/main/internal/usagestats/stats.go": {
+  "fp": "0db6577bd389a533",
+  "lines": 11
+ },
  "https://raw.githubusercontent.com/grafana/k6/master/internal/cmd/config.go": {
   "fp": "be513514d94fcea3",
   "lines": 6
@@ -802,6 +830,18 @@
  "https://raw.githubusercontent.com/grafana/mimir/main/pkg/usagestats/reporter.go": {
   "fp": "c86605723d69a150",
   "lines": 53
+ },
+ "https://raw.githubusercontent.com/grafana/oncall/dev/engine/apps/oss_installation/tasks.py": {
+  "fp": "0a4c4428043fa38d",
+  "lines": 10
+ },
+ "https://raw.githubusercontent.com/grafana/oncall/dev/engine/apps/oss_installation/usage_stats.py": {
+  "fp": "409b2d88ee5cd57e",
+  "lines": 13
+ },
+ "https://raw.githubusercontent.com/grafana/oncall/dev/engine/settings/base.py": {
+  "fp": "5364e0f7b0c4e377",
+  "lines": 19
  },
  "https://raw.githubusercontent.com/grafana/pyroscope/main/docs/sources/configure-server/anonymous-usage-statistics-reporting.md": {
   "fp": "a1ba1635e166b35c",
@@ -1006,6 +1046,18 @@
  "https://raw.githubusercontent.com/lightdash/lightdash/main/packages/backend/src/config/parseConfig.ts": {
   "fp": "4917d555c9fe7b63",
   "lines": 48
+ },
+ "https://raw.githubusercontent.com/linkerd/linkerd2/main/charts/linkerd-control-plane/templates/heartbeat.yaml": {
+  "fp": "9f36e006e97464ff",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/linkerd/linkerd2/main/charts/linkerd-control-plane/values.yaml": {
+  "fp": "9590eb38ae146553",
+  "lines": 11
+ },
+ "https://raw.githubusercontent.com/linkerd/linkerd2/main/controller/heartbeat/heartbeat.go": {
+  "fp": "4964c966a6b59c6f",
+  "lines": 2
  },
  "https://raw.githubusercontent.com/linkwarden/linkwarden/main/.env.sample": {
   "fp": "3ad49ce6957c1323",
@@ -1427,6 +1479,14 @@
   "fp": "2af5dc238040e4a6",
   "lines": 32
  },
+ "https://raw.githubusercontent.com/triggerdotdev/trigger.dev/main/apps/webapp/app/env.server.ts": {
+  "fp": "45e92e16e7f67e9c",
+  "lines": 75
+ },
+ "https://raw.githubusercontent.com/triggerdotdev/trigger.dev/main/apps/webapp/app/services/telemetry.server.ts": {
+  "fp": "a68e2e801d12d7f4",
+  "lines": 10
+ },
  "https://raw.githubusercontent.com/truenas/middleware/master/src/middlewared/middlewared/plugins/usage/firstboot.py": {
   "fp": "ba8a9a58669e7f1b",
   "lines": 1
@@ -1534,6 +1594,10 @@
  "https://support.getgrist.com/telemetry/": {
   "fp": "7c16af632dac6094",
   "lines": 25
+ },
+ "https://trigger.dev/docs/self-hosting/docker": {
+  "fp": "c79caafd36eea56f",
+  "lines": 11
  },
  "https://weaviate.io/developers/weaviate/config-refs/env-vars": {
   "fp": "8c5c816d2b347a61",

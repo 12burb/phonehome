@@ -1,0 +1,26 @@
+id: lago
+name: Lago
+category: Billing
+repo: https://github.com/getlago/lago
+images:
+- getlago/api
+- getlago/front
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.segment.io
+  sends: Segment track events from the API (membership id as user id, event name and properties which can include emails and
+    onboarding answers, plus hosting_type=self and the Lago version)
+  frequency: per tracked action (background job)
+  optout:
+    env:
+    - LAGO_DISABLE_SEGMENT=true
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/getlago/lago-api/main/config/initializers/analytics_ruby.rb
+  - https://raw.githubusercontent.com/getlago/lago-api/main/app/jobs/segment_track_job.rb
+  - https://raw.githubusercontent.com/getlago/lago/main/docker-compose.yml
+notes: The self-hosted compose file passes LAGO_DISABLE_SEGMENT through but does not set SEGMENT_WRITE_KEY, so events go out
+  with the placeholder key 'changeme' unless you disable them. api.segment.io is shared and not blocklisted.
