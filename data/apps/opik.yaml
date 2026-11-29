@@ -1,0 +1,22 @@
+id: opik
+name: Opik (Comet)
+category: AI
+repo: https://github.com/comet-ml/opik
+images:
+- ghcr.io/comet-ml/opik/opik-backend
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.comet.com
+  sends: 'Daily event opik_os_statistics_be: random persistent anonymous_id, Opik server version, daily user count and daily
+    usage counters (traces, spans, experiments, datasets)'
+  frequency: once a day per running server
+  optout:
+    env:
+    - OPIK_USAGE_REPORT_ENABLED=false
+  sources:
+  - https://www.comet.com/docs/opik/self-host/configure/anonymous_usage_statistics.md
+  - https://raw.githubusercontent.com/comet-ml/opik/main/apps/opik-backend/config.yml
+notes: The destination is configurable with OPIK_USAGE_REPORT_URL. Comet's docs say no user data or PII is included.

@@ -607,6 +607,10 @@
   "fp": "8c757d48085a23ee",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/comet-ml/opik/main/apps/opik-backend/config.yml": {
+  "fp": "b08bac05ddd7f8f7",
+  "lines": 168
+ },
  "https://raw.githubusercontent.com/coollabsio/coolify/v4.x/app/Console/Commands/Init.php": {
   "fp": "fcc4e2a10accbfa0",
   "lines": 2
@@ -1794,6 +1798,10 @@
  "https://www.cockroachlabs.com/docs/stable/diagnostics-reporting": {
   "fp": "1521edeae4c16d87",
   "lines": 19
+ },
+ "https://www.comet.com/docs/opik/self-host/configure/anonymous_usage_statistics.md": {
+  "fp": "e10a33410092e855",
+  "lines": 8
  },
  "https://www.elastic.co/guide/en/kibana/current/telemetry-settings-kbn.html": {
   "fp": "48a2b6f12600015a",
