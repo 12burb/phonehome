@@ -431,6 +431,18 @@
   "fp": "e74b96be9593fef1",
   "lines": 44
  },
+ "https://raw.githubusercontent.com/TabbyML/tabby/main/crates/tabby-common/src/usage.rs": {
+  "fp": "50cc6c1c9f9204c8",
+  "lines": 17
+ },
+ "https://raw.githubusercontent.com/TabbyML/tabby/main/crates/tabby/src/serve.rs": {
+  "fp": "38d7989878f37658",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/TabbyML/tabby/main/crates/tabby/src/services/health.rs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/Tautulli/Tautulli/master/plexpy/config.py": {
   "fp": "f211d20b713d686e",
   "lines": 6
@@ -823,6 +835,14 @@
   "fp": "7651b0438ffacf03",
   "lines": 1
  },
+ "https://raw.githubusercontent.com/gradio-app/gradio/main/gradio/analytics.py": {
+  "fp": "cfe9da2ba51d2511",
+  "lines": 42
+ },
+ "https://raw.githubusercontent.com/gradio-app/gradio/main/gradio/blocks.py": {
+  "fp": "389f753eeee693e7",
+  "lines": 54
+ },
  "https://raw.githubusercontent.com/grafana/alloy/main/docs/sources/data-collection.md": {
   "fp": "3bc0e46c4b4aae34",
   "lines": 28
@@ -991,6 +1011,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://raw.githubusercontent.com/huggingface/text-generation-inference/main/docs/source/usage_statistics.md": {
+  "fp": "9af78e88accd212b",
+  "lines": 9
+ },
+ "https://raw.githubusercontent.com/huggingface/text-generation-inference/main/launcher/src/main.rs": {
+  "fp": "fbe12b5c279f6e69",
+  "lines": 34
+ },
+ "https://raw.githubusercontent.com/huggingface/text-generation-inference/main/router/src/usage_stats.rs": {
+  "fp": "1d4afb66f4a0d08c",
+  "lines": 10
+ },
  "https://raw.githubusercontent.com/immich-app/immich/main/docs/docs/administration/system-settings.md": {
   "fp": "0522f99c15a046fe",
   "lines": 6
@@ -1034,6 +1066,22 @@
  "https://raw.githubusercontent.com/keystonejs/keystone/main/packages/core/src/lib/telemetry.ts": {
   "fp": "fe1fed0ea5cff1cc",
   "lines": 80
+ },
+ "https://raw.githubusercontent.com/khoj-ai/khoj/master/documentation/docs/miscellaneous/telemetry.md": {
+  "fp": "ded77112a2ed3f4e",
+  "lines": 6
+ },
+ "https://raw.githubusercontent.com/khoj-ai/khoj/master/src/khoj/configure.py": {
+  "fp": "8f34bee8166fcab5",
+  "lines": 15
+ },
+ "https://raw.githubusercontent.com/khoj-ai/khoj/master/src/khoj/utils/constants.py": {
+  "fp": "704e9b718b2ecf24",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/khoj-ai/khoj/master/src/khoj/utils/state.py": {
+  "fp": "9e2340574ad531a7",
+  "lines": 3
  },
  "https://raw.githubusercontent.com/kimai/kimai/main/.env.dist": {
   "fp": "e3b0c44298fc1c14",
@@ -1314,6 +1362,18 @@
  "https://raw.githubusercontent.com/ollama/ollama/main/docs/faq.mdx": {
   "fp": "9b617656f06eb99d",
   "lines": 14
+ },
+ "https://raw.githubusercontent.com/onyx-dot-app/onyx/main/backend/onyx/background/celery/tasks/beat_schedule.py": {
+  "fp": "2a020faeede1c235",
+  "lines": 9
+ },
+ "https://raw.githubusercontent.com/onyx-dot-app/onyx/main/backend/onyx/configs/app_configs.py": {
+  "fp": "fb6cb9932875bdad",
+  "lines": 37
+ },
+ "https://raw.githubusercontent.com/onyx-dot-app/onyx/main/backend/onyx/utils/fleet_telemetry.py": {
+  "fp": "855d637704e99d9b",
+  "lines": 37
  },
  "https://raw.githubusercontent.com/open-webui/open-webui/main/backend/open_webui/env.py": {
   "fp": "1d92523146c2d1b9",

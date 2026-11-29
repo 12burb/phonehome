@@ -1,0 +1,24 @@
+id: khoj
+name: Khoj
+category: AI
+repo: https://github.com/khoj-ai/khoj
+images:
+- ghcr.io/khoj-ai/khoj
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - khoj.beta.haletic.com
+  sends: 'Batched usage log: telemetry type, API called (search/chat), client (web/Emacs/Obsidian), server version, OS, timestamp,
+    a persistent server_id and request metadata such as host and referrer'
+  frequency: uploaded every 2 minutes while there are new events
+  optout:
+    env:
+    - KHOJ_TELEMETRY_DISABLE=True
+  sources:
+  - https://raw.githubusercontent.com/khoj-ai/khoj/master/documentation/docs/miscellaneous/telemetry.md
+  - https://raw.githubusercontent.com/khoj-ai/khoj/master/src/khoj/utils/constants.py
+  - https://raw.githubusercontent.com/khoj-ai/khoj/master/src/khoj/configure.py
+  - https://raw.githubusercontent.com/khoj-ai/khoj/master/src/khoj/utils/state.py
+notes: Khoj states no content or personal information is sent; the telemetry endpoint is a Khoj-run server.

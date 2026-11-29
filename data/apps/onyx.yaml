@@ -1,0 +1,26 @@
+id: onyx
+name: Onyx (formerly Danswer)
+category: AI
+repo: https://github.com/onyx-dot-app/onyx
+images:
+- onyxdotapp/onyx-backend
+- onyxdotapp/onyx-web-server
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.onyx.app
+  sends: 'Fleet telemetry keyed by a persistent customer/instance UUID: Onyx version, deployment type, user totals and active
+    users (1/7/30 days), query counts and distribution, documents indexed and indexing batch stats, Celery queue depths, resource
+    usage, and tenant domain / first-signup date'
+  frequency: collected every 5 minutes (Celery beat) and queue stats at most every 10 minutes
+  optout:
+    env:
+    - DISABLE_TELEMETRY=true
+  sources:
+  - https://raw.githubusercontent.com/onyx-dot-app/onyx/main/backend/onyx/utils/fleet_telemetry.py
+  - https://raw.githubusercontent.com/onyx-dot-app/onyx/main/backend/onyx/background/celery/tasks/beat_schedule.py
+  - https://raw.githubusercontent.com/onyx-dot-app/onyx/main/backend/onyx/configs/app_configs.py
+notes: Product analytics (PostHog) only run when POSTHOG_API_KEY is set; the fleet 'callhome' above is what runs unconfigured.
+  The endpoint can be redirected with ONYX_TELEMETRY_ENDPOINT.

@@ -1,0 +1,24 @@
+id: text-generation-inference
+name: Text Generation Inference (TGI)
+category: AI
+repo: https://github.com/huggingface/text-generation-inference
+images:
+- ghcr.io/huggingface/text-generation-inference
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - huggingface.co
+  sends: 'POST /api/telemetry/tgi with a per-run UUID: start/stop/error events (error type and stack unless no-stack), model
+    type/config, tokenizer class, launcher limits (max tokens, batch sizes, quantization, dtype), TGI version/git sha/docker
+    label, CPU/memory/OS info and per-GPU nvidia-smi/xpu-smi/hpu-smi details (name, driver, memory, utilisation, temperature)'
+  frequency: startup, shutdown, on error, plus a heartbeat every 15 minutes (only when running in the Docker image)
+  optout:
+    cli: text-generation-launcher --usage-stats off (no-stack keeps start/stop events but drops error details)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/huggingface/text-generation-inference/main/docs/source/usage_statistics.md
+  - https://raw.githubusercontent.com/huggingface/text-generation-inference/main/router/src/usage_stats.rs
+  - https://raw.githubusercontent.com/huggingface/text-generation-inference/main/launcher/src/main.rs
+notes: huggingface.co is also where models are downloaded from, so it cannot be blocklisted; use the launcher flag.

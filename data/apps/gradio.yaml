@@ -1,0 +1,23 @@
+id: gradio
+name: Gradio
+category: AI
+repo: https://github.com/gradio-app/gradio
+images: []
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.gradio.app
+  sends: 'On Blocks creation and launch: Gradio version, mode, launch method, whether sharing/auth/Colab/Space/custom theme-CSS-JS
+    are used, the input/output component types, event names and block structure; also a version check against /pkg-version'
+  frequency: each app start/launch
+  optout:
+    env:
+    - GRADIO_ANALYTICS_ENABLED=False
+  sources:
+  - https://raw.githubusercontent.com/gradio-app/gradio/main/gradio/analytics.py
+  - https://raw.githubusercontent.com/gradio-app/gradio/main/gradio/blocks.py
+notes: Gradio is a library embedded in many self-hosted AI UIs (e.g. Stable Diffusion WebUI, text-generation-webui), so the
+  env var is worth setting on any container that imports it. api.gradio.app is a dedicated host and is blocklisted; the share-link
+  tunnel uses other hosts.
