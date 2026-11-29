@@ -39,6 +39,10 @@ def fetch(url, _hops=0):
         loc = e.headers.get("Location") if e.code in (301, 302, 307, 308) else None
         if loc and _hops < 5:
             return fetch(urllib.parse.urljoin(url, loc), _hops + 1)
+        if e.code in (429, 503) and _hops < 3:
+            # GitLab and some doc hosts rate-limit bursts; honour Retry-After, else back off.
+            time.sleep(min(float(e.headers.get("Retry-After") or 15 * (_hops + 1)), 120))
+            return fetch(url, _hops + 1)
         raise
     body = re.sub(r"<script.*?</script>|<style.*?</style>", "", body, flags=re.S)
     text = html.unescape(re.sub(r"<[^>]+>", " ", body))

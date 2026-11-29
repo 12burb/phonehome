@@ -1,0 +1,25 @@
+id: haystack
+name: Haystack (deepset)
+category: AI
+repo: https://github.com/deepset-ai/haystack
+images: []
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.posthog.com
+  sends: 'PostHog events with an embedded project key and a random persistent user id (~/.haystack/config.yaml): Haystack
+    version, OS family/version/machine, Python version, CPU count, whether containerised, GPU count, which libraries (transformers,
+    pytest, ipython, colab) are present, and pipeline run events with component types'
+  frequency: per pipeline run, rate-limited to one event per interval
+  optout:
+    env:
+    - HAYSTACK_TELEMETRY_ENABLED=False
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/deepset-ai/haystack/main/haystack/telemetry/_telemetry.py
+  - https://raw.githubusercontent.com/deepset-ai/haystack/main/haystack/telemetry/_environment.py
+  - https://docs.haystack.deepset.ai/docs/telemetry
+notes: A library rather than a server, listed because it powers many self-hosted RAG apps; set the env var on whatever container
+  imports it.

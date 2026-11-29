@@ -1,0 +1,26 @@
+id: arize-phoenix
+name: Arize Phoenix
+category: AI
+repo: https://github.com/Arize-ai/phoenix
+images:
+- arizephoenix/phoenix
+verified: '2026-11-29'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  - fonts.googleapis.com
+  sends: 'Plain fetches: web fonts for the UI and the latest model-price table from GitHub; the host sees the server/browser
+    IP and user agent'
+  frequency: UI load (fonts) and periodic price refresh
+  optout:
+    env:
+    - PHOENIX_ALLOW_EXTERNAL_RESOURCES=False
+    - PHOENIX_DISABLE_MODEL_COST_AUTO_UPDATE=True
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/config.py
+  - https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/server/templates/index.html
+notes: FullStory and Scarf pixels are only injected when PHOENIX_FULLSTORY_ORG / PHOENIX_SCARF_SH_PIXEL_ID are set (PHOENIX_TELEMETRY_ENABLED=False
+  is the master switch); no usage report is sent otherwise.

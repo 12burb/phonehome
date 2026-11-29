@@ -67,6 +67,10 @@
   "fp": "06c2ae492d4def21",
   "lines": 29
  },
+ "https://docs.haystack.deepset.ai/docs/telemetry": {
+  "fp": "b48d5594c33ef3f5",
+  "lines": 17
+ },
  "https://docs.langflow.org/environment-variables": {
   "fp": "1570f5f50b3f7931",
   "lines": 12
@@ -230,6 +234,14 @@
  "https://raw.githubusercontent.com/AnalogJ/scrutiny/master/example.scrutiny.yaml": {
   "fp": "ba0fac2b166610b5",
   "lines": 5
+ },
+ "https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/config.py": {
+  "fp": "15a26b2b49fb2cfd",
+  "lines": 97
+ },
+ "https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/server/templates/index.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/telemetry/endpoints.py": {
   "fp": "43d4c3d7004683c5",
@@ -642,6 +654,14 @@
  "https://raw.githubusercontent.com/danny-avila/LibreChat/main/librechat.example.yaml": {
   "fp": "e50f66a57a8c4323",
   "lines": 46
+ },
+ "https://raw.githubusercontent.com/deepset-ai/haystack/main/haystack/telemetry/_environment.py": {
+  "fp": "8a18bb9471acc0ec",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/deepset-ai/haystack/main/haystack/telemetry/_telemetry.py": {
+  "fp": "35d3ab14494c4bbc",
+  "lines": 38
  },
  "https://raw.githubusercontent.com/dgtlmoon/changedetection.io/master/README.md": {
   "fp": "8c162cabf0912510",
