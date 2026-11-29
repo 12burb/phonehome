@@ -1,0 +1,27 @@
+id: phpmyadmin
+name: phpMyAdmin
+category: Database
+repo: https://github.com/phpmyadmin/phpmyadmin
+images:
+- phpmyadmin
+- phpmyadmin/phpmyadmin
+verified: '2026-11-29'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.phpmyadmin.net
+  sends: GET https://www.phpmyadmin.net/home_page/version.json (no query parameters; browser/user agent of the server-side
+    HTTP request)
+  frequency: when the home page is rendered, cached in the session
+  optout:
+    config: $cfg['VersionCheck'] = false; in config.inc.php
+    env:
+    - PMA_VERSION_CHECK=false (official Docker image)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/phpmyadmin/phpmyadmin/master/src/Config/Settings.php
+  - https://raw.githubusercontent.com/phpmyadmin/phpmyadmin/master/src/VersionInformation.php
+  - https://docs.phpmyadmin.net/en/latest/config.html#cfg_VersionCheck
+notes: Default is true unless the VERSION_CHECK_DEFAULT constant is defined (distribution packages often set it to false).
+  Blocking the host only breaks the version notice.

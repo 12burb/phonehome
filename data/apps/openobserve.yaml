@@ -17,4 +17,4 @@ calls:
     env:
     - ZO_TELEMETRY=false
   sources:
-  - https://raw.githubusercontent.com/openobserve/openobserve/main/src/config/src/config.rs
+  - https://raw.githubusercontent.com/openobserve/openobserve/main/src/config/src/config/mod.rs

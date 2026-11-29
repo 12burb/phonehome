@@ -1,0 +1,16 @@
+id: baserow
+name: Baserow
+category: Database
+repo: https://gitlab.com/baserow/baserow
+images:
+- baserow/baserow
+- baserow/backend
+- baserow/web-frontend
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/bram2w/baserow/develop/backend/src/baserow/config/settings/base.py
+- https://raw.githubusercontent.com/bram2w/baserow/develop/docs/installation/configuration.md
+notes: Backend telemetry is OpenTelemetry to an operator-configured collector (BASEROW_ENABLE_OTEL, off by default) and PostHog
+  is only enabled when POSTHOG_PROJECT_API_KEY is set (empty by default). Based on a code search of the GitHub mirror, not
+  a network capture; the hosted/SaaS build may differ.

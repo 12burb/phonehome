@@ -1,0 +1,21 @@
+id: mediawiki
+name: MediaWiki
+category: Wiki
+repo: https://github.com/wikimedia/mediawiki
+images:
+- mediawiki
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - www.mediawiki.org
+  sends: 'Pingback ($wgPingback): MediaWiki version, database type, PHP version, OS and release, architecture, machine type,
+    server software, memory limit, a random wiki id'
+  frequency: monthly when enabled
+  optout:
+    config: $wgPingback = false; (the default)
+  sources:
+  - https://raw.githubusercontent.com/wikimedia/mediawiki/master/includes/MainConfigSchema.php
+  - https://raw.githubusercontent.com/wikimedia/mediawiki/master/includes/Installer/Pingback.php
+notes: 'Opt-in: the web installer offers to enable it, otherwise it is off. Extension and core update checks are manual.'

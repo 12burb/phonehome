@@ -1,0 +1,23 @@
+id: keystonejs
+name: Keystone (KeystoneJS)
+category: CMS
+repo: https://github.com/keystonejs/keystone
+images: []
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.keystonejs.com
+  sends: Device report (OS platform, Node version, Keystone package versions, last-sent date) and per-project report (database
+    provider, number of lists, counts of each field type, versions)
+  frequency: at most once per day when `keystone dev` runs; not sent when NODE_ENV=production
+  optout:
+    env:
+    - KEYSTONE_TELEMETRY_DISABLED=1
+    - DO_NOT_TRACK=1
+    cli: keystone telemetry disable
+  sources:
+  - https://raw.githubusercontent.com/keystonejs/keystone/main/packages/core/src/lib/telemetry.ts
+notes: 'Developer-machine telemetry: it runs from the dev command, so a production container never sends it. First run prints
+  a notice.'

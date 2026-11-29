@@ -1,0 +1,28 @@
+id: kong
+name: Kong Gateway (OSS)
+category: Infrastructure
+repo: https://github.com/Kong/kong
+images:
+- kong
+- kong/kong-gateway
+- kong/kong
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - kong-hf.konghq.com
+  sends: 'Anonymous report pings over TLS (port 61833): Kong version, hostname, unique node id, cluster id, database type,
+    role, which listeners are enabled (admin, admin GUI, proxy, stream), request/stream counters by protocol, Go/Wasm plugin
+    request counts, route-cache hit counters, plus error stack traces on crashes'
+  frequency: on start and every 3600 s (PING_INTERVAL)
+  optout:
+    config: anonymous_reports = off in kong.conf
+    env:
+    - KONG_ANONYMOUS_REPORTS=off
+  sources:
+  - https://raw.githubusercontent.com/Kong/kong/master/kong.conf.default
+  - https://raw.githubusercontent.com/Kong/kong/master/kong/reports.lua
+  - https://raw.githubusercontent.com/Kong/kong/master/kong/constants.lua
+notes: Any kong.conf property can be set as an environment variable prefixed with KONG_. The report is a syslog-style TCP/TLS
+  message, not HTTP, so DNS-blocking kong-hf.konghq.com is the only network-level block.

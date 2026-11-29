@@ -1,0 +1,25 @@
+id: drupal
+name: Drupal
+category: CMS
+repo: https://github.com/drupal/drupal
+images:
+- drupal
+verified: '2026-11-29'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.drupal.org
+  sends: One request per installed project (core, modules, themes) to the release-history endpoint with the project name and
+    core version; when the site has a site_key it appends site_key and the project's version so drupal.org usage statistics
+    count the site
+  frequency: daily (update.settings check.interval_days = 1) during cron
+  optout:
+    ui: Extend > uninstall the Update Manager (update) module
+    config: 'update.settings: fetch.url to point at an internal mirror; check.interval_days cannot disable it'
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/drupal/drupal/11.x/core/modules/update/src/UpdateFetcher.php
+  - https://raw.githubusercontent.com/drupal/drupal/11.x/core/modules/update/config/install/update.settings.yml
+notes: The Update Manager module is enabled by the standard install profile. Blocking updates.drupal.org silently disables
+  security-update notices; uninstall the module or mirror the feed instead.

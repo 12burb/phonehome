@@ -1,0 +1,22 @@
+id: joomla
+name: Joomla
+category: CMS
+repo: https://github.com/joomla/joomla-cms
+images:
+- joomla
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - developer.joomla.org
+  sends: 'System > Statistics plugin: unique site id (random hash), PHP version, database type and version, CMS version, server
+    OS'
+  frequency: every 12 hours (plugin interval parameter) once allowed
+  optout:
+    ui: Dismiss the statistics prompt with 'Never' or disable the 'System - Joomla! Statistics' plugin; mode can also be set
+      to 'Never send' in the plugin options
+  sources:
+  - https://raw.githubusercontent.com/joomla/joomla-cms/5.4-dev/plugins/system/stats/src/Extension/Stats.php
+notes: 'The plugin ships enabled but asks the administrator on first backend login (modes: always / once / never). Joomla
+  also checks updates against update.joomla.org (not recorded separately).'

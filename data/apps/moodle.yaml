@@ -1,0 +1,25 @@
+id: moodle
+name: Moodle
+category: Education
+repo: https://github.com/moodle/moodle
+images:
+- moodlehq/moodle-php-apache
+- bitnami/moodle
+verified: '2026-11-29'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - download.moodle.org
+  sends: POST to /api/1.3/updates.php with format, the previous response ticket, Moodle version and branch, and the comma-separated
+    list of installed plugins with their versions
+  frequency: automatic via cron when updateautocheck is enabled (default 1)
+  optout:
+    ui: 'Site administration > General > Update notifications: untick ''Automatically check for available updates'' (updateautocheck)'
+    config: $CFG->updateautocheck = 0; in config.php
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/moodle/moodle/MOODLE_405_STABLE/lib/classes/update/checker.php
+  - https://raw.githubusercontent.com/moodle/moodle/MOODLE_405_STABLE/admin/settings/server.php
+notes: Site registration with moodle.net (which sends site name, URL, country, user and course counts) is a separate, explicit
+  admin action and is not covered here.
