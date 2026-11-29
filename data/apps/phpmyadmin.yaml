@@ -16,12 +16,11 @@ calls:
   frequency: when the home page is rendered, cached in the session
   optout:
     config: $cfg['VersionCheck'] = false; in config.inc.php
-    env:
-    - PMA_VERSION_CHECK=false (official Docker image)
   block: false
   sources:
   - https://raw.githubusercontent.com/phpmyadmin/phpmyadmin/master/src/Config/Settings.php
   - https://raw.githubusercontent.com/phpmyadmin/phpmyadmin/master/src/VersionInformation.php
   - https://docs.phpmyadmin.net/en/latest/config.html#cfg_VersionCheck
 notes: Default is true unless the VERSION_CHECK_DEFAULT constant is defined (distribution packages often set it to false).
-  Blocking the host only breaks the version notice.
+  The official Docker image has no environment switch; mount a config.user.inc.php with $cfg['VersionCheck'] = false. Blocking
+  the host only breaks the version notice.

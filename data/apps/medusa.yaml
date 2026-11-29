@@ -1,0 +1,37 @@
+id: medusa
+name: Medusa (commerce backend)
+category: E-commerce
+repo: https://github.com/medusajs/medusa
+images: []
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.medusa-commerce.com
+  sends: 'Batched events from the Medusa CLI and application (e.g. on `medusa start`): unique project id and machine id (UUIDs),
+    OS platform/release/arch, CPU count, Node version, Medusa and CLI versions'
+  frequency: queued and flushed every 10 s / 20 events via a forked sender process
+  optout:
+    env:
+    - MEDUSA_DISABLE_TELEMETRY=true
+    cli: npx medusa telemetry --disable
+  sources:
+  - https://raw.githubusercontent.com/medusajs/medusa/develop/packages/medusa-telemetry/src/store.js
+  - https://raw.githubusercontent.com/medusajs/medusa/develop/packages/medusa-telemetry/src/util/telemetry-dispatcher.js
+  - https://raw.githubusercontent.com/medusajs/medusa/develop/packages/medusa-telemetry/src/telemeter.js
+  - https://docs.medusajs.com/learn/resources/usage
+- type: telemetry
+  default: 'on'
+  destinations: []
+  sends: 'Medusa Admin analytics: store name, user email, totals of products/orders/discounts/users (an in-app toggle can
+    anonymize them)'
+  frequency: while the admin UI is used
+  optout:
+    env:
+    - MEDUSA_FF_ANALYTICS=false
+    ui: 'Admin > Settings > Personal information > Usage insights: enable ''Anonymize my usage data'''
+  sources:
+  - https://docs.medusajs.com/learn/resources/usage
+notes: telemetry.enabled is written as true into the local config store on first run unless MEDUSA_DISABLE_TELEMETRY is set.
+  Admin analytics destination is not visible in the docs page, so no host is recorded for it.

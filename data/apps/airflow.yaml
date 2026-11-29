@@ -1,0 +1,15 @@
+id: airflow
+name: Apache Airflow
+category: Workflow
+repo: https://github.com/apache/airflow
+images:
+- apache/airflow
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/apache/airflow/main/airflow-core/src/airflow/config_templates/config.yml
+- https://lists.apache.org/thread/s2nv5c22g3dp9j5kxmrvhxs3hmhfh64c
+- https://airflow.apache.org/docs/apache-airflow/2.10.0/faq.html
+notes: Airflow 2.7-2.10.2 loaded a Scarf pixel from the webserver (opt-out [usage_data_collection] enabled = False); it was
+  removed in October 2024 and Airflow 3's config template has no usage_data_collection section or Scarf code. Based on a code
+  search, not a network capture.
