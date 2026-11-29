@@ -1,0 +1,14 @@
+id: lobe-chat
+name: LobeChat (LobeHub)
+category: AI
+repo: https://github.com/lobehub/lobe-chat
+images:
+- lobehub/lobe-chat
+- lobehub/lobe-chat-database
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/lobehub/lobe-chat/main/Dockerfile
+- https://raw.githubusercontent.com/lobehub/lobe-chat/main/.env.example
+notes: Umami analytics only load when NEXT_PUBLIC_ANALYTICS_UMAMI and a website id are supplied as build args; the Dockerfile
+  defaults them to empty. Source inspection only; the published image was not captured.

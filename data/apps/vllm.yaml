@@ -1,0 +1,27 @@
+id: vllm
+name: vLLM
+category: AI
+repo: https://github.com/vllm-project/vllm
+images:
+- vllm/vllm-openai
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.vllm.ai
+  sends: 'At startup: random run UUID, cloud provider, OS/architecture, CPU model and count, total RAM, GPU type/count/memory
+    and CUDA/XPU runtime, vLLM version, model architecture, usage context, dtype/tensor-parallel/block-size/quantization style
+    engine settings and selected VLLM_* env values; afterwards a heartbeat with the UUID and timestamp'
+  frequency: once at startup, then every 10 minutes
+  optout:
+    env:
+    - VLLM_NO_USAGE_STATS=1
+    - DO_NOT_TRACK=1
+    config: create ~/.config/vllm/do_not_track
+  sources:
+  - https://raw.githubusercontent.com/vllm-project/vllm/main/docs/usage/usage_stats.md
+  - https://raw.githubusercontent.com/vllm-project/vllm/main/vllm/usage/usage_lib.py
+  - https://raw.githubusercontent.com/vllm-project/vllm/main/vllm/envs.py
+notes: The destination is configurable with VLLM_USAGE_STATS_SERVER. Model names are reported as architecture class (e.g.
+  LlamaForCausalLM), not the checkpoint path.

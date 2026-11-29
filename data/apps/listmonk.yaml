@@ -1,0 +1,21 @@
+id: listmonk
+name: listmonk
+category: Marketing
+repo: https://github.com/knadh/listmonk
+images:
+- listmonk/listmonk
+verified: '2026-11-29'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - update.listmonk.app
+  sends: Plain GET for update.json; no identifiers beyond the server's IP and Go HTTP user agent
+  frequency: daily (24h ticker after start)
+  optout:
+    ui: Settings > General > Check for updates (app.check_updates = false)
+  sources:
+  - https://raw.githubusercontent.com/knadh/listmonk/master/cmd/updates.go
+  - https://raw.githubusercontent.com/knadh/listmonk/master/cmd/main.go
+  - https://raw.githubusercontent.com/knadh/listmonk/master/schema.sql
+notes: The setting is stored in the database (schema.sql default 'true'), so it is toggled in the admin UI rather than config.toml.

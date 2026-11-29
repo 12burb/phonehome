@@ -1,0 +1,25 @@
+id: wazuh
+name: Wazuh (manager)
+category: Security
+repo: https://github.com/wazuh/wazuh
+images:
+- wazuh/wazuh-manager
+verified: '2026-11-29'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - cti.wazuh.com
+  sends: GET /api/v1/ping with headers wazuh-uid (persistent installation UUID) and wazuh-tag (manager version); triggered
+    through the Wazuh API when the dashboard's check-updates plugin loads a page
+  frequency: on dashboard page load (cached per session) while update_check is enabled
+  optout:
+    config: <global><update_check>no</update_check></global> in ossec.conf; dashboard users can also dismiss update notifications
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/wazuh/wazuh/master/framework/wazuh/core/manager.py
+  - https://raw.githubusercontent.com/wazuh/wazuh/master/src/config/global-config.c
+  - https://raw.githubusercontent.com/wazuh/wazuh/master/framework/wazuh/core/configuration.py
+  - https://raw.githubusercontent.com/wazuh/wazuh-dashboard-plugins/main/plugins/wazuh-check-updates/README.md
+notes: cti.wazuh.com also serves the vulnerability-detection content feeds, so blocking it breaks vulnerability scanning;
+  cti-url is configurable. The default-on value comes from global-config.c (Config->update_check = 1).

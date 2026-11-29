@@ -1,0 +1,16 @@
+id: novu
+name: Novu
+category: Notifications
+repo: https://github.com/novuhq/novu
+images:
+- ghcr.io/novuhq/novu/api
+- ghcr.io/novuhq/novu/dashboard
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/novuhq/novu/next/libs/application-generic/src/services/analytics.service.ts
+- https://raw.githubusercontent.com/novuhq/novu/next/apps/dashboard/src/utils/segment.ts
+- https://raw.githubusercontent.com/novuhq/novu/next/docker/community/.env.example
+notes: Server analytics (Mixpanel) only initialise when MIXPANEL_TOKEN is set; the dashboard's Segment/Mixpanel clients only
+  load when VITE_SEGMENT_KEY / VITE_MIXPANEL_KEY were set at build time; New Relic and Sentry are off/empty in the community
+  compose. Based on source inspection of the open-source tree, not a capture of the published dashboard image.

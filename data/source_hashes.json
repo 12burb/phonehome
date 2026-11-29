@@ -231,6 +231,18 @@
   "fp": "ba0fac2b166610b5",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/telemetry/endpoints.py": {
+  "fp": "43d4c3d7004683c5",
+  "lines": 73
+ },
+ "https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/telemetry/runtime.py": {
+  "fp": "10b9500820cc7aa0",
+  "lines": 47
+ },
+ "https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/telemetry/consent.py": {
+  "fp": "c83686e6c0c6d8ce",
+  "lines": 39
+ },
  "https://raw.githubusercontent.com/BookStackApp/BookStack/development/.env.example.complete": {
   "fp": "8349773a850f97f2",
   "lines": 8
@@ -354,6 +366,14 @@
  "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/develop/README.md": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://raw.githubusercontent.com/NodeBB/NodeBB/master/install/data/defaults.json": {
+  "fp": "7fba8adbe5d5d440",
+  "lines": 14
+ },
+ "https://raw.githubusercontent.com/NodeBB/NodeBB/master/src/plugins/usage.js": {
+  "fp": "ca6161830ba38f80",
+  "lines": 6
  },
  "https://raw.githubusercontent.com/OctoPrint/OctoPrint/master/src/octoprint/plugins/tracking/__init__.py": {
   "fp": "6a0050963866c3bb",
@@ -602,6 +622,14 @@
  "https://raw.githubusercontent.com/dagster-io/dagster/master/docs/docs/about/telemetry.md": {
   "fp": "57ceee4a239bc0ec",
   "lines": 9
+ },
+ "https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example": {
+  "fp": "cd0a1cc106c3a1b4",
+  "lines": 48
+ },
+ "https://raw.githubusercontent.com/danny-avila/LibreChat/main/librechat.example.yaml": {
+  "fp": "e50f66a57a8c4323",
+  "lines": 46
  },
  "https://raw.githubusercontent.com/dgtlmoon/changedetection.io/master/README.md": {
   "fp": "8c162cabf0912510",
@@ -1011,6 +1039,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://raw.githubusercontent.com/knadh/listmonk/master/cmd/main.go": {
+  "fp": "cb6bfcacac760b7c",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/knadh/listmonk/master/cmd/updates.go": {
+  "fp": "b3d5ce76f7c8a4a8",
+  "lines": 5
+ },
+ "https://raw.githubusercontent.com/knadh/listmonk/master/schema.sql": {
+  "fp": "7683461e9a170a56",
+  "lines": 5
+ },
  "https://raw.githubusercontent.com/kopia/kopia/master/cli/update_check.go": {
   "fp": "4cc074e75a7b04fb",
   "lines": 8
@@ -1066,6 +1106,14 @@
  "https://raw.githubusercontent.com/lldap/lldap/main/lldap_config.docker_template.toml": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://raw.githubusercontent.com/lobehub/lobe-chat/main/.env.example": {
+  "fp": "b171fed42794b3e0",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/lobehub/lobe-chat/main/Dockerfile": {
+  "fp": "99a0ab2d9715d53f",
+  "lines": 3
  },
  "https://raw.githubusercontent.com/louislam/dockge/master/compose.yaml": {
   "fp": "e3b0c44298fc1c14",
@@ -1239,6 +1287,18 @@
   "fp": "ec5dde20c70e54f5",
   "lines": 30
  },
+ "https://raw.githubusercontent.com/novuhq/novu/next/apps/dashboard/src/utils/segment.ts": {
+  "fp": "920b534330850698",
+  "lines": 15
+ },
+ "https://raw.githubusercontent.com/novuhq/novu/next/docker/community/.env.example": {
+  "fp": "5b4b42d5ae845053",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/novuhq/novu/next/libs/application-generic/src/services/analytics.service.ts": {
+  "fp": "857b97f2743d5feb",
+  "lines": 12
+ },
  "https://raw.githubusercontent.com/odoo/odoo/master/addons/mail/data/ir_cron_data.xml": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1411,6 +1471,14 @@
   "fp": "5094046fac9e48fc",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/stalwartlabs/stalwart/main/crates/common/src/manager/application.rs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/stalwartlabs/stalwart/main/crates/common/src/manager/defaults.rs": {
+  "fp": "dd67c225ec37b7e0",
+  "lines": 4
+ },
  "https://raw.githubusercontent.com/streamlit/streamlit/develop/frontend/app/src/MetricsManager.ts": {
   "fp": "dfd0400a9908236c",
   "lines": 42
@@ -1518,6 +1586,34 @@
  "https://raw.githubusercontent.com/usememos/memos/main/README.md": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://raw.githubusercontent.com/vllm-project/vllm/main/docs/usage/usage_stats.md": {
+  "fp": "d49b9164554efda6",
+  "lines": 11
+ },
+ "https://raw.githubusercontent.com/vllm-project/vllm/main/vllm/envs.py": {
+  "fp": "ae6fa9ea1cbae5bf",
+  "lines": 72
+ },
+ "https://raw.githubusercontent.com/vllm-project/vllm/main/vllm/usage/usage_lib.py": {
+  "fp": "a7a90748f843e5ba",
+  "lines": 47
+ },
+ "https://raw.githubusercontent.com/wazuh/wazuh-dashboard-plugins/main/plugins/wazuh-check-updates/README.md": {
+  "fp": "03795d43b4126beb",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/wazuh/wazuh/master/framework/wazuh/core/configuration.py": {
+  "fp": "f671beabcc0c7b7e",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/wazuh/wazuh/master/framework/wazuh/core/manager.py": {
+  "fp": "fc4dd0d7964ccf74",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/wazuh/wazuh/master/src/config/global-config.c": {
+  "fp": "e7b2d152334358d2",
+  "lines": 1
  },
  "https://raw.githubusercontent.com/wekan/wekan/main/docker-compose.yml": {
   "fp": "0b63615b952e0d1a",

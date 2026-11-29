@@ -1,0 +1,15 @@
+id: litellm
+name: LiteLLM Proxy
+category: AI
+repo: https://github.com/BerriAI/litellm
+images:
+- ghcr.io/berriai/litellm
+verified: '2026-11-29'
+calls: []
+sources:
+- https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/telemetry/endpoints.py
+- https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/telemetry/consent.py
+- https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/telemetry/runtime.py
+notes: The proxy's telemetry subsystem records nothing until an admin picks a destination (LITELLM_TELEMETRY_DESTINATION /
+  LITELLM_TELEMETRY_ENDPOINT or the settings API); consent defaults to OFF. Operator-configured logging callbacks (Langfuse,
+  OTEL, etc.) are separate.

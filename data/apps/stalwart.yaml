@@ -1,0 +1,25 @@
+id: stalwart
+name: Stalwart Mail Server
+category: Email
+repo: https://github.com/stalwartlabs/stalwart
+images:
+- stalwartlabs/stalwart
+verified: '2026-11-29'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - github.com
+  - objects.githubusercontent.com
+  sends: 'Plain downloads: the web-admin bundle (webui.zip from the stalwartlabs/webui release) and the sapics/ip-location-db
+    ASN/country CSVs used for IP enrichment; GitHub sees the server''s IP and user agent'
+  frequency: on first start, then when the cached bundle expires or an update is requested
+  optout:
+    config: Set the application resource_url (e.g. file:///path/webui.zip) and the IP-location resource URLs to local files
+      in the server settings
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/stalwartlabs/stalwart/main/crates/common/src/manager/defaults.rs
+  - https://raw.githubusercontent.com/stalwartlabs/stalwart/main/crates/common/src/manager/application.rs
+notes: No usage reporting found; the tracing/metrics/webhook telemetry config is operator-defined. The default resource URLs
+  are the only vendor-chosen outbound fetches.

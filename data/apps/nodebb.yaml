@@ -1,0 +1,22 @@
+id: nodebb
+name: NodeBB
+category: Forum
+repo: https://github.com/NodeBB/NodeBB
+images:
+- ghcr.io/nodebb/nodebb
+verified: '2026-11-29'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - packages.nodebb.org
+  sends: 'Daily POST to /api/v1/plugin/usage: sha256 of the forum URL, NodeBB version and the list of active plugins (production
+    mode only)'
+  frequency: daily at midnight (cron)
+  optout:
+    ui: ACP > Settings > Advanced > uncheck 'Submit anonymous plugin usage' (submitPluginUsage = 0)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/NodeBB/NodeBB/master/src/plugins/usage.js
+  - https://raw.githubusercontent.com/NodeBB/NodeBB/master/install/data/defaults.json
+notes: packages.nodebb.org is also the plugin registry used by the ACP plugin installer, so it is not put on the blocklists.
