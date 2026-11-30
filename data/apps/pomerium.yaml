@@ -1,0 +1,34 @@
+id: pomerium
+name: Pomerium
+category: Auth
+repo: https://github.com/pomerium/pomerium
+images:
+- pomerium/pomerium
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - licensing.pomerium.app
+  sends: 'PostHog product-analytics event sent through https://licensing.pomerium.app/posthog (vendor project key embedded)
+    with a pseudonymized installation id: build/Envoy version and licence, official_build flag, OS, kernel arch, platform/version,
+    virtualization system, CPU count, total memory, services, identity provider type, databroker storage type, log levels,
+    route/policy/certificate counts, route types, PPL criteria/operators, and names of changed settings and runtime flags'
+  frequency: first report 5 minutes after start, then every 12 hours (DefaultReportingInterval)
+  optout:
+    env:
+    - DO_NOT_TRACK=1
+    config:
+    - 'runtime_flags: {product_analytics: false}'
+  sources:
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/internal/analytics/analytics.go
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/internal/analytics/reporter.go
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/internal/analytics/config.go
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/internal/analytics/reporter_properties.go
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/config/runtime_flags.go
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/config/options.go
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/internal/version/version.go
+  - https://raw.githubusercontent.com/pomerium/pomerium/main/.github/workflows/docker-main.yaml
+notes: 'Reporting is gated on the licence type: official builds (the pomerium/pomerium Docker images are built with POMERIUM_OFFICIAL_BUILD=1,
+  Community Edition licence) report; a self-compiled Apache-2.0 build has licence type OPEN_SOURCE and ShouldReport() returns
+  false. Findings are from source reading, not a packet capture.'

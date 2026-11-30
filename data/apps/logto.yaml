@@ -1,0 +1,25 @@
+id: logto
+name: Logto
+category: Auth
+repo: https://github.com/logto-io/logto
+images:
+- svhd/logto
+- ghcr.io/logto-io/logto
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - us.i.posthog.com
+  sends: Server-side PostHog product events (developer and tenant events with user or tenant id as distinct id) only when
+    the operator sets a PostHog key; the client is undefined otherwise
+  frequency: per event while POSTHOG_PUBLIC_KEY is set
+  optout:
+    config:
+    - Leave POSTHOG_PUBLIC_KEY and POSTHOG_PUBLIC_HOST unset (the default)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/logto-io/logto/master/packages/core/src/utils/posthog.ts
+  - https://raw.githubusercontent.com/logto-io/logto/master/packages/shared/src/node/env/GlobalValues.ts
+notes: Default destination listed is the posthog-node library default host; the operator supplies both key and host. Logto
+  Cloud uses the same code with its own key. Findings are from source reading, not a packet capture.

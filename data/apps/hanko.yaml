@@ -1,0 +1,15 @@
+id: hanko
+name: Hanko
+category: Auth
+repo: https://github.com/teamhanko/hanko
+images:
+- ghcr.io/teamhanko/hanko
+- teamhanko/hanko
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Ateamhanko%2Fhanko+posthog&type=code
+- https://github.com/search?q=repo%3Ateamhanko%2Fhanko+telemetry&type=code
+- https://github.com/search?q=repo%3Ateamhanko%2Fhanko+usage+statistics&type=code
+notes: Code search for posthog/telemetry/usage statistics finds only an indirect OpenTelemetry dependency in go.mod and an
+  Angular example config; no vendor endpoint in the backend. Code-search evidence, not a network capture.

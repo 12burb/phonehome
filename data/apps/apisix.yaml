@@ -1,0 +1,15 @@
+id: apisix
+name: Apache APISIX
+category: API Gateway
+repo: https://github.com/apache/apisix
+images:
+- apache/apisix
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aapache%2Fapisix+posthog&type=code
+- https://github.com/search?q=repo%3Aapache%2Fapisix+analytics&type=code
+- https://github.com/search?q=repo%3Aapache%2Fapisix+telemetry&type=code
+- https://github.com/search?q=repo%3Aapache%2Fapisix+usage+statistics&type=code
+notes: Code search finds only the operator-configured opentelemetry plugin and docs; no vendor telemetry or update-check destination
+  found. Code-search evidence, not a network capture.
