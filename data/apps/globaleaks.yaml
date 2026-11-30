@@ -1,0 +1,21 @@
+id: globaleaks
+name: GlobaLeaks
+category: Security
+repo: https://github.com/globaleaks/globaleaks-whistleblowing-software
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - deb.globaleaks.org
+  sends: GET the Debian Packages index to find the latest version (server IP only)
+  frequency: hourly job
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/globaleaks/globaleaks-whistleblowing-software/blob/HEAD/backend/globaleaks/jobs/update_check.py
+  - https://github.com/globaleaks/globaleaks-whistleblowing-software/blob/HEAD/backend/globaleaks/jobs/__init__.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

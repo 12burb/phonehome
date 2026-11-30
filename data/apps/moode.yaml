@@ -1,0 +1,23 @@
+id: moode
+name: moOde audio player
+category: Media
+repo: https://github.com/moode-player/moode
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: GET the update package index from the moode-player/updates repository (device IP only)
+  frequency: worker loop while 'updater_auto_check' is On, and the System Config page
+  optout:
+    ui:
+    - System Config > Software update > automatic check Off
+  sources:
+  - https://github.com/moode-player/moode/blob/HEAD/www/daemon/worker.php
+  - https://github.com/moode-player/moode/blob/HEAD/www/sys-config.php
+  - https://github.com/moode-player/moode/blob/HEAD/var/local/www/db/moode-sqlite3.db.sql
+notes: Radio metadata providers are called when you play those stations. No telemetry found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

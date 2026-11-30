@@ -1,0 +1,11 @@
+id: cookcli
+name: CookCLI
+category: Food
+repo: https://github.com/cooklang/cookcli
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cooklang/cookcli/blob/HEAD/src/doctor.rs
+notes: The update check runs only when you invoke 'cook update' or 'cook doctor'. No telemetry found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

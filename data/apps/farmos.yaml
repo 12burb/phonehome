@@ -1,0 +1,12 @@
+id: farmos
+name: farmOS
+category: Business
+repo: https://github.com/farmOS/farmOS
+images:
+- farmos/farmos
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/farmOS/farmOS/blob/HEAD/farm.info.yml
+notes: No telemetry or update check found beyond Drupal core's own (recorded separately). Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: ihatemoney
+name: I hate money
+category: Finance
+repo: https://github.com/spiral-project/ihatemoney
+images:
+- ihatemoney/ihatemoney
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/spiral-project/ihatemoney/blob/HEAD/ihatemoney/default_settings.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

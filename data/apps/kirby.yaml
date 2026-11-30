@@ -1,0 +1,22 @@
+id: kirby
+name: Kirby CMS
+category: CMS
+repo: https://github.com/getkirby/kirby
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - getkirby.com
+  block: false
+  sends: GET release/security data for Kirby and installed plugins from getkirby.com (server IP only); cached
+  frequency: when the Panel loads system info, cached (about 3 days)
+  optout:
+    config:
+    - '''updates'' => false (or ''updates.kirby'' / ''updates.plugins'') in config.php'
+  sources:
+  - https://github.com/getkirby/kirby/blob/HEAD/src/Cms/System.php
+  - https://github.com/getkirby/kirby/blob/HEAD/src/Cms/System/UpdateStatus.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

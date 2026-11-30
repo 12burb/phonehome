@@ -1,0 +1,22 @@
+id: transmute
+name: Transmute
+category: Developer Tools
+repo: https://github.com/transmute-app/transmute
+images:
+- transmute/transmute
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Each browser fetches the project's GitHub repository info for the footer (browser IP)
+  frequency: page loads
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/transmute-app/transmute/blob/HEAD/frontend/src/components/Footer.tsx
+notes: The Cloudflare beacon appears only in sample assets. No telemetry found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

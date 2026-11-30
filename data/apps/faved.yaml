@@ -1,0 +1,22 @@
+id: faved
+name: Faved
+category: Bookmarks
+repo: https://github.com/denho/faved
+images:
+- denho/faved
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.faved.dev
+  sends: GET /v1/app/update-info with User-Agent Faved/<version> (VersionCheck)
+  frequency: when Settings > About is opened
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/denho/faved/blob/HEAD/utils/util-functions.php
+  - https://github.com/denho/faved/blob/HEAD/frontend/src/components/Settings/SettingsAbout.tsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

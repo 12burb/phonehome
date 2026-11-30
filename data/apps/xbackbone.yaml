@@ -1,0 +1,23 @@
+id: xbackbone
+name: XBackBone
+category: Files
+repo: https://github.com/SergiX44/XBackBone
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - repo.packagist.org
+  block: false
+  sends: Admin Updates page looks up the latest stable core package (server IP only); cached
+  frequency: when an admin opens Updates or runs the upgrade command
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/SergiX44/XBackBone/blob/HEAD/core/app/Actions/Admin/CheckForUpdate.php
+  - https://github.com/SergiX44/XBackBone/blob/HEAD/core/app/Support/Updater.php
+  - https://github.com/SergiX44/XBackBone/blob/HEAD/core/config/updater.php
+notes: The exact lookup host depends on Composer's configured repository (Packagist by default). No telemetry found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

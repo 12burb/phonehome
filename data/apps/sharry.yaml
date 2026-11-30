@@ -1,0 +1,13 @@
+id: sharry
+name: Sharry
+category: Files
+repo: https://github.com/eikek/sharry
+images:
+- eikek0/sharry
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/eikek/sharry/blob/HEAD/modules/restserver/src/main/resources/reference.conf
+notes: GitHub/OAuth endpoints are used only for logins you configure; Fathom is on the docs site. No telemetry or update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

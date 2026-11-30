@@ -1,0 +1,11 @@
+id: mytube
+name: MyTube
+category: Media
+repo: https://github.com/franklioxygen/MyTube
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/franklioxygen/MyTube/blob/HEAD/backend/Dockerfile
+notes: No telemetry or update check found; video platforms are contacted for the content you download. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

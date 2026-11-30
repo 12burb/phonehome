@@ -1,0 +1,21 @@
+id: elabftw
+name: eLabFTW
+category: Science
+repo: https://github.com/elabftw/elabftw
+images:
+- elabftw/elabimg
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - get.elabftw.net
+  sends: Browser GET /updates.json when a sysadmin opens the Sysconfig page (browser IP only)
+  frequency: sysconfig page loads
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/elabftw/elabftw/blob/HEAD/src/ts/sysconfig.ts
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

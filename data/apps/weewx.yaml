@@ -1,0 +1,11 @@
+id: weewx
+name: WeeWX
+category: IoT
+repo: https://github.com/weewx/weewx
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/weewx/weewx/blob/HEAD/src/weewx/restx.py
+notes: Weather-service uploads happen only for the services you configure. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

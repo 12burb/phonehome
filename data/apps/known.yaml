@@ -1,0 +1,22 @@
+id: known
+name: Known
+category: Social
+repo: https://github.com/idno/known
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: GET version.idno from the project repository (server IP only)
+  frequency: when an admin opens Diagnostics
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/idno/known/blob/HEAD/Idno/Core/RemoteVersion.php
+  - https://github.com/idno/known/blob/HEAD/Idno/Pages/Admin/Diagnostics.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

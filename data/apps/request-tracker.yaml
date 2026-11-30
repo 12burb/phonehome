@@ -1,0 +1,11 @@
+id: request-tracker
+name: Request Tracker
+category: Business
+repo: https://github.com/bestpractical/rt
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/bestpractical/rt/blob/HEAD/devel/tools/check-third-party
+notes: GitHub/OSV lookups are in developer tooling only. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

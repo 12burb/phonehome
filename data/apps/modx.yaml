@@ -1,0 +1,22 @@
+id: modx
+name: MODX Revolution
+category: CMS
+repo: https://github.com/modxcms/revolution
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - rest.modx.com
+  sends: Package provider requests for installed extras (package names/versions) when the Package Manager lists packages
+  frequency: Package Manager loads, cached (auto_check_pkg_updates_cache_expire)
+  optout:
+    ui:
+    - System Settings > auto_check_pkg_updates = No
+  sources:
+  - https://github.com/modxcms/revolution/blob/HEAD/core/src/Revolution/Processors/Workspace/Packages/GetList.php
+  - https://github.com/modxcms/revolution/blob/HEAD/core/src/Revolution/Processors/Workspace/Packages/CheckForUpdates.php
+  - https://github.com/modxcms/revolution/blob/HEAD/setup/includes/upgrade.install.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

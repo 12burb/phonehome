@@ -1,0 +1,24 @@
+id: gomodel
+name: GoModel
+category: AI
+repo: https://github.com/enterpilot/gomodel
+images:
+- enterpilot/gomodel
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - gomodel.enterpilot.io
+  sends: GET /version/<channel>.txt with the running version, distribution name (GoModel/GoModel Pro) and a random per-deployment
+    install id
+  frequency: daily, plus the first dashboard open of each day
+  optout:
+    env:
+    - GOMODEL_VERSION_CHECK_ENABLED=false
+  sources:
+  - https://github.com/enterpilot/gomodel/blob/HEAD/config/versioncheck.go
+  - https://github.com/enterpilot/gomodel/blob/HEAD/.env.template
+  - https://github.com/enterpilot/gomodel/blob/HEAD/config/config.example.yaml
+notes: No other telemetry found; model providers are called with your own keys. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: livecodes
+name: LiveCodes
+category: Developer Tools
+repo: https://github.com/live-codes/livecodes
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/live-codes/livecodes/blob/HEAD/server/php/config.sample.php
+notes: GitHub API calls happen only for imports/exports the user requests; server-side analytics logging only when LOG_URL
+  is configured. No update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: shaper
+name: Shaper
+category: Analytics
+repo: https://github.com/taleshape-com/shaper
+images:
+- taleshape/shaper
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/taleshape-com/shaper/blob/HEAD/main.go
+notes: No telemetry or update check found (the DuckDB versions fetch is in a test). Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

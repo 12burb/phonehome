@@ -1,0 +1,21 @@
+id: ossn
+name: Open Source Social Network
+category: Social
+repo: https://github.com/opensource-socialnetwork/opensource-socialnetwork
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the project's manifest from the GitHub API (server IP only)
+  frequency: admin pages (logged-in admins)
+  optout:
+    config:
+    - none found (hook admin:update:check:url can redirect it)
+  sources:
+  - https://github.com/opensource-socialnetwork/opensource-socialnetwork/blob/HEAD/libraries/ossn.lib.system.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

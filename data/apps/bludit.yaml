@@ -1,0 +1,25 @@
+id: bludit
+name: Bludit
+category: CMS
+repo: https://github.com/bludit/bludit
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - version.bludit.com
+  - bludit.com
+  block: false
+  sends: The bundled 'Version' plugin (enabled at install) has the admin browser query version.bludit.com and the server fetch
+    bludit.com/release/core.json
+  frequency: admin page loads
+  optout:
+    ui:
+    - Plugins > disable 'Version'
+  sources:
+  - https://github.com/bludit/bludit/blob/HEAD/bl-plugins/version/plugin.php
+  - https://github.com/bludit/bludit/blob/HEAD/bl-plugins/version/js/version.js
+  - https://github.com/bludit/bludit/blob/HEAD/install.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,20 @@
+id: wintercms
+name: Winter CMS
+category: CMS
+repo: https://github.com/wintercms/winter
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.wintercms.com
+  sends: POST to the marketplace API with the core hash, build number and the installed plugin and theme codes/versions
+  frequency: backend update checks, retried after 24 hours
+  optout:
+    config:
+    - cms.updateServer to point elsewhere; disableCoreUpdates only hides core updates
+  sources:
+  - https://github.com/wintercms/winter/blob/HEAD/modules/system/classes/UpdateManager.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

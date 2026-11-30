@@ -1,0 +1,12 @@
+id: multi-scrobbler
+name: multi-scrobbler
+category: Media
+repo: https://github.com/FoxxMD/multi-scrobbler
+images:
+- foxxmd/multi-scrobbler
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/FoxxMD/multi-scrobbler/blob/HEAD/docsite/astro.config.mjs
+notes: Scrobble targets are the app's purpose; analytics exist only on the docs site. No update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
