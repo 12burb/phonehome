@@ -203,6 +203,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/quickwit-oss/quickwit/blob/main/CHANGELOG.md": {
+  "fp": "ebdff052c2e1ab99",
+  "lines": 15
+ },
  "https://github.com/traefik/traefik/blob/master/docs/content/contributing/data-collection.md": {
   "fp": "9ac15fb7b95511c9",
   "lines": 20
