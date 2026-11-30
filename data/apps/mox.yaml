@@ -1,0 +1,22 @@
+id: mox
+name: mox
+category: Email
+repo: https://github.com/mjl-/mox
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - updates.xmox.nl
+  sends: A DNS TXT lookup of _updates.xmox.nl; when a newer version exists the changelog is fetched from https://updates.xmox.nl/changelog
+  frequency: every 24 hours while enabled
+  optout:
+    config:
+    - 'CheckUpdates: false in mox.conf (default)'
+  sources:
+  - https://github.com/mjl-/mox/blob/HEAD/config/config.go
+  - https://github.com/mjl-/mox/blob/HEAD/config/doc.go
+  - https://github.com/mjl-/mox/blob/HEAD/main.go
+notes: Opt-in. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

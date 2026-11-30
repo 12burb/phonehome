@@ -1,0 +1,12 @@
+id: stackstorm
+name: StackStorm
+category: Automation
+repo: https://github.com/StackStorm/st2
+images:
+- stackstorm/st2
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/StackStorm/st2/blob/HEAD/st2common/st2common/config.py
+notes: No telemetry or update check found (the pants 'anonymous-telemetry' setting is build tooling, disabled). Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

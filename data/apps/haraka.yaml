@@ -1,0 +1,11 @@
+id: haraka
+name: Haraka
+category: Email
+repo: https://github.com/haraka/Haraka
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/haraka/Haraka/blob/HEAD/haraka.js
+notes: No telemetry, analytics or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

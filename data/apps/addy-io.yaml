@@ -1,0 +1,23 @@
+id: addy-io
+name: addy.io (AnonAddy)
+category: Email
+repo: https://github.com/anonaddy/anonaddy
+images:
+- anonaddy/anonaddy
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/anonaddy/anonaddy/releases/latest (server IP only)
+  frequency: on page requests, cached for 1 day
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/anonaddy/anonaddy/blob/HEAD/app/Helpers/GitVersionHelper.php
+  - https://github.com/anonaddy/anonaddy/blob/HEAD/app/Http/Middleware/HandleInertiaRequests.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

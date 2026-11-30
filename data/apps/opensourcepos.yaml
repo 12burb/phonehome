@@ -1,0 +1,12 @@
+id: opensourcepos
+name: Open Source Point of Sale
+category: Business
+repo: https://github.com/opensourcepos/opensourcepos
+images:
+- jekkos/opensourcepos
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/opensourcepos/opensourcepos/blob/HEAD/app/Config/App.php
+notes: No telemetry or update check found in the application; GitHub release lookups exist only in the install script. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

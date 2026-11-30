@@ -1,0 +1,24 @@
+id: your-spotify
+name: Your Spotify
+category: Media
+repo: https://github.com/Yooooomi/your_spotify
+images:
+- yooooomi/your_spotify_server
+- yooooomi/your_spotify_client
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/yooooomi/your_spotify/releases (server IP only)
+  frequency: whenever the web client calls GET /version (not in development mode)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Yooooomi/your_spotify/blob/HEAD/apps/server/src/routes/index.ts
+  - https://github.com/Yooooomi/your_spotify/blob/HEAD/apps/server/src/tools/apis/githubApi.ts
+notes: Spotify API calls are the app's purpose. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

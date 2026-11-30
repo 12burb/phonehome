@@ -1,0 +1,24 @@
+id: 2fauth
+name: 2FAuth
+category: Security
+repo: https://github.com/Bubka/2FAuth
+images:
+- 2fauth/2fauth
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/Bubka/2FAuth/releases/latest (server IP only)
+  frequency: at most once every 7 days, triggered when the web app is loaded
+  optout:
+    ui:
+    - Settings > disable 'Check for update' (checkForUpdate, default true)
+  sources:
+  - https://github.com/Bubka/2FAuth/blob/HEAD/app/Services/ReleaseRadarService.php
+  - https://github.com/Bubka/2FAuth/blob/HEAD/app/Http/Controllers/SinglePageController.php
+  - https://github.com/Bubka/2FAuth/blob/HEAD/config/2fauth.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

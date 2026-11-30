@@ -1,0 +1,13 @@
+id: hi-events
+name: Hi.Events
+category: Business
+repo: https://github.com/HiEventsDev/Hi.Events
+images:
+- daveearley/hi.events-all-in-one
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/HiEventsDev/Hi.Events/blob/HEAD/backend/.env.example
+notes: Sentry needs SENTRY_DSN (empty in .env.example); tracking pixels are per-event options an organiser adds. No update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

@@ -1,0 +1,12 @@
+id: ckan
+name: CKAN
+category: Data
+repo: https://github.com/ckan/ckan
+images:
+- ckan/ckan-base
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ckan/ckan/blob/HEAD/ckan/config/config_declaration.yaml
+notes: No telemetry or update check found; Google Analytics exists only as a separate extension. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

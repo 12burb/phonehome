@@ -1,0 +1,12 @@
+id: godoxy
+name: GoDoxy
+category: Networking
+repo: https://github.com/yusing/godoxy
+images:
+- ghcr.io/yusing/godoxy
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/yusing/godoxy/blob/HEAD/internal/maxmind/maxmind.go
+notes: No telemetry or update check found; the MaxMind database update runs only with your MaxMind credentials. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,26 @@
+id: mathesar
+name: Mathesar
+category: Database
+repo: https://github.com/mathesar-foundation/mathesar
+images:
+- mathesar/mathesar
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - analytics.mathesar.dev
+  sends: 'If ''usage stats'' is ticked at install: periodic reports with a random installation id, Mathesar version and counts
+    (active users, SSO users, roles, connected databases, schemas, tables, records, explorations, forms). If the one-time
+    installation confirmation is ticked: a single POST with the Mathesar version'
+  frequency: one-time report at install completion; usage reports uploaded periodically while enabled
+  optout:
+    ui:
+    - leave both boxes unticked in the install form (they are not required); later toggle usage data collection in Admin Settings
+  sources:
+  - https://github.com/mathesar-foundation/mathesar/blob/HEAD/mathesar/analytics.py
+  - https://github.com/mathesar-foundation/mathesar/blob/HEAD/mathesar/views/installation/complete_installation.py
+  - https://github.com/mathesar-foundation/mathesar/blob/HEAD/config/settings/production.py
+notes: Analytics run only while an InstallationID row exists, which is created by the install form option or the Admin Settings
+  toggle. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

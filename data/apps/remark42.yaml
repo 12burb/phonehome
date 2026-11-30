@@ -1,0 +1,13 @@
+id: remark42
+name: Remark42
+category: Communication
+repo: https://github.com/umputun/remark42
+images:
+- umputun/remark42
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/umputun/remark42/blob/HEAD/backend/app/main.go
+notes: No telemetry or update check found in the server or widget; the GitHub release fetch is on the project website only.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

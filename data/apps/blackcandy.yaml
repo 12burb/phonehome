@@ -1,0 +1,12 @@
+id: blackcandy
+name: Black Candy
+category: Media
+repo: https://github.com/blackcandy-org/blackcandy
+images:
+- ghcr.io/blackcandy-org/blackcandy
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/blackcandy-org/blackcandy/blob/HEAD/config/application.rb
+notes: No telemetry or update check found; the Discogs API is used only when you configure a token for artwork. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: aimeos
+name: Aimeos
+category: E-commerce
+repo: https://github.com/aimeos/aimeos
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aimeos/aimeos/blob/HEAD/app/Composer.php
+notes: No telemetry or update check found; the GitHub GraphQL call is a Composer post-install prompt in the distribution.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

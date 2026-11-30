@@ -1,0 +1,12 @@
+id: kinto
+name: Kinto
+category: Developer Tools
+repo: https://github.com/Kinto/kinto
+images:
+- kinto/kinto-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Kinto/kinto/blob/HEAD/kinto/core/initialization.py
+notes: Sentry is active only when kinto.sentry_dsn / SENTRY_DSN is set; no telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

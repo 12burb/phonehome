@@ -1,0 +1,25 @@
+id: calibre-web-automated
+name: Calibre-Web Automated
+category: Media
+repo: https://github.com/crocodilestick/Calibre-Web-Automated
+images:
+- crocodilestick/calibre-web-automated
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Container init runs curl https://api.github.com/repos/crocodilestick/calibre-web-automated/releases/latest (server
+    IP only)
+  frequency: every container start
+  optout:
+    config:
+    - none found for the fetch; the cwa_update_notifications setting only hides the banner
+  sources:
+  - https://github.com/crocodilestick/Calibre-Web-Automated/blob/HEAD/root/etc/s6-overlay/s6-rc.d/cwa-init/run
+  - https://github.com/crocodilestick/Calibre-Web-Automated/blob/HEAD/cps/constants.py
+  - https://github.com/crocodilestick/Calibre-Web-Automated/blob/HEAD/cps/render_template.py
+notes: Kobo sync proxying and metadata providers are features you enable. No telemetry found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

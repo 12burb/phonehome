@@ -1,0 +1,24 @@
+id: livebook
+name: Livebook
+category: Developer Tools
+repo: https://github.com/livebook-dev/livebook
+images:
+- ghcr.io/livebook-dev/livebook
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/livebook-dev/livebook/releases/latest (server IP only)
+  frequency: at start, then every 24 hours (retry after 1 hour on failure)
+  optout:
+    ui:
+    - Settings > turn off the update check (update_check_enabled, default true)
+  sources:
+  - https://github.com/livebook-dev/livebook/blob/HEAD/lib/livebook/update_check.ex
+  - https://github.com/livebook-dev/livebook/blob/HEAD/lib/livebook/settings.ex
+notes: '''Telemetry'' in the code is the local Erlang :telemetry metrics library. Teams/Fly features contact their services
+  only when you use them. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.'
