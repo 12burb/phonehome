@@ -1,0 +1,12 @@
+id: url-to-png
+name: URL to PNG
+category: Developer Tools
+repo: https://github.com/jasonraimondi/url-to-png
+images:
+- jasonraimondi/url-to-png
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jasonraimondi/url-to-png/blob/HEAD/package.json
+notes: Plausible appears only in the docs site. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

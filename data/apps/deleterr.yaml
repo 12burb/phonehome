@@ -1,0 +1,12 @@
+id: deleterr
+name: Deleterr
+category: Media
+repo: https://github.com/rfsbraz/deleterr
+images:
+- rfsbraz/deleterr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rfsbraz/deleterr/blob/HEAD/pyproject.toml
+notes: Plex/Radarr/Sonarr/Trakt with your credentials. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

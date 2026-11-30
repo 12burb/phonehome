@@ -1,0 +1,12 @@
+id: surmai
+name: Surmai
+category: Travel
+repo: https://github.com/rohitkumbhar/surmai
+images:
+- rohitkumbhar/surmai
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rohitkumbhar/surmai/blob/HEAD/package.json
+notes: Flight lookups use adsbdb/FlightAware with your key. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: nextgisweb
+name: NextGIS Web
+category: Mapping
+repo: https://github.com/nextgis/nextgisweb
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - update.nextgis.com
+  sends: Persistent instance id, installed packages with versions, distribution name/version and an 'initialize' event
+  frequency: at startup
+  optout:
+    env:
+    - NGUPDATE_URL= (empty)
+  sources:
+  - https://github.com/nextgis/nextgisweb/blob/HEAD/nextgisweb/core/component.py
+  - https://github.com/nextgis/nextgisweb/blob/HEAD/nextgisweb/env/environment.py
+notes: Sentry only when configured. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

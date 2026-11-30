@@ -1,0 +1,12 @@
+id: youtube-dl-server
+name: youtube-dl-server (nbr23)
+category: Media
+repo: https://github.com/nbr23/youtube-dl-server
+images:
+- nbr23/youtube-dl-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/nbr23/youtube-dl-server/blob/HEAD/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

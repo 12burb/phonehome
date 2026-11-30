@@ -1,0 +1,22 @@
+id: oxid-eshop
+name: OXID eShop CE
+category: E-commerce
+repo: https://github.com/OXID-eSales/oxideshop_ce
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - admin.oxid-esales.com
+  sends: Version check request to CE/onlinecheck.php when an admin opens Service > Version Checker, and on admin pages when
+    blCheckForUpdates is set
+  frequency: admin pages
+  optout:
+    config:
+    - blCheckForUpdates = false
+  sources:
+  - https://github.com/OXID-eSales/oxideshop_ce/blob/HEAD/source/Application/Controller/Admin/ShopLicense.php
+  - https://github.com/OXID-eSales/oxideshop_ce/blob/HEAD/source/Application/Controller/Admin/NavigationController.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

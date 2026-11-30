@@ -1,0 +1,21 @@
+id: piqueserver
+name: piqueserver
+category: Gaming
+repo: https://github.com/piqueserver/piqueserver
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only)
+  frequency: startup
+  optout:
+    config:
+    - release_notifications = false (TBD; see source)
+  sources:
+  - https://github.com/piqueserver/piqueserver/blob/HEAD/piqueserver/release.py
+notes: Also queries api.ipify.org for the public IP used in master-server registration. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

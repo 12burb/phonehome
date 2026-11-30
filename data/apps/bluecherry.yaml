@@ -1,0 +1,22 @@
+id: bluecherry
+name: Bluecherry DVR
+category: Security
+repo: https://github.com/bluecherrydvr/bluecherry-apps
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - versioncheck.bluecherrydvr.com
+  sends: GET server-version?uid=<licence machine id>
+  frequency: when the web UI loads, throttled
+  optout:
+    ui:
+    - General Settings > untick 'Check for available updates' (G_DISABLE_VERSION_CHECK)
+  sources:
+  - https://github.com/bluecherrydvr/bluecherry-apps/blob/HEAD/www/lib/var.php
+  - https://github.com/bluecherrydvr/bluecherry-apps/blob/HEAD/www/lib/lib.php
+  - https://github.com/bluecherrydvr/bluecherry-apps/blob/HEAD/misc/sql/initial_data_mysql.sql
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

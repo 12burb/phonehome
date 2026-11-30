@@ -1,0 +1,24 @@
+id: gramps-web
+name: Gramps Web API
+category: Genealogy
+repo: https://github.com/gramps-project/gramps-web-api
+images:
+- ghcr.io/gramps-project/grampsweb
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry-cloud-run-442080026669.europe-west1.run.app
+  sends: Persistent server UUID, tree UUID and timestamp
+  frequency: at most once per 24 hours, triggered by API requests
+  optout:
+    config:
+    - DISABLE_TELEMETRY=True in the config file
+  sources:
+  - https://github.com/gramps-project/gramps-web-api/blob/HEAD/gramps_webapi/api/telemetry.py
+  - https://github.com/gramps-project/gramps-web-api/blob/HEAD/gramps_webapi/config.py
+  - https://github.com/gramps-project/gramps-web-api/blob/HEAD/gramps_webapi/const.py
+  - https://github.com/gramps-project/gramps-web-api/blob/HEAD/gramps_webapi/app.py
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

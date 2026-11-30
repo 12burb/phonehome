@@ -1,0 +1,22 @@
+id: pluxml
+name: PluXml
+category: CMS
+repo: https://github.com/pluxml/PluXml
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API from the admin area (server IP only)
+  frequency: admin pages
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/pluxml/PluXml/blob/HEAD/core/lib/config.php
+  - https://github.com/pluxml/PluXml/blob/HEAD/core/lib/class.plx.admin.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

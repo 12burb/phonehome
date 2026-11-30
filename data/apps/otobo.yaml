@@ -1,0 +1,12 @@
+id: otobo
+name: OTOBO
+category: Business
+repo: https://github.com/RotherOSS/otobo
+images:
+- rotheross/otobo
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/RotherOSS/otobo/blob/HEAD/cpanfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: tracim
+name: Tracim
+category: Collaboration
+repo: https://github.com/tracim/tracim
+images:
+- algoo/tracim
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/tracim/tracim/blob/HEAD/backend/tracim_backend/views/frontend.py
+notes: analytics.js is an optional operator-provided branding file. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

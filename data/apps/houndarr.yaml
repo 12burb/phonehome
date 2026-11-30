@@ -1,0 +1,12 @@
+id: houndarr
+name: Houndarr
+category: Media
+repo: https://github.com/av1155/houndarr
+images:
+- av1155/houndarr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/av1155/houndarr/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

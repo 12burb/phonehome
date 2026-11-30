@@ -1,0 +1,11 @@
+id: buddypress
+name: BuddyPress
+category: Social
+repo: https://github.com/buddypress/buddypress
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/buddypress/buddypress/blob/HEAD/src/bp-loader.php
+notes: Runs inside WordPress, which has its own update checks. No telemetry or update check of its own found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

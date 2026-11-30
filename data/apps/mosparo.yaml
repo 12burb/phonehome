@@ -1,0 +1,23 @@
+id: mosparo
+name: mosparo
+category: Security
+repo: https://github.com/mosparo/mosparo
+images:
+- mosparo/mosparo
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.mosparo.io
+  sends: GET v/<major>.json (server IP only) when an admin uses the UI and the cache is empty
+  frequency: admin UI, cached
+  optout:
+    env:
+    - MOSPARO_AUTOMATIC_UPDATE_CHECK_ENABLED=0
+  sources:
+  - https://github.com/mosparo/mosparo/blob/HEAD/src/Helper/UpdateHelper.php
+  - https://github.com/mosparo/mosparo/blob/HEAD/src/Twig/UpdateExtension.php
+  - https://github.com/mosparo/mosparo/blob/HEAD/.env
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: string-is
+name: string.is
+category: Developer Tools
+repo: https://github.com/recurser/string-is
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/recurser/string-is/blob/HEAD/src/services/Analytics.tsx
+- https://github.com/recurser/string-is/blob/HEAD/Dockerfile
+notes: Plausible loads only when NEXT_PUBLIC_ANALYTICS_ENABLED=true at build. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,13 @@
+id: mere-medical
+name: Mere Medical
+category: Health
+repo: https://github.com/cfu288/mere-medical
+images:
+- cfu288/mere-medical
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cfu288/mere-medical/blob/HEAD/package.json
+notes: Health-provider APIs are the app's purpose; analytics toggle in the tutorial is commented out. No telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

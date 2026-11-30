@@ -1,0 +1,34 @@
+id: egroupware
+name: EGroupware
+category: Groupware
+repo: https://github.com/EGroupware/egroupware
+images:
+- egroupware/egroupware
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.egroupware.org
+  block: false
+  sends: GET /currentversion (server IP only); cached 2 hours
+  frequency: every 2 hours
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/EGroupware/egroupware/blob/HEAD/api/src/Framework/Updates.php
+- type: telemetry
+  default: 'off'
+  destinations:
+  - www.egroupware.org
+  block: false
+  sends: Usage statistics submitted only when an admin clicks submit in Admin > Statistics
+  frequency: manual
+  optout:
+    ui:
+    - Do not submit
+  sources:
+  - https://github.com/EGroupware/egroupware/blob/HEAD/admin/inc/class.admin_statistics.inc.php
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

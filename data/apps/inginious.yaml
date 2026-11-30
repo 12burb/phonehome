@@ -1,0 +1,12 @@
+id: inginious
+name: INGInious
+category: Education
+repo: https://github.com/UCL-INGI/INGInious
+images:
+- ingi/inginious
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/UCL-INGI/INGInious/blob/HEAD/COPYRIGHTS
+notes: GitHub used for optional task/container downloads. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

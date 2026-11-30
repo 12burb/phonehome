@@ -1,0 +1,28 @@
+id: gamevault
+name: GameVault Backend
+category: Gaming
+repo: https://github.com/Phalcode/gamevault-backend
+images:
+- phalcode/gamevault-backend
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.swetrix.com
+  - analytics.platform.phalco.de
+  - anal.phalco.de
+  - track.phalco.de
+  - spy.phalco.de
+  sends: Aggregated request counts per route template and status class plus process errors, reported to the vendor's Swetrix
+    project (id ZBCe4DOOi1l8); collector hostnames are base64-obfuscated in source and tried in order
+  frequency: periodic flushes
+  optout:
+    env:
+    - ANALYTICS_ENABLED=false
+  sources:
+  - https://github.com/Phalcode/gamevault-backend/blob/HEAD/src/configuration.ts
+  - https://github.com/Phalcode/gamevault-backend/blob/HEAD/src/interceptors/analytics.interceptor.ts
+  - https://github.com/Phalcode/gamevault-backend/blob/HEAD/src/modules/analytics/analytics-process-errors.service.ts
+notes: Also fetches gamevault-frontend releases from GitHub. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

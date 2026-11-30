@@ -1,0 +1,25 @@
+id: coreshop
+name: CoreShop
+category: E-commerce
+repo: https://github.com/coreshop/CoreShop
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - license.coreshop.com
+  sends: Instance identifier, the shop's hostnames, installed bundles with versions, environment, CoreShop/Pimcore/PHP versions
+  frequency: daily (Pimcore maintenance task, 24h throttle)
+  optout:
+    env:
+    - CORESHOP_TELEMETRY=false
+    config:
+    - 'core_shop_core.disable_usage_statistics: true'
+  sources:
+  - https://github.com/coreshop/CoreShop/blob/HEAD/src/CoreShop/Bundle/TelemetryBundle/Resources/config/services.yml
+  - https://github.com/coreshop/CoreShop/blob/HEAD/src/CoreShop/Bundle/TelemetryBundle/DependencyInjection/Configuration.php
+  - https://github.com/coreshop/CoreShop/blob/HEAD/src/CoreShop/Bundle/TelemetryBundle/Provider/HostsDataProvider.php
+  - https://github.com/coreshop/CoreShop/blob/HEAD/src/CoreShop/Bundle/TelemetryBundle/Maintenance/TelemetryTask.php
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

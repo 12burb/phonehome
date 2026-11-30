@@ -1,0 +1,12 @@
+id: channeltube
+name: ChannelTube
+category: Media
+repo: https://github.com/TheWicklowWolf/ChannelTube
+images:
+- thewicklowwolf/channeltube
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/TheWicklowWolf/ChannelTube/blob/HEAD/src/ChannelTube.py
+notes: YouTube is the app's purpose. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: receipt-wrangler
+name: Receipt Wrangler
+category: Finance
+repo: https://github.com/Receipt-Wrangler/receipt-wrangler
+images:
+- noah231515/receipt-wrangler-api
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Receipt-Wrangler/receipt-wrangler/blob/HEAD/api/go.mod
+notes: AI providers only with your keys. No telemetry or update check found in the server. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
