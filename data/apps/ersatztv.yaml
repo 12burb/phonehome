@@ -1,0 +1,23 @@
+id: ersatztv
+name: ErsatzTV
+category: Media
+repo: https://github.com/ErsatzTV/ErsatzTV
+images:
+- jasongdove/ersatztv
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GETs to the GitHub API for ErsatzTV release notes/latest version (server IP only)
+  frequency: when the home page is opened
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/ErsatzTV/ErsatzTV/blob/HEAD/ErsatzTV.Infrastructure/GitHub/GitHubApiClient.cs
+  - https://github.com/ErsatzTV/ErsatzTV/blob/HEAD/ErsatzTV/Pages/Index.razor
+notes: The ersatztv.org/.../version URIs in the code are schema identifiers, not requests. No telemetry found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

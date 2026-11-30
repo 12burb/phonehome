@@ -1,0 +1,26 @@
+id: threadfin
+name: Threadfin
+category: Media
+repo: https://github.com/Threadfin/Threadfin
+images:
+- fyb3roptik/threadfin
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/Threadfin/Threadfin/releases (server IP only); downloads and installs the new binary
+    when newer
+  frequency: daily at a random time between 00:10 and 02:59
+  optout:
+    ui:
+    - Settings > 'Threadfin automatic update' off (ThreadfinAutoUpdate); defaults to off when running in a container
+  sources:
+  - https://github.com/Threadfin/Threadfin/blob/HEAD/src/update.go
+  - https://github.com/Threadfin/Threadfin/blob/HEAD/src/maintenance.go
+  - https://github.com/Threadfin/Threadfin/blob/HEAD/src/system.go
+notes: This is a self-updater, not just a check. The scheduled 'update' setting (default 00:00) refreshes your own M3U/XMLTV
+  providers. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

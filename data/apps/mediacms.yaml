@@ -1,0 +1,13 @@
+id: mediacms
+name: MediaCMS
+category: Media
+repo: https://github.com/mediacms-io/mediacms
+images:
+- mediacms/mediacms
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mediacms-io/mediacms/blob/HEAD/cms/settings.py
+- https://github.com/mediacms-io/mediacms/blob/HEAD/templates/components/header.html
+notes: No telemetry, analytics or update check found; the cookie banner states no tracking cookies are used. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

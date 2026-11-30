@@ -1,0 +1,14 @@
+id: unmanic
+name: Unmanic
+category: Media
+repo: https://github.com/Unmanic/unmanic
+images:
+- josh5/unmanic
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Unmanic/unmanic/blob/HEAD/unmanic/libs/sentry.py
+- https://github.com/Unmanic/unmanic/blob/HEAD/docker/Dockerfile
+notes: No telemetry or update check found at runtime. Sentry is enabled only if SENTRY_DSN is set; the Docker build downloads
+  FFmpeg from GitHub at image build time. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

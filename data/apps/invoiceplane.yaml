@@ -1,0 +1,25 @@
+id: invoiceplane
+name: InvoicePlane
+category: Finance
+repo: https://github.com/InvoicePlane/InvoicePlane
+images:
+- invoiceplane/invoiceplane
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - ids.invoiceplane.com
+  block: false
+  sends: Browser-side GETs to https://api.github.com/repos/InvoicePlane/InvoicePlane/releases/latest (and the release list);
+    falls back to https://ids.invoiceplane.com/updatecheck?cv=<installed version> when GitHub is unreachable
+  frequency: each time an admin opens Settings (the Updates tab script runs on page load)
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/InvoicePlane/InvoicePlane/blob/HEAD/application/modules/settings/views/partial_settings_updates.php
+  - https://github.com/InvoicePlane/InvoicePlane/blob/HEAD/application/modules/settings/views/index.php
+notes: No telemetry or analytics found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

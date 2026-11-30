@@ -1,0 +1,27 @@
+id: restreamer
+name: datarhei Restreamer / Core
+category: Streaming
+repo: https://github.com/datarhei/core
+images:
+- datarhei/restreamer
+- datarhei/core
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - service.datarhei.com
+  sends: PUT https://service.datarhei.com/api/v1/app_version with app_version, persistent core_id, architecture, uptime seconds,
+    running/failed/killed ffmpeg process counts and current viewer count; the reply carries the latest version
+  frequency: 10 seconds after start and every 24 hours
+  optout:
+    env:
+    - CORE_UPDATE_CHECK=false
+    config:
+    - 'update_check: false in config.json'
+  sources:
+  - https://github.com/datarhei/core/blob/HEAD/update/update.go
+  - https://github.com/datarhei/core/blob/HEAD/app/api/api.go
+  - https://github.com/datarhei/core/blob/HEAD/config/config.go
+notes: Documented as an update check, but the request carries usage metrics, so it is listed as telemetry. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

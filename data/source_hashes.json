@@ -219,6 +219,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/ErsatzTV/ErsatzTV/blob/HEAD/ErsatzTV.Infrastructure/GitHub/GitHubApiClient.cs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/ErsatzTV/ErsatzTV/blob/HEAD/ErsatzTV/Pages/Index.razor": {
+  "fp": "fd3d09bfe0f7964c",
+  "lines": 1
+ },
  "https://github.com/Flagsmith/flagsmith/blob/main/api/app/settings/common.py": {
   "fp": "8a9df41832bef249",
   "lines": 41
@@ -278,6 +286,14 @@
  "https://github.com/Icinga/icinga2/blob/HEAD/lib/icingadb/icingadbchecktask.cpp": {
   "fp": "ce1499c0eed8b944",
   "lines": 8
+ },
+ "https://github.com/InvoicePlane/InvoicePlane/blob/HEAD/application/modules/settings/views/index.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/InvoicePlane/InvoicePlane/blob/HEAD/application/modules/settings/views/partial_settings_updates.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/app/Platform/Announcements/Application/AnnouncementFeed.php": {
   "fp": "e3b0c44298fc1c14",
@@ -439,6 +455,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/PrestaShop/PrestaShop/blob/HEAD/classes/Upgrader.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/PrestaShop/PrestaShop/blob/HEAD/config/defines_uri.inc.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/PrestaShop/PrestaShop/blob/HEAD/src/Core/Currency/ExchangeRateProvider.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/SigNoz/signoz/blob/HEAD/frontend/src/api/v1/version/getLatestVersion.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -475,12 +503,32 @@
   "fp": "36da73f31db75da2",
   "lines": 5
  },
+ "https://github.com/Threadfin/Threadfin/blob/HEAD/src/maintenance.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Threadfin/Threadfin/blob/HEAD/src/system.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Threadfin/Threadfin/blob/HEAD/src/update.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/TriliumNext/Trilium/blob/HEAD/apps/client/src/widgets/buttons/global_menu.tsx": {
   "fp": "56e43789411a669c",
   "lines": 1
  },
  "https://github.com/TriliumNext/Trilium/blob/HEAD/packages/trilium-core/src/services/options_init.ts": {
   "fp": "2306f4c2fe1891f5",
+  "lines": 3
+ },
+ "https://github.com/Unmanic/unmanic/blob/HEAD/docker/Dockerfile": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Unmanic/unmanic/blob/HEAD/unmanic/libs/sentry.py": {
+  "fp": "1bfe961e0a85017a",
   "lines": 3
  },
  "https://github.com/actualbudget/actual/blob/HEAD/packages/desktop-client/src/app/appSlice.ts": {
@@ -555,6 +603,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/ananthakumaran/paisa/blob/HEAD/internal/server/server.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/axllent/mailpit/blob/develop/cmd/root.go": {
   "fp": "2c13cee96bbf0428",
   "lines": 19
@@ -586,6 +638,10 @@
  "https://github.com/bagisto/bagisto/blob/HEAD/packages/Webkul/Installer/src/Providers/InstallerServiceProvider.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/beancount/fava/blob/HEAD/src/fava/application.py": {
+  "fp": "b153ac3f3b057117",
+  "lines": 11
  },
  "https://github.com/benbusby/whoogle-search/blob/HEAD/app/__init__.py": {
   "fp": "c4bf02e59217e939",
@@ -738,6 +794,18 @@
  "https://github.com/dani-garcia/vaultwarden/blob/HEAD/src/api/admin.rs": {
   "fp": "26784aff845653f8",
   "lines": 20
+ },
+ "https://github.com/datarhei/core/blob/HEAD/app/api/api.go": {
+  "fp": "be757f301fcf4d0a",
+  "lines": 2
+ },
+ "https://github.com/datarhei/core/blob/HEAD/config/config.go": {
+  "fp": "f691349d0351a895",
+  "lines": 2
+ },
+ "https://github.com/datarhei/core/blob/HEAD/update/update.go": {
+  "fp": "095f2b2a9265618d",
+  "lines": 2
  },
  "https://github.com/dbeaver/cloudbeaver/blob/HEAD/server/bundles/io.cloudbeaver.product.ce/plugin.xml": {
   "fp": "e3b0c44298fc1c14",
@@ -1027,6 +1095,14 @@
   "fp": "96ad050eb0bebce1",
   "lines": 7
  },
+ "https://github.com/mediacms-io/mediacms/blob/HEAD/cms/settings.py": {
+  "fp": "0e0674c4835e518c",
+  "lines": 13
+ },
+ "https://github.com/mediacms-io/mediacms/blob/HEAD/templates/components/header.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/milvus-io/milvus/blob/HEAD/configs/milvus.yaml": {
   "fp": "7710a45766107907",
   "lines": 70
@@ -1043,6 +1119,14 @@
   "fp": "45fdd35d8244c1be",
   "lines": 88
  },
+ "https://github.com/monetr/monetr/blob/HEAD/compose/api-wrapper.sh": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/monetr/monetr/blob/HEAD/compose/docker-compose.monetr.yaml.in": {
+  "fp": "658c8558eaef7cf5",
+  "lines": 2
+ },
  "https://github.com/mtlynch/picoshare/blob/HEAD/Dockerfile": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1050,6 +1134,10 @@
  "https://github.com/mtlynch/picoshare/blob/HEAD/cmd/picoshare/main.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/muety/wakapi/blob/HEAD/config/config.go": {
+  "fp": "36ab3ebbfed78fd2",
+  "lines": 10
  },
  "https://github.com/nautobot/nautobot/blob/develop/docker/docker-entrypoint.sh": {
   "fp": "e3b0c44298fc1c14",
@@ -1503,6 +1591,10 @@
   "fp": "9ac15fb7b95511c9",
   "lines": 20
  },
+ "https://github.com/traggo/server/blob/HEAD/main.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/tubearchivist/tubearchivist/blob/HEAD/backend/appsettings/src/config.py": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1510,6 +1602,10 @@
  "https://github.com/tubearchivist/tubearchivist/blob/HEAD/backend/config/management/commands/ta_startup.py": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/tvheadend/tvheadend/blob/HEAD/src/main.c": {
+  "fp": "c92715a9de3b277d",
+  "lines": 12
  },
  "https://github.com/twentyhq/twenty/blob/HEAD/packages/twenty-server/src/engine/api/graphql/workspace-query-runner/listeners/telemetry.listener.ts": {
   "fp": "8b2be75d0f3f522a",

@@ -1,0 +1,13 @@
+id: wakapi
+name: Wakapi
+category: Time tracking
+repo: https://github.com/muety/wakapi
+images:
+- ghcr.io/muety/wakapi
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/muety/wakapi/blob/HEAD/config/config.go
+notes: No telemetry or update check found. Sentry is used only if WAKAPI_SENTRY_DSN is set; relaying to wakatime.com happens
+  only if you configure it. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.
