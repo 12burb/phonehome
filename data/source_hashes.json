@@ -387,6 +387,10 @@
   "fp": "4396996f49a715f3",
   "lines": 7
  },
+ "https://github.com/LearningCircuit/local-deep-research/blob/HEAD/.github/labels.yml": {
+  "fp": "c85f062e361a552a",
+  "lines": 5
+ },
  "https://github.com/LinkStackOrg/LinkStack/blob/HEAD/.env": {
   "fp": "e43e29f6cf8357c1",
   "lines": 3
@@ -551,6 +555,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/Qloapps/QloApps/blob/HEAD/classes/Upgrader.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Qloapps/QloApps/blob/HEAD/config/defines_uri.inc.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/ShinobiCCTV/Shinobi/blob/HEAD/camera.js": {
   "fp": "f9ee28047fde37a0",
   "lines": 10
@@ -662,6 +674,10 @@
  "https://github.com/TriliumNext/Trilium/blob/HEAD/packages/trilium-core/src/services/options_init.ts": {
   "fp": "2306f4c2fe1891f5",
   "lines": 3
+ },
+ "https://github.com/TykTechnologies/tyk/blob/HEAD/config/config.go": {
+  "fp": "8175cb297261dd0b",
+  "lines": 85
  },
  "https://github.com/Unmanic/unmanic/blob/HEAD/docker/Dockerfile": {
   "fp": "e3b0c44298fc1c14",
@@ -907,6 +923,18 @@
   "fp": "cf50c77d94af6f01",
   "lines": 1
  },
+ "https://github.com/bunkerity/bunkerweb/blob/HEAD/src/common/core/jobs/jobs/update-check.py": {
+  "fp": "05ca36d7b18990fa",
+  "lines": 2
+ },
+ "https://github.com/bunkerity/bunkerweb/blob/HEAD/src/common/core/jobs/plugin.json": {
+  "fp": "0f6194c0c4c609b4",
+  "lines": 2
+ },
+ "https://github.com/bunkerity/bunkerweb/blob/HEAD/src/common/utils/common_utils.py": {
+  "fp": "57243a7811cf3a54",
+  "lines": 1
+ },
  "https://github.com/bytebase/bytebase/blob/HEAD/backend/component/telemetry/reporter.go": {
   "fp": "893970887221cb6f",
   "lines": 21
@@ -1087,6 +1115,14 @@
   "fp": "8dae4e2d8980c962",
   "lines": 2
  },
+ "https://github.com/diaspora/diaspora/blob/HEAD/app/assets/javascripts/app/pages/admin_dashboard.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/diaspora/diaspora/blob/HEAD/config/initializers/secure_headers.rb": {
+  "fp": "97e30d2b94067068",
+  "lines": 4
+ },
  "https://github.com/diced/zipline/blob/HEAD/src/components/pages/serverSettings/parts/Features.tsx": {
   "fp": "5270ad8559423de5",
   "lines": 1
@@ -1243,6 +1279,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/fluxerapp/fluxer/blob/HEAD/deploy/docker/fluxer.env": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/fluxerapp/fluxer/blob/HEAD/fluxer_admin/src/templates/pages/updates.rs": {
+  "fp": "5a52d67443613f44",
+  "lines": 37
+ },
  "https://github.com/foxcpp/maddy/blob/HEAD/maddy.go": {
   "fp": "465d7e4f14e74ecd",
   "lines": 13
@@ -1306,6 +1350,10 @@
  "https://github.com/getumbrel/umbrel/blob/HEAD/packages/umbreld/source/modules/update/update.ts": {
   "fp": "6586f992155de975",
   "lines": 1
+ },
+ "https://github.com/gitbucket/gitbucket/blob/HEAD/src/main/scala/gitbucket/core/controller/api/ApiReleaseControllerBase.scala": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/gitroomhq/postiz-app/blob/HEAD/apps/backend/src/main.ts": {
   "fp": "e3b0c44298fc1c14",
@@ -1398,6 +1446,14 @@
  "https://github.com/infiniflow/ragflow/blob/HEAD/cmd/ragflow_server.go": {
   "fp": "8cbc8f3d98c9af0b",
   "lines": 2
+ },
+ "https://github.com/jason5ng32/MyIP/blob/HEAD/.env.example": {
+  "fp": "f26862053a72e40e",
+  "lines": 6
+ },
+ "https://github.com/jason5ng32/MyIP/blob/HEAD/frontend/sentry-init.js": {
+  "fp": "240d96040ef8570b",
+  "lines": 9
  },
  "https://github.com/jesec/flood/blob/HEAD/config.ts": {
   "fp": "f246d77b96ca2f3f",
@@ -1519,6 +1575,14 @@
   "fp": "f470c9cc9d955a90",
   "lines": 18
  },
+ "https://github.com/liketrek/TREK/blob/HEAD/server/src/nest/admin/admin.controller.ts": {
+  "fp": "234996baa2096669",
+  "lines": 9
+ },
+ "https://github.com/liketrek/TREK/blob/HEAD/server/src/nest/admin/admin.service.ts": {
+  "fp": "491250ec009fa168",
+  "lines": 8
+ },
  "https://github.com/linuxserver/docker-swag/blob/HEAD/readme-vars.yml": {
   "fp": "d0a478da22b801f6",
   "lines": 11
@@ -1548,6 +1612,10 @@
   "lines": 0
  },
  "https://github.com/mainsail-crew/mainsail/blob/HEAD/src/components/panels/Machine/UpdatePanel.vue": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/majodev/google-webfonts-helper/blob/HEAD/Dockerfile": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -1738,6 +1806,14 @@
  "https://github.com/nocobase/nocobase/blob/HEAD/packages/app/agent-runner/src/agent/npm-registry.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/octobercms/october/blob/HEAD/modules/system/assets/js/pages/updates.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/octobercms/october/blob/HEAD/modules/system/classes/UpdateManager.php": {
+  "fp": "55db937974762db2",
+  "lines": 1
  },
  "https://github.com/offen/offen/blob/HEAD/server/cmd/offen/main.go": {
   "fp": "fdab57fd34125fb6",
@@ -2111,6 +2187,14 @@
   "fp": "96ad3cd5070d6cc5",
   "lines": 15
  },
+ "https://github.com/simonw/datasette/blob/HEAD/datasette/app.py": {
+  "fp": "0a2397ad06cf995a",
+  "lines": 28
+ },
+ "https://github.com/simonw/datasette/blob/HEAD/datasette/telemetry.py": {
+  "fp": "f0049e3221713dd6",
+  "lines": 19
+ },
  "https://github.com/sissbruecker/linkding/blob/HEAD/bookmarks/views/settings.py": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2279,6 +2363,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/thumbor/thumbor/blob/HEAD/thumbor/config.py": {
+  "fp": "424171e75ceb2456",
+  "lines": 5
+ },
+ "https://github.com/thumbor/thumbor/blob/HEAD/thumbor/error_handlers/sentry.py": {
+  "fp": "6ef22c8037765629",
+  "lines": 2
+ },
  "https://github.com/timvisee/send/blob/HEAD/server/bin/prod.js": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2391,6 +2483,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/usekaneo/kaneo/blob/HEAD/.env.sample": {
+  "fp": "3082911324e14ae6",
+  "lines": 9
+ },
+ "https://github.com/usekaneo/kaneo/blob/HEAD/apps/web/index.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/uvdesk/community-skeleton/blob/HEAD/src/Console/Wizard/ConfigureHelpdesk.php": {
   "fp": "33d20bbb92da6b2c",
   "lines": 4
@@ -2442,6 +2542,10 @@
  "https://github.com/wallabag/wallabag/blob/HEAD/src/Twig/UpdateExtension.php": {
   "fp": "15b67df3ae8d4d38",
   "lines": 1
+ },
+ "https://github.com/we-promise/sure/blob/HEAD/.env.example": {
+  "fp": "8dc522024e5e8cbb",
+  "lines": 7
  },
  "https://github.com/webmin/webmin/blob/HEAD/webmin/config": {
   "fp": "e3b0c44298fc1c14",
@@ -4952,7 +5056,7 @@
   "lines": 30
  },
  "https://www.activepieces.com/docs/install/configuration/environment-variables": {
-  "fp": "c65640c00c1e9d0c",
+  "fp": "f1058bdfcaccb12b",
   "lines": 11
  },
  "https://www.cockroachlabs.com/docs/stable/diagnostics-reporting": {

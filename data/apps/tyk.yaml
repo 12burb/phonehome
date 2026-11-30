@@ -1,0 +1,13 @@
+id: tyk
+name: Tyk Gateway (OSS)
+category: Developer Tools
+repo: https://github.com/TykTechnologies/tyk
+images:
+- tykio/tyk-gateway
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/TykTechnologies/tyk/blob/HEAD/config/config.go
+notes: No vendor telemetry or update check found in the open-source gateway; OpenTelemetry/StatsD export is operator-configured.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

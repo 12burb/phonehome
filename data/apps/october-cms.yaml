@@ -1,0 +1,21 @@
+id: october-cms
+name: October CMS
+category: CMS
+repo: https://github.com/octobercms/october
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - gateway.octobercms.com
+  sends: POST of installed core build plus plugin and theme versions (base64 JSON) to the October gateway
+  frequency: when an admin opens Settings > Updates (auto-check on page load) or runs october:update
+  optout:
+    config:
+    - system.composer_gateway (point at your own gateway); otherwise avoid the Updates page
+  sources:
+  - https://github.com/octobercms/october/blob/HEAD/modules/system/classes/UpdateManager.php
+  - https://github.com/octobercms/october/blob/HEAD/modules/system/assets/js/pages/updates.js
+notes: October 3+ is a licensed product (project key is sent when set). No background telemetry found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,13 @@
+id: sure
+name: Sure (Maybe Finance fork)
+category: Finance
+repo: https://github.com/we-promise/sure
+images:
+- ghcr.io/we-promise/sure
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/we-promise/sure/blob/HEAD/.env.example
+notes: PostHog loads only when POSTHOG_KEY/POSTHOG_HOST are set (empty in .env.example); bank aggregators are the integrations
+  you configure. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

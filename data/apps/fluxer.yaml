@@ -1,0 +1,23 @@
+id: fluxer
+name: Fluxer
+category: Communication
+repo: https://github.com/fluxerapp/fluxer
+images:
+- ghcr.io/fluxerapp/fluxer
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - fluxer.dev
+  block: false
+  sends: GET https://fluxer.dev/releases.json (server IP only) when enabled
+  frequency: periodic while FLUXER_UPDATE_CHECK=true
+  optout:
+    env:
+    - FLUXER_UPDATE_CHECK=false (default)
+  sources:
+  - https://github.com/fluxerapp/fluxer/blob/HEAD/fluxer_admin/src/templates/pages/updates.rs
+  - https://github.com/fluxerapp/fluxer/blob/HEAD/deploy/docker/fluxer.env
+notes: 'Opt-in: the admin Updates page states Fluxer does not look for releases until the check is turned on. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

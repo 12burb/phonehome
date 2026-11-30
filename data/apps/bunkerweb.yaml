@@ -1,0 +1,26 @@
+id: bunkerweb
+name: BunkerWeb
+category: Security
+repo: https://github.com/bunkerity/bunkerweb
+images:
+- bunkerity/bunkerweb
+- bunkerity/bunkerweb-scheduler
+- bunkerity/bunkerweb-ui
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Scheduler job GET https://api.github.com/repos/bunkerity/bunkerweb/releases (server IP, User-Agent 'BunkerWeb')
+  frequency: 'daily (jobs plugin ''update-check'', every: day)'
+  optout:
+    config:
+    - none found; the job is part of the core jobs plugin (block api.github.com from the scheduler if unwanted)
+  sources:
+  - https://github.com/bunkerity/bunkerweb/blob/HEAD/src/common/core/jobs/jobs/update-check.py
+  - https://github.com/bunkerity/bunkerweb/blob/HEAD/src/common/core/jobs/plugin.json
+  - https://github.com/bunkerity/bunkerweb/blob/HEAD/src/common/utils/common_utils.py
+notes: No vendor telemetry found in the core; api.bunkerweb.io is used by the optional Pro/marketplace features. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

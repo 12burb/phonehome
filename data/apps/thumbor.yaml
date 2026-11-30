@@ -1,0 +1,14 @@
+id: thumbor
+name: Thumbor
+category: Media
+repo: https://github.com/thumbor/thumbor
+images:
+- thumbororg/thumbor
+- minimalcompact/thumbor
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/thumbor/thumbor/blob/HEAD/thumbor/error_handlers/sentry.py
+- https://github.com/thumbor/thumbor/blob/HEAD/thumbor/config.py
+notes: Sentry error reporting is active only when SENTRY_DSN_URL is configured; no telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

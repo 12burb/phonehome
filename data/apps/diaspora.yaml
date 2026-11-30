@@ -1,0 +1,23 @@
+id: diaspora
+name: diaspora*
+category: Social
+repo: https://github.com/diaspora/diaspora
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: The admin's browser GETs https://api.github.com/repos/diaspora/diaspora/releases/latest (browser IP only) to show
+    the pod version status
+  frequency: each admin dashboard load
+  optout:
+    ui:
+    - none found; avoid the admin dashboard or block api.github.com in the browser
+  sources:
+  - https://github.com/diaspora/diaspora/blob/HEAD/app/assets/javascripts/app/pages/admin_dashboard.js
+  - https://github.com/diaspora/diaspora/blob/HEAD/config/initializers/secure_headers.rb
+notes: No server-side telemetry found; the 'usage statistics' page is local pod statistics. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

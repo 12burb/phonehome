@@ -1,0 +1,14 @@
+id: datasette
+name: Datasette
+category: Developer Tools
+repo: https://github.com/simonw/datasette
+images:
+- datasetteproject/datasette
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/simonw/datasette/blob/HEAD/datasette/telemetry.py
+- https://github.com/simonw/datasette/blob/HEAD/datasette/app.py
+notes: '''telemetry'' in the code is OpenTelemetry instrumentation exported only to a collector you configure; no vendor destination
+  or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.'

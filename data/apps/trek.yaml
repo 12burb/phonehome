@@ -1,0 +1,23 @@
+id: trek
+name: TREK
+category: Productivity
+repo: https://github.com/liketrek/TREK
+images:
+- ghcr.io/liketrek/trek
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/liketrek/TREK/releases (server IP only)
+  frequency: only when an admin opens the Admin > version/releases view
+  optout:
+    ui:
+    - do not open the admin releases view
+  sources:
+  - https://github.com/liketrek/TREK/blob/HEAD/server/src/nest/admin/admin.controller.ts
+  - https://github.com/liketrek/TREK/blob/HEAD/server/src/nest/admin/admin.service.ts
+notes: No telemetry found; weather, currency and map APIs are the trip features in use. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

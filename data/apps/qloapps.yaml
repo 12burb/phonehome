@@ -1,0 +1,22 @@
+id: qloapps
+name: QloApps
+category: Business
+repo: https://github.com/Qloapps/QloApps
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.prestashop.com
+  sends: GET /xml/upgrader.xml from api.prestashop.com (server IP only) when the admin Upgrader runs
+  frequency: when admin pages trigger the Upgrader, at most every 24 hours (PS_LAST_VERSION_CHECK)
+  optout:
+    config:
+    - redefine _PS_API_DOMAIN_ in config/defines_uri.inc.php or block the host
+  sources:
+  - https://github.com/Qloapps/QloApps/blob/HEAD/classes/Upgrader.php
+  - https://github.com/Qloapps/QloApps/blob/HEAD/config/defines_uri.inc.php
+notes: PrestaShop 1.6 lineage; the inherited addons/currency feeds point at the same API domain. No vendor analytics found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

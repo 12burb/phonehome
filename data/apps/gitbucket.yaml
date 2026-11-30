@@ -1,0 +1,12 @@
+id: gitbucket
+name: GitBucket
+category: Developer Tools
+repo: https://github.com/gitbucket/gitbucket
+images:
+- gitbucket/gitbucket
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gitbucket/gitbucket/blob/HEAD/src/main/scala/gitbucket/core/controller/api/ApiReleaseControllerBase.scala
+notes: No telemetry, analytics or update check found; api.github.com strings are GitHub-compatible API samples. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
