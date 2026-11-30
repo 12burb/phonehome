@@ -1,0 +1,28 @@
+id: suwayomi
+name: Suwayomi Server (Tachidesk)
+category: Media
+repo: https://github.com/Suwayomi/Suwayomi-Server
+images:
+- ghcr.io/suwayomi/suwayomi-server
+- ghcr.io/suwayomi/tachidesk
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  - github.com
+  block: false
+  sends: GET https://raw.githubusercontent.com/Suwayomi/Suwayomi-WebUI/master/versionToServerVersionMapping.json and the Suwayomi-WebUI-preview
+    GitHub releases to find, download and install a newer web UI (server IP only)
+  frequency: at start-up and every 23 hours (server.webUIUpdateCheckInterval)
+  optout:
+    config:
+    - server.webUIUpdateCheckInterval = 0 or server.webUIFlavor = "Custom" in server.conf
+  sources:
+  - https://github.com/Suwayomi/Suwayomi-Server/blob/HEAD/server/server-config/src/main/kotlin/suwayomi/tachidesk/server/ServerConfig.kt
+  - https://github.com/Suwayomi/Suwayomi-Server/blob/HEAD/server/server-config/src/main/kotlin/suwayomi/tachidesk/graphql/types/WebUITypes.kt
+  - https://github.com/Suwayomi/Suwayomi-Server/blob/HEAD/server/src/main/kotlin/suwayomi/tachidesk/server/util/WebInterfaceManager.kt
+  - https://github.com/Suwayomi/Suwayomi-Server/blob/HEAD/docs/Configuring-Suwayomi%E2%80%90Server.md
+notes: No telemetry found. Extension repositories and manga sources are fetched only from the repos you add. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

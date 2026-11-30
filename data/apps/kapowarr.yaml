@@ -1,0 +1,12 @@
+id: kapowarr
+name: Kapowarr
+category: Media
+repo: https://github.com/Casvt/Kapowarr
+images:
+- mrcas/kapowarr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Casvt/Kapowarr/blob/HEAD/backend/internals/server.py
+notes: No telemetry, analytics or update check found; it talks to ComicVine and the download hosts you use. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

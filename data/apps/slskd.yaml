@@ -1,0 +1,31 @@
+id: slskd
+name: slskd
+category: Downloads
+repo: https://github.com/slskd/slskd
+images:
+- slskd/slskd
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/slskd/slskd/releases/latest with a User-Agent carrying the slskd version (release
+    builds only)
+  frequency: once at start-up
+  optout:
+    env:
+    - SLSKD_NO_VERSION_CHECK=true
+    cli:
+    - --no-version-check
+    config:
+    - 'flags.no_version_check: true'
+  sources:
+  - https://github.com/slskd/slskd/blob/HEAD/src/slskd/Application.cs
+  - https://github.com/slskd/slskd/blob/HEAD/src/slskd/Common/GitHub.cs
+  - https://github.com/slskd/slskd/blob/HEAD/src/slskd/Core/Options.cs
+  - https://github.com/slskd/slskd/blob/HEAD/config/slskd.example.yml
+notes: The 'Telemetry' namespace is local Prometheus metrics and transfer reports served by slskd itself; nothing is sent
+  to the vendor. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

@@ -1,0 +1,29 @@
+id: sickchill
+name: SickChill
+category: Media
+repo: https://github.com/SickChill/sickchill
+images:
+- lscr.io/linuxserver/sickchill
+- sickchill/sickchill
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pypi.org
+  block: false
+  sends: GET https://pypi.org/pypi/sickchill/json to compare the installed version (server IP only); AUTO_UPDATE (off) would
+    then pip-install it
+  frequency: every 168 hours (update_frequency, min 1h) while version_notify is on
+  optout:
+    ui:
+    - Settings > General > Check software updates (version_notify) off
+    config:
+    - version_notify = 0 in config.ini
+  sources:
+  - https://github.com/SickChill/sickchill/blob/HEAD/sickchill/start.py
+  - https://github.com/SickChill/sickchill/blob/HEAD/sickchill/settings.py
+  - https://github.com/SickChill/sickchill/blob/HEAD/sickchill/update_manager/pip.py
+  - https://github.com/SickChill/sickchill/blob/HEAD/sickchill/update_manager/runner.py
+notes: No telemetry found; show metadata comes from the indexers and TVDB/TMDB. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

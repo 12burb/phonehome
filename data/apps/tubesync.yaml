@@ -1,0 +1,23 @@
+id: tubesync
+name: TubeSync
+category: Media
+repo: https://github.com/meeb/tubesync
+images:
+- ghcr.io/meeb/tubesync
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: HEAD https://github.com/yt-dlp/yt-dlp/releases/latest from the container health check to learn the latest yt-dlp
+    version (server IP only)
+  frequency: from the Docker HEALTHCHECK, re-fetched at a random 20-minute to 12-hour interval
+  optout:
+    config:
+    - disable or override the container HEALTHCHECK
+  sources:
+  - https://github.com/meeb/tubesync/blob/HEAD/tubesync/healthcheck.py
+notes: No telemetry found; media and thumbnails come from the sources you subscribe to. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

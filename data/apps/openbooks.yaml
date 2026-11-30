@@ -1,0 +1,12 @@
+id: openbooks
+name: openbooks
+category: Media
+repo: https://github.com/evan-buss/openbooks
+images:
+- evanbuss/openbooks
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/evan-buss/openbooks/blob/HEAD/cli/cli.go
+notes: No telemetry, analytics or update check found; it connects to the IRC network you configure. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

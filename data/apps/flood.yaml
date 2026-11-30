@@ -1,0 +1,13 @@
+id: flood
+name: Flood
+category: Downloads
+repo: https://github.com/jesec/flood
+images:
+- jesec/flood
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jesec/flood/blob/HEAD/config.ts
+- https://github.com/jesec/flood/blob/HEAD/server/bin/start.ts
+notes: No telemetry, analytics or update check found; it talks only to your torrent client. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

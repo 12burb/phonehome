@@ -1,0 +1,25 @@
+id: headphones
+name: Headphones
+category: Media
+repo: https://github.com/rembo10/headphones
+images:
+- lscr.io/linuxserver/headphones
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/rembo10/headphones/commits/<branch> and .../compare/<a>...<b> (server IP only) to
+    count commits behind
+  frequency: at start-up (CHECK_GITHUB_ON_STARTUP) and every 360 minutes (CHECK_GITHUB_INTERVAL)
+  optout:
+    config:
+    - check_github = 0 in config.ini (Settings > Web Interface > Check for updates)
+  sources:
+  - https://github.com/rembo10/headphones/blob/HEAD/headphones/config.py
+  - https://github.com/rembo10/headphones/blob/HEAD/headphones/__init__.py
+  - https://github.com/rembo10/headphones/blob/HEAD/headphones/versioncheck.py
+notes: No telemetry found; metadata comes from MusicBrainz and the indexers you configure. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

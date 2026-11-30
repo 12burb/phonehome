@@ -1,0 +1,14 @@
+id: pinchflat
+name: Pinchflat
+category: Media
+repo: https://github.com/kieraneglin/pinchflat
+images:
+- ghcr.io/kieraneglin/pinchflat
+- keglin/pinchflat
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kieraneglin/pinchflat/blob/HEAD/lib/pinchflat/application.ex
+notes: No vendor telemetry; the Elixir :telemetry/Oban hooks are in-process metrics. Only the configured yt-dlp sources are
+  contacted. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

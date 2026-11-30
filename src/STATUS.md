@@ -92,3 +92,4 @@
 - new7 batch: OpenCTI (6-hourly OTLP usage metrics to telemetry.filigran.io, on), UVdesk (installer posts admin name/email/domain), umbrelOS (device id in update check), MISP (GitHub checks on admin pages), Webmin (scheduled check off by default); clean: gvmd, Suricata, Zeek, Oxidized, YunoHost.
 - new8 batch: Maintainerr (weekly telemetry on for new installs), Gluetun (GitHub version check via tunnel), LazyLibrarian, jfa-go; clean: cross-seed, Doplarr, Recyclarr, Requestrr, Unpackerr. Skipped nzbhydra2 (default branch has no code).
 - new9 batch: Ryot (vendor Umami baked into the image, DISABLE_TELEMETRY), Koillection admin-page GitHub check; clean: Petio, MediaTracker, Yamtrack.
+- new10 batch: Headphones, pyLoad (plugin update feed), TubeSync (yt-dlp HEAD from healthcheck), slskd, SickChill (PyPI), Suwayomi (web UI auto-update); clean: Flood, Kiwix Serve, Komf, Kapowarr, openbooks, MeTube, Pinchflat, Podgrab, ytdl-sub. Lidarr is covered by the sonarr entry.

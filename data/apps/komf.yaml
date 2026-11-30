@@ -1,0 +1,12 @@
+id: komf
+name: Komf
+category: Media
+repo: https://github.com/Snd-R/komf
+images:
+- sndxr/komf
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Snd-R/komf/blob/HEAD/komf-app/src/main/kotlin/snd/komf/app/Application.kt
+notes: No telemetry or update check found; metadata comes from the providers (AniList, MangaUpdates, etc.) you enable. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

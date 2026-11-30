@@ -1,0 +1,13 @@
+id: metube
+name: MeTube
+category: Downloads
+repo: https://github.com/alexta69/metube
+images:
+- ghcr.io/alexta69/metube
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/alexta69/metube/blob/HEAD/app/main.py
+- https://github.com/alexta69/metube/blob/HEAD/ui/angular.json
+notes: No telemetry, analytics or update check found (Angular CLI analytics are disabled in the build config). Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,24 @@
+id: pyload
+name: pyLoad
+category: Downloads
+repo: https://github.com/pyload/pyload
+images:
+- pyload/pyload-ng
+- lscr.io/linuxserver/pyload-ng
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: GET https://raw.githubusercontent.com/pyload/updates/master/plugins.txt?v=<pyLoad version> to find plugin and core
+    updates
+  frequency: 'at start-up and every 6 hours (UpdateManager addon: checkonstart, checkperiod, checkinterval)'
+  optout:
+    ui:
+    - 'Settings > Addons > UpdateManager: disable the addon or untick checkonstart/checkperiod'
+  sources:
+  - https://github.com/pyload/pyload/blob/HEAD/src/pyload/plugins/addons/UpdateManager.py
+notes: No telemetry found; hoster/crypter plugins talk only to the download sites you use. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
