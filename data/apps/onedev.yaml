@@ -1,0 +1,28 @@
+id: onedev
+name: OneDev
+category: Dev tools
+repo: https://github.com/theonedev/onedev
+images:
+- 1dev/server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - onedev.io
+  block: false
+  sends: Browser-side image request to https://onedev.io/check-update/<build commit hash>-<0|1>/icon.svg, where the flag says
+    whether an enterprise subscription is active; onedev.io also sees the browser's IP and User-Agent. The result is cached
+    on the server.
+  frequency: when a logged-in user loads a page and the server-side cached result is missing or older than 1 day
+  optout:
+    ui:
+    - Administration > System Settings > 'Disable Auto Update Check' (default unchecked)
+  sources:
+  - https://github.com/theonedev/onedev/blob/main/server-core/src/main/java/io/onedev/server/web/page/layout/LayoutPage.java
+  - https://github.com/theonedev/onedev/blob/main/server-core/src/main/java/io/onedev/server/model/support/administration/SystemSetting.java
+  - https://github.com/theonedev/onedev/blob/main/server-core/src/main/java/io/onedev/server/updatecheck/UpdateCheck.java
+  - https://github.com/theonedev/onedev/blob/main/server-core/src/main/java/io/onedev/server/oem/OemService.java
+notes: No telemetry or analytics found. The request is made by the user's browser, not the server, so a server-side firewall
+  rule does not stop it. The help-menu 'Check Update' link opens the same onedev.io URL only when clicked. Gravatar lookups
+  are off unless 'Use Avatar Service' is enabled. Findings are from source reading, not a network capture.

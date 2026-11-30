@@ -1,0 +1,14 @@
+id: docspell
+name: Docspell
+category: Documents
+repo: https://github.com/eikek/docspell
+images:
+- docspell/restserver
+- docspell/joex
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aeikek%2Fdocspell+api.github.com+OR+telemetry+OR+analytics&type=code
+- https://github.com/search?q=repo%3Aeikek%2Fdocspell+telemetry&type=code
+notes: No telemetry, analytics or update check found. Optional integrations (SMTP, OIDC, fulltext/Solr, addons) are operator-configured.
+  Code-search evidence, not a network capture.

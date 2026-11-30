@@ -1,0 +1,17 @@
+id: it-tools
+name: IT-Tools
+category: Dev tools
+repo: https://github.com/CorentinTh/it-tools
+images:
+- corentinth/it-tools
+- ghcr.io/corentinth/it-tools
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/CorentinTh/it-tools/blob/main/src/config.ts
+- https://github.com/CorentinTh/it-tools/blob/main/src/plugins/plausible.plugin.ts
+- https://github.com/CorentinTh/it-tools/blob/main/Dockerfile
+notes: 'Static client-side app. A Plausible tracker is in the code but is build-time gated: VITE_TRACKER_ENABLED defaults
+  to false and VITE_PLAUSIBLE_DOMAIN/API_HOST default to empty, and the Dockerfile runs a plain `pnpm build` without setting
+  them, so the self-hosted image uses a no-op tracker. The public it-tools.tech site is a separate deployment. No update check
+  found. Findings are from source reading, not a network capture.'
