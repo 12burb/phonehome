@@ -1,0 +1,25 @@
+id: speedtest-tracker
+name: Speedtest Tracker
+category: Monitoring
+repo: https://github.com/alexjustesen/speedtest-tracker
+images:
+- lscr.io/linuxserver/speedtest-tracker
+- ghcr.io/alexjustesen/speedtest-tracker
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET of the latest alexjustesen/speedtest-tracker release from the GitHub API, User-Agent 'speedtest-tracker'; no
+    instance data beyond the server IP
+  frequency: when a logged-in user opens the dashboard; cached for 1 hour
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/alexjustesen/speedtest-tracker/blob/main/app/Services/GitHub/Repository.php
+  - https://github.com/alexjustesen/speedtest-tracker/blob/main/resources/views/filament/pages/dashboard.blade.php
+notes: No telemetry or analytics found. The speed tests themselves run against Ookla Speedtest servers on your schedule (that
+  is the app's purpose) and the Ookla CLI has its own terms. Findings are from source reading, not a network capture.

@@ -1,0 +1,16 @@
+id: organizr
+name: Organizr
+category: Dashboards
+repo: https://github.com/causefx/Organizr
+images:
+- organizr/organizr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/causefx/Organizr/blob/v2-master/api/classes/organizr.class.php
+- https://github.com/search?q=repo%3Acausefx%2FOrganizr+telemetry+OR+analytics&type=code
+- https://github.com/search?q=repo%3Acausefx%2FOrganizr+api.github.com&type=code
+notes: 'No telemetry, analytics or scheduled update check found. Outbound calls happen only on admin actions: the plugin/theme
+  marketplace fetches JSON and files from raw.githubusercontent.com/api.github.com, the sponsors page scrapes github.com/sponsors/causefx,
+  and ''Organizr SMTP'' settings are fetched from api.organizr.app when an admin requests them. Homepage widgets talk to the
+  services you configure. Code-search evidence, not a network capture.'
