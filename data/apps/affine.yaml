@@ -1,0 +1,42 @@
+id: affine
+name: AFFiNE (self-hosted)
+category: Notes
+repo: https://github.com/toeverything/AFFiNE
+images:
+- ghcr.io/toeverything/affine
+- ghcr.io/toeverything/affine-graphql
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations: []
+  block: false
+  sends: Browser-side Sentry error reports from the bundled web/admin UI (release, build type, stack traces); the official
+    image is built with a SENTRY_DSN secret, so the exact ingest host is not visible in the tree
+  frequency: on JavaScript errors while the user setting 'enableTelemetry' (default true) is on
+  optout:
+    ui:
+    - Settings > About > Telemetry off (stored as enableTelemetry=false, disables Sentry and event tracking)
+  sources:
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/track/src/sentry.ts
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/core/src/bootstrap/telemetry.ts
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/canary/tools/utils/src/build-config.ts
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/canary/.github/workflows/build-images.yml
+- type: telemetry
+  default: 'off'
+  destinations:
+  - www.google-analytics.com
+  block: false
+  sends: Product events are queued in the browser and posted to your own AFFiNE server; the server forwards them to GA4 Measurement
+    Protocol only if an operator sets telemetry.ga4.measurementId/apiSecret (both default empty), so nothing leaves a default
+    self-hosted instance
+  frequency: batched (max 25 events) when GA4 is configured
+  optout:
+    config:
+    - Leave telemetry.ga4.measurementId and telemetry.ga4.apiSecret empty (the default)
+  sources:
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/backend/server/src/core/telemetry/config.ts
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/backend/server/src/core/telemetry/service.ts
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/apps/web/src/app.tsx
+notes: The frontend 'mixpanel' naming is legacy; events go to the self-hosted backend. Sentry is the only default-on third-party
+  call and only if the official build injected a DSN. Findings are from source reading, not a packet capture.

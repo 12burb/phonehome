@@ -1,0 +1,43 @@
+id: harness
+name: Harness Open Source (Gitness / Drone)
+category: CI/CD
+repo: https://github.com/harness/harness
+images:
+- harness/harness
+- harness/gitness
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.drone.ci
+  sends: 'JSON POST to https://stats.drone.ci/api/v1/gitness: ip, hostname (GITNESS_INSTANCE_ID), persistent install_id, installed_by,
+    installed_at, version, and user/repo/pipeline/execution/gitspace/registry/artifact counts'
+  frequency: daily at 00:00 (recurring job '0 0 * * *'), while GITNESS_METRIC_ENABLED is true
+  optout:
+    env:
+    - GITNESS_METRIC_ENABLED=false
+    - DO_NOT_TRACK=1
+  sources:
+  - https://raw.githubusercontent.com/harness/harness/main/app/services/metric/collector_job.go
+  - https://raw.githubusercontent.com/harness/harness/main/app/services/metric/values.go
+  - https://raw.githubusercontent.com/harness/harness/main/types/config.go
+- type: telemetry
+  default: 'off'
+  destinations:
+  - us.i.posthog.com
+  block: false
+  sends: PostHog events for user, repository, pull-request and rule actions, identifying the acting user by id, username and
+    email, grouped by install_id; only when a PostHog project key is configured
+  frequency: per event when GITNESS_METRIC_POSTHOG_PROJECT_APIKEY is set (no key is embedded in the source tree)
+  optout:
+    config:
+    - Leave GITNESS_METRIC_POSTHOG_PROJECT_APIKEY unset (the default)
+    env:
+    - DO_NOT_TRACK=1
+  sources:
+  - https://raw.githubusercontent.com/harness/harness/main/app/services/metric/posthog.go
+  - https://raw.githubusercontent.com/harness/harness/main/app/services/metric/event_handlers.go
+  - https://raw.githubusercontent.com/harness/harness/main/types/config.go
+notes: Formerly Gitness / Drone CI. The daily report carries the configured hostname, so it is not anonymous. Findings are
+  from source reading, not a packet capture.

@@ -1,0 +1,41 @@
+id: proxmox-ve
+name: Proxmox VE
+category: Virtualization
+repo: https://github.com/proxmox/pve-manager
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - download.proxmox.com
+  - releases.turnkeylinux.org
+  block: false
+  sends: Daily pveupdate job downloads the signed container-template index (aplinfo-pve-9.dat.gz + .asc) from download.proxmox.com
+    and releases.turnkeylinux.org; plain HTTP GET, no instance data beyond the request itself
+  frequency: daily via pve-daily-update.timer (01:00 plus up to 5 h random delay)
+  optout:
+    cli:
+    - systemctl disable --now pve-daily-update.timer (also stops the daily apt update and subscription refresh)
+  sources:
+  - https://raw.githubusercontent.com/proxmox/pve-manager/master/bin/pveupdate
+  - https://raw.githubusercontent.com/proxmox/pve-manager/master/services/pve-daily-update.timer
+  - https://raw.githubusercontent.com/proxmox/pve-manager/master/PVE/APLInfo.pm
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - shop.proxmox.com
+  block: false
+  sends: 'Only when a subscription key is installed: the same daily job POSTs licensekey, serverid (hardware-derived hash),
+    domain www.proxmox.com, ip localhost and a check_token to https://shop.proxmox.com/modules/servers/licensing/verify.php
+    to re-validate the key; skipped entirely for hosts with no key'
+  frequency: daily with the pveupdate job, when a (non-offline) subscription key is present
+  optout:
+    cli:
+    - Do not install a subscription key, or use an offline (signed) key, which pveupdate skips
+  sources:
+  - https://raw.githubusercontent.com/proxmox/pve-manager/master/bin/pveupdate
+  - https://raw.githubusercontent.com/proxmox/pve-manager/master/PVE/API2/Subscription.pm
+  - https://git.proxmox.com/?p=proxmox.git;a=blob_plain;f=proxmox-subscription/src/check.rs;hb=HEAD
+notes: The 'No valid subscription' dialog is local. pveupdate also runs apt-get update against the configured Proxmox repositories.
+  No usage statistics or analytics found in pve-manager. Findings are from source reading, not a packet capture.

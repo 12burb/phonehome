@@ -115,6 +115,10 @@
   "fp": "07765f54b9399a86",
   "lines": 24
  },
+ "https://git.proxmox.com/?p=proxmox.git;a=blob_plain;f=proxmox-subscription/src/check.rs;hb=HEAD": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/Kareadita/Kavita/blob/develop/Kavita.Common/Configuration.cs": {
   "fp": "910082b58479dcdb",
   "lines": 2
@@ -1223,6 +1227,26 @@
   "fp": "14c2f467bc5a0da8",
   "lines": 17
  },
+ "https://raw.githubusercontent.com/harness/harness/main/app/services/metric/collector_job.go": {
+  "fp": "b6a772571da3f50e",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/harness/harness/main/app/services/metric/event_handlers.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/harness/harness/main/app/services/metric/posthog.go": {
+  "fp": "eb3cc53fff9f19ce",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/harness/harness/main/app/services/metric/values.go": {
+  "fp": "df6518530d73d3d3",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/harness/harness/main/types/config.go": {
+  "fp": "09efacd7b3e60d7d",
+  "lines": 8
+ },
  "https://raw.githubusercontent.com/hashicorp/consul/main/agent/config/builder.go": {
   "fp": "7ae1e5946c27fc16",
   "lines": 55
@@ -1971,6 +1995,22 @@
   "fp": "817fd5f44c4135bb",
   "lines": 35
  },
+ "https://raw.githubusercontent.com/proxmox/pve-manager/master/PVE/API2/Subscription.pm": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/proxmox/pve-manager/master/PVE/APLInfo.pm": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/proxmox/pve-manager/master/bin/pveupdate": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/proxmox/pve-manager/master/services/pve-daily-update.timer": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/pterodactyl/panel/1.0-develop/app/Console/Kernel.php": {
   "fp": "6d114af2d003e5da",
   "lines": 7
@@ -2010,6 +2050,10 @@
  "https://raw.githubusercontent.com/redpanda-data/redpanda/dev/src/v/config/configuration.cc": {
   "fp": "adb422ccd7a93269",
   "lines": 151
+ },
+ "https://raw.githubusercontent.com/rundeck/rundeck/main/rundeckapp/grails-app/conf/application.yml": {
+  "fp": "146615fffeee8a12",
+  "lines": 11
  },
  "https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/backend/src/core/config/configuration.service.ts": {
   "fp": "e3b0c44298fc1c14",
@@ -2214,6 +2258,34 @@
  "https://raw.githubusercontent.com/timescale/docs/latest/self-hosted/configuration/telemetry.md": {
   "fp": "2af5dc238040e4a6",
   "lines": 32
+ },
+ "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/.github/workflows/build-images.yml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/backend/server/src/core/telemetry/config.ts": {
+  "fp": "9482a3c054cb4945",
+  "lines": 7
+ },
+ "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/backend/server/src/core/telemetry/service.ts": {
+  "fp": "6ac9067839081501",
+  "lines": 24
+ },
+ "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/apps/web/src/app.tsx": {
+  "fp": "ed8ebbb1d7899d8d",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/core/src/bootstrap/telemetry.ts": {
+  "fp": "9bac261a43915c57",
+  "lines": 6
+ },
+ "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/packages/frontend/track/src/sentry.ts": {
+  "fp": "3dc2e57b756cb4d5",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/tools/utils/src/build-config.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/triggerdotdev/trigger.dev/main/apps/webapp/app/env.server.ts": {
   "fp": "45e92e16e7f67e9c",
