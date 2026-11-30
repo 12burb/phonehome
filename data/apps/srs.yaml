@@ -1,0 +1,13 @@
+id: srs
+name: SRS (Simple Realtime Server)
+category: Media
+repo: https://github.com/ossrs/srs
+images:
+- ossrs/srs
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ossrs/srs/blob/HEAD/trunk/conf/full.conf
+notes: The heartbeat feature is off by default and posts only to a URL you configure (default a local address); no vendor
+  telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

@@ -1,0 +1,14 @@
+id: overleaf
+name: Overleaf Community Edition
+category: Productivity
+repo: https://github.com/overleaf/overleaf
+images:
+- sharelatex/sharelatex
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/overleaf/overleaf/blob/HEAD/services/web/config/settings.defaults.js
+- https://github.com/overleaf/overleaf/blob/HEAD/services/web/app/views/_customer_io.pug
+notes: analytics.enabled is false by default and the customer.io / Mixpanel / Hotjar snippets in the views render only when
+  the corresponding keys are configured (Overleaf.com / Server Pro). Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

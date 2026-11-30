@@ -1,0 +1,14 @@
+id: anubis
+name: Anubis
+category: Security
+repo: https://github.com/TecharoHQ/anubis
+images:
+- ghcr.io/techarohq/anubis
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/TecharoHQ/anubis/blob/HEAD/lib/config/geoip_databases.go
+- https://github.com/TecharoHQ/anubis/blob/HEAD/cmd/anubis/main.go
+notes: No telemetry; GeoIP auto-update from updates.maxmind.com only runs when you configure a MaxMind account_id and license
+  key. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

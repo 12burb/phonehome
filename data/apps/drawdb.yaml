@@ -1,0 +1,14 @@
+id: drawdb
+name: drawDB
+category: Developer Tools
+repo: https://github.com/drawdb-io/drawdb
+images:
+- ghcr.io/drawdb-io/drawdb
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/drawdb-io/drawdb/blob/HEAD/src/main.jsx
+- https://github.com/drawdb-io/drawdb/blob/HEAD/Dockerfile
+notes: Renders the @vercel/analytics component, which requests its script from the same origin (/_vercel/insights/); on a
+  self-hosted nginx image that path does not exist, so no vendor host is contacted. No other telemetry found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

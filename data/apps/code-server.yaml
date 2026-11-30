@@ -14,5 +14,5 @@ calls:
   optout:
     cli: --disable-telemetry
   sources:
-  - https://coder.com/docs/code-server/FAQ
+  - https://github.com/coder/code-server/blob/HEAD/docs/FAQ.md
 verified: '2026-11-14'

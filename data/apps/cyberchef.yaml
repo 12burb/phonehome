@@ -1,0 +1,15 @@
+id: cyberchef
+name: CyberChef
+category: Developer Tools
+repo: https://github.com/gchq/CyberChef
+images:
+- ghcr.io/gchq/cyberchef
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gchq/CyberChef/blob/HEAD/Gruntfile.js
+- https://github.com/gchq/CyberChef/blob/HEAD/Dockerfile
+- https://github.com/gchq/CyberChef/blob/HEAD/src/web/static/ga.html
+notes: The Google Analytics snippet (src/web/static/ga.html) is injected only by the ghPages Grunt task used for gchq.github.io;
+  the Docker image runs 'grunt prod', which does not include it. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

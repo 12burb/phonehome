@@ -1,0 +1,13 @@
+id: neko
+name: n.eko
+category: Media
+repo: https://github.com/m1k1o/neko
+images:
+- ghcr.io/m1k1o/neko/firefox
+- ghcr.io/m1k1o/neko/chromium
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/m1k1o/neko/blob/HEAD/server/cmd/root.go
+notes: No telemetry or update check in the server; GitHub API calls exist only in image build scripts. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

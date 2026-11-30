@@ -1,0 +1,26 @@
+id: thingsboard
+name: ThingsBoard CE
+category: IoT
+repo: https://github.com/thingsboard/thingsboard
+images:
+- thingsboard/tb-postgres
+- thingsboard/tb-node
+- thingsboard/tb-cassandra
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.thingsboard.io
+  sends: POST /api/v2/thingsboard/updates with platform, version and a persistent random instanceId stored in .instance_id
+  frequency: at start-up and hourly
+  optout:
+    env:
+    - UPDATES_ENABLED=false
+    config:
+    - 'updates.enabled: false in thingsboard.yml'
+  sources:
+  - https://github.com/thingsboard/thingsboard/blob/HEAD/application/src/main/java/org/thingsboard/server/service/update/DefaultUpdateService.java
+  - https://github.com/thingsboard/thingsboard/blob/HEAD/application/src/main/resources/thingsboard.yml
+notes: No other vendor telemetry found; the agent app-template sync also defaults to updates.thingsboard.io. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

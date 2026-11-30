@@ -1,0 +1,13 @@
+id: archivebox
+name: ArchiveBox
+category: Productivity
+repo: https://github.com/ArchiveBox/ArchiveBox
+images:
+- archivebox/archivebox
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ArchiveBox/ArchiveBox/blob/HEAD/archivebox/progressmonitor/views.py
+- https://github.com/ArchiveBox/ArchiveBox/blob/HEAD/archivebox/core/models.py
+notes: No telemetry or update check found; 'telemetry' in the code refers to local progress metrics. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

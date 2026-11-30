@@ -1,0 +1,28 @@
+id: chartdb
+name: ChartDB
+category: Developer Tools
+repo: https://github.com/chartdb/chartdb
+images:
+- ghcr.io/chartdb/chartdb
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - cdn.usefathom.com
+  sends: 'Browser-side Fathom Analytics (site PRHIVBNN): page views and route changes from every user''s browser, including
+    the instance URL as referrer'
+  frequency: every page load / route change
+  optout:
+    env:
+    - DISABLE_ANALYTICS=true (runtime, official image)
+    config:
+    - build with VITE_DISABLE_ANALYTICS=true
+  sources:
+  - https://github.com/chartdb/chartdb/blob/HEAD/index.html
+  - https://github.com/chartdb/chartdb/blob/HEAD/Dockerfile
+  - https://github.com/chartdb/chartdb/blob/HEAD/entrypoint.sh
+  - https://github.com/chartdb/chartdb/blob/HEAD/default.conf.template
+notes: The analytics loader runs unless DISABLE_ANALYTICS is exactly 'true'. The optional OpenAI/LLM features call the endpoint
+  you configure. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.
