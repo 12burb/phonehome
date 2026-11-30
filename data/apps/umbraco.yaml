@@ -1,0 +1,39 @@
+id: umbraco
+name: Umbraco CMS
+category: CMS
+repo: https://github.com/umbraco/Umbraco-CMS
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.umbraco.com
+  sends: 'POST /installs/ with a persistent site id (GUID), Umbraco version, installed packages, and at the default ''Detailed''
+    level usage information: content/media/node counts, languages, domains, property editors, Delivery API use, user counts
+    and system troubleshooting information'
+  frequency: every 24 hours
+  optout:
+    ui:
+    - Settings > Telemetry Data > set the level to Minimal (installer also asks; 'Detailed' is preselected)
+    config:
+    - Umbraco:CMS:Unattended:TelemetryLevel=Minimal for unattended installs (Detailed is the default)
+  sources:
+  - https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Infrastructure/BackgroundJobs/Jobs/ReportSiteJob.cs
+  - https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Core/Services/MetricsConsentService.cs
+  - https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Core/Telemetry/TelemetryService.cs
+  - https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Core/Configuration/Models/UnattendedSettings.cs
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - emailcollector.umbraco.io
+  sends: The first admin's name and email, if the newsletter box is ticked during install
+  frequency: once at install
+  optout:
+    ui:
+    - leave 'subscribe to newsletter' unticked in the installer
+  sources:
+  - https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Infrastructure/Installer/Steps/CreateUserStep.cs
+notes: At the Minimal level only the site id is sent. A 7-day VersionCheckPeriod setting exists but the backoffice endpoint
+  it queries was not found in the main repository, so it is not recorded. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

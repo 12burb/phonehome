@@ -1,0 +1,25 @@
+id: dagu
+name: Dagu
+category: Automation
+repo: https://github.com/dagucloud/dagu
+images:
+- ghcr.io/dagucloud/dagu
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/dagucloud/dagu/releases/latest (server IP only); result cached 24 hours
+  frequency: at start, then every 24 hours
+  optout:
+    config:
+    - 'check_updates: false (CHECK_UPDATES env binding)'
+  sources:
+  - https://github.com/dagucloud/dagu/blob/HEAD/internal/cmn/config/loader.go
+  - https://github.com/dagucloud/dagu/blob/HEAD/internal/service/frontend/server.go
+  - https://github.com/dagucloud/dagu/blob/HEAD/internal/upgrade/github.go
+  - https://github.com/dagucloud/dagu/blob/HEAD/internal/upgrade/cache.go
+notes: Self-upgrade from the web UI is a separate opt-in (allow_web_upgrade). No telemetry found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

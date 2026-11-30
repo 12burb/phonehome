@@ -1,0 +1,13 @@
+id: papra
+name: Papra
+category: Documents
+repo: https://github.com/papra-hq/papra
+images:
+- ghcr.io/papra-hq/papra
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/papra-hq/papra/blob/HEAD/apps/papra-server/src/modules/tracking/tracking.config.ts
+- https://github.com/papra-hq/papra/blob/HEAD/apps/papra-client/src/modules/config/config.ts
+notes: PostHog is off unless POSTHOG_ENABLED=true (server) / VITE_POSTHOG_ENABLED (client); no update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

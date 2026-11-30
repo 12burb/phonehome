@@ -1,0 +1,28 @@
+id: agenta
+name: Agenta
+category: AI
+repo: https://github.com/Agenta-AI/agenta
+images:
+- agentaai/agenta-api
+- agentaai/agenta-web
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - alef.agenta.ai
+  sends: 'PostHog events with a built-in project key: an install ping and startup event, then an ''instance_heartbeat'' with
+    a persistent instance id, Agenta version, instance host, Postgres version, deployment method, licence plan, counts of
+    organizations/projects/users/workflows/prompts/agents/evaluators/API keys, usage counts for the window, users by role
+    and the email domains of your users'
+  frequency: at install and start, then every 6 hours
+  optout:
+    env:
+    - AGENTA_TELEMETRY_ENABLED=false
+  sources:
+  - https://github.com/Agenta-AI/agenta/blob/HEAD/api/oss/src/core/telemetry/heartbeat.py
+  - https://github.com/Agenta-AI/agenta/blob/HEAD/api/oss/src/core/telemetry/service.py
+  - https://github.com/Agenta-AI/agenta/blob/HEAD/api/oss/src/utils/env.py
+notes: POSTHOG_API_URL/POSTHOG_API_KEY default to Agenta's proxy and key when unset. A licence may require telemetry to stay
+  on. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

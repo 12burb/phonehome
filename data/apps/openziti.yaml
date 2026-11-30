@@ -1,0 +1,14 @@
+id: openziti
+name: OpenZiti
+category: Networking
+repo: https://github.com/openziti/ziti
+images:
+- openziti/ziti-controller
+- openziti/ziti-router
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/openziti/ziti/blob/HEAD/common/getziti/github.go
+notes: No telemetry or update check found in the controller or router; GitHub release lookups exist only in the 'getziti'
+  install helper. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

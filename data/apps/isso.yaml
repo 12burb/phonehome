@@ -1,0 +1,11 @@
+id: isso
+name: Isso
+category: Communication
+repo: https://github.com/isso-comments/isso
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/isso-comments/isso/blob/HEAD/isso/isso.cfg
+notes: No telemetry or update check found; Gravatar is an optional setting. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

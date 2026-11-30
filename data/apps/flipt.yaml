@@ -1,0 +1,47 @@
+id: flipt
+name: Flipt
+category: Developer Tools
+repo: https://github.com/flipt-io/flipt
+images:
+- flipt/flipt
+- docker.flipt.io/flipt/flipt
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.segment.io
+  block: false
+  sends: Segment 'flipt.ping' event with a persistent random UUID (stored in telemetry.json), Flipt version, OS, architecture
+    and feature/storage configuration flags
+  frequency: at start and every 4 hours
+  optout:
+    config:
+    - 'meta.telemetry_enabled: false'
+    env:
+    - FLIPT_META_TELEMETRY_ENABLED=false
+    - DO_NOT_TRACK=1
+    - CI=1
+  sources:
+  - https://github.com/flipt-io/flipt/blob/HEAD/internal/telemetry/telemetry.go
+  - https://github.com/flipt-io/flipt/blob/HEAD/internal/config/meta.go
+  - https://github.com/flipt-io/flipt/blob/HEAD/cmd/flipt/main.go
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest flipt-io/flipt release from the GitHub API (server IP only)
+  frequency: at start
+  optout:
+    config:
+    - 'meta.check_for_updates: false'
+    env:
+    - FLIPT_META_CHECK_FOR_UPDATES=false
+  sources:
+  - https://github.com/flipt-io/flipt/blob/HEAD/internal/release/check.go
+  - https://github.com/flipt-io/flipt/blob/HEAD/internal/config/meta.go
+notes: The Segment write key and endpoint are injected at build time (ANALYTICS_WRITE_KEY/ANALYTICS_WRITE_ENDPOINT), so builds
+  from source without them send nothing; the exact Segment endpoint host of official builds is not visible in source and api.segment.io
+  is the library default, so it is not blocklisted. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

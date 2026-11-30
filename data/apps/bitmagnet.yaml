@@ -1,0 +1,13 @@
+id: bitmagnet
+name: bitmagnet
+category: Media
+repo: https://github.com/bitmagnet-io/bitmagnet
+images:
+- ghcr.io/bitmagnet-io/bitmagnet
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/bitmagnet-io/bitmagnet/blob/HEAD/internal/telemetry/telemetryfx/module.go
+notes: The 'telemetry' package is a local Prometheus/metrics HTTP server; no vendor telemetry or update check found. Tracker
+  and DHT traffic is the app's purpose. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

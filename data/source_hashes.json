@@ -179,6 +179,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/Agenta-AI/agenta/blob/HEAD/api/oss/src/core/telemetry/heartbeat.py": {
+  "fp": "786379c6fe2c704a",
+  "lines": 15
+ },
+ "https://github.com/Agenta-AI/agenta/blob/HEAD/api/oss/src/core/telemetry/service.py": {
+  "fp": "662bcee5514b89e3",
+  "lines": 31
+ },
+ "https://github.com/Agenta-AI/agenta/blob/HEAD/api/oss/src/utils/env.py": {
+  "fp": "6d474a8d6ab8c7e5",
+  "lines": 26
+ },
  "https://github.com/ArchiveBox/ArchiveBox/blob/HEAD/archivebox/core/models.py": {
   "fp": "d9e76d079ff53bc5",
   "lines": 15
@@ -935,6 +947,10 @@
   "fp": "ca607ea0958618ff",
   "lines": 5
  },
+ "https://github.com/bitmagnet-io/bitmagnet/blob/HEAD/internal/telemetry/telemetryfx/module.go": {
+  "fp": "49c3f3c606cd9908",
+  "lines": 4
+ },
  "https://github.com/bitwarden/server/blob/main/src/Core/Platform/Push/Engines/RelayPushEngine.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1131,6 +1147,10 @@
   "fp": "13249b668c872e75",
   "lines": 19
  },
+ "https://github.com/colanode/colanode/blob/HEAD/apps/desktop/src/main.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/crater-invoice-inc/crater/blob/HEAD/app/Http/Controllers/V1/Admin/Update/CheckVersionController.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1178,6 +1198,22 @@
  "https://github.com/cryptpad/server/blob/HEAD/storage/commands/quota.js": {
   "fp": "7916c918980b8983",
   "lines": 4
+ },
+ "https://github.com/dagucloud/dagu/blob/HEAD/internal/cmn/config/loader.go": {
+  "fp": "5e2f368235c203df",
+  "lines": 14
+ },
+ "https://github.com/dagucloud/dagu/blob/HEAD/internal/service/frontend/server.go": {
+  "fp": "9a8b564bfbc84bcd",
+  "lines": 26
+ },
+ "https://github.com/dagucloud/dagu/blob/HEAD/internal/upgrade/cache.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/dagucloud/dagu/blob/HEAD/internal/upgrade/github.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/dani-garcia/vaultwarden/blob/HEAD/src/api/admin.rs": {
   "fp": "26784aff845653f8",
@@ -1382,6 +1418,22 @@
  "https://github.com/firefly-iii/firefly-iii/blob/HEAD/config/firefly.php": {
   "fp": "4a60600fc60f5953",
   "lines": 6
+ },
+ "https://github.com/flipt-io/flipt/blob/HEAD/cmd/flipt/main.go": {
+  "fp": "0756f74dc1830ef0",
+  "lines": 24
+ },
+ "https://github.com/flipt-io/flipt/blob/HEAD/internal/config/meta.go": {
+  "fp": "251e72898c4f75b2",
+  "lines": 2
+ },
+ "https://github.com/flipt-io/flipt/blob/HEAD/internal/release/check.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/flipt-io/flipt/blob/HEAD/internal/telemetry/telemetry.go": {
+  "fp": "8f594e8491d297fa",
+  "lines": 30
  },
  "https://github.com/fluidd-core/fluidd/blob/HEAD/src/components/settings/VersionSettings.vue": {
   "fp": "e3b0c44298fc1c14",
@@ -1599,6 +1651,10 @@
   "fp": "25b29dd46cd9a583",
   "lines": 4
  },
+ "https://github.com/isso-comments/isso/blob/HEAD/isso/isso.cfg": {
+  "fp": "87a0c0954663635f",
+  "lines": 8
+ },
  "https://github.com/jason5ng32/MyIP/blob/HEAD/.env.example": {
   "fp": "f26862053a72e40e",
   "lines": 6
@@ -1689,6 +1745,18 @@
  },
  "https://github.com/kieraneglin/pinchflat/blob/HEAD/lib/pinchflat/application.ex": {
   "fp": "3248d039dbbfbdf9",
+  "lines": 5
+ },
+ "https://github.com/killbill/killbill-platform/blob/HEAD/server/src/main/java/org/killbill/billing/server/config/UpdateCheckConfig.java": {
+  "fp": "54f4cf658b5bd4c7",
+  "lines": 10
+ },
+ "https://github.com/killbill/killbill-platform/blob/HEAD/server/src/main/java/org/killbill/billing/server/updatechecker/UpdateChecker.java": {
+  "fp": "5e990a81913153af",
+  "lines": 12
+ },
+ "https://github.com/killbill/killbill/blob/HEAD/profiles/killbill/src/main/java/org/killbill/billing/server/listeners/KillbillGuiceListener.java": {
+  "fp": "fc100e9e8cbafc57",
   "lines": 5
  },
  "https://github.com/kiranshila/Doplarr/blob/HEAD/src/doplarr/core.clj": {
@@ -2079,6 +2147,10 @@
   "fp": "c1c1e16cf7b05aa5",
   "lines": 1
  },
+ "https://github.com/openziti/ziti/blob/HEAD/common/getziti/github.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/opf/openproject/blob/dev/app/helpers/security_badge_helper.rb": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2138,6 +2210,14 @@
  "https://github.com/paperless-ngx/paperless-ngx/blob/HEAD/src/paperless/settings/__init__.py": {
   "fp": "ed594b794b4f7628",
   "lines": 4
+ },
+ "https://github.com/papra-hq/papra/blob/HEAD/apps/papra-client/src/modules/config/config.ts": {
+  "fp": "deb61d5ad1156806",
+  "lines": 1
+ },
+ "https://github.com/papra-hq/papra/blob/HEAD/apps/papra-server/src/modules/tracking/tracking.config.ts": {
+  "fp": "be1c7a770e41c1a7",
+  "lines": 1
  },
  "https://github.com/pawelmalak/flame/blob/HEAD/client/src/App.tsx": {
   "fp": "e3b0c44298fc1c14",
@@ -2218,6 +2298,10 @@
  "https://github.com/portainer/portainer/blob/HEAD/pkg/libhttp/client/client.go": {
   "fp": "ac1e12f0e198037c",
   "lines": 4
+ },
+ "https://github.com/prasathmani/tinyfilemanager/blob/HEAD/tinyfilemanager.php": {
+  "fp": "04a19b46c5ed63ae",
+  "lines": 14
  },
  "https://github.com/pritunl/pritunl/blob/HEAD/pritunl/runners/updates.py": {
   "fp": "e3b0c44298fc1c14",
@@ -2326,6 +2410,34 @@
  "https://github.com/roundcube/roundcubemail/blob/master/program/lib/Roundcube/spellchecker/googie.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/rudderlabs/rudder-server/blob/HEAD/backend-config/backend-config.go": {
+  "fp": "e4f426370b0aa384",
+  "lines": 14
+ },
+ "https://github.com/rudderlabs/rudder-server/blob/HEAD/build/docker.env": {
+  "fp": "84f61641ce43148e",
+  "lines": 1
+ },
+ "https://github.com/rudderlabs/rudder-server/blob/HEAD/config/config.yaml": {
+  "fp": "d729efef48fe4885",
+  "lines": 10
+ },
+ "https://github.com/rudderlabs/rudder-server/blob/HEAD/gateway/handle_diagnostics.go": {
+  "fp": "d518a476a40b3f07",
+  "lines": 16
+ },
+ "https://github.com/rudderlabs/rudder-server/blob/HEAD/gateway/handle_lifecycle.go": {
+  "fp": "93eab747d2a2f300",
+  "lines": 9
+ },
+ "https://github.com/rudderlabs/rudder-server/blob/HEAD/router/handle_observability.go": {
+  "fp": "fe8c771a907875db",
+  "lines": 25
+ },
+ "https://github.com/rudderlabs/rudder-server/blob/HEAD/services/diagnostics/diagnostics.go": {
+  "fp": "f997c4122af73e93",
+  "lines": 32
  },
  "https://github.com/rustdesk/hbb_common/blob/HEAD/src/lib.rs": {
   "fp": "743b265904499854",
@@ -2535,6 +2647,22 @@
   "fp": "c27b8340531dd761",
   "lines": 3
  },
+ "https://github.com/tagspaces/tagspaces/blob/HEAD/assets/links.ts": {
+  "fp": "e2e69c67d37eeb95",
+  "lines": 1
+ },
+ "https://github.com/tagspaces/tagspaces/blob/HEAD/src/renderer/reducers/app.ts": {
+  "fp": "eb54f1e31ce07e84",
+  "lines": 6
+ },
+ "https://github.com/tagspaces/tagspaces/blob/HEAD/src/renderer/reducers/settings-default.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/tagspaces/tagspaces/blob/HEAD/src/renderer/services/utils-io.ts": {
+  "fp": "312b7947efca67e1",
+  "lines": 6
+ },
  "https://github.com/tchapi/davis/blob/HEAD/.env": {
   "fp": "0b549cc2a346ca96",
   "lines": 3
@@ -2710,6 +2838,26 @@
  "https://github.com/umami-software/umami/blob/master/src/store/version.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Core/Configuration/Models/UnattendedSettings.cs": {
+  "fp": "f863ae71915a852e",
+  "lines": 4
+ },
+ "https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Core/Services/MetricsConsentService.cs": {
+  "fp": "61e358466354daf2",
+  "lines": 12
+ },
+ "https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Core/Telemetry/TelemetryService.cs": {
+  "fp": "2a69473e3dae12ab",
+  "lines": 18
+ },
+ "https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Infrastructure/BackgroundJobs/Jobs/ReportSiteJob.cs": {
+  "fp": "6c36f04e6f60ed4e",
+  "lines": 24
+ },
+ "https://github.com/umbraco/Umbraco-CMS/blob/HEAD/src/Umbraco.Infrastructure/Installer/Steps/CreateUserStep.cs": {
+  "fp": "39b98b1948ac6658",
+  "lines": 5
  },
  "https://github.com/umputun/remark42/blob/HEAD/backend/app/main.go": {
   "fp": "e3b0c44298fc1c14",
