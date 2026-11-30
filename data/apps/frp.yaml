@@ -1,0 +1,12 @@
+id: frp
+name: frp
+category: Networking
+repo: https://github.com/fatedier/frp
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/fatedier/frp/blob/HEAD/cmd/frps/root.go
+- https://github.com/fatedier/frp/blob/HEAD/hack/run-e2e-compatibility.sh
+notes: No telemetry, analytics or update check found; the GitHub release URL appears only in e2e test scripts. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

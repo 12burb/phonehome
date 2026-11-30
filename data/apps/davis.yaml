@@ -1,0 +1,23 @@
+id: davis
+name: Davis (CalDAV/CardDAV)
+category: Calendar
+repo: https://github.com/tchapi/davis
+images:
+- ghcr.io/tchapi/davis
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: 'Only if enabled: GET https://api.github.com/repos/tchapi/davis/releases/latest from the Diagnostics page'
+  frequency: when an admin opens Diagnostics, rate-limited; only when UPDATE_CHECK_ENABLED=true
+  optout:
+    env:
+    - UPDATE_CHECK_ENABLED=false (default)
+  sources:
+  - https://github.com/tchapi/davis/blob/HEAD/.env
+  - https://github.com/tchapi/davis/blob/HEAD/config/services.yaml
+notes: The .env states 'Davis does not phone home'; the optional check is off by default. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

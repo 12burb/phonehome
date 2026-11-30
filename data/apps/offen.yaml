@@ -1,0 +1,12 @@
+id: offen
+name: Offen Fair Web Analytics
+category: Analytics
+repo: https://github.com/offen/offen
+images:
+- offen/offen
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/offen/offen/blob/HEAD/server/cmd/offen/main.go
+notes: No vendor telemetry or update check found; it is a consent-based analytics tool for your own sites. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

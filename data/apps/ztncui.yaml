@@ -1,0 +1,12 @@
+id: ztncui
+name: ztncui
+category: Networking
+repo: https://github.com/key-networks/ztncui
+images:
+- keynetworks/ztncui
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/key-networks/ztncui/blob/HEAD/src/app.js
+notes: No telemetry, analytics or update check found; it talks only to your local ZeroTier controller. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

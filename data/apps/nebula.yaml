@@ -1,0 +1,13 @@
+id: nebula
+name: Nebula
+category: Networking
+repo: https://github.com/slackhq/nebula
+images:
+- nebulaoss/nebula
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/slackhq/nebula/blob/HEAD/main.go
+- https://github.com/slackhq/nebula/blob/HEAD/examples/config.yml
+notes: No telemetry, analytics or update check found; nodes talk only to your lighthouses and peers. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,26 @@
+id: keila
+name: Keila
+category: Marketing
+repo: https://github.com/pentacent/keila
+images:
+- pentacent/keila
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/pentacent/keila/releases (server IP only)
+  frequency: shortly after start-up and daily at 00:01 (cron worker)
+  optout:
+    env:
+    - DISABLE_UPDATE_CHECKS=true
+  sources:
+  - https://github.com/pentacent/keila/blob/HEAD/lib/keila/instance.ex
+  - https://github.com/pentacent/keila/blob/HEAD/lib/keila/instance/update_cron_worker.ex
+  - https://github.com/pentacent/keila/blob/HEAD/config/runtime.exs
+  - https://github.com/pentacent/keila/blob/HEAD/config/config.exs
+  - https://github.com/pentacent/keila/blob/HEAD/lib/keila/application.ex
+notes: No telemetry or analytics found; the 'Telemetry' module is Phoenix's local metrics supervisor. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

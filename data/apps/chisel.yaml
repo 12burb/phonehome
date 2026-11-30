@@ -1,0 +1,13 @@
+id: chisel
+name: chisel
+category: Networking
+repo: https://github.com/jpillora/chisel
+images:
+- jpillora/chisel
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jpillora/chisel/blob/HEAD/server/server_handler.go
+- https://github.com/jpillora/chisel/blob/HEAD/main.go
+notes: No telemetry, analytics or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

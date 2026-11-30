@@ -1,0 +1,14 @@
+id: mailtrain
+name: Mailtrain
+category: Marketing
+repo: https://github.com/Mailtrain-org/mailtrain
+images:
+- mailtrain/mailtrain
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Mailtrain-org/mailtrain/blob/HEAD/server/views/partials/tracking-scripts.hbs
+- https://github.com/Mailtrain-org/mailtrain/blob/HEAD/client/src/settings/Update.js
+notes: No vendor telemetry or update check found; the Google Analytics snippet is injected only if you enter a tracking id
+  in Settings. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

@@ -1,0 +1,28 @@
+id: pritunl
+name: Pritunl
+category: Networking
+repo: https://github.com/pritunl/pritunl
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - app.pritunl.com
+  - app4.pritunl.com
+  - app6.pritunl.com
+  sends: GET https://app.pritunl.com/notification/<installed version number> (server IP, version) to fetch vendor notices/service
+    status, followed by GET https://app4.pritunl.com/ip and app6.pritunl.com/ip (User-Agent 'pritunl') to learn the server's
+    public IPs
+  frequency: at start-up and every hour (app.update_check_rate = 3600)
+  optout:
+    cli:
+    - pritunl set app.update_check_rate 0 (stops the loop); pritunl set app.notification_server / app.public_ip_server to
+      your own endpoints
+  sources:
+  - https://github.com/pritunl/pritunl/blob/HEAD/pritunl/runners/updates.py
+  - https://github.com/pritunl/pritunl/blob/HEAD/pritunl/settings/app.py
+  - https://github.com/pritunl/pritunl/blob/HEAD/pritunl/utils/misc.py
+notes: Listed as telemetry because the hourly call carries the version and happens unconditionally. Subscription/licence calls
+  to app.pritunl.com happen only if you enter a licence key. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

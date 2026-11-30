@@ -1,0 +1,12 @@
+id: rathole
+name: rathole
+category: Networking
+repo: https://github.com/rapiz1/rathole
+images:
+- rapiz1/rathole
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rapiz1/rathole/blob/HEAD/src/main.rs
+notes: No telemetry, analytics or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.
