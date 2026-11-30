@@ -1,0 +1,27 @@
+id: mongooseim
+name: MongooseIM
+category: Communication
+repo: https://github.com/esl/MongooseIM
+images:
+- erlangsolutions/mongooseim
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - www.google-analytics.com
+  block: false
+  sends: 'Google Analytics 4 Measurement Protocol events with a built-in measurement id: a random client id, MongooseIM version,
+    uptime, host and domain counts, enabled modules and custom-module count, cluster size, API, transports, TLS options and
+    outgoing pools'
+  frequency: 5 minutes after start, then every 3 hours
+  optout:
+    config:
+    - remove [services.service_mongoose_system_metrics] from mongooseim.toml, or set report = false
+  sources:
+  - https://github.com/esl/MongooseIM/blob/HEAD/src/system_metrics/service_mongoose_system_metrics.erl
+  - https://github.com/esl/MongooseIM/blob/HEAD/src/system_metrics/mongoose_system_metrics_sender.erl
+  - https://github.com/esl/MongooseIM/blob/HEAD/src/system_metrics/mongoose_system_metrics_collector.erl
+  - https://github.com/esl/MongooseIM/blob/HEAD/rel/files/mongooseim.toml
+notes: The default release config enables the service. Not blocklisted because the host is shared Google infrastructure. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

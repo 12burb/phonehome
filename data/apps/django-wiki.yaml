@@ -1,0 +1,11 @@
+id: django-wiki
+name: django-wiki
+category: Wiki
+repo: https://github.com/django-wiki/django-wiki
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/django-wiki/django-wiki/blob/HEAD/src/wiki/conf/settings.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: aptabase
+name: Aptabase
+category: Analytics
+repo: https://github.com/aptabase/aptabase
+images:
+- ghcr.io/aptabase/aptabase
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aptabase/aptabase/blob/HEAD/src/Features/EnvSettings.cs
+notes: No vendor telemetry or update check found (it is itself an analytics server). Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

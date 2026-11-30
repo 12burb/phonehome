@@ -1,0 +1,13 @@
+id: bracket
+name: Bracket
+category: Events
+repo: https://github.com/evroon/bracket
+images:
+- ghcr.io/evroon/bracket-backend
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/evroon/bracket/blob/HEAD/backend/bracket/config.py
+- https://github.com/evroon/bracket/blob/HEAD/frontend/.env.development
+notes: Sentry only with sentry_dsn; the analytics script is for the docs site. No update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

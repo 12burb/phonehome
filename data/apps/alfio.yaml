@@ -1,0 +1,12 @@
+id: alfio
+name: Alf.io
+category: Events
+repo: https://github.com/alfio-event/alf.io
+images:
+- alfio/alf.io
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/alfio-event/alf.io/blob/HEAD/frontend/admin/src/configuration/settings-form.ts
+notes: Google Analytics loads only when configured in settings. No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

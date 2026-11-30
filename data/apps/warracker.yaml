@@ -1,0 +1,23 @@
+id: warracker
+name: Warracker
+category: Inventory
+repo: https://github.com/sassanix/Warracker
+images:
+- ghcr.io/sassanix/warracker
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Each browser fetches the latest Warracker release from the GitHub API (browser IP) on page load
+  frequency: every page load
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/sassanix/Warracker/blob/HEAD/frontend/version-checker.js
+  - https://github.com/sassanix/Warracker/blob/HEAD/backend/__init__.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

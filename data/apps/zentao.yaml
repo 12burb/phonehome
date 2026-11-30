@@ -1,0 +1,23 @@
+id: zentao
+name: ZenTao
+category: Project Management
+repo: https://github.com/easysoft/zentaopms
+images:
+- easysoft/zentao
+verified: '2026-11-30'
+calls:
+- type: cloud_feature
+  default: 'on'
+  destinations:
+  - api.zentao.net
+  sends: Connectivity probe to api.zentao.net (server IP only) when admin pages load; the extension market uses the same API
+  frequency: on admin pages
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/easysoft/zentaopms/blob/HEAD/module/admin/model.php
+  - https://github.com/easysoft/zentaopms/blob/HEAD/module/admin/control.php
+  - https://github.com/easysoft/zentaopms/blob/HEAD/module/admin/config.php
+notes: No usage telemetry found in the inspected modules. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

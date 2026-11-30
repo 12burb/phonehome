@@ -1,0 +1,12 @@
+id: dreamfactory
+name: DreamFactory
+category: Developer Tools
+repo: https://github.com/dreamfactorysoftware/dreamfactory
+images:
+- dreamfactorysoftware/df-docker
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dreamfactorysoftware/dreamfactory/blob/HEAD/composer.json
+notes: No telemetry or update check found in the main repository. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

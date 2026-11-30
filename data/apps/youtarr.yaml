@@ -1,0 +1,25 @@
+id: youtarr
+name: Youtarr
+category: Media
+repo: https://github.com/DialmasterOrg/Youtarr
+images:
+- dialmaster/youtarr
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest yt-dlp (or nightly) release from the GitHub API (server IP only); scheduled auto-update downloads
+    the binary when enabled
+  frequency: health checks and the scheduled yt-dlp update job
+  optout:
+    config:
+    - 'autoUpdateYtdlp: false stops scheduled updates'
+  sources:
+  - https://github.com/DialmasterOrg/Youtarr/blob/HEAD/server/modules/ytdlpModule.js
+  - https://github.com/DialmasterOrg/Youtarr/blob/HEAD/server/modules/cronJobs.js
+  - https://github.com/DialmasterOrg/Youtarr/blob/HEAD/server/routes/health.js
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

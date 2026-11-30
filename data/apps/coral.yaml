@@ -1,0 +1,14 @@
+id: coral
+name: Coral (Talk)
+category: Communication
+repo: https://github.com/coralproject/talk
+images:
+- coralproject/talk
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/coralproject/talk/blob/HEAD/server/src/core/server/app/router/client.ts
+- https://github.com/coralproject/talk/blob/HEAD/server/src/core/server/app/views/client.html
+notes: RudderStack analytics load only when an operator configures a write key and data-plane URL. No update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

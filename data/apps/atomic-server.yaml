@@ -1,0 +1,12 @@
+id: atomic-server
+name: Atomic Server
+category: Database
+repo: https://github.com/ontola/atomic-server
+images:
+- joepmeneer/atomic-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ontola/atomic-server/blob/HEAD/browser/data-browser/src/components/Logo.tsx
+notes: No telemetry or update check found (the releases link is a plain link). Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

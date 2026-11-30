@@ -1,0 +1,23 @@
+id: trip
+name: TRIP
+category: Travel
+repo: https://github.com/itskovacs/trip
+images:
+- ghcr.io/itskovacs/trip
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest itskovacs/trip release from the GitHub API (server IP only)
+  frequency: when the web UI calls /checkversion
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/itskovacs/trip/blob/HEAD/backend/trip/utils/utils.py
+  - https://github.com/itskovacs/trip/blob/HEAD/backend/trip/routers/settings.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: domain-locker
+name: Domain Locker
+category: Networking
+repo: https://github.com/Lissy93/domain-locker
+images:
+- lissy93/domain-locker
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Lissy93/domain-locker/blob/HEAD/src/app/environments/environment.ts
+notes: Plausible loads only when PLAUSIBLE_URL is set (empty by default). No update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

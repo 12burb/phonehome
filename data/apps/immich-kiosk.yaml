@@ -1,0 +1,12 @@
+id: immich-kiosk
+name: Immich Kiosk
+category: Photos
+repo: https://github.com/damongolding/immich-kiosk
+images:
+- ghcr.io/damongolding/immich-kiosk
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/damongolding/immich-kiosk/blob/HEAD/main.go
+notes: The version check targets your own Immich server. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

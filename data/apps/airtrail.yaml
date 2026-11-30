@@ -1,0 +1,23 @@
+id: airtrail
+name: AirTrail
+category: Travel
+repo: https://github.com/johanohly/AirTrail
+images:
+- johly/airtrail
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the johanohly/AirTrail releases list from the GitHub API (server IP only); cached 6 hours
+  frequency: when a user with the release-check permission opens Settings
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/johanohly/AirTrail/blob/HEAD/src/lib/utils/version.ts
+  - https://github.com/johanohly/AirTrail/blob/HEAD/src/lib/components/modals/settings/SettingsModal.svelte
+notes: Map tiles (protomaps) load with your configured key. No telemetry found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

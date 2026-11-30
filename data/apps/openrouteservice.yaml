@@ -1,0 +1,12 @@
+id: openrouteservice
+name: openrouteservice
+category: Maps
+repo: https://github.com/GIScience/openrouteservice
+images:
+- openrouteservice/openrouteservice
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/GIScience/openrouteservice/blob/HEAD/ors-api/src/main/java/org/heigit/ors/api/config/OpenAPIConfig.java
+notes: No telemetry or update check found; api.heigit.org appears only in the OpenAPI server list. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

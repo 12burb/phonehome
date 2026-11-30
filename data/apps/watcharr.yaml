@@ -1,0 +1,12 @@
+id: watcharr
+name: Watcharr
+category: Media
+repo: https://github.com/sbondCo/Watcharr
+images:
+- ghcr.io/sbondco/watcharr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sbondCo/Watcharr/blob/HEAD/ATTRIBUTION.md
+notes: No telemetry or update check found; metadata providers are called for your content. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

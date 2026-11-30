@@ -1,0 +1,12 @@
+id: keygen-api
+name: Keygen
+category: Developer Tools
+repo: https://github.com/keygen-sh/keygen-api
+images:
+- keygen/api
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/keygen-sh/keygen-api/blob/HEAD/.env.sample
+notes: Sentry only with SENTRY_DSN. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

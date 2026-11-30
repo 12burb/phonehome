@@ -1,0 +1,23 @@
+id: cypht
+name: Cypht
+category: Email
+repo: https://github.com/cypht-org/cypht
+images:
+- cypht/cypht
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the cypht-org/cypht releases list from the GitHub API (server IP only)
+  frequency: once per session, retried hourly on failure
+  optout:
+    env:
+    - DISABLE_VERSION_CHECK=true
+  sources:
+  - https://github.com/cypht-org/cypht/blob/HEAD/modules/core/handler_modules.php
+  - https://github.com/cypht-org/cypht/blob/HEAD/config/app.php
+notes: No telemetry found; WordPress notifications are a feature you connect. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: lms
+name: LMS (Lightweight Music Server)
+category: Media
+repo: https://github.com/epoupon/lms
+images:
+- epoupon/lms
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/epoupon/lms/blob/HEAD/CMakeLists.txt
+notes: No telemetry or update check found; ListenBrainz is used only if you enable scrobbling. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,13 @@
+id: plik
+name: Plik
+category: Files
+repo: https://github.com/root-gg/plik
+images:
+- rootgg/plik
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/root-gg/plik/blob/HEAD/client/update.go
+- https://github.com/root-gg/plik/blob/HEAD/server/handlers/github.go
+notes: The server has no telemetry or update check; the CLI client's update check runs only with AutoUpdate enabled. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

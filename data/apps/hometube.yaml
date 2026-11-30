@@ -1,0 +1,23 @@
+id: hometube
+name: HomeTube
+category: Media
+repo: https://github.com/EgalitarianMonkey/hometube
+images:
+- ghcr.io/egalitarianmonkey/hometube
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest yt-dlp release and the latest HomeTube release/tags from the GitHub API (server IP only)
+  frequency: when the app UI starts
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/EgalitarianMonkey/hometube/blob/HEAD/app/ytdlp_version_check.py
+  - https://github.com/EgalitarianMonkey/hometube/blob/HEAD/app/main.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

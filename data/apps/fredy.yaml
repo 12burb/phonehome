@@ -1,0 +1,25 @@
+id: fredy
+name: Fredy
+category: Productivity
+repo: https://github.com/orangecoding/fredy
+images:
+- thesmiley1/fredy
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - fredy.orange-coding.net
+  sends: POST /tracking with a persistent device id, Fredy version, OS and OS version, architecture, language, Node version,
+    Docker flag, configured providers and listing KPIs; feature-usage events (e.g. finance calculator) are tracked too
+  frequency: at start and every 8 hours (cron), plus per feature use
+  optout:
+    ui:
+    - Settings > disable analytics (analyticsEnabled, default true); a consent modal is shown to users
+  sources:
+  - https://github.com/orangecoding/fredy/blob/HEAD/lib/services/tracking/Tracker.js
+  - https://github.com/orangecoding/fredy/blob/HEAD/lib/services/crons/tracker-cron.js
+  - https://github.com/orangecoding/fredy/blob/HEAD/lib/services/storage/migrations/sql/6.settings.js
+  - https://github.com/orangecoding/fredy/blob/HEAD/lib/api/routes/generalSettingsRoute.js
+notes: Not sent in dev mode. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

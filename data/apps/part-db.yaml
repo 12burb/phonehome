@@ -1,0 +1,26 @@
+id: part-db
+name: Part-DB
+category: Inventory
+repo: https://github.com/Part-DB/Part-DB-server
+images:
+- jbtronics/part-db1
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET releases and commits from the GitHub API for Part-DB/Part-DB-server (server IP only); cached 6 hours
+  frequency: when pages render the update banner, at most every 6 hours
+  optout:
+    env:
+    - CHECK_FOR_UPDATES=0
+    ui:
+    - System settings > Privacy > Check for updates
+  sources:
+  - https://github.com/Part-DB/Part-DB-server/blob/HEAD/src/Services/System/UpdateChecker.php
+  - https://github.com/Part-DB/Part-DB-server/blob/HEAD/src/Settings/SystemSettings/PrivacySettings.php
+  - https://github.com/Part-DB/Part-DB-server/blob/HEAD/src/Twig/UpdateExtension.php
+notes: Gravatar and supplier APIs are optional settings. No telemetry found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

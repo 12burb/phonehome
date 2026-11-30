@@ -1,0 +1,11 @@
+id: iredmail
+name: iRedMail
+category: Email
+repo: https://github.com/iredmail/iRedMail
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/iredmail/iRedMail/blob/HEAD/iRedMail.sh
+notes: No telemetry or update check found in the installer scripts. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.
