@@ -1,0 +1,12 @@
+id: tuwunel
+name: Tuwunel
+category: Communication
+repo: https://github.com/matrix-construct/tuwunel
+images:
+- jevolk/tuwunel
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/matrix-construct/tuwunel/blob/HEAD/nix/pkgs/complement/default.nix
+notes: No telemetry or update check found; Sentry is a build feature that is disabled by default. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

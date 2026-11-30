@@ -1,0 +1,11 @@
+id: misago
+name: Misago
+category: Community
+repo: https://github.com/rafalp/Misago
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rafalp/Misago/blob/HEAD/misago-admin/src/analytics.jsx
+notes: '''Analytics'' is the built-in admin statistics page; no telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

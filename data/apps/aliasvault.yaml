@@ -1,0 +1,12 @@
+id: aliasvault
+name: AliasVault
+category: Security
+repo: https://github.com/aliasvault/aliasvault
+images:
+- ghcr.io/aliasvault/aliasvault
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aliasvault/aliasvault/blob/HEAD/core/client/src/email/SpamOkClient.ts
+notes: No telemetry or update check found; the SpamOK client calls api.spamok.com only when you use that feature. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

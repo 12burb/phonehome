@@ -1,0 +1,12 @@
+id: algernon
+name: Algernon
+category: Web Server
+repo: https://github.com/xyproto/algernon
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/xyproto/algernon/blob/HEAD/main.go
+- https://github.com/xyproto/algernon/blob/HEAD/go.mod
+notes: No telemetry, analytics or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

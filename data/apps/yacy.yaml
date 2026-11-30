@@ -1,0 +1,23 @@
+id: yacy
+name: YaCy
+category: Search
+repo: https://github.com/yacy/yacy_search_server
+images:
+- yacy/yacy_search_server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - release.yacy.net
+  sends: Release listing fetch (server IP only) when automatic updates are enabled; peer-to-peer network traffic is the app's
+    purpose
+  frequency: every 168 hours when update.process=auto
+  optout:
+    config:
+    - update.process = manual (the default)
+  sources:
+  - https://github.com/yacy/yacy_search_server/blob/HEAD/defaults/yacy.init
+  - https://github.com/yacy/yacy_search_server/blob/HEAD/source/net/yacy/peers/operation/yacyRelease.java
+notes: Opt-in; the release page can also be fetched manually from the admin UI. No telemetry found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

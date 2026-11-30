@@ -1,0 +1,12 @@
+id: slash
+name: Slash
+category: Bookmarks
+repo: https://github.com/yourselfhosted/slash
+images:
+- yourselfhosted/slash
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/yourselfhosted/slash/blob/HEAD/frontend/web/src/components/AnalyticsView.tsx
+notes: '''Analytics'' is the built-in per-shortcut statistics view; no telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

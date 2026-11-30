@@ -1,0 +1,24 @@
+id: craftcms
+name: Craft CMS
+category: CMS
+repo: https://github.com/craftcms/cms
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.craftcms.com
+  sends: Requests to api.craftcms.com/v1 carry headers with the Craft version and edition, installed plugins and versions,
+    PHP/database versions, your site host, the control-panel user's IP address and email, and licence keys
+  frequency: when the control panel loads update info; results cached 24 hours
+  optout:
+    config:
+    - none found (the API is also used for licensing and the Plugin Store)
+  sources:
+  - https://github.com/craftcms/cms/blob/HEAD/src/helpers/Api.php
+  - https://github.com/craftcms/cms/blob/HEAD/src/services/Updates.php
+  - https://github.com/craftcms/cms/blob/HEAD/src/services/Api.php
+  - https://github.com/craftcms/cms/blob/HEAD/src/base/ApplicationTrait.php
+notes: Not blocklisted because licensing and the Plugin Store use the same host. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

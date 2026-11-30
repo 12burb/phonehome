@@ -1,0 +1,12 @@
+id: opentripplanner
+name: OpenTripPlanner
+category: Maps
+repo: https://github.com/opentripplanner/OpenTripPlanner
+images:
+- opentripplanner/opentripplanner
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/opentripplanner/OpenTripPlanner/blob/HEAD/script/custom-release.py
+notes: No telemetry or update check found; GitHub API use is in release scripts only. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

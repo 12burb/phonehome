@@ -1,0 +1,12 @@
+id: yopass
+name: Yopass
+category: Security
+repo: https://github.com/jhaals/yopass
+images:
+- jhaals/yopass
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jhaals/yopass/blob/HEAD/install.sh
+notes: No telemetry or update check found; GitHub release lookup is in install.sh only. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

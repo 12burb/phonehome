@@ -1,0 +1,24 @@
+id: pimcore
+name: Pimcore
+category: CMS
+repo: https://github.com/pimcore/pimcore
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - license.pimcore.com
+  block: false
+  sends: Daily deployment snapshot and usage events relayed to PostHog via Pimcore's licence server, encrypted with the instance's
+    product key
+  frequency: snapshot every 24 hours while enabled
+  optout:
+    config:
+    - active only when the instance is identified and a product key is configured
+  sources:
+  - https://github.com/pimcore/pimcore/blob/HEAD/lib/Telemetry/Telemetry.php
+  - https://github.com/pimcore/pimcore/blob/HEAD/lib/Telemetry/TelemetrySettings.php
+  - https://github.com/pimcore/pimcore/blob/HEAD/bundles/CoreBundle/config/maintenance.yaml
+notes: Not blocklisted because the host also serves licensing. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

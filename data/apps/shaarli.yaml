@@ -1,0 +1,27 @@
+id: shaarli
+name: Shaarli
+category: Bookmarks
+repo: https://github.com/shaarli/Shaarli
+images:
+- ghcr.io/shaarli/shaarli
+- shaarli/shaarli
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: GET shaarli_version.php from the release branch on GitHub (server IP only), for logged-in users
+  frequency: every 24 hours
+  optout:
+    ui:
+    - untick 'check for updates' in the installer or Tools > Configure
+    config:
+    - 'updates.check_updates: false'
+  sources:
+  - https://github.com/shaarli/Shaarli/blob/HEAD/application/helper/ApplicationUtils.php
+  - https://github.com/shaarli/Shaarli/blob/HEAD/application/config/ConfigManager.php
+  - https://github.com/shaarli/Shaarli/blob/HEAD/application/front/controller/visitor/InstallController.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

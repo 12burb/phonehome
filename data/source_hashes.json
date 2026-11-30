@@ -191,6 +191,10 @@
   "fp": "6d474a8d6ab8c7e5",
   "lines": 26
  },
+ "https://github.com/AirenSoft/OvenMediaEngine/blob/HEAD/src/config/items/analytics/analytics.h": {
+  "fp": "dafac22dc6b7e3db",
+  "lines": 1
+ },
  "https://github.com/ArchiveBox/ArchiveBox/blob/HEAD/archivebox/core/models.py": {
   "fp": "d9e76d079ff53bc5",
   "lines": 15
@@ -331,6 +335,22 @@
   "fp": "f70542d51eda1cdf",
   "lines": 7
  },
+ "https://github.com/GladysAssistant/Gladys/blob/HEAD/server/config/config.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/GladysAssistant/Gladys/blob/HEAD/server/lib/gateway/gateway.getLatestGladysVersion.js": {
+  "fp": "1e5395f5d53420e5",
+  "lines": 3
+ },
+ "https://github.com/GladysAssistant/Gladys/blob/HEAD/server/lib/gateway/gateway.init.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/GladysAssistant/Gladys/blob/HEAD/server/lib/user/user.create.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/HiEventsDev/Hi.Events/blob/HEAD/backend/.env.example": {
   "fp": "d65b45add73dcb46",
   "lines": 6
@@ -430,6 +450,18 @@
  "https://github.com/Kinto/kinto/blob/HEAD/kinto/core/initialization.py": {
   "fp": "45f8b3966aebafca",
   "lines": 5
+ },
+ "https://github.com/Kovah/LinkAce/blob/HEAD/app/Helper/UpdateHelper.php": {
+  "fp": "2f1df6b96337469c",
+  "lines": 1
+ },
+ "https://github.com/Kovah/LinkAce/blob/HEAD/app/Http/Controllers/FetchController.php": {
+  "fp": "65d698e45271dbfb",
+  "lines": 2
+ },
+ "https://github.com/Kovah/LinkAce/blob/HEAD/resources/views/admin/system-settings/partials/updates.blade.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/LearningCircuit/local-deep-research/blob/HEAD/src/local_deep_research/security/egress/README.md": {
   "fp": "8cd6380c4e7f7913",
@@ -551,6 +583,14 @@
   "fp": "6061c3433801c7a9",
   "lines": 54
  },
+ "https://github.com/OliveTin/OliveTin/blob/HEAD/service/internal/config/config.go": {
+  "fp": "2ed7b7216a447ccd",
+  "lines": 6
+ },
+ "https://github.com/OliveTin/OliveTin/blob/HEAD/service/internal/updatecheck/updateCheck.go": {
+  "fp": "a7a3e60a19a3061a",
+  "lines": 11
+ },
  "https://github.com/Ombi-app/Ombi/blob/HEAD/src/Ombi.Core/Engine/V2/MovieSearchEngineV2.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -578,6 +618,14 @@
  "https://github.com/OpenHands/OpenHands/blob/HEAD/src/services/telemetry.ts": {
   "fp": "084a3b39fac1eb42",
   "lines": 199
+ },
+ "https://github.com/OpnForm/OpnForm/blob/HEAD/api/app/Http/Controllers/Forms/TemplateController.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/OpnForm/OpnForm/blob/HEAD/api/config/opnform.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/Piwigo/Piwigo/blob/master/admin/include/updates.class.php": {
   "fp": "e3b0c44298fc1c14",
@@ -767,6 +815,18 @@
   "fp": "faabe42e578a885d",
   "lines": 52
  },
+ "https://github.com/abhinavxd/libredesk/blob/HEAD/cmd/main.go": {
+  "fp": "35f244b2b6c72a7e",
+  "lines": 4
+ },
+ "https://github.com/abhinavxd/libredesk/blob/HEAD/cmd/updates.go": {
+  "fp": "e53a23c02ce49a2d",
+  "lines": 6
+ },
+ "https://github.com/abhinavxd/libredesk/blob/HEAD/config.sample.toml": {
+  "fp": "f572c5ea34dc7fee",
+  "lines": 6
+ },
  "https://github.com/actualbudget/actual/blob/HEAD/packages/desktop-client/src/app/appSlice.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -790,6 +850,10 @@
  "https://github.com/advplyr/audiobookshelf/blob/HEAD/client/store/index.js": {
   "fp": "884a29c2e5122798",
   "lines": 1
+ },
+ "https://github.com/agersant/polaris/blob/HEAD/Cargo.toml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/aimeos/aimeos/blob/HEAD/app/Composer.php": {
   "fp": "e3b0c44298fc1c14",
@@ -847,6 +911,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/aliasvault/aliasvault/blob/HEAD/core/client/src/email/SpamOkClient.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/amir20/dozzle/blob/master/docs/guide/analytics.md": {
   "fp": "c564a8112926d252",
   "lines": 8
@@ -880,6 +948,14 @@
   "lines": 0
  },
  "https://github.com/antoniomika/sish/blob/HEAD/main.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/apache/guacamole-server/blob/HEAD/src/protocols/rdp/beep.c": {
+  "fp": "fcfb702024a36141",
+  "lines": 1
+ },
+ "https://github.com/apankrat/nullboard/blob/HEAD/nullboard.html": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -1011,6 +1087,18 @@
   "fp": "cf50c77d94af6f01",
   "lines": 1
  },
+ "https://github.com/bookwyrm-social/bookwyrm/blob/HEAD/bookwyrm/models/site.py": {
+  "fp": "1bbedb521df0f8c9",
+  "lines": 8
+ },
+ "https://github.com/bookwyrm-social/bookwyrm/blob/HEAD/bookwyrm/settings.py": {
+  "fp": "eed3b7070a103428",
+  "lines": 2
+ },
+ "https://github.com/bookwyrm-social/bookwyrm/blob/HEAD/bookwyrm/views/admin/dashboard.py": {
+  "fp": "dab1cc0f29a60495",
+  "lines": 1
+ },
  "https://github.com/btcpayserver/btcpayserver/blob/HEAD/BTCPayServer/Configuration/DefaultConfiguration.cs": {
   "fp": "b2aaa21b0f49ef2a",
   "lines": 5
@@ -1099,6 +1187,10 @@
   "fp": "e60d7fc915bc863a",
   "lines": 20
  },
+ "https://github.com/chartbrew/chartbrew/blob/HEAD/client/src/api/platformSettings.js": {
+  "fp": "7e0a17690220e4b9",
+  "lines": 4
+ },
  "https://github.com/chartdb/chartdb/blob/HEAD/Dockerfile": {
   "fp": "d658c0b2e9b9235b",
   "lines": 2
@@ -1127,6 +1219,10 @@
   "fp": "faede46469f4f556",
   "lines": 20
  },
+ "https://github.com/chrisvel/tududi/blob/HEAD/backend/modules/backup/service.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/ckan/ckan/blob/HEAD/ckan/config/config_declaration.yaml": {
   "fp": "277602652fb357cf",
   "lines": 16
@@ -1148,6 +1244,26 @@
   "lines": 19
  },
  "https://github.com/colanode/colanode/blob/HEAD/apps/desktop/src/main.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/conversejs/converse.js/blob/HEAD/demo/index.html": {
+  "fp": "533cd7ce75a8ea51",
+  "lines": 1
+ },
+ "https://github.com/craftcms/cms/blob/HEAD/src/base/ApplicationTrait.php": {
+  "fp": "0d99ff7996aef556",
+  "lines": 4
+ },
+ "https://github.com/craftcms/cms/blob/HEAD/src/helpers/Api.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/craftcms/cms/blob/HEAD/src/services/Api.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/craftcms/cms/blob/HEAD/src/services/Updates.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -1198,6 +1314,10 @@
  "https://github.com/cryptpad/server/blob/HEAD/storage/commands/quota.js": {
   "fp": "7916c918980b8983",
   "lines": 4
+ },
+ "https://github.com/cshum/imagor/blob/HEAD/.dockerignore": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/dagucloud/dagu/blob/HEAD/internal/cmn/config/loader.go": {
   "fp": "5e2f368235c203df",
@@ -1271,6 +1391,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/dittofeed/dittofeed/blob/HEAD/packages/backend-lib/src/config.ts": {
+  "fp": "be5cb044e3711cde",
+  "lines": 15
+ },
+ "https://github.com/dittofeed/dittofeed/blob/HEAD/packages/backend-lib/src/resiliency.ts": {
+  "fp": "1e4f1254ebc464aa",
+  "lines": 4
+ },
  "https://github.com/docker-mailserver/docker-mailserver/blob/master/docs/content/config/environment.md": {
   "fp": "f592c84a5baab023",
   "lines": 64
@@ -1311,6 +1439,10 @@
   "fp": "c5230de7f5be144c",
   "lines": 73
  },
+ "https://github.com/donetick/donetick/blob/HEAD/internal/bridge/client.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/drawdb-io/drawdb/blob/HEAD/Dockerfile": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1342,6 +1474,10 @@
  "https://github.com/eikek/docspell/blob/HEAD/modules/joex/src/main/scala/docspell/joex/updatecheck/UpdateCheck.scala": {
   "fp": "c9d5786a6f509881",
   "lines": 9
+ },
+ "https://github.com/ergochat/ergo/blob/HEAD/irc/database.go": {
+  "fp": "94cc5bfe66d2b393",
+  "lines": 2
  },
  "https://github.com/erxes/erxes/blob/HEAD/backend/core-api/src/modules/organization/routes.ts": {
   "fp": "21021c44172b333b",
@@ -1407,6 +1543,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/filegator/filegator/blob/HEAD/docs/template/default.twig": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/firefly-iii/firefly-iii/blob/HEAD/app/Console/Commands/Tools/ChecksForUpdates.php": {
   "fp": "a787989209202af4",
   "lines": 1
@@ -1451,6 +1591,10 @@
   "fp": "465d7e4f14e74ecd",
   "lines": 13
  },
+ "https://github.com/frappe/helpdesk/blob/HEAD/helpdesk/hooks.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Console/Commands/ModuleCheckLicenses.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1478,6 +1622,10 @@
  "https://github.com/freescout-help-desk/freescout/blob/HEAD/overrides/codedge/laravel-selfupdater/src/SourceRepositoryTypes/GithubRepositoryType.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/gamosoft/notediscovery/blob/HEAD/docs/index.html": {
+  "fp": "3ba22e2f477eaef3",
+  "lines": 2
  },
  "https://github.com/gchq/CyberChef/blob/HEAD/Dockerfile": {
   "fp": "e3b0c44298fc1c14",
@@ -1671,6 +1819,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/jhaals/yopass/blob/HEAD/install.sh": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/jhuckaby/Cronicle/blob/master/README.md": {
   "fp": "6b83ac607b7590f3",
   "lines": 3
@@ -1714,6 +1866,10 @@
  "https://github.com/jupyterhub/jupyterhub/blob/main/docs/source/reference/event-logging.md": {
   "fp": "c24f719483d1a074",
   "lines": 2
+ },
+ "https://github.com/kamailio/kamailio/blob/HEAD/src/main.c": {
+  "fp": "022e684ac457a0f9",
+  "lines": 32
  },
  "https://github.com/kanbn/kan/blob/HEAD/packages/shared/src/analytics.ts": {
   "fp": "cbe2209217d29dce",
@@ -1827,6 +1983,10 @@
   "fp": "9548881183e1b358",
   "lines": 3
  },
+ "https://github.com/lowdefy/lowdefy/blob/HEAD/.changeset/config.json": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/m1k1o/neko/blob/HEAD/server/cmd/root.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1887,6 +2047,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/maptiler/tileserver-gl/blob/HEAD/src/server.js": {
+  "fp": "3d2deb0adae01974",
+  "lines": 20
+ },
  "https://github.com/mastodon/mastodon/blob/HEAD/app/services/software_update_check_service.rb": {
   "fp": "64086f9f76d1e65b",
   "lines": 1
@@ -1910,6 +2074,10 @@
  "https://github.com/mathesar-foundation/mathesar/blob/HEAD/mathesar/views/installation/complete_installation.py": {
   "fp": "20f553e1ea8ca3c4",
   "lines": 7
+ },
+ "https://github.com/matrix-construct/tuwunel/blob/HEAD/nix/pkgs/complement/default.nix": {
+  "fp": "fc04b49899227e59",
+  "lines": 4
  },
  "https://github.com/matrix-org/dendrite/blob/HEAD/dendrite-sample.yaml": {
   "fp": "80a8e9141fac936b",
@@ -1982,6 +2150,22 @@
  "https://github.com/mjl-/mox/blob/HEAD/main.go": {
   "fp": "58c198c9d760530a",
   "lines": 90
+ },
+ "https://github.com/modoboa/modoboa/blob/HEAD/modoboa/core/api/v2/serializers.py": {
+  "fp": "1fcb400ab67c79df",
+  "lines": 2
+ },
+ "https://github.com/modoboa/modoboa/blob/HEAD/modoboa/core/jobs.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/modoboa/modoboa/blob/HEAD/modoboa/core/management/commands/communicate_with_public_api.py": {
+  "fp": "5b1539d6dffc1e64",
+  "lines": 1
+ },
+ "https://github.com/modoboa/modoboa/blob/HEAD/modoboa/lib/api_client.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/moghtech/komodo/blob/HEAD/bin/core/src/report.rs": {
   "fp": "e0c8b28c97f3584c",
@@ -2059,6 +2243,10 @@
   "fp": "2a49ef8e7987ccd9",
   "lines": 5
  },
+ "https://github.com/nextcloud/nextcloudpi/blob/HEAD/etc/library.sh": {
+  "fp": "9b34a66bfd79e65e",
+  "lines": 1
+ },
  "https://github.com/ngoduykhanh/wireguard-ui/blob/HEAD/templates/about.html": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2075,6 +2263,10 @@
   "fp": "120e74502ea4a0ae",
   "lines": 18
  },
+ "https://github.com/nirui/sshwifty/blob/HEAD/sshwifty.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/nocobase/nocobase/blob/HEAD/packages/app/agent-runner/src/agent/npm-registry.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2090,6 +2282,10 @@
  "https://github.com/offen/offen/blob/HEAD/server/cmd/offen/main.go": {
   "fp": "fdab57fd34125fb6",
   "lines": 3
+ },
+ "https://github.com/onetimesecret/onetimesecret/blob/HEAD/.env.reference": {
+  "fp": "619419da8f09aa56",
+  "lines": 103
  },
  "https://github.com/open-wanderer/wanderer/blob/main/docker-compose.yml": {
   "fp": "9843ed032e5b6435",
@@ -2146,6 +2342,22 @@
  "https://github.com/opensourcepos/opensourcepos/blob/HEAD/app/Config/App.php": {
   "fp": "c1c1e16cf7b05aa5",
   "lines": 1
+ },
+ "https://github.com/openspeedtest/Speed-Test/blob/HEAD/index.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/openstreetmap/openstreetmap-website/blob/HEAD/app/assets/javascripts/index.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/openstreetmap/openstreetmap-website/blob/HEAD/config/settings.yml": {
+  "fp": "3f120b7c3f9bfd82",
+  "lines": 15
+ },
+ "https://github.com/opentripplanner/OpenTripPlanner/blob/HEAD/script/custom-release.py": {
+  "fp": "d879d55549649aa4",
+  "lines": 2
  },
  "https://github.com/openziti/ziti/blob/HEAD/common/getziti/github.go": {
   "fp": "e3b0c44298fc1c14",
@@ -2251,6 +2463,22 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/pglombardo/PasswordPusher/blob/HEAD/app/jobs/check_for_updates_job.rb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/pglombardo/PasswordPusher/blob/HEAD/app/services/release_check.rb": {
+  "fp": "fd2d0d4fa1b4e0c8",
+  "lines": 6
+ },
+ "https://github.com/pglombardo/PasswordPusher/blob/HEAD/config/recurring.yml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/pglombardo/PasswordPusher/blob/HEAD/config/settings.yml": {
+  "fp": "ed0ea20924d212f4",
+  "lines": 32
+ },
  "https://github.com/phpipam/phpipam/blob/master/functions/classes/class.Tools.php": {
   "fp": "ada461a9c18da9d7",
   "lines": 9
@@ -2266,6 +2494,18 @@
  "https://github.com/pi-hole/pi-hole/blob/HEAD/advanced/Templates/pihole.cron": {
   "fp": "b7d509672f97ca3b",
   "lines": 2
+ },
+ "https://github.com/pimcore/pimcore/blob/HEAD/bundles/CoreBundle/config/maintenance.yaml": {
+  "fp": "8a646e5335c89c96",
+  "lines": 8
+ },
+ "https://github.com/pimcore/pimcore/blob/HEAD/lib/Telemetry/Telemetry.php": {
+  "fp": "cfedfb5e17bc4912",
+  "lines": 7
+ },
+ "https://github.com/pimcore/pimcore/blob/HEAD/lib/Telemetry/TelemetrySettings.php": {
+  "fp": "3f7c68ff2bec503e",
+  "lines": 7
  },
  "https://github.com/pixelfed/pixelfed/blob/HEAD/app/Http/Controllers/SoftwareUpdateController.php": {
   "fp": "9e1f2f9645bc22ef",
@@ -2315,6 +2555,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/project-zot/zot/blob/HEAD/pkg/extensions/search/cve/trivy/scanner.go": {
+  "fp": "ed4d70b1fe428c5a",
+  "lines": 19
+ },
  "https://github.com/projectsend/projectsend/blob/HEAD/app/Modules/Platform/News/Console/FetchNewsCommand.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2330,6 +2574,10 @@
  "https://github.com/projectsend/projectsend/blob/HEAD/routes/console.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/pulsejet/memories/blob/HEAD/android/app/src/main/java/gallery/memories/ui/startup/AppStartupCoordinator.kt": {
+  "fp": "40c0f17b1a483658",
+  "lines": 6
  },
  "https://github.com/pydio/cells/blob/HEAD/common/naming.go": {
   "fp": "2f1e4825acd719f3",
@@ -2362,6 +2610,10 @@
  "https://github.com/quickwit-oss/quickwit/blob/main/CHANGELOG.md": {
   "fp": "ebdff052c2e1ab99",
   "lines": 15
+ },
+ "https://github.com/rafalp/Misago/blob/HEAD/misago-admin/src/analytics.jsx": {
+  "fp": "23d05b17705c78e8",
+  "lines": 10
  },
  "https://github.com/rapiz1/rathole/blob/HEAD/src/main.rs": {
   "fp": "e3b0c44298fc1c14",
@@ -2402,6 +2654,10 @@
  "https://github.com/rembo10/headphones/blob/HEAD/headphones/versioncheck.py": {
   "fp": "d1eb3180eab4c63b",
   "lines": 49
+ },
+ "https://github.com/roflcoopter/viseron/blob/HEAD/docs/src/lib/injectVersion.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/roundcube/roundcubemail/blob/master/config/defaults.inc.php": {
   "fp": "140ac5c54d143efa",
@@ -2451,6 +2707,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/ryanlelek/Raneto/blob/HEAD/app/index.js": {
+  "fp": "49db7c04b953bdae",
+  "lines": 2
+ },
+ "https://github.com/ryanlelek/Raneto/blob/HEAD/config/config.js": {
+  "fp": "d436905bc23fb826",
+  "lines": 3
+ },
  "https://github.com/saleor/saleor/blob/main/saleor/asgi/__init__.py": {
   "fp": "1b9f51dd07f8d9e0",
   "lines": 7
@@ -2490,6 +2754,22 @@
  "https://github.com/seriousm4x/UpSnap/blob/HEAD/backend/main.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/sethcottle/littlelink/blob/HEAD/index.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/shaarli/Shaarli/blob/HEAD/application/config/ConfigManager.php": {
+  "fp": "52dee501b7d0be5f",
+  "lines": 3
+ },
+ "https://github.com/shaarli/Shaarli/blob/HEAD/application/front/controller/visitor/InstallController.php": {
+  "fp": "833f93f2014d0db1",
+  "lines": 1
+ },
+ "https://github.com/shaarli/Shaarli/blob/HEAD/application/helper/ApplicationUtils.php": {
+  "fp": "5b75664f5f6e8801",
+  "lines": 4
  },
  "https://github.com/shopware/shopware/blob/trunk/src/Core/Framework/Resources/config/packages/shopware.yaml": {
   "fp": "d20f9aec51d8caea",
@@ -2567,6 +2847,30 @@
   "fp": "218b9f3b10af0226",
   "lines": 22
  },
+ "https://github.com/snapotter-hq/snapotter/blob/HEAD/.env.example": {
+  "fp": "bca46270ffd5e08c",
+  "lines": 20
+ },
+ "https://github.com/snapotter-hq/snapotter/blob/HEAD/.github/workflows/release.yml": {
+  "fp": "0aa5d5e5e8b4ff57",
+  "lines": 11
+ },
+ "https://github.com/snapotter-hq/snapotter/blob/HEAD/apps/api/src/index.ts": {
+  "fp": "dd8d047e669715d2",
+  "lines": 28
+ },
+ "https://github.com/snapotter-hq/snapotter/blob/HEAD/docker/Dockerfile": {
+  "fp": "fede1036730bd677",
+  "lines": 19
+ },
+ "https://github.com/snapotter-hq/snapotter/blob/HEAD/packages/shared/src/analytics/events.ts": {
+  "fp": "0863b89c705ee8f1",
+  "lines": 7
+ },
+ "https://github.com/snapotter-hq/snapotter/blob/HEAD/scripts/bake-analytics.mjs": {
+  "fp": "5b74634d9bd6f013",
+  "lines": 8
+ },
  "https://github.com/solidtime-io/solidtime/blob/main/app/Console/Commands/SelfHost/SelfHostCheckForUpdateCommand.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2603,6 +2907,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/stringer-rss/stringer/blob/HEAD/config/application.rb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/stumpapp/stump/blob/main/apps/server/src/routers/api/v2/mod.rs": {
   "fp": "2e3f8835db437660",
   "lines": 3
@@ -2620,6 +2928,10 @@
   "lines": 7
  },
  "https://github.com/svenstaro/miniserve/blob/HEAD/src/main.rs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/svix/svix-webhooks/blob/HEAD/csharp/Svix/Models/DestinationIn.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -2727,6 +3039,10 @@
   "fp": "4bdaaea37ec6c380",
   "lines": 188
  },
+ "https://github.com/thinkst/opencanary/blob/HEAD/opencanary/config.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/thomst08/requestrr/blob/HEAD/Requestrr.WebApi/Program.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2762,6 +3078,14 @@
  "https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/acme/acmewizard/acmewizard.go": {
   "fp": "f2e5ee773158c475",
   "lines": 1
+ },
+ "https://github.com/tolgee/tolgee-platform/blob/HEAD/backend/data/src/main/kotlin/io/tolgee/configuration/tolgee/PlausibleProperties.kt": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/tolgee/tolgee-platform/blob/HEAD/backend/data/src/main/kotlin/io/tolgee/configuration/tolgee/PostHogProperties.kt": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/config/Keys.java": {
   "fp": "e7e0da59d0bb145e",
@@ -3018,6 +3342,26 @@
  "https://github.com/workadventure/workadventure/blob/HEAD/back/src/server.ts": {
   "fp": "c65dbd151be3c47a",
   "lines": 6
+ },
+ "https://github.com/xyproto/algernon/blob/HEAD/go.mod": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/xyproto/algernon/blob/HEAD/main.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/yacy/yacy_search_server/blob/HEAD/defaults/yacy.init": {
+  "fp": "f92cca7c3bc6f678",
+  "lines": 32
+ },
+ "https://github.com/yacy/yacy_search_server/blob/HEAD/source/net/yacy/peers/operation/yacyRelease.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/yourselfhosted/slash/blob/HEAD/frontend/web/src/components/AnalyticsView.tsx": {
+  "fp": "806d642fbb47e9b6",
+  "lines": 20
  },
  "https://github.com/ytti/oxidized/blob/HEAD/lib/oxidized.rb": {
   "fp": "e3b0c44298fc1c14",

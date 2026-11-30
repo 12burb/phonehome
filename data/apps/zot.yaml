@@ -1,0 +1,12 @@
+id: zot
+name: zot
+category: Developer Tools
+repo: https://github.com/project-zot/zot
+images:
+- ghcr.io/project-zot/zot-linux-amd64
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/project-zot/zot/blob/HEAD/pkg/extensions/search/cve/trivy/scanner.go
+notes: No telemetry or update check found; the bundled Trivy scanner runs with telemetry disabled. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

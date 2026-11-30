@@ -1,0 +1,12 @@
+id: opencanary
+name: OpenCanary
+category: Security
+repo: https://github.com/thinkst/opencanary
+images:
+- thinkst/opencanary
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/thinkst/opencanary/blob/HEAD/opencanary/config.py
+notes: No telemetry or update check found; alert delivery goes where you configure it. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

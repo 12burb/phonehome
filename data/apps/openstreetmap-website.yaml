@@ -1,0 +1,13 @@
+id: openstreetmap-website
+name: openstreetmap-website
+category: Maps
+repo: https://github.com/openstreetmap/openstreetmap-website
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/openstreetmap/openstreetmap-website/blob/HEAD/config/settings.yml
+- https://github.com/openstreetmap/openstreetmap-website/blob/HEAD/app/assets/javascripts/index.js
+notes: Matomo is loaded only when configured in settings.yml (commented out by default). No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

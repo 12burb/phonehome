@@ -1,0 +1,23 @@
+id: linkace
+name: LinkAce
+category: Bookmarks
+repo: https://github.com/Kovah/LinkAce
+images:
+- linkace/linkace
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.linkace.org
+  sends: GET /api/current-version (server IP only); cached 24 hours
+  frequency: when an admin opens System Settings
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Kovah/LinkAce/blob/HEAD/app/Helper/UpdateHelper.php
+  - https://github.com/Kovah/LinkAce/blob/HEAD/app/Http/Controllers/FetchController.php
+  - https://github.com/Kovah/LinkAce/blob/HEAD/resources/views/admin/system-settings/partials/updates.blade.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

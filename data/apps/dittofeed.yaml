@@ -1,0 +1,14 @@
+id: dittofeed
+name: Dittofeed
+category: Marketing
+repo: https://github.com/dittofeed/dittofeed
+images:
+- dittofeed/dittofeed-lite
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dittofeed/dittofeed/blob/HEAD/packages/backend-lib/src/resiliency.ts
+- https://github.com/dittofeed/dittofeed/blob/HEAD/packages/backend-lib/src/config.ts
+notes: The 'DF_PUBLIC' signals are local structured logs; OpenTelemetry export needs an operator OTLP endpoint. No vendor
+  telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

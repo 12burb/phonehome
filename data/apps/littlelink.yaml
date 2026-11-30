@@ -1,0 +1,11 @@
+id: littlelink
+name: LittleLink
+category: Web
+repo: https://github.com/sethcottle/littlelink
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sethcottle/littlelink/blob/HEAD/index.html
+notes: Static HTML/CSS; no telemetry, analytics or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

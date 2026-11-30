@@ -1,0 +1,13 @@
+id: tolgee
+name: Tolgee
+category: Localization
+repo: https://github.com/tolgee/tolgee-platform
+images:
+- tolgee/tolgee
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/tolgee/tolgee-platform/blob/HEAD/backend/data/src/main/kotlin/io/tolgee/configuration/tolgee/PostHogProperties.kt
+- https://github.com/tolgee/tolgee-platform/blob/HEAD/backend/data/src/main/kotlin/io/tolgee/configuration/tolgee/PlausibleProperties.kt
+notes: PostHog and Plausible are inactive unless an operator sets their keys (null by default). No update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

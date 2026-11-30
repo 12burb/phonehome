@@ -1,0 +1,13 @@
+id: raneto
+name: Raneto
+category: Documents
+repo: https://github.com/ryanlelek/Raneto
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ryanlelek/Raneto/blob/HEAD/config/config.js
+- https://github.com/ryanlelek/Raneto/blob/HEAD/app/index.js
+notes: Google Analytics loads only when google_analytics_id is set (empty by default). No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

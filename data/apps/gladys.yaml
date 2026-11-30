@@ -1,0 +1,27 @@
+id: gladys
+name: Gladys Assistant
+category: Home Automation
+repo: https://github.com/GladysAssistant/Gladys
+images:
+- gladysassistant/gladys
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.gladysgateway.com
+  block: false
+  sends: Version lookup carrying the Gladys version, platform, Node.js version, whether it runs in Docker, a persistent random
+    instance client id, the number of stored device states and per-integration usage
+  frequency: 5 minutes after start and after an upgrade (official release images only)
+  optout:
+    env:
+    - GLADYS_GATEWAY_SERVER_URL=http://127.0.0.1 (redirects the call; no dedicated switch found)
+  sources:
+  - https://github.com/GladysAssistant/Gladys/blob/HEAD/server/lib/gateway/gateway.getLatestGladysVersion.js
+  - https://github.com/GladysAssistant/Gladys/blob/HEAD/server/lib/gateway/gateway.init.js
+  - https://github.com/GladysAssistant/Gladys/blob/HEAD/server/config/config.js
+  - https://github.com/GladysAssistant/Gladys/blob/HEAD/server/lib/user/user.create.js
+notes: api.gladysgateway.com is also the Gladys Plus service, so it is not blocklisted. Weather, voice and cloud integrations
+  call their providers only when configured. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

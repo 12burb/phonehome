@@ -1,0 +1,12 @@
+id: filegator
+name: FileGator
+category: Files
+repo: https://github.com/filegator/filegator
+images:
+- filegator/filegator
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/filegator/filegator/blob/HEAD/docs/template/default.twig
+notes: No telemetry or update check found in the app; analytics exist only on the docs site. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

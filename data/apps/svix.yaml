@@ -1,0 +1,13 @@
+id: svix
+name: Svix
+category: Developer Tools
+repo: https://github.com/svix/svix-webhooks
+images:
+- svix/svix-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/svix/svix-webhooks/blob/HEAD/csharp/Svix/Models/DestinationIn.cs
+notes: PostHog/Segment hosts appear only as webhook destination types users configure. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.
