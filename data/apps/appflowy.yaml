@@ -1,0 +1,12 @@
+id: appflowy
+name: AppFlowy
+category: Productivity
+repo: https://github.com/AppFlowy-IO/AppFlowy
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/AppFlowy-IO/AppFlowy/blob/HEAD/frontend/appflowy_flutter/lib/env/env.dart
+notes: Desktop/mobile client; Sentry only with SENTRY_DSN. Server side is AppFlowy Cloud (separate entry). No telemetry or
+  update check found here. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

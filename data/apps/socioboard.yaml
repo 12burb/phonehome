@@ -1,0 +1,11 @@
+id: socioboard
+name: Socioboard
+category: Social
+repo: https://github.com/socioboard-developers/socioboard-5.0
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/socioboard-developers/socioboard-5.0/blob/HEAD/docker/socioboard-web/Dockerfile
+notes: Social-network APIs are the app's purpose. No vendor telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

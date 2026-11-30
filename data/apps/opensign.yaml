@@ -1,0 +1,13 @@
+id: opensign
+name: OpenSign
+category: Documents
+repo: https://github.com/OpenSignLabs/OpenSign
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/OpenSignLabs/OpenSign/blob/HEAD/apps/OpenSign/src/constant/runtimeAnalytics.js
+- https://github.com/OpenSignLabs/OpenSign/blob/HEAD/apps/OpenSign/entrypoint.sh
+notes: Google Tag Manager only when gtmId/googleTagIds are configured at runtime. No vendor telemetry or update check found
+  by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

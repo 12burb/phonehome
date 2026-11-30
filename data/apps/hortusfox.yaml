@@ -1,0 +1,12 @@
+id: hortusfox
+name: HortusFox
+category: Home
+repo: https://github.com/danielbrendel/hortusfox-web
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/danielbrendel/hortusfox-web/blob/HEAD/app/views/admin.php
+notes: PlantNet/GBIF/OpenWeatherMap only with your keys; the admin version check reads a static string. No telemetry found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

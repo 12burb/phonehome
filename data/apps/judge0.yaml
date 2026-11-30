@@ -1,0 +1,25 @@
+id: judge0
+name: Judge0 CE
+category: Developer Tools
+repo: https://github.com/judge0/judge0
+images:
+- judge0/judge0
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.judge0.com
+  block: false
+  sends: Closed-source telemetry client reports an instance ID, version and usage data (see TELEMETRY.md); destination host
+    is inside the binary, telemetry.judge0.com is the documented vendor service
+  frequency: every 12 hours (cron)
+  optout:
+    env:
+    - JUDGE0_TELEMETRY_ENABLE=false
+  sources:
+  - https://github.com/judge0/judge0/blob/HEAD/TELEMETRY.md
+  - https://github.com/judge0/judge0/blob/HEAD/judge0.conf
+  - https://github.com/judge0/judge0/blob/HEAD/cron/telemetry
+notes: Destination hostname could not be confirmed from source because the client is a binary; verify before blocking. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

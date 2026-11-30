@@ -1,0 +1,34 @@
+id: linuxgsm
+name: LinuxGSM
+category: Gaming
+repo: https://github.com/GameServerManagers/LinuxGSM
+images:
+- gameservermanagers/gameserver
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - usage.linuxgsm.com
+  sends: Daily report with a persistent UUID, game, distro, LinuxGSM version, virtualisation, CPU cores and RAM when stats="on"
+  frequency: daily when enabled
+  optout:
+    config:
+    - stats="off" in lgsm/config-lgsm/<game>/common.cfg (default)
+  sources:
+  - https://github.com/GameServerManagers/LinuxGSM/blob/HEAD/lgsm/modules/info_stats.sh
+  - https://github.com/GameServerManagers/LinuxGSM/blob/HEAD/lgsm/config-default/config-lgsm/acserver/_default.cfg
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest LinuxGSM release from the GitHub API when the script updates itself or checks game-server updates
+  frequency: on demand / updateonstart
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/GameServerManagers/LinuxGSM/blob/HEAD/lgsm/modules/core_github.sh
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

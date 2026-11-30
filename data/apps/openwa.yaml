@@ -1,0 +1,22 @@
+id: openwa
+name: OpenWA
+category: Communication
+repo: https://github.com/rmyndharis/openwa
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only); cached 6 hours
+  frequency: every 6 hours
+  optout:
+    env:
+    - UPDATE_CHECK_ENABLED=false
+  sources:
+  - https://github.com/rmyndharis/openwa/blob/HEAD/.env.example
+  - https://github.com/rmyndharis/openwa/blob/HEAD/dashboard/src/components/Layout.tsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

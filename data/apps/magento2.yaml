@@ -1,0 +1,24 @@
+id: magento2
+name: Magento Open Source
+category: E-commerce
+repo: https://github.com/magento/magento2
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - adobe.com
+  block: false
+  sends: 'Admin Analytics: Adobe admin usage tracking offered on first admin login (admin/usage/enabled=1 enables the prompt);
+    accepted usage data goes to Adobe'
+  frequency: admin sessions after consent
+  optout:
+    ui:
+    - Decline the Admin Analytics prompt; Stores > Configuration > Advanced > Admin > Admin Usage = No
+  sources:
+  - https://github.com/magento/magento2/blob/HEAD/app/code/Magento/AdminAnalytics/etc/config.xml
+  - https://github.com/magento/magento2/blob/HEAD/app/code/Magento/AdminAnalytics/Model/Condition/CanViewNotification.php
+  - https://github.com/magento/magento2/blob/HEAD/app/code/Magento/AdminAnalytics/view/adminhtml/templates/notification.phtml
+notes: Exact Adobe collection hostname is loaded by Adobe's script and not in the repo. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

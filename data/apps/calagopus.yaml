@@ -1,0 +1,35 @@
+id: calagopus
+name: Calagopus
+category: Gaming
+repo: https://github.com/calagopus/panel
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - calagopus.com
+  block: false
+  sends: Daily telemetry report about the panel (version, counts) from a scheduled task
+  frequency: daily
+  optout:
+    ui:
+    - Admin > Settings > telemetry_enabled off
+  sources:
+  - https://github.com/calagopus/panel/blob/HEAD/backend/src/tasks.rs
+  - https://github.com/calagopus/panel/blob/HEAD/shared/src/settings/app.rs
+  - https://github.com/calagopus/panel/blob/HEAD/backend/src/routes/api/admin/settings.rs
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release of calagopus/wings from the GitHub API (server IP only)
+  frequency: when nodes are managed
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/calagopus/panel/blob/HEAD/backend/src/tasks.rs
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

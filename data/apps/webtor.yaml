@@ -1,0 +1,11 @@
+id: webtor
+name: Webtor
+category: Media
+repo: https://github.com/webtor-io/self-hosted
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/webtor-io/self-hosted/blob/HEAD/Dockerfile
+notes: Compose bundle for the Webtor images; umami attribute appears in tests only. No telemetry found in the bundle. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

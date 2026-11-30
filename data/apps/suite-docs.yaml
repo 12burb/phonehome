@@ -1,0 +1,11 @@
+id: suite-docs
+name: Docs (La Suite numérique)
+category: Documents
+repo: https://github.com/suitenumerique/docs
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/suitenumerique/docs/blob/HEAD/src/backend/impress/settings.py
+notes: PostHog only when POSTHOG_KEY is set; Sentry with your DSN. No vendor telemetry or update check found by default. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

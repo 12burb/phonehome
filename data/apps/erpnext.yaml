@@ -1,0 +1,12 @@
+id: erpnext
+name: ERPNext
+category: ERP
+repo: https://github.com/frappe/erpnext
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/frappe/erpnext/blob/HEAD/erpnext/hooks.py
+notes: Telemetry goes through Frappe's framework hooks (PostHog only when the site config has a key). No vendor telemetry
+  or update check found here. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

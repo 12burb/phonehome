@@ -1,0 +1,13 @@
+id: frappe-hr
+name: Frappe HR
+category: Business
+repo: https://github.com/frappe/hrms
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/frappe/hrms/blob/HEAD/hrms/telemetry.py
+- https://github.com/frappe/hrms/blob/HEAD/hrms/hooks.py
+notes: Feature-usage telemetry calls frappe.utils.telemetry.capture, which only sends when the site has a PostHog key configured.
+  No vendor destination found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

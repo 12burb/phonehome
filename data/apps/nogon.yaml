@@ -1,0 +1,21 @@
+id: nogon
+name: Nogon
+category: Search
+repo: https://github.com/asciimoo/nogon
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API only when `nogon version --check-update` is run
+  frequency: manual
+  optout:
+    config:
+    - do not run the check-update command
+  sources:
+  - https://github.com/asciimoo/nogon/blob/HEAD/cmd/version.go
+notes: No telemetry; the server makes no external requests on its own. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

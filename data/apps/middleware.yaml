@@ -1,0 +1,12 @@
+id: middleware
+name: Middleware
+category: Developer Tools
+repo: https://github.com/middlewarehq/middleware
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/middlewarehq/middleware/blob/HEAD/Dockerfile
+notes: '''analytics_server'' is the app''s own backend; GitHub API with your tokens. No vendor telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.'

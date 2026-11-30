@@ -1,0 +1,22 @@
+id: mailinabox
+name: Mail-in-a-Box
+category: Email
+repo: https://github.com/mail-in-a-box/mailinabox
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - mailinabox.email
+  block: false
+  sends: GET setup.sh?ping=1 to read the latest tag during status checks, only when the 'privacy' setting is turned off
+  frequency: status checks (daily)
+  optout:
+    config:
+    - 'privacy: true in settings (default)'
+  sources:
+  - https://github.com/mail-in-a-box/mailinabox/blob/HEAD/management/status_checks.py
+  - https://github.com/mail-in-a-box/mailinabox/blob/HEAD/management/daemon.py
+notes: Version check is disabled by default (privacy=True). Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

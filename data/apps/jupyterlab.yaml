@@ -1,0 +1,12 @@
+id: jupyterlab
+name: JupyterLab
+category: Developer Tools
+repo: https://github.com/jupyterlab/jupyterlab
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jupyterlab/jupyterlab/blob/HEAD/docs/source/conf.py
+- https://github.com/jupyterlab/jupyterlab/blob/HEAD/package.json
+notes: Plausible analytics is on the documentation site only. No telemetry or update check found in the app. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

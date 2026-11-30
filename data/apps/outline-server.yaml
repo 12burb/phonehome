@@ -1,0 +1,25 @@
+id: outline-server
+name: Outline Server (Shadowbox)
+category: Networking
+repo: https://github.com/OutlineFoundation/outline-server
+images:
+- quay.io/outline/shadowbox
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - prod.metrics.getoutline.org
+  sends: Anonymous usage metrics (bytes transferred per country/ASN, key counts) when the manager enables 'share metrics'
+  frequency: hourly when enabled
+  optout:
+    config:
+    - 'metricsEnabled: false in shadowbox_server_config.json'
+    env:
+    - SB_METRICS_URL=<your collector>
+  sources:
+  - https://github.com/OutlineFoundation/outline-server/blob/HEAD/src/shadowbox/server/main.ts
+  - https://github.com/OutlineFoundation/outline-server/blob/HEAD/src/shadowbox/server/server_config.ts
+  - https://github.com/OutlineFoundation/outline-server/blob/HEAD/src/shadowbox/server/shared_metrics.ts
+notes: Metrics sharing is off until enabled in the Outline Manager. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

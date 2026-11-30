@@ -1,0 +1,14 @@
+id: safeline
+name: SafeLine WAF
+category: Security
+repo: https://github.com/chaitin/SafeLine
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/chaitin/SafeLine/blob/HEAD/management/webserver/config.yml
+- https://github.com/chaitin/SafeLine/blob/HEAD/management/webserver/model/option.go
+- https://github.com/chaitin/SafeLine/blob/HEAD/management/webserver/api/detectlog.go
+notes: Telemetry client posts installation id/version and false-positive reports only to the address in config.yml, which
+  ships empty. No default vendor destination found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

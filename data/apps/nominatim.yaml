@@ -1,0 +1,11 @@
+id: nominatim
+name: Nominatim
+category: Maps
+repo: https://github.com/osm-search/Nominatim
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/osm-search/Nominatim/blob/HEAD/src/nominatim_db/clicmd/replication.py
+notes: --check-for-updates refers to OSM replication data. No telemetry or vendor update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

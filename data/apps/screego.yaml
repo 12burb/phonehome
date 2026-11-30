@@ -1,0 +1,12 @@
+id: screego
+name: Screego
+category: Communication
+repo: https://github.com/screego/server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/screego/server/blob/HEAD/go.mod
+notes: GitHub tags fetch is on the docs site only; api.ipify.org used for external IP detection when configured. No telemetry
+  or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

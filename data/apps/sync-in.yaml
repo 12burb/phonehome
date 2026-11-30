@@ -1,0 +1,22 @@
+id: sync-in
+name: Sync-in
+category: Files
+repo: https://github.com/sync-in/server
+images:
+- syncin/server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - releases.sync-in.org
+  sends: Fetches the desktop-client app-store manifest from the vendor releases host
+  frequency: when the clients manager refreshes
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/sync-in/server/blob/HEAD/backend/src/common/shared.ts
+  - https://github.com/sync-in/server/blob/HEAD/backend/src/applications/sync/services/sync-clients-manager.service.ts
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

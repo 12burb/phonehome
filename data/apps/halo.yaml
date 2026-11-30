@@ -1,0 +1,12 @@
+id: halo
+name: Halo
+category: CMS
+repo: https://github.com/halo-dev/halo
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/halo-dev/halo/blob/HEAD/application/src/main/java/run/halo/app/core/endpoint/console/TrackerEndpoint.java
+notes: halo.run app store is queried only when an admin browses it; 'tracker' endpoint is local visit counting. No telemetry
+  or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

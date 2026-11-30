@@ -1,0 +1,12 @@
+id: hyperswitch
+name: HyperSwitch
+category: Finance
+repo: https://github.com/juspay/hyperswitch
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/juspay/hyperswitch/blob/HEAD/config/config.example.toml
+notes: Telemetry config is OpenTelemetry export to your collector; payment-processor APIs are the app's purpose. No vendor
+  telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

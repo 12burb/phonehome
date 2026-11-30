@@ -1,0 +1,12 @@
+id: octobox
+name: Octobox
+category: Developer Tools
+repo: https://github.com/octobox/octobox
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/octobox/octobox/blob/HEAD/Gemfile
+notes: GitHub API is the app's purpose; Open Collective is fetched for the sponsors page. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

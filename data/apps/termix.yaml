@@ -1,0 +1,12 @@
+id: termix
+name: Termix
+category: Networking
+repo: https://github.com/Termix-SSH/Termix
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Termix-SSH/Termix/blob/HEAD/src/backend/database/db/schema.ts
+notes: '''aggregate-telemetry'' is a local DB column; update check is a per-user preference against the plugin API. No vendor
+  telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.'
