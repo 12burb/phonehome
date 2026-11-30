@@ -159,6 +159,22 @@
   "fp": "f75251f65d9feace",
   "lines": 7
  },
+ "https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/controller/HelpController.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/controller/RightController.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/service/SettingsService.java": {
+  "fp": "52ba8635d49db581",
+  "lines": 6
+ },
+ "https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/service/VersionService.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/amir20/dozzle/blob/master/docs/guide/analytics.md": {
   "fp": "c564a8112926d252",
   "lines": 8
@@ -1402,10 +1418,6 @@
  "https://raw.githubusercontent.com/influxdata/docs-v2/master/content/influxdb/v2/reference/config-options.md": {
   "fp": "6c7aa43282e477c4",
   "lines": 65
- },
- "https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/.env.example": {
-  "fp": "7f8704b50a325fcb",
-  "lines": 1
  },
  "https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/app/Console/Kernel.php": {
   "fp": "c45db1ea29c65ccf",

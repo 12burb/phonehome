@@ -1,0 +1,14 @@
+id: onlyoffice-docs
+name: ONLYOFFICE Docs (Document Server, Community)
+category: Office
+repo: https://github.com/ONLYOFFICE/server
+images:
+- onlyoffice/documentserver
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3AONLYOFFICE%2Fserver+telemetry&type=code
+- https://github.com/search?q=repo%3AONLYOFFICE%2Fserver+analytics&type=code
+notes: 'No telemetry or analytics found in the core server repo (ONLYOFFICE/server). Not inspected: the packaged DocumentServer''s
+  licence/connection-limit handling and plugin marketplace, which are separate repos. Code-search evidence, not a network
+  capture.'

@@ -1,0 +1,13 @@
+id: maybe
+name: Maybe Finance
+category: Finance
+repo: https://github.com/maybe-finance/maybe
+images:
+- ghcr.io/maybe-finance/maybe
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Amaybe-finance%2Fmaybe+posthog&type=code
+- https://github.com/search?q=repo%3Amaybe-finance%2Fmaybe+sentry&type=code
+notes: No PostHog or Sentry code found in the open-source repo (archived by the vendor in 2025; self-hosted builds still run).
+  Bank sync via Plaid and the Synth/OpenAI providers happen only when you add keys. Code-search evidence, not a network capture.

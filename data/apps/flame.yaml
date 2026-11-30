@@ -1,0 +1,13 @@
+id: flame
+name: Flame
+category: Dashboard
+repo: https://github.com/pawelmalak/flame
+images:
+- pawelmalak/flame
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Apawelmalak%2Fflame+api.github.com&type=code
+- https://github.com/search?q=repo%3Apawelmalak%2Fflame+analytics&type=code
+notes: No telemetry, analytics or GitHub version checks found. Icon packs are bundled; weather widget only calls the API key
+  you configure. Code-search evidence, not a network capture.

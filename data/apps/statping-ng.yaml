@@ -1,0 +1,13 @@
+id: statping-ng
+name: Statping-ng
+category: Monitoring
+repo: https://github.com/statping-ng/statping-ng
+images:
+- adamboutcher/statping-ng
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Astatping-ng%2Fstatping-ng+telemetry&type=code
+- https://github.com/search?q=repo%3Astatping-ng%2Fstatping-ng+analytics&type=code
+notes: No telemetry or analytics found; outbound requests are the checks you configure. Code-search evidence, not a network
+  capture.

@@ -1,0 +1,27 @@
+id: airsonic-advanced
+name: Airsonic-Advanced
+category: Media
+repo: https://github.com/airsonic-advanced/airsonic-advanced
+images:
+- airsonicadvanced/airsonic-advanced
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/airsonic-advanced/airsonic-advanced/releases (release list); only IP and Java HTTP
+    client user agent, no instance data
+  frequency: at most once a week (LAST_VERSION_FETCH_INTERVAL = 7 days), triggered when a user whose 'notify about new final
+    versions' setting is on loads the main frame, or when anyone opens Help > About
+  optout:
+    ui:
+    - Settings > Personal > untick final/beta version notifications (per user; new users default to on)
+  sources:
+  - https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/service/VersionService.java
+  - https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/controller/RightController.java
+  - https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/controller/HelpController.java
+  - https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/service/SettingsService.java
+notes: Scrobbling (Last.fm/ListenBrainz), podcast fetches and cover-art lookups are operator/user-configured features. Findings
+  are from source reading, not a packet capture.
