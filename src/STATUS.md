@@ -57,3 +57,4 @@
 - Lyrion Music Server (opt-in analytics, daily update check), Whoogle, Mylar3, gonic added.
 - Wallos (6h GitHub check), Wiki.js 2.x rewritten from source (telemetry prompt, daily graph.requarks.io check), Node-RED entry rewritten from the telemetry module (exact payload, daily cadence, --no-telemetry).
 - Unresolved: Collabora Online CODE fetches INFOBAR_URL every fetch_update_check hours (10) with product+version, but INFOBAR_URL is a build-time option that is empty in source; the packaged value is not verifiable from the repo.
+- Kanboard, Scrypted added as clean. Organizr skipped: GitHub/api.organizr.app calls found are user-triggered (plugin browser, SMTP preset); no background check located.

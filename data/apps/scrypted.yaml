@@ -1,0 +1,14 @@
+id: scrypted
+name: Scrypted
+category: Home automation
+repo: https://github.com/koush/scrypted
+images:
+- ghcr.io/koush/scrypted
+- koush/scrypted
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Akoush%2Fscrypted+telemetry&type=code
+- https://github.com/search?q=repo%3Akoush%2Fscrypted+analytics&type=code
+notes: No telemetry or analytics found ('analytics' hits are ONVIF camera XML). Plugins are installed from npm on demand;
+  the optional Scrypted Cloud plugin is a separate opt-in. Code-search evidence, not a network capture.
