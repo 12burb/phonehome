@@ -1,0 +1,35 @@
+id: nautobot
+name: Nautobot
+category: Networking
+repo: https://github.com/nautobot/nautobot
+images:
+- networktocode/nautobot
+- ghcr.io/nautobot/nautobot
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - nautobot.cloud
+  block: false
+  sends: JSON POST with a persistent random deployment_id, Nautobot version, Python version, DEBUG flag and SHA-256-hashed
+    names of installed Apps (plugins) with their versions
+  frequency: every time `nautobot-server post_upgrade` runs; the official Docker image runs it on every container start unless
+    NAUTOBOT_DOCKER_SKIP_INIT=true
+  optout:
+    env:
+    - NAUTOBOT_INSTALLATION_METRICS_ENABLED=false
+    config:
+    - INSTALLATION_METRICS_ENABLED = False in nautobot_config.py
+    cli:
+    - nautobot-server post_upgrade --no-send-installation-metrics
+    - nautobot-server init --disable-installation-metrics
+  sources:
+  - https://github.com/nautobot/nautobot/blob/develop/nautobot/core/management/commands/send_installation_metrics.py
+  - https://github.com/nautobot/nautobot/blob/develop/nautobot/core/settings.py
+  - https://github.com/nautobot/nautobot/blob/develop/nautobot/core/management/commands/post_upgrade.py
+  - https://github.com/nautobot/nautobot/blob/develop/docker/docker-entrypoint.sh
+  - https://github.com/nautobot/nautobot/blob/develop/nautobot/core/cli/__init__.py
+notes: '`nautobot-server init` asks interactively whether to allow the metrics; non-interactive installs and the shipped settings
+  default to enabled. nautobot.cloud is Network to Code''s site, so it is not blocklisted. Findings are from source reading,
+  not a network capture.'

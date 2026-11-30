@@ -73,3 +73,4 @@
 - Ampache admin-header GitHub check (autoupdate pref on), Paperless-AI dashboard GitHub check, wanderer public OSM services (Overpass/Valhalla/Nominatim) from shipped compose; clean BigBlueButton, Mopidy, Snapcast.
 - Speedtest Tracker dashboard GitHub check (hourly cache); Organizr clean (admin-triggered marketplace/sponsor/SMTP fetches only).
 - OneDev browser-side onedev.io update icon (daily cache, 'Disable Auto Update Check'); clean IT-Tools (Plausible build-gated off), CommaFeed, PrivateBin, Opengist, Docspell, Bar Assistant, yarr.
+- Pocket ID daily heartbeat to analytics.pocket-id.org (ANALYTICS_DISABLED) + GitHub version check (VERSION_CHECK_DISABLED); Nautobot post_upgrade installation metrics to nautobot.cloud (runs on every Docker start); clean Tinyauth, Kanidm, WireGuard-UI, Saleor core.

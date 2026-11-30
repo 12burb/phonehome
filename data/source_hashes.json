@@ -455,6 +455,26 @@
   "fp": "d7d5a409d0204dcb",
   "lines": 6
  },
+ "https://github.com/nautobot/nautobot/blob/develop/docker/docker-entrypoint.sh": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/nautobot/nautobot/blob/develop/nautobot/core/cli/__init__.py": {
+  "fp": "9efb06e8187fbd0a",
+  "lines": 7
+ },
+ "https://github.com/nautobot/nautobot/blob/develop/nautobot/core/management/commands/post_upgrade.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/nautobot/nautobot/blob/develop/nautobot/core/management/commands/send_installation_metrics.py": {
+  "fp": "27f55e2db9ad8f4e",
+  "lines": 3
+ },
+ "https://github.com/nautobot/nautobot/blob/develop/nautobot/core/settings.py": {
+  "fp": "66c3157bb50a69fa",
+  "lines": 21
+ },
  "https://github.com/navidrome/navidrome/blob/master/consts/consts.go": {
   "fp": "e1aea7e0649d8a05",
   "lines": 9
@@ -486,6 +506,18 @@
  "https://github.com/phpipam/phpipam/blob/master/public/app/sections/menu/menu-tools-admin.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/pocket-id/pocket-id/blob/main/backend/internal/analytics/job.go": {
+  "fp": "f9c4b27c75b0026a",
+  "lines": 7
+ },
+ "https://github.com/pocket-id/pocket-id/blob/main/backend/internal/common/env_config.go": {
+  "fp": "b2e3a743b1219a3b",
+  "lines": 16
+ },
+ "https://github.com/pocket-id/pocket-id/blob/main/backend/internal/environment/service.go": {
+  "fp": "a541e9e670e308c2",
+  "lines": 3
  },
  "https://github.com/quickwit-oss/quickwit/blob/main/CHANGELOG.md": {
   "fp": "ebdff052c2e1ab99",
@@ -714,6 +746,10 @@
  "https://payloadcms.com/docs/configuration/overview": {
   "fp": "8801beb00b43338f",
   "lines": 4
+ },
+ "https://pocket-id.org/docs/configuration/environment-variables/": {
+  "fp": "9220e0df1bc7ea2a",
+  "lines": 14
  },
  "https://qdrant.tech/documentation/guides/telemetry/": {
   "fp": "b1ea6edfa58297db",
