@@ -1,0 +1,22 @@
+id: kept
+name: Kept Notes
+category: Notes
+repo: https://github.com/ericerkz/kept
+images:
+- ericerkz/kept
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only); cached 12 hours
+  frequency: every 12 hours
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/ericerkz/kept/blob/HEAD/server/server.js
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

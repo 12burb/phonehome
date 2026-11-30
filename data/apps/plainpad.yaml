@@ -1,0 +1,22 @@
+id: plainpad
+name: Plainpad
+category: Notes
+repo: https://github.com/alextselegidis/plainpad
+images:
+- alextselegidis/plainpad
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - cdn.alextselegidis.com
+  sends: Version file fetch from the vendor CDN for admins; cached one hour
+  frequency: admin app loads (max hourly)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/alextselegidis/plainpad/blob/HEAD/server/app/Providers/AutoUpdateServiceProvider.php
+  - https://github.com/alextselegidis/plainpad/blob/HEAD/server/app/Services/AutoUpdateService.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

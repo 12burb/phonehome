@@ -1,0 +1,22 @@
+id: mistserver
+name: MistServer
+category: Media
+repo: https://github.com/DDVTECH/mistserver
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - releases.mistserver.org
+  sends: GET update.php with the release name, a shared secret and a persistent instance id; official builds only (self-compiled
+    builds disable the updater)
+  frequency: hourly
+  optout:
+    config:
+    - Build from source (updater compiled out) or block the host
+  sources:
+  - https://github.com/DDVTECH/mistserver/blob/HEAD/src/controller/controller_updater.cpp
+  - https://github.com/DDVTECH/mistserver/blob/HEAD/src/controller/controller.cpp
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

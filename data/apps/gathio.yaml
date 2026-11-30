@@ -1,0 +1,12 @@
+id: gathio
+name: gathio
+category: Events
+repo: https://github.com/lowercasename/gathio
+images:
+- lowercasename/gathio
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/lowercasename/gathio/blob/HEAD/package.json
+notes: Mailgun only when configured. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

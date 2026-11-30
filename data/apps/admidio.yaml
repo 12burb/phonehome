@@ -1,0 +1,23 @@
+id: admidio
+name: Admidio
+category: Community
+repo: https://github.com/Admidio/admidio
+images:
+- admidio/admidio
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.admidio.org
+  block: false
+  sends: GET update.txt when an admin opens Preferences (server IP only)
+  frequency: admin preferences page
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Admidio/admidio/blob/HEAD/src/Preferences/Service/PreferencesService.php
+  - https://github.com/Admidio/admidio/blob/HEAD/src/Preferences/Service/PreferenceDefinitions.php
+notes: The browser-update.org notice script is off by default (system_browser_update_check = 0). Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

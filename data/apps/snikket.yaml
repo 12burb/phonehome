@@ -1,0 +1,22 @@
+id: snikket
+name: Snikket Server
+category: Communication
+repo: https://github.com/snikket-im/snikket-server
+images:
+- snikket/snikket-server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - update.snikket.net
+  block: false
+  sends: DNS lookup of _<branch>.update.snikket.net for the latest version (resolver traffic only)
+  frequency: every ~6 hours
+  optout:
+    env:
+    - SNIKKET_UPDATE_CHECK=0
+  sources:
+  - https://github.com/snikket-im/snikket-server/blob/HEAD/ansible/files/prosody.cfg.lua
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

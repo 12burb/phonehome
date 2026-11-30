@@ -1,0 +1,22 @@
+id: wikidocs
+name: WikiDocs
+category: Wiki
+repo: https://github.com/Zavy86/WikiDocs
+images:
+- zavy86/wikidocs
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: The optional Pulse service polls the VERSION file from the project repository
+  frequency: every 15 minutes (Pulse)
+  optout:
+    config:
+    - Do not run the Pulse service
+  sources:
+  - https://github.com/Zavy86/WikiDocs/blob/HEAD/pulse/src/app.schedules.ts
+notes: No telemetry found in the PHP wiki itself. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

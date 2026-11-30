@@ -1,0 +1,11 @@
+id: qpixel
+name: QPixel
+category: Community
+repo: https://github.com/codidact/qpixel
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/codidact/qpixel/blob/HEAD/Gemfile
+notes: Matomo only when an admin sets AnalyticsURL. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

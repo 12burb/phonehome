@@ -1,0 +1,12 @@
+id: homebutler
+name: HomeButler
+category: Automation
+repo: https://github.com/higangssh/HomeButler
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/higangssh/HomeButler/blob/HEAD/internal/remote/upgrade.go
+notes: GitHub is contacted only by the manual 'upgrade' command; image update checks poll your own registries. No telemetry
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

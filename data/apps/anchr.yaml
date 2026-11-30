@@ -1,0 +1,12 @@
+id: anchr
+name: Anchr
+category: Bookmarks
+repo: https://github.com/muety/anchr
+images:
+- n1try/anchr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/muety/anchr/blob/HEAD/package.json
+notes: anchr.io appears only in a backup script. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

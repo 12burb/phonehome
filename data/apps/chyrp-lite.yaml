@@ -1,0 +1,23 @@
+id: chyrp-lite
+name: Chyrp Lite
+category: Blog
+repo: https://github.com/xenocrat/chyrp-lite
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - chyrplite.net
+  block: false
+  sends: GET rss/update.xml (server IP only)
+  frequency: daily (UPDATE_INTERVAL)
+  optout:
+    ui:
+    - Admin > General Settings > untick Check for Updates
+  sources:
+  - https://github.com/xenocrat/chyrp-lite/blob/HEAD/includes/common.php
+  - https://github.com/xenocrat/chyrp-lite/blob/HEAD/install.php
+  - https://github.com/xenocrat/chyrp-lite/blob/HEAD/admin/pages/general_settings.twig
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

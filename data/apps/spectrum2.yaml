@@ -1,0 +1,12 @@
+id: spectrum2
+name: Spectrum 2
+category: Communication
+repo: https://github.com/SpectrumIM/spectrum2
+images:
+- spectrum2/spectrum2
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/SpectrumIM/spectrum2/blob/HEAD/CMakeLists.txt
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

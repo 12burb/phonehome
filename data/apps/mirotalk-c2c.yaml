@@ -1,0 +1,23 @@
+id: mirotalk-c2c
+name: MiroTalk C2C
+category: Communication
+repo: https://github.com/miroslavpejic85/mirotalkc2c
+images:
+- mirotlk/c2c
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.mirotalk.com
+  sends: Every visitor's browser loads the vendor's Umami analytics script (website id 5624a0f0-...) on the home, client and
+    privacy pages
+  frequency: each page load
+  optout:
+    config:
+    - Set `const umami = false` in frontend/js/stats.js (no runtime switch)
+  sources:
+  - https://github.com/miroslavpejic85/mirotalkc2c/blob/HEAD/frontend/js/stats.js
+  - https://github.com/miroslavpejic85/mirotalkc2c/blob/HEAD/frontend/html/client.html
+notes: Sentry only when SENTRY_DSN is configured. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

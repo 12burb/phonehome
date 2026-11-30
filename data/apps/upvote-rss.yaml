@@ -1,0 +1,12 @@
+id: upvote-rss
+name: Upvote RSS
+category: RSS
+repo: https://github.com/johnwarne/upvote-rss
+images:
+- johnwarne/upvote-rss
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/johnwarne/upvote-rss/blob/HEAD/composer.json
+notes: Reddit/Hacker News/GitHub APIs are the app's purpose. No telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

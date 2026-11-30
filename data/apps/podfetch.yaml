@@ -1,0 +1,12 @@
+id: podfetch
+name: PodFetch
+category: Media
+repo: https://github.com/SamTV12345/PodFetch
+images:
+- samuel19982/podfetch
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/SamTV12345/PodFetch/blob/HEAD/Cargo.toml
+notes: Podcast Index/iTunes are the app's purpose. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: operational
+name: Operational.co
+category: Monitoring
+repo: https://github.com/operational-co/operational.co
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/operational-co/operational.co/blob/HEAD/app/src/app.vue
+notes: PostHog only when VITE_POSTHOG_KEY is set at build. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

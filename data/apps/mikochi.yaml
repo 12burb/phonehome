@@ -1,0 +1,12 @@
+id: mikochi
+name: Mikochi
+category: Files
+repo: https://github.com/zer0tonin/Mikochi
+images:
+- zer0tonin/mikochi
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/zer0tonin/Mikochi/blob/HEAD/CONTRIBUTING.md
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

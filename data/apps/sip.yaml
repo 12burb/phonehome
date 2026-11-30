@@ -1,0 +1,11 @@
+id: sip
+name: SIP Irrigation Control
+category: IoT
+repo: https://github.com/Dan-in-CA/SIP
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Dan-in-CA/SIP/blob/HEAD/sip.py
+notes: Update check is a manual plugin action. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

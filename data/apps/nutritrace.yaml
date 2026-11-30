@@ -1,0 +1,25 @@
+id: nutritrace
+name: NutriTrace
+category: Fitness
+repo: https://github.com/TraceApps/NutriTrace
+images:
+- traceapps/nutritrace
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: prompt
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET release information from the GitHub API (server IP only) once the admin agrees during setup
+  frequency: periodic when enabled
+  optout:
+    env:
+    - UPDATE_CHECK=off
+    ui:
+    - Settings > Updates
+  sources:
+  - https://github.com/TraceApps/NutriTrace/blob/HEAD/server/lib/update-check.js
+  - https://github.com/TraceApps/NutriTrace/blob/HEAD/.env.example
+notes: Fitbit/Withings are contacted only for integrations you connect. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

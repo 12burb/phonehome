@@ -1,0 +1,12 @@
+id: rss2email
+name: rss2email
+category: RSS
+repo: https://github.com/rss2email/rss2email
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rss2email/rss2email/blob/HEAD/setup.py
+- https://github.com/rss2email/rss2email/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
