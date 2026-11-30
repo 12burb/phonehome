@@ -65,3 +65,4 @@
 - Jackett (1h then daily GitHub check + auto-update), clean FlareSolverr, The Lounge. ArchiveBox skipped: Sentry plugin lives in the external abx_plugins package; SENTRY_ENABLED default not established from this repo.
 - Checkmate (daily heartbeat, TELEMETRY_ENABLED=false), Bitwarden official server (push relay on by default), Umami rewritten with exact pixel/build/update payloads.
 - Homebox (hourly GitHub check on; analytics to a.sysadmins.zone off by default), OpenProject corrected from clean to admin-only security badge with installation UUID, Kyoo clean.
+- Clean: Gokapi, Cronicle. APITable unresolved: PostHog key and runtime SENTRY_DSN are unset in packages/datasheet/.env (vendor Sentry DSN there is build-time source-map upload only), but server-supplied env defaults were not traced. NocoBase: no vendor telemetry hits in packages/core; not added.

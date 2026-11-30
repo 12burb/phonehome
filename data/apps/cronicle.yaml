@@ -1,0 +1,13 @@
+id: cronicle
+name: Cronicle
+category: Automation
+repo: https://github.com/jhuckaby/Cronicle
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Ajhuckaby%2FCronicle+telemetry&type=code
+- https://github.com/search?q=repo%3Ajhuckaby%2FCronicle+api.github.com+OR+check_version&type=code
+- https://github.com/jhuckaby/Cronicle/blob/master/README.md
+notes: No telemetry, analytics or update checks found; the README states 'No telemetry'. Outbound traffic is limited to the
+  notification hooks (email, webhooks) you configure. Code-search evidence, not a network capture.
