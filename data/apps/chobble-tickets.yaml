@@ -1,0 +1,21 @@
+id: chobble-tickets
+name: Chobble Tickets
+category: Events
+repo: https://github.com/chobbledotcom/tickets
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API when an admin clicks 'check for update'
+  frequency: manual
+  optout:
+    ui:
+    - Do not use the admin update check
+  sources:
+  - https://github.com/chobbledotcom/tickets/blob/HEAD/src/features/admin/update.ts
+notes: Email/CDN providers only when configured. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

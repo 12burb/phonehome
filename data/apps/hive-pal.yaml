@@ -1,0 +1,21 @@
+id: hive-pal
+name: Hive-Pal
+category: Productivity
+repo: https://github.com/martinhrvn/hive-pal
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - umami.hrvn.eu
+  sends: Every visitor's browser loads the vendor's Umami script (data-domains=hivepal.app, so page views are only reported
+    when served from the vendor's domain)
+  frequency: each page load
+  optout:
+    config:
+    - Remove the script from apps/frontend/src/root.tsx
+  sources:
+  - https://github.com/martinhrvn/hive-pal/blob/HEAD/apps/frontend/src/root.tsx
+notes: Sentry only with your DSN. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

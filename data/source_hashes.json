@@ -72,7 +72,7 @@
   "lines": 3
  },
  "https://docs.ghost.org/config#privacy": {
-  "fp": "0c968b145bf7fbdf",
+  "fp": "b8bc923ecb631abe",
   "lines": 10
  },
  "https://docs.gitlab.com/administration/settings/usage_statistics/": {
@@ -1667,6 +1667,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/antville/antville/blob/HEAD/package.json": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/anycable/anycable/blob/HEAD/cli/runner_options.go": {
   "fp": "9f63bb753c9d92a6",
   "lines": 9
@@ -1702,6 +1706,14 @@
  "https://github.com/aptabase/aptabase/blob/HEAD/src/Features/EnvSettings.cs": {
   "fp": "ed8f68c7e31a86c4",
   "lines": 4
+ },
+ "https://github.com/aranticlabs/bugpin/blob/HEAD/src/server/database/database.ts": {
+  "fp": "5223a5840e6f2399",
+  "lines": 43
+ },
+ "https://github.com/aranticlabs/bugpin/blob/HEAD/src/server/services/update-check.service.ts": {
+  "fp": "aad98addb856db0b",
+  "lines": 11
  },
  "https://github.com/archivesspace/archivesspace/blob/HEAD/Gemfile": {
   "fp": "e3b0c44298fc1c14",
@@ -2157,6 +2169,10 @@
  },
  "https://github.com/chnapy/pkvault/blob/HEAD/PKVault.Core/settings/services/SettingsService.cs": {
   "fp": "14cc1fb2b600b7d7",
+  "lines": 2
+ },
+ "https://github.com/chobbledotcom/tickets/blob/HEAD/src/features/admin/update.ts": {
+  "fp": "238f1b94fcc1401e",
   "lines": 2
  },
  "https://github.com/chrisvel/tududi/blob/HEAD/backend/modules/backup/service.js": {
@@ -2959,6 +2975,30 @@
   "fp": "b4fdf19d34f56cbb",
   "lines": 3
  },
+ "https://github.com/galette/galette/blob/HEAD/galette/includes/sys_config/paths.inc.php": {
+  "fp": "e5207a33699471f4",
+  "lines": 2
+ },
+ "https://github.com/galette/galette/blob/HEAD/galette/lib/Galette/Controllers/AjaxController.php": {
+  "fp": "3a97dacba1ab644d",
+  "lines": 18
+ },
+ "https://github.com/galette/galette/blob/HEAD/galette/lib/Galette/Util/Release.php": {
+  "fp": "d26bb445af9d7c58",
+  "lines": 1
+ },
+ "https://github.com/galette/galette/blob/HEAD/galette/lib/Galette/Util/Telemetry.php": {
+  "fp": "5a32834d2fd49a67",
+  "lines": 23
+ },
+ "https://github.com/galette/galette/blob/HEAD/galette/templates/default/modals/telemetry.html.twig": {
+  "fp": "e3261ec00d682ebd",
+  "lines": 20
+ },
+ "https://github.com/galette/galette/blob/HEAD/galette/webroot/installer.php": {
+  "fp": "e8cbb9b012e6b28a",
+  "lines": 28
+ },
  "https://github.com/gameap/gameap/blob/HEAD/internal/config/config.go": {
   "fp": "d4ed25d1df80db51",
   "lines": 26
@@ -3707,6 +3747,10 @@
   "fp": "491250ec009fa168",
   "lines": 8
  },
+ "https://github.com/limbas/limbas/blob/HEAD/src/limbas_src/admin/tools/update/Updater.php": {
+  "fp": "a7cd7b06e61e4aa5",
+  "lines": 1
+ },
  "https://github.com/lin-snow/Ech0/blob/HEAD/web/src/service/api/echo.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -3854,6 +3898,10 @@
  "https://github.com/marmotdata/marmot/blob/HEAD/pkg/config/config.go": {
   "fp": "d77514c51211d566",
   "lines": 16
+ },
+ "https://github.com/martinhrvn/hive-pal/blob/HEAD/apps/frontend/src/root.tsx": {
+  "fp": "84ceb01ce6d55983",
+  "lines": 8
  },
  "https://github.com/mastodon/mastodon/blob/HEAD/app/services/software_update_check_service.rb": {
   "fp": "64086f9f76d1e65b",
@@ -4430,6 +4478,10 @@
  "https://github.com/orangecoding/fredy/blob/HEAD/lib/services/tracking/Tracker.js": {
   "fp": "6dade38544e54895",
   "lines": 39
+ },
+ "https://github.com/orangecoloured/analog/blob/HEAD/package.json": {
+  "fp": "aecdb06cbc7db6be",
+  "lines": 1
  },
  "https://github.com/orhun/rustypaste/blob/HEAD/Cargo.toml": {
   "fp": "e3b0c44298fc1c14",
@@ -5579,6 +5631,14 @@
   "fp": "f48b630da68ca21d",
   "lines": 1
  },
+ "https://github.com/tine-groupware/tine/blob/HEAD/tine20/Tinebase/Config.php": {
+  "fp": "97a4be4cb6f5ee96",
+  "lines": 57
+ },
+ "https://github.com/tine-groupware/tine/blob/HEAD/tine20/Tinebase/js/widgets/VersionCheck.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/tinode/chat/blob/HEAD/server/main.go": {
   "fp": "6e30649ac7c22d65",
   "lines": 14
@@ -5806,6 +5866,10 @@
  "https://github.com/venil7/assets/blob/HEAD/package.json": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/voidrunner3074/aastro/blob/HEAD/go.mod": {
+  "fp": "89c04c3ff7f88dc0",
+  "lines": 12
  },
  "https://github.com/vrana/adminer/blob/HEAD/adminer/include/adminer.inc.php": {
   "fp": "f6ad0353df9e2a78",

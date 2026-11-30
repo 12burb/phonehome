@@ -1,0 +1,22 @@
+id: bugpin
+name: BugPin
+category: Developer Tools
+repo: https://github.com/aranticlabs/bugpin
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only); cached, 1h cooldown after failures
+  frequency: when admins load the UI, cached
+  optout:
+    ui:
+    - Admin settings > update_check_enabled = false
+  sources:
+  - https://github.com/aranticlabs/bugpin/blob/HEAD/src/server/services/update-check.service.ts
+  - https://github.com/aranticlabs/bugpin/blob/HEAD/src/server/database/database.ts
+notes: GitHub API otherwise only for configured integrations. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

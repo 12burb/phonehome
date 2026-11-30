@@ -1,0 +1,11 @@
+id: aastro
+name: Aastro
+category: Finance
+repo: https://github.com/voidrunner3074/aastro
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/voidrunner3074/aastro/blob/HEAD/go.mod
+notes: OpenTelemetry is operator-configured export only. No vendor telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

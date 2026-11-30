@@ -1,0 +1,22 @@
+id: tine
+name: Tine
+category: Groupware
+repo: https://github.com/tine-groupware/tine
+images:
+- tinegroupware/tine
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - versioncheck.tine20.net
+  sends: Each user's browser asks versionCheck.php for the latest version (client IP, current version)
+  frequency: each login
+  optout:
+    config:
+    - versionCheck = false in config.inc.php
+  sources:
+  - https://github.com/tine-groupware/tine/blob/HEAD/tine20/Tinebase/js/widgets/VersionCheck.js
+  - https://github.com/tine-groupware/tine/blob/HEAD/tine20/Tinebase/Config.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,37 @@
+id: galette
+name: Galette
+category: Community
+repo: https://github.com/galette/galette
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - telemetry.galette.eu
+  sends: Instance UUID, Galette version, plugins, database/web server/PHP/OS versions and timezone; the installer offers to
+    send it and admins can send it from a dashboard modal
+  frequency: install step and on demand
+  optout:
+    ui:
+    - Leave 'send telemetry' unticked at install; do not use the telemetry modal
+  sources:
+  - https://github.com/galette/galette/blob/HEAD/galette/lib/Galette/Util/Telemetry.php
+  - https://github.com/galette/galette/blob/HEAD/galette/webroot/installer.php
+  - https://github.com/galette/galette/blob/HEAD/galette/templates/default/modals/telemetry.html.twig
+  - https://github.com/galette/galette/blob/HEAD/galette/lib/Galette/Controllers/AjaxController.php
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the releases list from the GitHub API (server IP only); cached
+  frequency: admin pages, cached
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/galette/galette/blob/HEAD/galette/lib/Galette/Util/Release.php
+  - https://github.com/galette/galette/blob/HEAD/galette/includes/sys_config/paths.inc.php
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

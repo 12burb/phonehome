@@ -1,0 +1,21 @@
+id: limbas
+name: Limbas
+category: Business
+repo: https://github.com/limbas/limbas
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.limbas.org
+  block: false
+  sends: GET version-<major>-<minor>-<patch>.html when an admin opens the admin area (reveals the installed version)
+  frequency: admin pages
+  optout:
+    ui:
+    - Admin > Setup > disable automatic update check (update_check)
+  sources:
+  - https://github.com/limbas/limbas/blob/HEAD/src/limbas_src/admin/tools/update/Updater.php
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.
