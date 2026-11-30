@@ -1,0 +1,11 @@
+id: whois
+name: whois (kincaidyang)
+category: Networking
+repo: https://github.com/kincaidyang/whois
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kincaidyang/whois/blob/HEAD/go.mod
+notes: RDAP/WHOIS servers are the app's purpose. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

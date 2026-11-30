@@ -1,0 +1,12 @@
+id: snipo
+name: Snipo
+category: Developer Tools
+repo: https://github.com/MohamedElashri/snipo
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/MohamedElashri/snipo/blob/HEAD/internal/services/github_client.go
+- https://github.com/MohamedElashri/snipo/blob/HEAD/go.mod
+notes: GitHub API only for configured gist sync. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

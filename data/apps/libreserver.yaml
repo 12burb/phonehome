@@ -1,0 +1,12 @@
+id: libreserver
+name: LibreServer
+category: Self-hosting Platform
+repo: https://github.com/bashrc2/libreserver
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/bashrc2/libreserver/blob/HEAD/src/libreserver-controlpanel
+notes: Installer scripts fetch upstream apps (Forgejo version.json etc.) when installing them; the control panel checks for
+  updates only on request. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

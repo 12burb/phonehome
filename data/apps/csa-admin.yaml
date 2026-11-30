@@ -1,0 +1,12 @@
+id: csa-admin
+name: ACP Admin (csa-admin)
+category: Business
+repo: https://github.com/csa-admin-org/csa-admin
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/csa-admin-org/csa-admin/blob/HEAD/app/javascript/components/appsignal.js
+- https://github.com/csa-admin-org/csa-admin/blob/HEAD/Gemfile
+notes: AppSignal APM is bundled but needs an operator key. No vendor telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

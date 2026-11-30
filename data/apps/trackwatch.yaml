@@ -1,0 +1,12 @@
+id: trackwatch
+name: TrackWatch
+category: Media
+repo: https://github.com/emlopezr/trackwatch
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/emlopezr/trackwatch/blob/HEAD/backend/requirements.txt
+- https://github.com/emlopezr/trackwatch/blob/HEAD/docker-compose.yml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: gobookmarks
+name: gobookmarks
+category: Bookmarks
+repo: https://github.com/arran4/gobookmarks
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/arran4/gobookmarks/blob/HEAD/go.mod
+notes: GitHub/GitLab only as configured storage backends. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

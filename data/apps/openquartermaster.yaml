@@ -1,0 +1,12 @@
+id: openquartermaster
+name: Open QuarterMaster
+category: Inventory
+repo: https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster/blob/HEAD/deployment/Single%20Host/Station-Captain/src/lib/ScriptInfos.py
+notes: The optional Station Captain installer uses the GitHub API to fetch releases; bundled Homepage has update checks disabled.
+  No telemetry found in the server. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

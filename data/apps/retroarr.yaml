@@ -1,0 +1,12 @@
+id: retroarr
+name: RetroArr
+category: Gaming
+repo: https://github.com/riddix/retroarr
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/riddix/retroarr/blob/HEAD/src/RetroArr.Api.V3/Emulator/EmulatorController.cs
+notes: EmulatorJS update check runs only when an admin clicks 'Check for Updates'; IGDB/Steam with your keys. No telemetry
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

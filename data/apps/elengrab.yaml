@@ -1,0 +1,12 @@
+id: elengrab
+name: Elengrab
+category: Media
+repo: https://github.com/neosy/elengrab
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/neosy/elengrab/blob/HEAD/go.mod
+- https://github.com/neosy/elengrab/blob/HEAD/Dockerfile
+notes: yt-dlp is fetched at image build only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

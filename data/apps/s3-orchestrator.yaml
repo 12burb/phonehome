@@ -1,0 +1,12 @@
+id: s3-orchestrator
+name: s3-orchestrator
+category: Storage
+repo: https://github.com/afreidah/s3-orchestrator
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/afreidah/s3-orchestrator/blob/HEAD/go.mod
+notes: Cloudflare beacon is in the docs site only; 'telemetry' is the OTel/metrics package. No vendor telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

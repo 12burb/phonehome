@@ -1,0 +1,11 @@
+id: bifroest
+name: Engity's Bifröst
+category: Security
+repo: https://github.com/engity-com/bifroest
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/engity-com/bifroest/blob/HEAD/go.mod
+notes: Let's Encrypt only when ACME is enabled. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

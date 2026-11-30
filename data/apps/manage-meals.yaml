@@ -1,0 +1,13 @@
+id: manage-meals
+name: ManageMeals
+category: Food
+repo: https://github.com/managemeals/manage-meals-web
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/managemeals/manage-meals-web/blob/HEAD/src/routes/+layout.svelte
+- https://github.com/managemeals/manage-meals-web/blob/HEAD/.env.example
+notes: Vendor Umami script loads only when PUBLIC_UMAMI_ANALYTICS_ENABLED=true (default false). No telemetry or update check
+  found by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.
