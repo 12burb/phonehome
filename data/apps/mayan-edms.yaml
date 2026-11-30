@@ -1,0 +1,12 @@
+id: mayan-edms
+name: Mayan EDMS
+category: Documents
+repo: https://gitlab.com/mayan-edms/mayan-edms
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://gitlab.com/mayan-edms/mayan-edms/-/blob/HEAD/mayan/apps/dependencies/views.py
+- https://gitlab.com/mayan-edms/mayan-edms/-/blob/HEAD/mayan/apps/dependencies/classes.py
+notes: '''Check for updates'' is an admin-triggered view that queries PyPI. No telemetry found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

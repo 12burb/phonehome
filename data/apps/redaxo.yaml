@@ -1,0 +1,12 @@
+id: redaxo
+name: REDAXO
+category: CMS
+repo: https://github.com/redaxo/redaxo
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/redaxo/redaxo/blob/HEAD/redaxo/src/core/lib/setup/setup.php
+notes: Setup version check compares PHP versions locally; the installer add-on fetches from redaxo.org only when admins use
+  it. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

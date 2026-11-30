@@ -1,0 +1,24 @@
+id: tiki
+name: Tiki Wiki CMS Groupware
+category: CMS
+repo: https://gitlab.com/tikiwiki/tiki
+images:
+- tikiwiki/tiki
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - tiki.org
+  block: false
+  sends: GET https://tiki.org/<cycle>.cycle to compare the installed version with the current release cycle (shown to admins)
+  frequency: periodic, when admins load the admin panel
+  optout:
+    ui:
+    - Admin > Features > 'Check for updates automatically' (feature_version_checks) off
+  sources:
+  - https://gitlab.com/tikiwiki/tiki/-/blob/HEAD/lib/core/Tiki/Version/Checker.php
+  - https://gitlab.com/tikiwiki/tiki/-/blob/HEAD/lib/core/Tiki/Version/Utils.php
+  - https://gitlab.com/tikiwiki/tiki/-/blob/HEAD/lib/prefs/feature.php
+notes: Matomo/Google Analytics plugins only with your own ids. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

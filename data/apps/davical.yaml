@@ -1,0 +1,21 @@
+id: davical
+name: DAViCal
+category: Calendar
+repo: https://gitlab.com/davical-project/davical
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.davical.org
+  block: false
+  sends: GET current_davical_version?v=<installed version> when an admin opens setup.php
+  frequency: admin setup page only
+  optout:
+    config:
+    - allow_url_fopen=0 in php.ini, or avoid setup.php
+  sources:
+  - https://gitlab.com/davical-project/davical/-/blob/HEAD/htdocs/setup.php
+notes: No telemetry; the CalDAV server itself makes no outbound requests. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

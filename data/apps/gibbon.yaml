@@ -1,0 +1,24 @@
+id: gibbon
+name: Gibbon
+category: Education
+repo: https://github.com/GibbonEdu/core
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - gibbonedu.org
+  block: false
+  sends: System Admin > Update page loads the vendor version catalog (versionCheck.php) and the dashboard version widget calls
+    version.php via JSONP with no instance data
+  frequency: when admins open System Admin
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/GibbonEdu/core/blob/HEAD/src/Filesystem/VersionCatalog.php
+  - https://github.com/GibbonEdu/core/blob/HEAD/modules/System%20Admin/moduleFunctions.php
+  - https://github.com/GibbonEdu/core/blob/HEAD/modules/System%20Admin/src/Forms/UpdateForm.php
+notes: Analytics code is an empty admin setting. Updates download from GitHub only when an admin starts them. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

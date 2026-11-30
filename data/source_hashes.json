@@ -595,6 +595,18 @@
   "fp": "2311f78676d17ef9",
   "lines": 12
  },
+ "https://github.com/GibbonEdu/core/blob/HEAD/modules/System%20Admin/moduleFunctions.php": {
+  "fp": "23df3de0c584dac5",
+  "lines": 1
+ },
+ "https://github.com/GibbonEdu/core/blob/HEAD/modules/System%20Admin/src/Forms/UpdateForm.php": {
+  "fp": "0e141c96edcb8847",
+  "lines": 3
+ },
+ "https://github.com/GibbonEdu/core/blob/HEAD/src/Filesystem/VersionCatalog.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/Gibus21250/wakupator/blob/HEAD/CMakeLists.txt": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2162,6 +2174,10 @@
  "https://github.com/bndct-devops/tome/blob/HEAD/backend/services/update_check.py": {
   "fp": "9a9f26e2f3599654",
   "lines": 9
+ },
+ "https://github.com/bolt/core/blob/HEAD/composer.json": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/bonukai/MediaTracker/blob/HEAD/server/src/config.ts": {
   "fp": "ad735be46a2651c1",
@@ -4075,6 +4091,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/leomoon-studios/wiki-go/blob/HEAD/go.mod": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/leon-ai/leon/blob/HEAD/package.json": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -4566,6 +4586,18 @@
  "https://github.com/movim/movim/blob/HEAD/composer.json": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/mozilla/fxa/blob/HEAD/apps/payments/next/proxy.ts": {
+  "fp": "e7807d1c527f9b48",
+  "lines": 6
+ },
+ "https://github.com/mozilla/fxa/blob/HEAD/packages/fxa-content-server/server/lib/configuration.js": {
+  "fp": "fe2d7f790c183e4a",
+  "lines": 30
+ },
+ "https://github.com/mozilla/fxa/blob/HEAD/packages/fxa-settings/src/lib/config.ts": {
+  "fp": "eb5a0a93b1a699f9",
+  "lines": 2
  },
  "https://github.com/mrlt8/docker-wyze-bridge/blob/HEAD/app/static/site.js": {
   "fp": "169de199d7fb2868",
@@ -5167,6 +5199,10 @@
   "fp": "21e4967b7663301f",
   "lines": 5
  },
+ "https://github.com/prismelabs/analytics/blob/HEAD/go.mod": {
+  "fp": "bc74992495b0342d",
+  "lines": 3
+ },
  "https://github.com/pritunl/pritunl/blob/HEAD/pritunl/runners/updates.py": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -5214,6 +5250,10 @@
  "https://github.com/pulsejet/memories/blob/HEAD/android/app/src/main/java/gallery/memories/ui/startup/AppStartupCoordinator.kt": {
   "fp": "40c0f17b1a483658",
   "lines": 6
+ },
+ "https://github.com/pushbits/server/blob/HEAD/go.mod": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/pydio/cells/blob/HEAD/common/naming.go": {
   "fp": "2f1e4825acd719f3",
@@ -5306,6 +5346,10 @@
  "https://github.com/recyclarr/recyclarr/blob/HEAD/src/Recyclarr.Server/Hosting/ServerHost.cs": {
   "fp": "ead5e686bc6ae793",
   "lines": 9
+ },
+ "https://github.com/redaxo/redaxo/blob/HEAD/redaxo/src/core/lib/setup/setup.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/redimp/otterwiki/blob/HEAD/otterwiki/server.py": {
   "fp": "33db587de07dc27f",
@@ -5982,6 +6026,14 @@
  "https://github.com/sync-in/server/blob/HEAD/backend/src/common/shared.ts": {
   "fp": "c1a164f62518ebe5",
   "lines": 1
+ },
+ "https://github.com/syncloud/platform/blob/HEAD/backend/connection/internet.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/syncloud/platform/blob/HEAD/backend/snap/server.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/sysadminsmedia/homebox/blob/main/backend/app/api/main.go": {
   "fp": "7b4489198a969f89",
@@ -6699,6 +6751,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://gitlab.com/davical-project/davical/-/blob/HEAD/htdocs/setup.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://gitlab.com/famedly/conduit/-/raw/master/conduit-example.toml": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -6711,6 +6767,22 @@
   "fp": "f8b695b13a00fc30",
   "lines": 2
  },
+ "https://gitlab.com/fdroid/fdroidserver/-/blob/HEAD/fdroidserver/checkupdates.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/fmd-foss/fmd-server/-/blob/HEAD/go.mod": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/francoisjacquet/rosariosis/-/blob/HEAD/modules/School_Setup/includes/Addon.fnc.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/francoisjacquet/rosariosis/-/blob/HEAD/modules/School_Setup/includes/Modules.inc.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://gitlab.com/glitchtip/glitchtip-backend/-/raw/master/glitchtip/settings.py": {
   "fp": "a87aace2c35375e7",
   "lines": 35
@@ -6720,6 +6792,38 @@
   "lines": 0
  },
  "https://gitlab.com/jirafeau/Jirafeau/-/blob/master/lib/settings.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/mailman/hyperkitty/-/blob/HEAD/hyperkitty/urls.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/mailman/postorius/-/blob/HEAD/pyproject.toml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/mayan-edms/mayan-edms/-/blob/HEAD/mayan/apps/dependencies/classes.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/mayan-edms/mayan-edms/-/blob/HEAD/mayan/apps/dependencies/views.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/noosfero/noosfero/-/blob/HEAD/Gemfile": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/tikiwiki/tiki/-/blob/HEAD/lib/core/Tiki/Version/Checker.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/tikiwiki/tiki/-/blob/HEAD/lib/core/Tiki/Version/Utils.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/tikiwiki/tiki/-/blob/HEAD/lib/prefs/feature.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },

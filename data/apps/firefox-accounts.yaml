@@ -1,0 +1,25 @@
+id: firefox-accounts
+name: Firefox Accounts (FxA) server
+category: Identity
+repo: https://github.com/mozilla/fxa
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - incoming.telemetry.mozilla.org
+  sends: Glean telemetry pings (events, client ids) from the content server/settings UI and payments app, pointed at Mozilla's
+    ingestion endpoint by default
+  frequency: per event
+  optout:
+    env:
+    - GLEAN_UPLOAD_ENABLED=false
+    config:
+    - glean.serverEndpoint to your own endpoint
+  sources:
+  - https://github.com/mozilla/fxa/blob/HEAD/packages/fxa-content-server/server/lib/configuration.js
+  - https://github.com/mozilla/fxa/blob/HEAD/packages/fxa-settings/src/lib/config.ts
+  - https://github.com/mozilla/fxa/blob/HEAD/apps/payments/next/proxy.ts
+notes: Built for Mozilla's own deployment; self-hosters must override Glean and Sentry settings. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: noosfero
+name: Noosfero
+category: Social
+repo: https://gitlab.com/noosfero/noosfero
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://gitlab.com/noosfero/noosfero/-/blob/HEAD/Gemfile
+notes: The analytics plugin is local visit tracking; collecta/flattr URLs are in optional plugins. No vendor telemetry or
+  update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

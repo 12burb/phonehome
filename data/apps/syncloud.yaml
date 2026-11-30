@@ -1,0 +1,22 @@
+id: syncloud
+name: Syncloud
+category: Platform
+repo: https://github.com/syncloud/platform
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - apps.syncloud.org
+  sends: Fetches the stable release index (also used as the internet-connectivity probe) and snapd2.version for the selected
+    channel; no instance data
+  frequency: on connectivity checks and update checks
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/syncloud/platform/blob/HEAD/backend/connection/internet.go
+  - https://github.com/syncloud/platform/blob/HEAD/backend/snap/server.go
+notes: api.ipify.org is used to detect the public IP when external access is configured. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
