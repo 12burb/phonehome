@@ -1,0 +1,23 @@
+id: tt-rss
+name: Tiny Tiny RSS
+category: RSS
+repo: https://github.com/tt-rss/tt-rss
+images:
+- cthulhoo/ttrss-fpm-pgsql-static
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - tt-rss.org
+  block: false
+  sends: GET /tt-rss/version.json (server IP only) for admin users of git checkouts
+  frequency: admin sessions
+  optout:
+    env:
+    - TTRSS_CHECK_FOR_UPDATES=false
+  sources:
+  - https://github.com/tt-rss/tt-rss/blob/HEAD/classes/RPC.php
+  - https://github.com/tt-rss/tt-rss/blob/HEAD/classes/Config.php
+notes: Feed fetching is the app's purpose. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

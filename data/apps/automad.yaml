@@ -1,0 +1,23 @@
+id: automad
+name: Automad
+category: CMS
+repo: https://github.com/marcantondahmen/automad
+images:
+- automad/automad
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET repository/branch data from the GitHub API when the dashboard checks for updates (server IP only)
+  frequency: dashboard loads
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/marcantondahmen/automad/blob/HEAD/automad/src/server/Controllers/Api/SystemController.php
+  - https://github.com/marcantondahmen/automad/blob/HEAD/automad/src/server/System/Composer/RepositoryAdapters/GitHubAdapter.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

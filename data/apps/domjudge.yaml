@@ -1,0 +1,21 @@
+id: domjudge
+name: DOMjudge
+category: Education
+repo: https://github.com/DOMjudge/domjudge
+images:
+- domjudge/domserver
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - versions.domjudge.org
+  sends: GET the released-versions list with a User-Agent carrying the DOMjudge version/installation method
+  frequency: jury pages, cached
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/DOMjudge/domjudge/blob/HEAD/webapp/src/Service/DOMJudgeService.php
+notes: Sentry only when configured. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

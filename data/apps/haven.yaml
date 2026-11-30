@@ -1,0 +1,11 @@
+id: haven
+name: Haven
+category: Blog
+repo: https://github.com/havenweb/haven
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/havenweb/haven/blob/HEAD/Gemfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

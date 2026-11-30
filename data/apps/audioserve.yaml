@@ -1,0 +1,12 @@
+id: audioserve
+name: Audioserve
+category: Media
+repo: https://github.com/izderadicka/audioserve
+images:
+- izderadicka/audioserve
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/izderadicka/audioserve/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

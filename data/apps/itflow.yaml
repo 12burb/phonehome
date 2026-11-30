@@ -1,0 +1,22 @@
+id: itflow
+name: ITFlow
+category: Business
+repo: https://github.com/itflow-org/itflow
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - telemetry.itflow.org
+  sends: Nightly report with an installation id, version, company name, record counts (clients, users, tickets, credentials,
+    networks, documents, ...) and configuration flags
+  frequency: nightly cron when enabled
+  optout:
+    ui:
+    - Settings > config_telemetry = 0 (default)
+  sources:
+  - https://github.com/itflow-org/itflow/blob/HEAD/cron/nightly_tasks.php
+  - https://github.com/itflow-org/itflow/blob/HEAD/db.sql
+notes: The nightly cron also pulls release information for the Maintenance > Update page. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

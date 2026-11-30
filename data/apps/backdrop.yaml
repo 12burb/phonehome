@@ -1,0 +1,34 @@
+id: backdrop
+name: Backdrop CMS
+category: CMS
+repo: https://github.com/backdrop/backdrop
+images:
+- backdrop/backdrop
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.backdropcms.org
+  sends: POST with the Backdrop core version, versions of installed modules/themes and module-provided telemetry values (PHP,
+    database, web server data)
+  frequency: daily (cron)
+  optout:
+    config:
+    - $settings['telemetry_enabled'] = FALSE; in settings.php, or disable the Telemetry module
+  sources:
+  - https://github.com/backdrop/backdrop/blob/HEAD/core/modules/telemetry/telemetry.module
+  - https://github.com/backdrop/backdrop/blob/HEAD/core/modules/telemetry/config/telemetry.settings.json
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.backdropcms.org
+  sends: Release-history requests for core and each installed project (names/versions, site key)
+  frequency: daily (cron)
+  optout:
+    ui:
+    - Disable the Update Manager module
+  sources:
+  - https://github.com/backdrop/backdrop/blob/HEAD/core/modules/update/update.module
+notes: Backdrop is a Drupal 7 fork; both calls are separate core modules. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,23 @@
+id: wygiwyh
+name: WYGIWYH
+category: Finance
+repo: https://github.com/eitchtee/WYGIWYH
+images:
+- eitchtee/wygiwyh
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest WYGIWYH release from the GitHub API (server IP only)
+  frequency: scheduled task
+  optout:
+    env:
+    - CHECK_FOR_UPDATES=false
+  sources:
+  - https://github.com/eitchtee/WYGIWYH/blob/HEAD/app/apps/common/tasks.py
+  - https://github.com/eitchtee/WYGIWYH/blob/HEAD/app/WYGIWYH/settings.py
+notes: Exchange-rate providers are called only with your API keys. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,24 @@
+id: budget-board
+name: Budget Board
+category: Finance
+repo: https://github.com/teelur/budget-board
+images:
+- teelur/budget-board-server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only); cached 1 hour
+  frequency: when the UI asks for update status
+  optout:
+    env:
+    - DISABLE_UPDATE_CHECK=true
+  sources:
+  - https://github.com/teelur/budget-board/blob/HEAD/server/BudgetBoard.WebAPI/Services/AppUpdateService.cs
+  - https://github.com/teelur/budget-board/blob/HEAD/server/BudgetBoard.WebAPI/Controllers/AppUpdateController.cs
+  - https://github.com/teelur/budget-board/blob/HEAD/compose.yml
+notes: SimpleFIN is contacted only with your access token. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

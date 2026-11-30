@@ -1,0 +1,27 @@
+id: solidinvoice
+name: SolidInvoice
+category: Finance
+repo: https://github.com/SolidInvoice/SolidInvoice
+images:
+- solidinvoice/solidinvoice
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - insights.solidworx.co
+  sends: Daily installation heartbeat plus events (install completed, update, client/company/invoice/quote/payment/user created)
+    with a build id, app name, event name and fixed-vocabulary properties such as version, PHP version, locale and database
+    type
+  frequency: daily cron plus per event
+  optout:
+    config:
+    - Untick 'telemetry' in the web installer or run the installer with --disable-telemetry (setting enable_telemetry)
+  sources:
+  - https://github.com/SolidInvoice/SolidInvoice/blob/HEAD/src/CoreBundle/Telemetry/Telemetry.php
+  - https://github.com/SolidInvoice/SolidInvoice/blob/HEAD/src/CoreBundle/Telemetry/Command/SendTelemetryPingCommand.php
+  - https://github.com/SolidInvoice/SolidInvoice/blob/HEAD/src/InstallBundle/DTO/Installation.php
+  - https://github.com/SolidInvoice/SolidInvoice/blob/HEAD/src/InstallBundle/Command/InstallCommand.php
+  - https://github.com/SolidInvoice/SolidInvoice/blob/HEAD/config/services.php
+notes: Sentry only when SOLIDINVOICE_SENTRY_DSN is set. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

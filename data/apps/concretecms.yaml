@@ -1,0 +1,23 @@
+id: concretecms
+name: Concrete CMS
+category: CMS
+repo: https://github.com/concretecms/concretecms
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.concretecms.com
+  block: false
+  sends: Remote update API requests (version, site data) when the Dashboard update page checks for core updates
+  frequency: dashboard update page
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/concretecms/concretecms/blob/HEAD/concrete/config/concrete.php
+  - https://github.com/concretecms/concretecms/blob/HEAD/concrete/src/Updater/Update.php
+  - https://github.com/concretecms/concretecms/blob/HEAD/concrete/controllers/single_page/dashboard/system/update/update.php
+notes: Marketplace features need an account. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

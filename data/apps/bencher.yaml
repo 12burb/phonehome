@@ -1,0 +1,13 @@
+id: bencher
+name: Bencher
+category: Developer Tools
+repo: https://github.com/bencherdev/bencher
+images:
+- ghcr.io/bencherdev/bencher-api
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/bencherdev/bencher/blob/HEAD/lib/api_server/src/lib.rs
+notes: Server usage statistics endpoints exist only behind the 'plus' (Bencher Cloud) feature. No telemetry found in the self-hosted
+  build. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

@@ -1,0 +1,11 @@
+id: fusionpbx
+name: FusionPBX
+category: Communication
+repo: https://github.com/fusionpbx/fusionpbx
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/fusionpbx/fusionpbx/blob/HEAD/public/index.php
+notes: No telemetry or update check found; provisioning/CDN hosts are operator-configured. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

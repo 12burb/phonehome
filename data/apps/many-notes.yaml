@@ -1,0 +1,22 @@
+id: many-notes
+name: Many Notes
+category: Notes
+repo: https://github.com/brufdev/many-notes
+images:
+- brufdev/many-notes
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only); cached 24 hours
+  frequency: daily
+  optout:
+    ui:
+    - Settings > Auto update check off (auto_update_check)
+  sources:
+  - https://github.com/brufdev/many-notes/blob/HEAD/app/Providers/AppServiceProvider.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

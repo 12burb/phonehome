@@ -1,0 +1,23 @@
+id: chevereto
+name: Chevereto
+category: Photos
+repo: https://github.com/chevereto/chevereto
+images:
+- chevereto/chevereto
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - chevereto.com
+  block: false
+  sends: Update/news checks against chevereto.com when CHEVERETO_ENABLE_UPDATE_CHECK=1
+  frequency: admin dashboard
+  optout:
+    env:
+    - CHEVERETO_ENABLE_UPDATE_CHECK=0
+  sources:
+  - https://github.com/chevereto/chevereto/blob/HEAD/app/src/Legacy/Classes/Settings.php
+  - https://github.com/chevereto/chevereto/blob/HEAD/app/legacy/routes/dashboard.php
+notes: Off by default in source (CHEVERETO_ENABLE_UPDATE_CHECK = '0'). Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

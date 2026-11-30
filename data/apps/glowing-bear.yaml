@@ -1,0 +1,12 @@
+id: glowing-bear
+name: Glowing Bear
+category: Communication
+repo: https://github.com/glowing-bear/glowing-bear
+images:
+- glowingbear/glowing-bear
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/glowing-bear/glowing-bear/blob/HEAD/package.json
+notes: Imgur uploads only when you use the feature. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

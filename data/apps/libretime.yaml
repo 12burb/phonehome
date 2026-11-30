@@ -1,0 +1,12 @@
+id: libretime
+name: LibreTime
+category: Media
+repo: https://github.com/libretime/libretime
+images:
+- ghcr.io/libretime/libretime-api
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/libretime/libretime/blob/HEAD/api/libretime_api/settings/_internal.py
+notes: Sentry only with SENTRY_DSN. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

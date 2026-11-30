@@ -1,0 +1,13 @@
+id: ganymede
+name: Ganymede
+category: Media
+repo: https://github.com/Zibbp/ganymede
+images:
+- ghcr.io/zibbp/ganymede
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Zibbp/ganymede/blob/HEAD/Dockerfile
+notes: Twitch/BetterTTV APIs are the app's purpose; Next.js telemetry is disabled in the image. No vendor telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

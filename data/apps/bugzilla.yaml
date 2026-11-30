@@ -1,0 +1,21 @@
+id: bugzilla
+name: Bugzilla
+category: Developer Tools
+repo: https://github.com/bugzilla/bugzilla
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.bugzilla.org
+  sends: GET bugzilla-update.xml (server IP only); cached one day
+  frequency: daily (admin page loads)
+  optout:
+    ui:
+    - Parameters > upgrade_notification = disabled
+  sources:
+  - https://github.com/bugzilla/bugzilla/blob/HEAD/Bugzilla/Update.pm
+  - https://github.com/bugzilla/bugzilla/blob/HEAD/Bugzilla/Config/General.pm
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: docassemble
+name: docassemble
+category: Legal
+repo: https://github.com/jhpyle/docassemble
+images:
+- jhpyle/docassemble
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jhpyle/docassemble/blob/HEAD/docassemble_webapp/docassemble/webapp/server.py
+notes: GitHub API calls happen only for the GitHub integration you configure. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

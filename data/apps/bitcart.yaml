@@ -1,0 +1,22 @@
+id: bitcart
+name: Bitcart
+category: Finance
+repo: https://github.com/bitcart/bitcart
+images:
+- bitcart/bitcart
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest Bitcart release from the GitHub API (server IP only)
+  frequency: daily
+  optout:
+    env:
+    - UPDATE_URL= (empty) in the backend environment
+  sources:
+  - https://github.com/bitcart/bitcart/blob/HEAD/api/services/ext/update.py
+notes: Exchange-rate providers (CoinGecko, Kraken, ...) are contacted for pricing. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

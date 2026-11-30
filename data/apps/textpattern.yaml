@@ -1,0 +1,21 @@
+id: textpattern
+name: Textpattern CMS
+category: CMS
+repo: https://github.com/textpattern/textpattern
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - textpattern.com
+  block: false
+  sends: GET /version.json (server IP only) when an admin opens Diagnostics; throttled to once an hour
+  frequency: Diagnostics panel
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/textpattern/textpattern/blob/HEAD/textpattern/include/txp_diag.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

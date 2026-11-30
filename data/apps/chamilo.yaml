@@ -1,0 +1,21 @@
+id: chamilo
+name: Chamilo LMS
+category: Education
+repo: https://github.com/chamilo/chamilo-lms
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.chamilo.org
+  sends: GET latest-stable.json when an admin runs the system update check
+  frequency: admin-triggered
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/chamilo/chamilo-lms/blob/HEAD/src/CoreBundle/Service/Update/UpdateConfiguration.php
+  - https://github.com/chamilo/chamilo-lms/blob/HEAD/assets/vue/services/adminService.js
+notes: Built-in 'Analytics' is the course reporting section. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

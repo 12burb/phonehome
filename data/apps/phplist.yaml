@@ -1,0 +1,13 @@
+id: phplist
+name: phpList
+category: Marketing
+repo: https://github.com/phpList/phplist3
+images:
+- phplist/phplist
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/phpList/phplist3/blob/HEAD/public_html/lists/admin/init.php
+notes: pqapi.phplist.com is used only for the optional hosted queue-processing feature. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

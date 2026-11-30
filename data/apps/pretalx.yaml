@@ -1,0 +1,24 @@
+id: pretalx
+name: pretalx
+category: Events
+repo: https://github.com/pretalx/pretalx
+images:
+- pretalx/pretalx
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pretalx.com
+  block: false
+  sends: POST to pretalx.com/.update_check/ with a persistent random id, pretalx version, Python version, database type/version,
+    event counts and installed plugins/versions
+  frequency: every 23 hours
+  optout:
+    ui:
+    - Admin > Global settings > disable update check (update_check_enabled)
+  sources:
+  - https://github.com/pretalx/pretalx/blob/HEAD/src/pretalx/common/update_check.py
+  - https://github.com/pretalx/pretalx/blob/HEAD/src/pretalx/common/models/settings.py
+notes: No other telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.
