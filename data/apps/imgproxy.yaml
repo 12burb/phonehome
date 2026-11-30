@@ -1,0 +1,15 @@
+id: imgproxy
+name: imgproxy
+category: Media
+repo: https://github.com/imgproxy/imgproxy
+images:
+- darthsim/imgproxy
+- ghcr.io/imgproxy/imgproxy
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/imgproxy/imgproxy/blob/HEAD/errorreport/sentry/config.go
+- https://github.com/imgproxy/imgproxy/blob/HEAD/monitoring/otel/config.go
+notes: Sentry, New Relic, Datadog and OpenTelemetry exporters are all off unless you set their IMGPROXY_* variables; no vendor
+  telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

@@ -1,0 +1,23 @@
+id: blinko
+name: Blinko
+category: Productivity
+repo: https://github.com/blinkospace/blinko
+images:
+- blinkospace/blinko
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/blinko-space/blinko/releases/latest (server IP only), cached
+  frequency: when a user opens Settings > About
+  optout:
+    ui:
+    - do not open the About settings page
+  sources:
+  - https://github.com/blinkospace/blinko/blob/HEAD/server/routerTrpc/public.ts
+  - https://github.com/blinkospace/blinko/blob/HEAD/app/src/components/BlinkoSettings/AboutSetting.tsx
+notes: Plugin marketplace installs also query GitHub release APIs on demand. AI providers are the ones you configure. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,24 @@
+id: bentopdf
+name: BentoPDF
+category: Files
+repo: https://github.com/alam00000/bentopdf
+images:
+- bentopdf/bentopdf
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Each user's browser GETs https://api.github.com/repos/alam00000/bentopdf to show the star count (browser IP only)
+  frequency: each page load
+  optout:
+    env:
+    - DISABLE_GITHUB_STARS=true or SIMPLE_MODE=true at build time
+  sources:
+  - https://github.com/alam00000/bentopdf/blob/HEAD/src/js/main.ts
+  - https://github.com/alam00000/bentopdf/blob/HEAD/vite.config.ts
+  - https://github.com/alam00000/bentopdf/blob/HEAD/scripts/generate-security-headers.mjs
+notes: Processing is client-side; no analytics or telemetry found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

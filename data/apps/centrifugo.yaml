@@ -1,0 +1,12 @@
+id: centrifugo
+name: Centrifugo
+category: Developer Tools
+repo: https://github.com/centrifugal/centrifugo
+images:
+- centrifugo/centrifugo
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/centrifugal/centrifugo/blob/HEAD/internal/telemetry/provider.go
+notes: OpenTelemetry export is operator-configured; no vendor telemetry or update check found in the OSS server. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

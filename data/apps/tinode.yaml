@@ -1,0 +1,13 @@
+id: tinode
+name: Tinode
+category: Communication
+repo: https://github.com/tinode/chat
+images:
+- tinode/tinode-mysql
+- tinode/tinode-postgres
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/tinode/chat/blob/HEAD/server/main.go
+notes: No telemetry, analytics or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

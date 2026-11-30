@@ -1,0 +1,13 @@
+id: beets
+name: beets
+category: Media
+repo: https://github.com/beetbox/beets
+images:
+- lscr.io/linuxserver/beets
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/beetbox/beets/blob/HEAD/beets/ui/__init__.py
+notes: No telemetry or update check; analytics strings appear only in lyrics test fixtures. Metadata sources (MusicBrainz,
+  Discogs, lyrics sites) are the lookups the tool performs for your library. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

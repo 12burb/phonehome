@@ -1,0 +1,22 @@
+id: wagtail
+name: Wagtail
+category: CMS
+repo: https://github.com/wagtail/wagtail
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - releases.wagtail.org
+  sends: Admin users' browsers GET https://releases.wagtail.org/latest.txt (browser IP/UA only) to show an upgrade notice
+  frequency: each admin dashboard load
+  optout:
+    config:
+    - WAGTAIL_ENABLE_UPDATE_CHECK = False in Django settings ('lts' limits to LTS releases)
+  sources:
+  - https://github.com/wagtail/wagtail/blob/HEAD/wagtail/admin/views/home.py
+  - https://github.com/wagtail/wagtail/blob/HEAD/client/src/controllers/UpgradeController.ts
+  - https://github.com/wagtail/wagtail/blob/HEAD/wagtail/admin/templates/wagtailadmin/home/upgrade_notification.html
+notes: 'Library/framework: the check runs in the Wagtail admin of any site built on it. No server-side telemetry found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

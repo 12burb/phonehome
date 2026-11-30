@@ -731,6 +731,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/alam00000/bentopdf/blob/HEAD/scripts/generate-security-headers.mjs": {
+  "fp": "4189f5ba8d6122cc",
+  "lines": 4
+ },
+ "https://github.com/alam00000/bentopdf/blob/HEAD/src/js/main.ts": {
+  "fp": "86ec4504bf6aa853",
+  "lines": 12
+ },
+ "https://github.com/alam00000/bentopdf/blob/HEAD/vite.config.ts": {
+  "fp": "c97044cdc638ee78",
+  "lines": 5
+ },
  "https://github.com/alexjustesen/speedtest-tracker/blob/main/app/Services/GitHub/Repository.php": {
   "fp": "58e24a883cf58e6c",
   "lines": 2
@@ -823,6 +835,10 @@
   "fp": "b153ac3f3b057117",
   "lines": 11
  },
+ "https://github.com/beetbox/beets/blob/HEAD/beets/ui/__init__.py": {
+  "fp": "7c867c40bc3fcf43",
+  "lines": 11
+ },
  "https://github.com/benbusby/whoogle-search/blob/HEAD/app/__init__.py": {
   "fp": "c4bf02e59217e939",
   "lines": 4
@@ -858,6 +874,14 @@
  "https://github.com/bitwarden/server/blob/main/util/Setup/EnvironmentFileBuilder.cs": {
   "fp": "1cc4fa888b44bc9e",
   "lines": 2
+ },
+ "https://github.com/blinkospace/blinko/blob/HEAD/app/src/components/BlinkoSettings/AboutSetting.tsx": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/blinkospace/blinko/blob/HEAD/server/routerTrpc/public.ts": {
+  "fp": "ca6cca4172fc61d5",
+  "lines": 8
  },
  "https://github.com/bluewave-labs/Checkmate/blob/develop/README.md": {
   "fp": "53fb2025c03efcc8",
@@ -930,6 +954,10 @@
  "https://github.com/causefx/Organizr/blob/v2-master/js/functions.js": {
   "fp": "9f83d4eaeab02d18",
   "lines": 56
+ },
+ "https://github.com/centrifugal/centrifugo/blob/HEAD/internal/telemetry/provider.go": {
+  "fp": "e60d7fc915bc863a",
+  "lines": 20
  },
  "https://github.com/chartdb/chartdb/blob/HEAD/Dockerfile": {
   "fp": "d658c0b2e9b9235b",
@@ -1115,6 +1143,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/dutchcoders/transfer.sh/blob/HEAD/cmd/cmd.go": {
+  "fp": "649c7feba1c0eb11",
+  "lines": 40
+ },
+ "https://github.com/dutchcoders/transfer.sh/blob/HEAD/server/server.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/eikek/docspell/blob/HEAD/modules/joex/src/main/resources/reference.conf": {
   "fp": "6ff67fae3a6e7d73",
   "lines": 9
@@ -1279,6 +1315,10 @@
   "fp": "6dcfacc17b5d17c5",
   "lines": 5
  },
+ "https://github.com/gotenberg/gotenberg/blob/HEAD/cmd/gotenberg.go": {
+  "fp": "cba460d940da7aaf",
+  "lines": 16
+ },
  "https://github.com/greenbone/gvmd/blob/HEAD/src/debug_utils.c": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1330,6 +1370,18 @@
  "https://github.com/igniterealtime/Openfire/blob/main/xmppserver/src/main/java/org/jivesoftware/openfire/update/UpdateManager.java": {
   "fp": "ffb5f56582df487a",
   "lines": 4
+ },
+ "https://github.com/iib0011/omni-tools/blob/HEAD/Dockerfile": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/imgproxy/imgproxy/blob/HEAD/errorreport/sentry/config.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/imgproxy/imgproxy/blob/HEAD/monitoring/otel/config.go": {
+  "fp": "f8470281617e534d",
+  "lines": 26
  },
  "https://github.com/infiniflow/ragflow/blob/HEAD/cmd/ragflow_server.go": {
   "fp": "8cbc8f3d98c9af0b",
@@ -1428,6 +1480,10 @@
   "lines": 0
  },
  "https://github.com/koillection/koillection/blob/HEAD/src/Service/LatestReleaseChecker.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/krayin/laravel-crm/blob/HEAD/packages/Webkul/Installer/src/Listeners/Installer.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -2219,6 +2275,10 @@
   "fp": "f48b630da68ca21d",
   "lines": 1
  },
+ "https://github.com/tinode/chat/blob/HEAD/server/main.go": {
+  "fp": "6e30649ac7c22d65",
+  "lines": 14
+ },
  "https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/access/access.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2346,6 +2406,18 @@
  "https://github.com/vendurehq/vendure/blob/HEAD/packages/core/src/telemetry/telemetry.types.ts": {
   "fp": "67eb1dfa183480bb",
   "lines": 21
+ },
+ "https://github.com/wagtail/wagtail/blob/HEAD/client/src/controllers/UpgradeController.ts": {
+  "fp": "d78e0da7309463e1",
+  "lines": 1
+ },
+ "https://github.com/wagtail/wagtail/blob/HEAD/wagtail/admin/templates/wagtailadmin/home/upgrade_notification.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/wagtail/wagtail/blob/HEAD/wagtail/admin/views/home.py": {
+  "fp": "a3f96ef21424431e",
+  "lines": 2
  },
  "https://github.com/wallabag/wallabag/blob/HEAD/.env": {
   "fp": "e3b0c44298fc1c14",
@@ -4868,7 +4940,7 @@
   "lines": 30
  },
  "https://www.activepieces.com/docs/install/configuration/environment-variables": {
-  "fp": "f1058bdfcaccb12b",
+  "fp": "c65640c00c1e9d0c",
   "lines": 11
  },
  "https://www.cockroachlabs.com/docs/stable/diagnostics-reporting": {
