@@ -1,0 +1,28 @@
+id: ampache
+name: Ampache
+category: Media
+repo: https://github.com/ampache/ampache
+images:
+- ampache/ampache
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET of ampache/ampache releases/commits from the GitHub API to compare with the running version; no instance data
+    beyond the server IP
+  frequency: when an admin loads any page (header check), at most once per hour (autoupdate_lastcheck)
+  optout:
+    ui:
+    - 'Admin > Preferences > System > Update: ''Check for Ampache updates automatically'' = off (preference autoupdate, default
+      on)'
+  sources:
+  - https://github.com/ampache/ampache/blob/develop/src/Module/System/AutoUpdate.php
+  - https://github.com/ampache/ampache/blob/develop/src/Gui/Partial/HeaderView.php
+  - https://github.com/ampache/ampache/blob/develop/resources/templates/partial/header.phtml
+  - https://github.com/ampache/ampache/blob/develop/src/Module/System/Update/Migration/V3/Migration360032.php
+notes: No telemetry or analytics found. Metadata plugins (MusicBrainz, Last.fm, Discogs, TheAudioDb, etc.) and scrobbling
+  contact their services only when you enable the plugin and, for most, supply keys. Findings are from source reading, not
+  a network capture.

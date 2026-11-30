@@ -151,6 +151,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/Flomp/wanderer/blob/main/docker-compose.yml": {
+  "fp": "9843ed032e5b6435",
+  "lines": 2
+ },
  "https://github.com/Freika/dawarich/blob/master/app/services/check_app_version.rb": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -279,6 +283,22 @@
   "fp": "c564a8112926d252",
   "lines": 8
  },
+ "https://github.com/ampache/ampache/blob/develop/resources/templates/partial/header.phtml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/ampache/ampache/blob/develop/src/Gui/Partial/HeaderView.php": {
+  "fp": "446af93adfa074d3",
+  "lines": 1
+ },
+ "https://github.com/ampache/ampache/blob/develop/src/Module/System/AutoUpdate.php": {
+  "fp": "6c57fd838eb1e1f9",
+  "lines": 8
+ },
+ "https://github.com/ampache/ampache/blob/develop/src/Module/System/Update/Migration/V3/Migration360032.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/axllent/mailpit/blob/develop/cmd/root.go": {
   "fp": "2c13cee96bbf0428",
   "lines": 19
@@ -342,6 +362,14 @@
  "https://github.com/bluewave-labs/Checkmate/blob/develop/server/src/domain/telemetry/telemetry.type.ts": {
   "fp": "94b5ea14e874af64",
   "lines": 2
+ },
+ "https://github.com/clusterzx/paperless-ai/blob/main/src/server/routes/system.ts": {
+  "fp": "2a8b064eda5ac3ab",
+  "lines": 10
+ },
+ "https://github.com/clusterzx/paperless-ai/blob/main/src/web/pages/Dashboard.tsx": {
+  "fp": "deaea6cd8a57c0f1",
+  "lines": 11
  },
  "https://github.com/docker-mailserver/docker-mailserver/blob/master/docs/content/config/environment.md": {
   "fp": "f592c84a5baab023",

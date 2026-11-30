@@ -1,0 +1,34 @@
+id: wanderer
+name: wanderer
+category: Fitness
+repo: https://github.com/Flomp/wanderer
+images:
+- flomp/wanderer-web
+- flomp/wanderer-db
+verified: '2026-11-30'
+calls:
+- type: cloud_feature
+  default: 'on'
+  destinations:
+  - overpass-api.de
+  - valhalla1.openstreetmap.de
+  - nominatim.openstreetmap.org
+  block: false
+  sends: 'Public OpenStreetMap services configured in the shipped docker-compose.yml: place searches (Nominatim), POI lookups
+    around a trail (Overpass) and route waypoints for route planning/elevation (Valhalla). Only sent when a user uses those
+    features; includes the coordinates involved and your server IP'
+  frequency: per user action (search, route planning, POI lookup); not scheduled
+  optout:
+    env:
+    - OVERPASS_API_URL=<your own instance>
+    - VALHALLA_URL=<your own instance>
+    - NOMINATIM_URL=<your own instance>
+  sources:
+  - https://github.com/Flomp/wanderer/blob/main/docker-compose.yml
+sources:
+- https://github.com/Flomp/wanderer/blob/main/docker-compose.yml
+- https://github.com/search?q=repo%3AFlomp%2Fwanderer+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3AFlomp%2Fwanderer+api.github.com&type=code
+notes: No telemetry, analytics or update check found. The compose file points geocoding, POI and routing at public OSM-community
+  servers (which have their own usage policies); switch them to self-hosted instances via the env vars above (a Valhalla service
+  is sketched in the compose file). Code-search evidence, not a network capture.

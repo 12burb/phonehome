@@ -1,0 +1,13 @@
+id: snapcast
+name: Snapcast
+category: Media
+repo: https://github.com/badaix/snapcast
+images:
+- ghcr.io/badaix/snapcast
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Abadaix%2Fsnapcast+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Abadaix%2Fsnapcast+api.github.com&type=code
+notes: No telemetry, analytics or update check found; the server only talks to clients on your network and to the stream sources
+  you configure. Code-search evidence, not a network capture.

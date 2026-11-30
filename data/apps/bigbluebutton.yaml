@@ -1,0 +1,15 @@
+id: bigbluebutton
+name: BigBlueButton
+category: Collaboration
+repo: https://github.com/bigbluebutton/bigbluebutton
+images:
+- bigbluebutton/bbb-html5
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+telemetry+OR+analytics&type=code
+- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+api.github.com&type=code
+- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+sentry+OR+posthog+OR+segment+path%3Abigbluebutton-html5&type=code
+notes: No telemetry, analytics or update check found in the core repository; the only GitHub API use is a code-review helper
+  script. Install-time scripts (bbb-install) and TURN/STUN servers you configure are separate from the running application.
+  Code-search evidence, not a network capture.

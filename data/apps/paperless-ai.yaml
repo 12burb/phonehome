@@ -1,0 +1,24 @@
+id: paperless-ai
+name: Paperless-AI
+category: Documents
+repo: https://github.com/clusterzx/paperless-ai
+images:
+- clusterzx/paperless-ai
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET of the latest clusterzx/paperless-ai release from the GitHub API, User-Agent 'paperless-ai'; no instance data
+    beyond the server IP
+  frequency: when a user opens the dashboard (/api/update-check); result cached server-side for 6 hours
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/clusterzx/paperless-ai/blob/main/src/server/routes/system.ts
+  - https://github.com/clusterzx/paperless-ai/blob/main/src/web/pages/Dashboard.tsx
+notes: No telemetry or analytics found. Document text is sent to the AI provider you configure (OpenAI, Ollama, etc.), which
+  is the product's purpose, not vendor telemetry. Findings are from source reading, not a network capture.
