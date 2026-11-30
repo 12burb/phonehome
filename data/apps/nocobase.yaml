@@ -1,0 +1,13 @@
+id: nocobase
+name: NocoBase
+category: Low-code
+repo: https://github.com/nocobase/nocobase
+images:
+- nocobase/nocobase
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/nocobase/nocobase/blob/HEAD/packages/app/agent-runner/src/agent/npm-registry.ts
+notes: No telemetry, analytics or update check found. pkg-v3.nocobase.com is used as an npm registry for installing commercial
+  plugins you request; the 'analytics' hits are an example app template. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

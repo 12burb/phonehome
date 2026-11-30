@@ -1,0 +1,25 @@
+id: zipline
+name: Zipline
+category: File sharing
+repo: https://github.com/diced/zipline
+images:
+- ghcr.io/diced/zipline
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GETs to https://api.github.com/repos/diced/zipline/releases/latest and /tags (User-Agent 'zipline', server
+    IP only)
+  frequency: when the web UI asks /api/version (version badge); cached 6 hours
+  optout:
+    ui:
+    - Server Settings > Features > 'Version checking' off (featuresVersionChecking); administrators still trigger it
+  sources:
+  - https://github.com/diced/zipline/blob/HEAD/src/lib/version/github.ts
+  - https://github.com/diced/zipline/blob/HEAD/src/server/routes/api/version.ts
+  - https://github.com/diced/zipline/blob/HEAD/src/components/pages/serverSettings/parts/Features.tsx
+notes: No telemetry or analytics found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

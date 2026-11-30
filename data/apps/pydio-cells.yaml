@@ -1,0 +1,24 @@
+id: pydio-cells
+name: Pydio Cells
+category: Files
+repo: https://github.com/pydio/cells
+images:
+- pydio/cells
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updatecells.pydio.com
+  sends: POST https://updatecells.pydio.com/ with package name, channel (stable), current version, GOOS and GOARCH
+  frequency: when an admin opens the settings home or the Software Update page; no scheduled check found
+  optout:
+    config:
+    - set defaults/update/updateUrl to empty in the configuration (the check then errors out)
+  sources:
+  - https://github.com/pydio/cells/blob/HEAD/discovery/update/tools.go
+  - https://github.com/pydio/cells/blob/HEAD/common/naming.go
+  - https://github.com/pydio/cells/blob/HEAD/frontend/assets/access.settings/res/js/AdminComponents/cards/SoftwareUpdate.js
+notes: The 'common/telemetry' package is the internal logging/metrics layer, which exports only to backends you configure.
+  No vendor analytics found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

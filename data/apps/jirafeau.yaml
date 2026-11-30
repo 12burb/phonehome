@@ -1,0 +1,13 @@
+id: jirafeau
+name: Jirafeau
+category: File sharing
+repo: https://gitlab.com/jirafeau/Jirafeau
+images:
+- mojo42/jirafeau
+verified: '2026-11-30'
+calls: []
+sources:
+- https://gitlab.com/jirafeau/Jirafeau/-/blob/master/lib/functions.php
+- https://gitlab.com/jirafeau/Jirafeau/-/blob/master/lib/settings.php
+notes: No telemetry, analytics or update check found; no external hosts other than license/doc links in the source. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

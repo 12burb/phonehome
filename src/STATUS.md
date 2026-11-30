@@ -83,3 +83,4 @@
 - Phase 2c: update checks recorded for Mastodon (api.joinmastodon.org every 30 min), Etherpad (hourly), Portainer, Pixelfed, Nginx Proxy Manager, Homepage, Dockge, Seerr/Jellyseerr, Trilium, Headscale CLI, Flame, Jellystat; Hoppscotch PostHog is opt-in. Plausible CE stays clean (changelog fetch is ee-only).
 - RustDesk Server: daily POST to api.rustdesk.com/version/latest with OS, arch and a machine fingerprint (hbb_common::version_check_request); no switch found.
 - Final strong-pass leads: update checks recorded for The Lounge, Whoogle, wallabag. Typebot, Vikunja, Uptrace re-confirmed clean. All 184 clean repos now reviewed with both passes.
+- Batch 2026-11-30 (local clones): chibisafe, Zipline, ProjectSend (GitHub checks), Pydio Cells (POST to updatecells.pydio.com on admin pages), erxes (plugin UIs from plugins.erxes.io; opt-in newsletter at owner creation); clean: Huly, NocoBase, rclone (manual checks only), Send, PicoShare, Jirafeau.

@@ -623,6 +623,18 @@
   "fp": "9f83d4eaeab02d18",
   "lines": 56
  },
+ "https://github.com/chibisafe/chibisafe/blob/HEAD/packages/backend/src/main.ts": {
+  "fp": "b7574c6030324325",
+  "lines": 7
+ },
+ "https://github.com/chibisafe/chibisafe/blob/HEAD/packages/backend/src/structures/settings.ts": {
+  "fp": "2297010dc2fb0f40",
+  "lines": 19
+ },
+ "https://github.com/chibisafe/chibisafe/blob/HEAD/packages/backend/src/utils/UpdateCheck.ts": {
+  "fp": "faede46469f4f556",
+  "lines": 20
+ },
  "https://github.com/clusterzx/paperless-ai/blob/main/src/server/routes/system.ts": {
   "fp": "2a8b064eda5ac3ab",
   "lines": 10
@@ -683,6 +695,18 @@
   "fp": "8dae4e2d8980c962",
   "lines": 2
  },
+ "https://github.com/diced/zipline/blob/HEAD/src/components/pages/serverSettings/parts/Features.tsx": {
+  "fp": "5270ad8559423de5",
+  "lines": 1
+ },
+ "https://github.com/diced/zipline/blob/HEAD/src/lib/version/github.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/diced/zipline/blob/HEAD/src/server/routes/api/version.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/docker-mailserver/docker-mailserver/blob/master/docs/content/config/environment.md": {
   "fp": "f592c84a5baab023",
   "lines": 64
@@ -731,6 +755,18 @@
   "fp": "c9d5786a6f509881",
   "lines": 9
  },
+ "https://github.com/erxes/erxes/blob/HEAD/backend/core-api/src/modules/organization/routes.ts": {
+  "fp": "21021c44172b333b",
+  "lines": 1
+ },
+ "https://github.com/erxes/erxes/blob/HEAD/backend/core-api/src/modules/organization/team-member/graphql/mutations.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/erxes/erxes/blob/HEAD/frontend/core-ui/src/modules/organization/owner/hooks/useCreateOwnerForm.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/ether/etherpad/blob/HEAD/settings.json.template": {
   "fp": "4b3c0c73229a67bf",
   "lines": 21
@@ -766,6 +802,18 @@
  "https://github.com/gethomepage/homepage/blob/HEAD/src/pages/index.jsx": {
   "fp": "edfb69a686e244fe",
   "lines": 5
+ },
+ "https://github.com/hcengineering/huly-selfhost/blob/HEAD/traefik/template-compose.yaml": {
+  "fp": "fae6ff68857687d3",
+  "lines": 1
+ },
+ "https://github.com/hcengineering/platform/blob/HEAD/plugins/analytics-collector/src/index.ts": {
+  "fp": "855c463b94e10a88",
+  "lines": 4
+ },
+ "https://github.com/hcengineering/platform/blob/HEAD/pods/front/src/__start.ts": {
+  "fp": "c6ea41f7de5ba9c8",
+  "lines": 10
  },
  "https://github.com/homarr-labs/homarr/blob/dev/packages/analytics/src/client.ts": {
   "fp": "f96f08e18da52aab",
@@ -871,6 +919,14 @@
   "fp": "45fdd35d8244c1be",
   "lines": 88
  },
+ "https://github.com/mtlynch/picoshare/blob/HEAD/Dockerfile": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/mtlynch/picoshare/blob/HEAD/cmd/picoshare/main.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/nautobot/nautobot/blob/develop/docker/docker-entrypoint.sh": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -918,6 +974,10 @@
  "https://github.com/nilsteampassnet/TeamPass/blob/HEAD/public/install/install-steps/run.step5.php": {
   "fp": "120e74502ea4a0ae",
   "lines": 18
+ },
+ "https://github.com/nocobase/nocobase/blob/HEAD/packages/app/agent-runner/src/agent/npm-registry.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/open-wanderer/wanderer/blob/main/docker-compose.yml": {
   "fp": "9843ed032e5b6435",
@@ -1039,9 +1099,49 @@
   "fp": "ac1e12f0e198037c",
   "lines": 4
  },
+ "https://github.com/projectsend/projectsend/blob/HEAD/app/Modules/Platform/News/Console/FetchNewsCommand.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/projectsend/projectsend/blob/HEAD/app/Modules/Platform/Settings/Setting.php": {
+  "fp": "35c9bd1b7157eac8",
+  "lines": 6
+ },
+ "https://github.com/projectsend/projectsend/blob/HEAD/app/Modules/Platform/Updates/CheckForUpdates.php": {
+  "fp": "f33ece2bf5b94689",
+  "lines": 2
+ },
+ "https://github.com/projectsend/projectsend/blob/HEAD/routes/console.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/pydio/cells/blob/HEAD/common/naming.go": {
+  "fp": "2f1e4825acd719f3",
+  "lines": 2
+ },
+ "https://github.com/pydio/cells/blob/HEAD/discovery/update/tools.go": {
+  "fp": "1711f98d94be1009",
+  "lines": 4
+ },
+ "https://github.com/pydio/cells/blob/HEAD/frontend/assets/access.settings/res/js/AdminComponents/cards/SoftwareUpdate.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/quickwit-oss/quickwit/blob/main/CHANGELOG.md": {
   "fp": "ebdff052c2e1ab99",
   "lines": 15
+ },
+ "https://github.com/rclone/rclone/blob/HEAD/cmd/selfupdate/selfupdate.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/rclone/rclone/blob/HEAD/cmd/version/version.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/rclone/rclone/blob/HEAD/fs/rc/rc.go": {
+  "fp": "f4cdbe188d7edbc5",
+  "lines": 3
  },
  "https://github.com/redmine/redmine/blob/HEAD/app/views/admin/plugins.html.erb": {
   "fp": "e3b0c44298fc1c14",
@@ -1222,6 +1322,14 @@
  "https://github.com/theonedev/onedev/blob/main/server-core/src/main/java/io/onedev/server/web/page/layout/LayoutPage.java": {
   "fp": "05766eb1ce9f97aa",
   "lines": 25
+ },
+ "https://github.com/timvisee/send/blob/HEAD/server/bin/prod.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/timvisee/send/blob/HEAD/server/config.js": {
+  "fp": "f48b630da68ca21d",
+  "lines": 1
  },
  "https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/config/Keys.java": {
   "fp": "e7e0da59d0bb145e",
@@ -1422,6 +1530,14 @@
  "https://gitlab.com/glitchtip/glitchtip-backend/-/raw/master/glitchtip/settings.py": {
   "fp": "a87aace2c35375e7",
   "lines": 35
+ },
+ "https://gitlab.com/jirafeau/Jirafeau/-/blob/master/lib/functions.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/jirafeau/Jirafeau/-/blob/master/lib/settings.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/#analytics": {
   "fp": "c08751091ec9d666",
@@ -3824,7 +3940,7 @@
   "lines": 17
  },
  "https://www.ory.com/docs/ecosystem/sqa": {
-  "fp": "4454f61b56c656a4",
+  "fp": "84b26b3a91382d3f",
   "lines": 19
  },
  "https://www.windmill.dev/docs/advanced/instance_settings": {

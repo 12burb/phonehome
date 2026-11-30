@@ -1,0 +1,19 @@
+id: huly
+name: Huly Platform
+category: Project management
+repo: https://github.com/hcengineering/platform
+images:
+- hardcoreeng/front
+- hardcoreeng/transactor
+- hardcoreeng/account
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/hcengineering/platform/blob/HEAD/pods/front/src/__start.ts
+- https://github.com/hcengineering/platform/blob/HEAD/plugins/analytics-collector/src/index.ts
+- https://github.com/hcengineering/huly-selfhost/blob/HEAD/traefik/template-compose.yaml
+notes: STATS_URL points at your own stats service in every self-host template (huly-selfhost compose, kube, helm); the analytics-collector
+  endpoint is empty unless ANALYTICS_COLLECTOR_URL is set. The vendor's own stats.hc.engineering/collector.hc.engineering
+  appear only in the dev/prod configs for their hosted deployment. No update check or vendor telemetry found in the services.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

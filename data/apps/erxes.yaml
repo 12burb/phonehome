@@ -1,0 +1,37 @@
+id: erxes
+name: erxes
+category: CRM
+repo: https://github.com/erxes/erxes
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - plugins.erxes.io
+  block: false
+  sends: Browsers load each enabled plugin's UI bundle (remoteEntry.js) from https://plugins.erxes.io/<release>/<plugin>_ui/
+    (browser IP, User-Agent)
+  frequency: every time the web UI is loaded, for plugins without their own UI_ENTRY_URL
+  optout:
+    config:
+    - serve the plugin UI yourself and register UI_ENTRY_URL for the plugin
+  sources:
+  - https://github.com/erxes/erxes/blob/HEAD/backend/core-api/src/modules/organization/routes.ts
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - erxes.io
+  block: false
+  sends: 'Only if the ''subscribe'' box is ticked when the first owner account is created: POST https://erxes.io/subscribe
+    with email, first and last name and stated purpose'
+  frequency: once, at owner creation, production builds only
+  optout:
+    ui:
+    - Leave 'subscribe' unticked on the create-owner form (default unticked)
+  sources:
+  - https://github.com/erxes/erxes/blob/HEAD/backend/core-api/src/modules/organization/team-member/graphql/mutations.ts
+  - https://github.com/erxes/erxes/blob/HEAD/frontend/core-ui/src/modules/organization/owner/hooks/useCreateOwnerForm.ts
+notes: Sentry is only initialised if SENTRY_DSN is set (commented out in .env.sample). The gateway calls erxes.io/check-website
+  only for requests carrying an erxes-core-token header (vendor hosted-core integration). No usage telemetry found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

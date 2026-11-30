@@ -1,0 +1,14 @@
+id: picoshare
+name: PicoShare
+category: File sharing
+repo: https://github.com/mtlynch/picoshare
+images:
+- mtlynch/picoshare
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mtlynch/picoshare/blob/HEAD/cmd/picoshare/main.go
+- https://github.com/mtlynch/picoshare/blob/HEAD/Dockerfile
+notes: No telemetry, analytics or update check found; the only external URL in the build is the Litestream download in the
+  Dockerfile. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

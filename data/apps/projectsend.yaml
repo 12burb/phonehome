@@ -1,0 +1,39 @@
+id: projectsend
+name: ProjectSend
+category: File sharing
+repo: https://github.com/projectsend/projectsend
+images:
+- projectsend/projectsend
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/projectsend/projectsend/releases/latest with User-Agent 'ProjectSend'
+    (server IP only)
+  frequency: daily scheduled command, plus the 'check now' button in system settings
+  optout:
+    ui:
+    - System settings > 'Check for updates' off (check_for_updates)
+  sources:
+  - https://github.com/projectsend/projectsend/blob/HEAD/app/Modules/Platform/Updates/CheckForUpdates.php
+  - https://github.com/projectsend/projectsend/blob/HEAD/routes/console.php
+  - https://github.com/projectsend/projectsend/blob/HEAD/app/Modules/Platform/Settings/Setting.php
+- type: external_asset
+  default: 'on'
+  destinations:
+  - projectsend.org
+  block: false
+  sends: Server-side GET https://projectsend.org/serve/news for the dashboard news card (server IP only)
+  frequency: daily scheduled command
+  optout:
+    ui:
+    - System settings > 'Fetch news' off (fetch_news)
+  sources:
+  - https://github.com/projectsend/projectsend/blob/HEAD/app/Modules/Platform/News/Console/FetchNewsCommand.php
+  - https://github.com/projectsend/projectsend/blob/HEAD/routes/console.php
+notes: Covers the Laravel rewrite on the default branch. 'API request telemetry' in the code is a local request log, not an
+  upload. No vendor analytics found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

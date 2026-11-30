@@ -1,0 +1,13 @@
+id: send
+name: Send (timvisee fork of Firefox Send)
+category: File sharing
+repo: https://github.com/timvisee/send
+images:
+- registry.gitlab.com/timvisee/send
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/timvisee/send/blob/HEAD/server/bin/prod.js
+- https://github.com/timvisee/send/blob/HEAD/server/config.js
+notes: No telemetry or analytics found; Sentry is initialised only if SENTRY_DSN is set. No update check. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
