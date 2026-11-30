@@ -1,0 +1,13 @@
+id: wud
+name: What's up Docker? (WUD)
+category: Monitoring
+repo: https://github.com/getwud/wud
+images:
+- getwud/wud
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Agetwud%2Fwud+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Agetwud%2Fwud+telemetry&type=code
+notes: No telemetry or analytics found. WUD queries the registries of the images you run (Docker Hub, GHCR, etc.) to look
+  for new tags; that is its purpose. Code-search evidence, not a network capture.

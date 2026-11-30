@@ -163,6 +163,14 @@
   "fp": "19723f7488275860",
   "lines": 6
  },
+ "https://github.com/Countly/countly-server/blob/master/api/api.js": {
+  "fp": "c5d34dead01ae084",
+  "lines": 19
+ },
+ "https://github.com/Countly/countly-server/blob/master/api/parts/mgmt/tracker.js": {
+  "fp": "9000fff81674753b",
+  "lines": 54
+ },
  "https://github.com/Flagsmith/flagsmith/blob/main/api/app/settings/common.py": {
   "fp": "8a9df41832bef249",
   "lines": 41
@@ -530,6 +538,18 @@
  "https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py": {
   "fp": "30cc9e574a6ff17d",
   "lines": 6
+ },
+ "https://github.com/openreplay/openreplay/blob/main/api/chalicelib/core/telemetry.py": {
+  "fp": "f28d70b4b00d9981",
+  "lines": 3
+ },
+ "https://github.com/openreplay/openreplay/blob/main/api/crons/core_dynamic_crons.py": {
+  "fp": "ce77a41b1a1f3d13",
+  "lines": 8
+ },
+ "https://github.com/openreplay/openreplay/blob/main/scripts/schema/db/init_dbs/postgresql/init_schema.sql": {
+  "fp": "2a3f2c812c77bdc8",
+  "lines": 3
  },
  "https://github.com/opf/openproject/blob/dev/app/helpers/security_badge_helper.rb": {
   "fp": "e3b0c44298fc1c14",

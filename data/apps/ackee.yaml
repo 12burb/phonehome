@@ -1,0 +1,12 @@
+id: ackee
+name: Ackee
+category: Analytics
+repo: https://github.com/electerious/Ackee
+images:
+- electerious/ackee
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+telemetry+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+posthog+OR+sentry.io+OR+mixpanel+OR+plausible&type=code
+notes: No vendor telemetry or update check found. Code-search evidence, not a network capture.

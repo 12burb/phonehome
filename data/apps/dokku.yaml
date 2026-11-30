@@ -1,0 +1,13 @@
+id: dokku
+name: Dokku
+category: PaaS
+repo: https://github.com/dokku/dokku
+images:
+- dokku/dokku
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Adokku%2Fdokku+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Adokku%2Fdokku+analytics+OR+api.github.com&type=code
+notes: No telemetry, analytics or update check found. Plugin installs and buildpacks fetch from the URLs you specify; Let's
+  Encrypt is contacted only via the letsencrypt plugin. Code-search evidence, not a network capture.

@@ -1,0 +1,13 @@
+id: swetrix
+name: Swetrix (self-hosted)
+category: Analytics
+repo: https://github.com/swetrix/swetrix
+images:
+- swetrix/swetrix-api
+- swetrix/swetrix-fe
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aswetrix%2Fswetrix+telemetry+OR+analytics.swetrix&type=code
+- https://github.com/search?q=repo%3Aswetrix%2Fswetrix+api.github.com+OR+telemetry&type=code
+notes: No vendor telemetry or update check found in the self-hosted API/frontend. Code-search evidence, not a network capture.

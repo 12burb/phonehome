@@ -1,0 +1,13 @@
+id: caprover
+name: CapRover
+category: PaaS
+repo: https://github.com/caprover/caprover
+images:
+- caprover/caprover
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Acaprover%2Fcaprover+analytics+OR+telemetry+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Acaprover%2Fcaprover+telemetry&type=code
+notes: No telemetry or analytics found. The one-click-apps catalogue is fetched from the caprover GitHub Pages repo when you
+  open it; Let's Encrypt is contacted for certificates you request. Code-search evidence, not a network capture.
