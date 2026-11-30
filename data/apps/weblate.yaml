@@ -12,8 +12,9 @@ calls:
   - pypi.org
   sends: GET https://pypi.org/pypi/weblate/json with User-Agent 'Weblate/<version>' to compare the running version with the
     latest release; no instance identifier beyond HTTP metadata
-  frequency: 'Django system check tagged deploy=True: runs on `weblate check --deploy`, when an admin opens Manage > Performance
-    report, and from the periodic configuration-health-check task; PyPI result cached 24 h'
+  frequency: 'deploy-tagged Django system check: run by the wladmin middleware''s background configuration health check on
+    admin requests at most hourly (CHECK_INTERVAL = 3600), by `weblate check --deploy` and the Manage > Performance page;
+    the PyPI response is cached 24 h'
   optout:
     config:
     - SILENCED_SYSTEM_CHECKS = ['weblate.I031', 'weblate.C031'] (hides the warning; the fetch itself has no dedicated switch
@@ -22,6 +23,23 @@ calls:
   sources:
   - https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/utils/version.py
   - https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/utils/apps.py
-notes: Only vendor-side call found is a PyPI release lookup; pypi.org is a shared host so it is not blocklisted. Weblate also
-  fetches Gravatar/libravatar avatars when ENABLE_AVATARS is on (operator setting). Findings are from source reading, not
-  a packet capture.
+  - https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/wladmin/middleware.py
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - weblate.org
+  sends: 'Only after a support/hosting subscription is activated (SupportStatus row): POST to https://weblate.org/api/support/
+    with the support secret, site URL and title, Weblate version, counts of users/projects/components/languages, and when
+    ''discoverable'' is enabled the public project list (name/URL/web) and the instance SSH public key; the daily run time
+    is derived from a hash of SITE_DOMAIN'
+  frequency: daily at a per-site time (hash(SITE_DOMAIN) % 1440 minutes)
+  optout:
+    ui: 'Manage > Support status: do not activate / disable the support entry (none exists by default)'
+    config:
+    - SUPPORT_API_URL (point at your own endpoint)
+  sources:
+  - https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/wladmin/models.py
+  - https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/wladmin/tasks.py
+notes: Only automatic vendor-side call found is a PyPI release lookup (shared host, not blocklisted). The weblate.org support-status
+  report exists only after an operator activates a support subscription. Weblate also fetches Gravatar/libravatar avatars
+  when ENABLE_AVATARS is on. Findings are from source reading, not a packet capture.
