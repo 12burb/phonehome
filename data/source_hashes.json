@@ -563,6 +563,14 @@
   "fp": "ffd1f8288c4f9b81",
   "lines": 4
  },
+ "https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/utils/apps.py": {
+  "fp": "9e66d0dceca94901",
+  "lines": 16
+ },
+ "https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/utils/version.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/WordPress/WordPress/master/wp-includes/update.php": {
   "fp": "188f8fd293d2ad29",
   "lines": 4

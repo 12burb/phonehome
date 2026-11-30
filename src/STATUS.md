@@ -33,3 +33,4 @@
 - 320 apps: AzuraCast (13h POST to central.azuracast.com with persistent id), Flarum 2.x weekly announcements fetch (UA leaks PHP/DB versions), Technitium DNS update check (on, UI toggle), Apache Answer dashboard version check. No evidence found: osTicket, Checkmk raw, EspoCRM, SuiteCRM, FreeScout.
 - 322 apps: Meltano (Snowplow to sp.meltano.com, on), Filestash (opt-in access-log telemetry incl. client IPs). Not found: Pydio Cells update URL, Cachet beacon (v3), Karakeep.
 - 325 apps: WriteFreely (prompted 12h version check), Dolibarr (manual sourceforge RSS only), Teable (analytics operator-configured). Skipped: GoToSocial, Castopod (no vendor call found), Speedtest Tracker (config path 404).
+- 326 apps: Weblate (PyPI version check via deploy system check). Skipped: Overleaf CE (no analytics in settings.js), Gitpod/Theia/Drone/Concourse (not inspected).

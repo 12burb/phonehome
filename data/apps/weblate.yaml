@@ -1,0 +1,27 @@
+id: weblate
+name: Weblate
+category: Localization
+repo: https://github.com/WeblateOrg/weblate
+images:
+- weblate/weblate
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pypi.org
+  sends: GET https://pypi.org/pypi/weblate/json with User-Agent 'Weblate/<version>' to compare the running version with the
+    latest release; no instance identifier beyond HTTP metadata
+  frequency: 'Django system check tagged deploy=True: runs on `weblate check --deploy`, when an admin opens Manage > Performance
+    report, and from the periodic configuration-health-check task; PyPI result cached 24 h'
+  optout:
+    config:
+    - SILENCED_SYSTEM_CHECKS = ['weblate.I031', 'weblate.C031'] (hides the warning; the fetch itself has no dedicated switch
+      found)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/utils/version.py
+  - https://raw.githubusercontent.com/WeblateOrg/weblate/main/weblate/utils/apps.py
+notes: Only vendor-side call found is a PyPI release lookup; pypi.org is a shared host so it is not blocklisted. Weblate also
+  fetches Gravatar/libravatar avatars when ENABLE_AVATARS is on (operator setting). Findings are from source reading, not
+  a packet capture.
