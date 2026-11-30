@@ -1,0 +1,13 @@
+id: whoogle
+name: Whoogle Search
+category: Privacy frontends
+repo: https://github.com/benbusby/whoogle-search
+images:
+- benbusby/whoogle-search
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Abenbusby%2Fwhoogle-search+analytics&type=code
+- https://github.com/search?q=repo%3Abenbusby%2Fwhoogle-search+telemetry&type=code
+notes: No telemetry or analytics found; the instance proxies your searches to Google, which is its purpose. Code-search evidence,
+  not a network capture.

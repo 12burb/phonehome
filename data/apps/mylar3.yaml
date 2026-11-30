@@ -1,0 +1,28 @@
+id: mylar3
+name: Mylar3
+category: Downloads
+repo: https://github.com/mylar3/mylar3
+images:
+- lscr.io/linuxserver/mylar3
+- hotio/mylar3
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GETs to https://api.github.com/repos/mylar3/mylar3/{tags,releases,commits,compare} to compare the running version;
+    no instance data beyond the request
+  frequency: at start-up when check_github_on_startup is true and every check_github_interval minutes (default 360) when check_github
+    is true; both default to false
+  optout:
+    config:
+    - check_github = False and check_github_on_startup = False in config.ini (the defaults)
+  sources:
+  - https://raw.githubusercontent.com/mylar3/mylar3/master/mylar/versioncheck.py
+  - https://raw.githubusercontent.com/mylar3/mylar3/master/mylar/config.py
+sources:
+- https://github.com/search?q=repo%3Amylar3%2Fmylar3+posthog&type=code
+notes: 'No telemetry or analytics found (posthog: 0). ComicVine/metadata lookups use your own API key. Findings are from source
+  reading, not a packet capture.'

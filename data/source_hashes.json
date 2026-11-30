@@ -395,6 +395,22 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Plugin/Analytics/Plugin.pm": {
+  "fp": "5eb4c913b82a445b",
+  "lines": 17
+ },
+ "https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Plugin/Analytics/install.xml": {
+  "fp": "bd7ab016adf066b7",
+  "lines": 6
+ },
+ "https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Utils/Prefs.pm": {
+  "fp": "03790918691a4e6c",
+  "lines": 23
+ },
+ "https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Utils/Update.pm": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/Leantime/leantime/master/app/Domain/Reports/Services/Reports.php": {
   "fp": "1b029715e9f6dfd8",
   "lines": 79
@@ -1778,6 +1794,14 @@
  "https://raw.githubusercontent.com/mudler/LocalAI/master/README.md": {
   "fp": "19897def42a5183b",
   "lines": 1
+ },
+ "https://raw.githubusercontent.com/mylar3/mylar3/master/mylar/config.py": {
+  "fp": "5ae57574075d32d8",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/mylar3/mylar3/master/mylar/versioncheck.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/navidrome/navidrome/master/conf/configuration.go": {
   "fp": "49e092ed0fd24d17",

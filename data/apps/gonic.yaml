@@ -1,0 +1,13 @@
+id: gonic
+name: gonic
+category: Media
+repo: https://github.com/sentriz/gonic
+images:
+- sentriz/gonic
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Asentriz%2Fgonic+telemetry&type=code
+- https://github.com/search?q=repo%3Asentriz%2Fgonic+api.github.com&type=code
+notes: No telemetry, analytics or update check found. Scrobbling (Last.fm/ListenBrainz) and lyrics/artist-info lookups run
+  only when you configure them. Code-search evidence, not a network capture.

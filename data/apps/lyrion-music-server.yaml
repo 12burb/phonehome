@@ -1,0 +1,41 @@
+id: lyrion-music-server
+name: Lyrion Music Server (Logitech Media Server)
+category: Media
+repo: https://github.com/LMS-Community/slimserver
+images:
+- lmscommunity/lyrionmusicserver
+- lmscommunity/logitechmediaserver
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - stats.lms-community.org
+  sends: JSON POST to https://stats.lms-community.org/api/instance/<id>/ with a SHA-1 hash of the server UUID, LMS version/revision,
+    language, OS name/arch, Perl version, number/types/models of players seen in the last 7 days, list of enabled plugins,
+    web skin and track count
+  frequency: 4 minutes after start-up, then every 2 days, only while the 'Report Analytics Data' plugin is enabled (it ships
+    disabled)
+  optout:
+    ui:
+    - Settings > Plugins > 'Report Analytics Data' unchecked (the default)
+  sources:
+  - https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Plugin/Analytics/Plugin.pm
+  - https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Plugin/Analytics/install.xml
+- type: update_check
+  default: 'on'
+  destinations:
+  - lms-community.github.io
+  sends: GET https://lms-community.github.io/lms-server-repository/servers.json to compare against the running version; no
+    instance data beyond the request
+  frequency: at start-up and every 24 hours (checkVersionInterval)
+  optout:
+    ui:
+    - 'Settings > Advanced > Software Updates: uncheck ''Check for updates'''
+    config:
+    - 'checkVersion: 0 in server.prefs'
+  sources:
+  - https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Utils/Update.pm
+  - https://raw.githubusercontent.com/LMS-Community/slimserver/public/9.1/Slim/Utils/Prefs.pm
+notes: Online music services and metadata (e.g. musicbrainz, cover art) are contacted only for the plugins you enable. Findings
+  are from source reading, not a packet capture.

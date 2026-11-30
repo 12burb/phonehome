@@ -54,3 +54,4 @@
 - Pingvin Share, copyparty, Music Assistant added as clean.
 - Backrest (restic download at first start) added.
 - LibrePhotos (opt-in error reports), Nitter, Shiori, Joplin Server added.
+- Lyrion Music Server (opt-in analytics, daily update check), Whoogle, Mylar3, gonic added.
