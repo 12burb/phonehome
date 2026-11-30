@@ -4,7 +4,9 @@ category: Monitoring
 repo: https://github.com/zabbix/zabbix
 images:
 - zabbix/zabbix-web-nginx-pgsql
+- zabbix/zabbix-web-apache-mysql
 - zabbix/zabbix-server-pgsql
+- zabbix/zabbix-server-mysql
 verified: '2026-11-30'
 calls:
 - type: update_check
@@ -13,8 +15,8 @@ calls:
   - services.zabbix.com
   sends: Browser-side GET to services.zabbix.com/updates/v1 with the Zabbix version and a persistent per-installation software_update_check_hash
     (instance identifier); the admin's browser IP is visible to Zabbix
-  frequency: from every logged-in (non-guest) browser session, next check scheduled by the frontend (const NEXTCHECK_DELAY
-    = 28800;const NEXTCHECK_DELAY_ON_FAIL = 259200)
+  frequency: per logged-in browser session; frontend schedules the next check 8 hours after a successful one, 72 hours after
+    a failure (NEXTCHECK_DELAY constants)
   optout:
     config:
     - 'zabbix_server.conf: AllowSoftwareUpdateCheck=0'
@@ -25,4 +27,5 @@ calls:
   - https://raw.githubusercontent.com/zabbix/zabbix/master/ui/app/controllers/CControllerSoftwareVersionCheckUpdate.php
   - https://raw.githubusercontent.com/zabbix/zabbix/master/src/zabbix_server/server.c
 notes: Added in Zabbix 7.0; the server itself only exposes allow_software_update_check=1 by default, the request is made by
-  the web frontend in the admin's browser. Blocking services.zabbix.com at the client side is enough.
+  the web frontend in the admin's browser. Blocking services.zabbix.com at the client side is enough. Earlier versions had
+  no vendor call; "TelemetryProvider" in the tree is a ClickHouse storage option for your own data, not vendor telemetry.

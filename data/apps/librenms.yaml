@@ -32,7 +32,9 @@ calls:
   optout:
     config:
     - reporting.usage is false by default (lnms config:set reporting.usage false)
+    ui: About LibreNMS page > disable stats submission / "Clear remote stats"
   sources:
+  - https://raw.githubusercontent.com/librenms/librenms/master/doc/General/Callback-Stats-and-Privacy.md
   - https://raw.githubusercontent.com/librenms/librenms/master/LibreNMS/Util/Stats.php
   - https://raw.githubusercontent.com/librenms/librenms/master/resources/definitions/config_definitions.json
 notes: The Docker image disables the git self-update path. Error reporting (reporting.error) is also off by default. Device-vendor
