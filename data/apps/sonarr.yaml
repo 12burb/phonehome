@@ -1,5 +1,5 @@
 id: sonarr
-name: Sonarr / Radarr / Lidarr / Prowlarr / Readarr
+name: Sonarr / Radarr / Lidarr / Prowlarr / Readarr / Whisparr
 category: Media
 repo: https://github.com/Sonarr/Sonarr
 images:
@@ -9,6 +9,8 @@ images:
 - lscr.io/linuxserver/prowlarr
 - hotio/sonarr
 - hotio/radarr
+- lscr.io/linuxserver/whisparr
+- hotio/whisparr
 calls:
 - type: telemetry
   default: 'on'
@@ -18,6 +20,7 @@ calls:
   - lidarr.servarr.com
   - prowlarr.servarr.com
   - readarr.servarr.com
+  - whisparr.servarr.com
   sends: Anonymous usage data and Sentry error reports (Send Anonymous Usage Data setting); update requests carry version,
     OS, architecture, runtime version and database type
   frequency: continuous; the ApplicationUpdateCheck task runs every 6 hours and its request carries version, os, arch, runtime,
@@ -29,6 +32,7 @@ calls:
     - RADARR__LOG__ANALYTICSENABLED=false
     - LIDARR__LOG__ANALYTICSENABLED=false
     - PROWLARR__LOG__ANALYTICSENABLED=false
+    - WHISPARR__LOG__ANALYTICSENABLED=false
     config: <AnalyticsEnabled>False</AnalyticsEnabled> in config.xml
   sources:
   - https://wiki.servarr.com/sonarr/environment-variables
@@ -41,4 +45,6 @@ calls:
   - https://raw.githubusercontent.com/Readarr/Readarr/develop/src/NzbDrone.Common/Cloud/ReadarrCloudRequestBuilder.cs
   - https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Core/Update/UpdatePackageProvider.cs
   - https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Core/Jobs/TaskManager.cs
+  - https://raw.githubusercontent.com/Whisparr/Whisparr/develop/src/NzbDrone.Common/Cloud/WhisparrCloudRequestBuilder.cs
+  - https://raw.githubusercontent.com/Whisparr/Whisparr/develop/src/NzbDrone.Core/Configuration/ConfigFileProvider.cs
 verified: '2026-11-30'

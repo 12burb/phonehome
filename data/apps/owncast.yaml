@@ -4,10 +4,41 @@ category: Streaming
 repo: https://github.com/owncast/owncast
 images:
 - owncast/owncast
-verified: '2026-11-20'
-calls: []
+verified: '2026-11-30'
+calls:
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - owncast.directory
+  sends: 'When directory listing is enabled: JSON POST {key, url} to https://owncast.directory/api/ping announcing your public
+    server URL; the directory then reads your name, description, stream title, logo, tags, social handles, viewer counts,
+    NSFW and online state from your /api/yp endpoint'
+  frequency: every 4 minutes while the stream is live and the directory is enabled (YPEnabled default false)
+  optout:
+    ui:
+    - Admin > Configuration > General > 'Enable directory' off (the default)
+  sources:
+  - https://raw.githubusercontent.com/owncast/owncast/develop/yp/yp.go
+  - https://raw.githubusercontent.com/owncast/owncast/develop/yp/api.go
+  - https://raw.githubusercontent.com/owncast/owncast/develop/config/defaults.go
+  - https://raw.githubusercontent.com/owncast/owncast/develop/persistence/configrepository/sqlconfigrepository.go
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser-side GET of https://api.github.com/repos/owncast/owncast/releases/latest (no instance data) when an admin
+    opens the Upgrade page; nothing runs server-side
+  frequency: only when the admin Upgrade page is opened
+  optout:
+    ui:
+    - None needed; avoid opening Admin > Upgrade
+  sources:
+  - https://raw.githubusercontent.com/owncast/owncast/develop/web/utils/apis.ts
+  - https://raw.githubusercontent.com/owncast/owncast/develop/web/pages/admin/upgrade.tsx
 sources:
 - https://raw.githubusercontent.com/owncast/owncast/develop/README.md
 - https://github.com/search?q=repo%3Aowncast%2Fowncast+telemetry&type=code
 - https://github.com/search?q=repo%3Aowncast%2Fowncast+posthog&type=code
-notes: No telemetry found.
+notes: No analytics or usage telemetry found (telemetry/posthog searches). The only outbound calls are the opt-in directory
+  listing and the admin-page release check. Findings are from source reading, not a packet capture.
