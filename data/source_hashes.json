@@ -907,6 +907,18 @@
   "fp": "cf50c77d94af6f01",
   "lines": 1
  },
+ "https://github.com/bytebase/bytebase/blob/HEAD/backend/component/telemetry/reporter.go": {
+  "fp": "893970887221cb6f",
+  "lines": 21
+ },
+ "https://github.com/bytebase/bytebase/blob/HEAD/backend/server/server.go": {
+  "fp": "2044b63a4ec7d469",
+  "lines": 6
+ },
+ "https://github.com/bytebase/bytebase/blob/HEAD/backend/store/workspace.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/caprover/caprover/blob/HEAD/src/routes/user/oneclick/OneClickAppRouter.ts": {
   "fp": "55816ac664a476fb",
   "lines": 7
