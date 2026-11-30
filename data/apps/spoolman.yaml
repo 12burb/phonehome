@@ -1,0 +1,24 @@
+id: spoolman
+name: Spoolman
+category: Home Automation
+repo: https://github.com/Donkie/Spoolman
+images:
+- ghcr.io/donkie/spoolman
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/Donkie/Spoolman/releases/latest (server IP only); the result is exposed on /api/v1/info
+  frequency: at start-up and every 12 hours
+  optout:
+    env:
+    - SPOOLMAN_UPDATE_CHECK=FALSE
+  sources:
+  - https://github.com/Donkie/Spoolman/blob/HEAD/spoolman/update_check.py
+  - https://github.com/Donkie/Spoolman/blob/HEAD/spoolman/env.py
+  - https://github.com/Donkie/Spoolman/blob/HEAD/.env.example
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

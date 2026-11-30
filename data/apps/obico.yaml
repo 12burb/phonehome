@@ -1,0 +1,13 @@
+id: obico
+name: Obico Server
+category: Home Automation
+repo: https://github.com/TheSpaghettiDetective/obico-server
+images:
+- thespaghettidetective/web
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/TheSpaghettiDetective/obico-server/blob/HEAD/backend/config/settings.py
+notes: No vendor telemetry; Sentry is initialised only if you set SENTRY_DSN. obico.io appears only in help/pricing links
+  and a mobile-app deep link. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

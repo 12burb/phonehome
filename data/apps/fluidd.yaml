@@ -1,0 +1,14 @@
+id: fluidd
+name: Fluidd
+category: Home Automation
+repo: https://github.com/fluidd-core/fluidd
+images:
+- ghcr.io/fluidd-core/fluidd
+- cadriel/fluidd
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/fluidd-core/fluidd/blob/HEAD/src/components/settings/VersionSettings.vue
+notes: No telemetry or analytics; 'Check for updates' asks your local Moonraker instance, which performs the GitHub lookups.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

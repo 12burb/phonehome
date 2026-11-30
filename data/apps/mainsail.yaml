@@ -1,0 +1,12 @@
+id: mainsail
+name: Mainsail
+category: Home Automation
+repo: https://github.com/mainsail-crew/mainsail
+images:
+- ghcr.io/mainsail-crew/mainsail
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mainsail-crew/mainsail/blob/HEAD/src/components/panels/Machine/UpdatePanel.vue
+notes: No telemetry or analytics; the update panel drives your local Moonraker update manager. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

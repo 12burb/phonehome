@@ -1,0 +1,23 @@
+id: lubelogger
+name: LubeLogger
+category: Productivity
+repo: https://github.com/hargata/lubelog
+images:
+- ghcr.io/hargata/lubelogger
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/hargata/lubelog/releases/latest (server IP only)
+  frequency: only when /api/version?checkForUpdate=true is requested (e.g. from the Settings page button)
+  optout:
+    ui:
+    - do not request the version check
+  sources:
+  - https://github.com/hargata/lubelog/blob/HEAD/Controllers/APIController.cs
+  - https://github.com/hargata/lubelog/blob/HEAD/Helper/StaticHelper.cs
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

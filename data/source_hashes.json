@@ -227,6 +227,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/Donkie/Spoolman/blob/HEAD/.env.example": {
+  "fp": "5739e7b5425c209d",
+  "lines": 4
+ },
+ "https://github.com/Donkie/Spoolman/blob/HEAD/spoolman/env.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Donkie/Spoolman/blob/HEAD/spoolman/update_check.py": {
+  "fp": "9145c45f152bb83e",
+  "lines": 2
+ },
  "https://github.com/ErsatzTV/ErsatzTV/blob/HEAD/ErsatzTV.Infrastructure/GitHub/GitHubApiClient.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -611,6 +623,10 @@
   "fp": "36da73f31db75da2",
   "lines": 5
  },
+ "https://github.com/TheSpaghettiDetective/obico-server/blob/HEAD/backend/config/settings.py": {
+  "fp": "5eb8d9c245ea53ba",
+  "lines": 4
+ },
  "https://github.com/Threadfin/Threadfin/blob/HEAD/src/maintenance.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -774,6 +790,10 @@
  "https://github.com/azukaar/Cosmos-Server/blob/master/src/update.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/babybuddy/babybuddy/blob/HEAD/babybuddy/settings/base.py": {
+  "fp": "80764b571ac02142",
+  "lines": 1
  },
  "https://github.com/bagisto/bagisto/blob/HEAD/packages/Webkul/Installer/src/Listeners/Installer.php": {
   "fp": "80d86257d59a4d61",
@@ -1087,6 +1107,22 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/evcc-io/evcc/blob/HEAD/assets/js/components/Config/TelemetryModal.vue": {
+  "fp": "0d8fcf75a0903d28",
+  "lines": 1
+ },
+ "https://github.com/evcc-io/evcc/blob/HEAD/cmd/root.go": {
+  "fp": "a60670afb7d1cd14",
+  "lines": 15
+ },
+ "https://github.com/evcc-io/evcc/blob/HEAD/util/telemetry/charge.go": {
+  "fp": "e465aa34fc176b52",
+  "lines": 8
+ },
+ "https://github.com/fastenhealth/fasten-onprem/blob/HEAD/backend/cmd/fasten/fasten.go": {
+  "fp": "ea24b47ffe68640c",
+  "lines": 8
+ },
  "https://github.com/fatedier/frp/blob/HEAD/cmd/frps/root.go": {
   "fp": "4e1d66c67a543205",
   "lines": 1
@@ -1106,6 +1142,10 @@
  "https://github.com/firefly-iii/firefly-iii/blob/HEAD/config/firefly.php": {
   "fp": "4a60600fc60f5953",
   "lines": 6
+ },
+ "https://github.com/fluidd-core/fluidd/blob/HEAD/src/components/settings/VersionSettings.vue": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/foxcpp/maddy/blob/HEAD/maddy.go": {
   "fp": "465d7e4f14e74ecd",
@@ -1174,6 +1214,14 @@
  "https://github.com/greenbone/gvmd/blob/HEAD/src/debug_utils.c": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/hargata/lubelog/blob/HEAD/Controllers/APIController.cs": {
+  "fp": "8207cb04cfb9fb17",
+  "lines": 7
+ },
+ "https://github.com/hargata/lubelog/blob/HEAD/Helper/StaticHelper.cs": {
+  "fp": "0bacbf519182e13f",
+  "lines": 5
  },
  "https://github.com/hcengineering/huly-selfhost/blob/HEAD/traefik/template-compose.yaml": {
   "fp": "fae6ff68857687d3",
@@ -1355,6 +1403,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/mainsail-crew/mainsail/blob/HEAD/src/components/panels/Machine/UpdatePanel.vue": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/makeplane/plane/blob/HEAD/apps/admin/components/instance/setup-form.tsx": {
   "fp": "d50d00fa3b03dcb3",
   "lines": 12
@@ -1374,6 +1426,22 @@
  "https://github.com/makeplane/plane/blob/HEAD/apps/api/plane/utils/otlp_endpoints.py": {
   "fp": "d3f9bffdc6b92393",
   "lines": 7
+ },
+ "https://github.com/manyfold3d/manyfold/blob/HEAD/app/jobs/usage_reporting_job.rb": {
+  "fp": "d58022c7d942d5d5",
+  "lines": 7
+ },
+ "https://github.com/manyfold3d/manyfold/blob/HEAD/app/lib/usage_report.rb": {
+  "fp": "9e2cef4e59d8b1de",
+  "lines": 11
+ },
+ "https://github.com/manyfold3d/manyfold/blob/HEAD/app/models/site_settings.rb": {
+  "fp": "a01818d2afb67c7b",
+  "lines": 1
+ },
+ "https://github.com/manyfold3d/manyfold/blob/HEAD/app/views/settings/reporting.html.erb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/mastodon/mastodon/blob/HEAD/app/services/software_update_check_service.rb": {
   "fp": "64086f9f76d1e65b",
@@ -1986,6 +2054,14 @@
  "https://github.com/tchapi/davis/blob/HEAD/config/services.yaml": {
   "fp": "4383b2694944b2ce",
   "lines": 2
+ },
+ "https://github.com/teslamate-org/teslamate/blob/HEAD/elixir/lib/teslamate/application.ex": {
+  "fp": "428f936d5ac20b5d",
+  "lines": 4
+ },
+ "https://github.com/teslamate-org/teslamate/blob/HEAD/elixir/lib/teslamate/updater.ex": {
+  "fp": "e6bab31cd2ec90cc",
+  "lines": 1
  },
  "https://github.com/the-djmaze/snappymail/blob/master/dev/Settings/Admin/About.js": {
   "fp": "e3b0c44298fc1c14",

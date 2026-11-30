@@ -1,0 +1,27 @@
+id: evcc
+name: evcc
+category: Home Automation
+repo: https://github.com/evcc-io/evcc
+images:
+- evcc/evcc
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - api.evcc.io
+  sends: Aggregated charging statistics (charged energy, green share) for the configured plant, uploaded with the sponsor
+    token as bearer
+  frequency: periodic uploads while telemetry is enabled
+  optout:
+    ui:
+    - Configuration > General > Telemetry (off by default; requires a sponsor token to enable)
+    config:
+    - 'telemetry: false'
+  sources:
+  - https://github.com/evcc-io/evcc/blob/HEAD/util/telemetry/charge.go
+  - https://github.com/evcc-io/evcc/blob/HEAD/cmd/root.go
+  - https://github.com/evcc-io/evcc/blob/HEAD/assets/js/components/Config/TelemetryModal.vue
+notes: Telemetry is opt-in and only works for sponsors; the sponsor-token check itself contacts evcc's sponsor API when a
+  token is configured. Vehicle/charger/tariff cloud APIs are the integrations you configure. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
