@@ -1623,6 +1623,10 @@
   "fp": "b9f549801181254f",
   "lines": 23
  },
+ "https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/management.go": {
+  "fp": "c7055049d2d00307",
+  "lines": 6
+ },
  "https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/root.go": {
   "fp": "beec697831a850a8",
   "lines": 9
@@ -1630,6 +1634,10 @@
  "https://raw.githubusercontent.com/netbirdio/netbird/main/management/internals/server/server.go": {
   "fp": "74a8ca0c29dee407",
   "lines": 16
+ },
+ "https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/geolocation/database.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/metrics/selfhosted.go": {
   "fp": "b6bfed3d973d0676",

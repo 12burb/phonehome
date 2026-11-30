@@ -1,5 +1,5 @@
 id: netbird
-name: NetBird (management server)
+name: NetBird Management
 category: Networking
 repo: https://github.com/netbirdio/netbird
 images:
@@ -24,5 +24,22 @@ calls:
   - https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/metrics/selfhosted.go
   - https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/root.go
   - https://raw.githubusercontent.com/netbirdio/netbird/main/management/internals/server/server.go
-notes: Only the self-hosted management server reports; the flag defaults to false (metrics enabled). Clients talk to the operator's
-  own management/signal/relay servers. Findings are from source reading, not a packet capture.
+  - https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/management.go
+- type: external_asset
+  default: 'on'
+  destinations:
+  - pkgs.netbird.io
+  sends: Downloads/updates the MaxMind GeoLite2 database used for peer geolocation from https://pkgs.netbird.io/geolocation-dbs/GeoLite2-City/download?suffix=tar.gz;
+    no instance identifier beyond HTTP metadata
+  frequency: at startup when the local database is missing or outdated
+  optout:
+    cli:
+    - netbird-mgmt management --disable-geolite-update
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/root.go
+  - https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/geolocation/database.go
+notes: Earlier 'clean' entry (verified 2026-11-20) only looked at management/server/telemetry (local Prometheus/OpenTelemetry
+  metrics); the vendor push lives in management/server/metrics/selfhosted.go. Only the self-hosted management server reports;
+  the flag defaults to false (metrics enabled). Clients talk to the operator's own management/signal/relay servers. Findings
+  are from source reading, not a packet capture.

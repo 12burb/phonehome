@@ -1,10 +1,11 @@
 id: kong
 name: Kong Gateway (OSS)
-category: API Gateway
+category: Infrastructure
 repo: https://github.com/Kong/kong
 images:
 - kong
 - kong/kong-gateway
+- kong/kong
 verified: '2026-11-30'
 calls:
 - type: telemetry
@@ -14,8 +15,8 @@ calls:
   sends: 'Anonymous reports: a TLS TCP ping to kong-hf.konghq.com:61833 containing Kong version, hostname, CPU core count,
     uname, database mode, role, KIC flag, listener flags (admin/admin GUI/proxy/stream), a unique node id and cluster id,
     request counters by protocol (http/https/grpc/ws), stream counters, Go/Wasm plugin request counts and AI plugin prompt/response
-    token counts; also error stack traces per kong.conf.default'
-  frequency: hourly (PING_INTERVAL = 3600) plus start/stop signals
+    token counts; also error stack traces per kong.conf.default, route-cache hit counters'
+  frequency: on start and every 3600 s (PING_INTERVAL), plus stop signal
   optout:
     config:
     - 'kong.conf: anonymous_reports = off'
@@ -26,5 +27,6 @@ calls:
   - https://raw.githubusercontent.com/Kong/kong/master/kong/constants.lua
   - https://raw.githubusercontent.com/Kong/kong/master/kong.conf.default
   - https://raw.githubusercontent.com/Kong/kong/master/kong/tools/system.lua
-notes: The report is a raw TLS socket rather than HTTP, so DNS blocking of kong-hf.konghq.com is the practical network-level
-  block. Findings are from source reading, not a packet capture.
+notes: Any kong.conf property can be set as an environment variable prefixed with KONG_. The report is a raw TLS socket rather
+  than HTTP, so DNS blocking of kong-hf.konghq.com is the practical network-level block. Findings are from source reading,
+  not a packet capture.
