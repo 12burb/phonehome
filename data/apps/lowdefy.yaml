@@ -6,7 +6,7 @@ images: []
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/lowdefy/lowdefy/blob/HEAD/.changeset/config.json
+- https://github.com/lowdefy/lowdefy/blob/HEAD/packages/cli/src/commands/journeys/checkPullFilters.js
 notes: PostHog appears only in CLI developer tooling that reads your own PostHog project. No telemetry or update check found
   in the server. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
   not a network capture.
