@@ -1,0 +1,43 @@
+id: homebox
+name: Homebox
+category: Inventory
+repo: https://github.com/sysadminsmedia/homebox
+images:
+- ghcr.io/sysadminsmedia/homebox
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/sysadminsmedia/homebox/releases/latest with User-Agent Homebox-Version-Checker;
+    no instance data beyond IP
+  frequency: hourly
+  optout:
+    env:
+    - HBOX_OPTIONS_CHECK_GITHUB_RELEASE=false
+  sources:
+  - https://github.com/sysadminsmedia/homebox/blob/main/backend/app/api/recurring.go
+  - https://github.com/sysadminsmedia/homebox/blob/main/backend/internal/core/services/service_background.go
+  - https://github.com/sysadminsmedia/homebox/blob/main/backend/internal/sys/config/conf.go
+- type: telemetry
+  default: 'off'
+  destinations:
+  - a.sysadmins.zone
+  block: true
+  sends: JSON POST to https://a.sysadmins.zone/api/event (event 'stats' for domain homebox.software) with Homebox version/build,
+    OS, platform, platform family and version, kernel architecture, virtualization type and process uptime in minutes; no
+    install id, hostname or inventory data
+  frequency: daily at about 00:00 UTC, only when analytics is enabled
+  optout:
+    env:
+    - HBOX_OPTIONS_ALLOW_ANALYTICS=false
+  sources:
+  - https://github.com/sysadminsmedia/homebox/blob/main/backend/internal/sys/analytics/analytics.go
+  - https://github.com/sysadminsmedia/homebox/blob/main/backend/app/api/main.go
+  - https://github.com/sysadminsmedia/homebox/blob/main/backend/internal/sys/config/conf.go
+  - https://github.com/sysadminsmedia/homebox/blob/main/docs/src/content/docs/en/quick-start/install.mdx
+notes: Analytics defaults to off in code (allow_analytics default:false); the install docs show the variable explicitly set
+  to false. Covers the maintained sysadminsmedia fork, not the archived hay-kot/homebox. Findings are from source reading,
+  not a packet capture.

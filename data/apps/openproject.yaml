@@ -4,11 +4,30 @@ category: Project management
 repo: https://github.com/opf/openproject
 images:
 - openproject/openproject
-verified: '2026-11-20'
-calls: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - releases.openproject.com
+  block: true
+  sends: The admin's browser loads the security badge https://releases.openproject.com/v1/check.svg with query parameters
+    uuid (persistent random installation UUID), type (installation type), version, db (database adapter), lang (the admin's
+    language) and ee (whether an Enterprise token is active); the vendor also sees the browser's IP
+  frequency: whenever an administrator opens Administration > Information or the home screen (badge is shown to admins only)
+  optout:
+    env:
+    - OPENPROJECT_SECURITY__BADGE__DISPLAYED=false
+    ui:
+    - Administration > System settings > General > untick the security badge option
+  sources:
+  - https://github.com/opf/openproject/blob/dev/app/helpers/security_badge_helper.rb
+  - https://github.com/opf/openproject/blob/dev/app/views/admin/info.html.erb
+  - https://github.com/opf/openproject/blob/dev/config/constants/settings/definition.rb
+  - https://github.com/opf/openproject/blob/dev/docs/installation-and-operations/configuration/README.md
+notes: The badge request is made by the browser, not the server. No other telemetry found in code search. Enterprise token
+  validation contacts OpenProject only if you add a token. Findings are from source reading, not a packet capture.
 sources:
 - https://raw.githubusercontent.com/opf/openproject/dev/config/configuration.yml.example
 - https://github.com/search?q=repo%3Aopf%2Fopenproject+telemetry&type=code
 - https://github.com/search?q=repo%3Aopf%2Fopenproject+posthog&type=code
-notes: No telemetry found in the configuration example. Enterprise token validation contacts OpenProject only if you add a
-  token.

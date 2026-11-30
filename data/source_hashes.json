@@ -279,6 +279,22 @@
   "fp": "30cc9e574a6ff17d",
   "lines": 6
  },
+ "https://github.com/opf/openproject/blob/dev/app/helpers/security_badge_helper.rb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/opf/openproject/blob/dev/app/views/admin/info.html.erb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/opf/openproject/blob/dev/config/constants/settings/definition.rb": {
+  "fp": "bf422629f43237de",
+  "lines": 33
+ },
+ "https://github.com/opf/openproject/blob/dev/docs/installation-and-operations/configuration/README.md": {
+  "fp": "cee6094421750a29",
+  "lines": 30
+ },
  "https://github.com/phpipam/phpipam/blob/master/functions/classes/class.Tools.php": {
   "fp": "ada461a9c18da9d7",
   "lines": 9
@@ -290,6 +306,30 @@
  "https://github.com/quickwit-oss/quickwit/blob/main/CHANGELOG.md": {
   "fp": "ebdff052c2e1ab99",
   "lines": 15
+ },
+ "https://github.com/sysadminsmedia/homebox/blob/main/backend/app/api/main.go": {
+  "fp": "7b4489198a969f89",
+  "lines": 4
+ },
+ "https://github.com/sysadminsmedia/homebox/blob/main/backend/app/api/recurring.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/sysadminsmedia/homebox/blob/main/backend/internal/core/services/service_background.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/sysadminsmedia/homebox/blob/main/backend/internal/sys/analytics/analytics.go": {
+  "fp": "ca6268f145280d61",
+  "lines": 7
+ },
+ "https://github.com/sysadminsmedia/homebox/blob/main/backend/internal/sys/config/conf.go": {
+  "fp": "a0b776fa56fb5313",
+  "lines": 3
+ },
+ "https://github.com/sysadminsmedia/homebox/blob/main/docs/src/content/docs/en/quick-start/install.mdx": {
+  "fp": "c27b8340531dd761",
+  "lines": 3
  },
  "https://github.com/traefik/traefik/blob/master/docs/content/contributing/data-collection.md": {
   "fp": "9ac15fb7b95511c9",
@@ -326,6 +366,14 @@
  "https://github.com/umami-software/umami/blob/master/src/store/version.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/zoriya/Kyoo/blob/master/.env.example": {
+  "fp": "a4fba0367fdae44b",
+  "lines": 2
+ },
+ "https://github.com/zoriya/Kyoo/blob/master/api/src/otel.ts": {
+  "fp": "dcc7b93cfdd9b953",
+  "lines": 27
  },
  "https://github.com/zwave-js/node-zwave-js/blob/master/packages/zwave-js/src/lib/driver/Driver.ts": {
   "fp": "ffab6c18734dbf58",
