@@ -1,0 +1,11 @@
+id: relaytv
+name: RelayTV
+category: Media
+repo: https://github.com/mcgeezy/relaytv
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mcgeezy/relaytv/blob/HEAD/app/relaytv_app/container_entrypoint.py
+notes: Open-Meteo and yt-dlp self-update are app functions. No telemetry or vendor update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: eventschedule
+name: EventSchedule
+category: Events
+repo: https://github.com/eventschedule/eventschedule
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/eventschedule/eventschedule/blob/HEAD/composer.json
+notes: Sentry/Twilio only when configured. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

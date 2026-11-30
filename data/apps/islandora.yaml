@@ -1,0 +1,11 @@
+id: islandora
+name: Islandora
+category: Education
+repo: https://github.com/Islandora/islandora
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Islandora/islandora/blob/HEAD/composer.json
+notes: Drupal module; Drupal's own update checks apply. No telemetry of its own found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

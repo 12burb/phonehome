@@ -1,0 +1,11 @@
+id: hyrax
+name: Samvera Hyrax
+category: Education
+repo: https://github.com/samvera/hyrax
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/samvera/hyrax/blob/HEAD/hyrax.gemspec
+notes: Google Analytics only when HYRAX_ANALYTICS is enabled with your id. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

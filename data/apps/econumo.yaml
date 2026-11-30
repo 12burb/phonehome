@@ -1,0 +1,23 @@
+id: econumo
+name: Econumo
+category: Finance
+repo: https://github.com/econumo/econumo
+images:
+- econumo/econumo
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - econumo.com
+  block: false
+  sends: GET releases/latest.json (server IP only)
+  frequency: every 24 hours
+  optout:
+    env:
+    - ECONUMO_CHECK_UPDATES=false
+  sources:
+  - https://github.com/econumo/econumo/blob/HEAD/internal/system/updates.go
+  - https://github.com/econumo/econumo/blob/HEAD/internal/config/config.go
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

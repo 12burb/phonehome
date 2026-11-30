@@ -1,0 +1,22 @@
+id: plumio
+name: plumio
+category: Files
+repo: https://github.com/albertasaftei/plumio
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only); cached
+  frequency: UI checks hourly
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/albertasaftei/plumio/blob/HEAD/backend/src/app.ts
+  - https://github.com/albertasaftei/plumio/blob/HEAD/frontend/src/components/ReloadPrompt.tsx
+notes: Dropbox only when connected. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

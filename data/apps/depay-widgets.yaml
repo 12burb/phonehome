@@ -1,0 +1,11 @@
+id: depay-widgets
+name: DePay Widgets
+category: Finance
+repo: https://github.com/DePayFi/widgets
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/DePayFi/widgets/blob/HEAD/package.json
+notes: Library, not a server; public.depay.com conversions are fetched at runtime. No telemetry found beyond that. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

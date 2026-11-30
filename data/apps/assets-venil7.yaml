@@ -1,0 +1,11 @@
+id: assets-venil7
+name: Assets
+category: Finance
+repo: https://github.com/venil7/assets
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/venil7/assets/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

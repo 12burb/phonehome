@@ -1,0 +1,11 @@
+id: botwave
+name: BotWave
+category: Automation
+repo: https://github.com/dpipstudio/botwave
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dpipstudio/botwave/blob/HEAD/scripts/install.sh
+notes: GitHub/botwave.dpip.lol are used by the installer script only. No telemetry or update check found in the server. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

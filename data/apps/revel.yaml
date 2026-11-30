@@ -1,0 +1,12 @@
+id: revel
+name: Revel
+category: Events
+repo: https://github.com/letsrevel/revel-backend
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/letsrevel/revel-backend/blob/HEAD/pyproject.toml
+notes: api.letsrevel.io appears only in docs/config examples; Pushover only when configured. No telemetry or update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

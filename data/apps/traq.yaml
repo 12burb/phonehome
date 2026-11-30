@@ -1,0 +1,22 @@
+id: traq
+name: Traq
+category: Project Management
+repo: https://github.com/nirix/traq
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - traq.io
+  block: false
+  sends: GET version_check.php?version=<version>&code=<code> when an admin opens the dashboard
+  frequency: admin dashboard
+  optout:
+    ui:
+    - Admin settings > check_for_update = 0
+  sources:
+  - https://github.com/nirix/traq/blob/HEAD/src/Traq/Controllers/Admin/DashboardController.php
+  - https://github.com/nirix/traq/blob/HEAD/install/install.sql
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

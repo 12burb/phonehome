@@ -1,0 +1,11 @@
+id: youtube-dl-nas
+name: youtube-dl-nas
+category: Media
+repo: https://github.com/hyeonsangjeon/youtube-dl-nas
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/hyeonsangjeon/youtube-dl-nas/blob/HEAD/upd_schedule.py
+notes: yt-dlp self-updates via pip are an app function. No telemetry found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

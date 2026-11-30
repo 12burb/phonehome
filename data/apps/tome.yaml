@@ -1,0 +1,35 @@
+id: tome
+name: Tome
+category: Books
+repo: https://github.com/bndct-devops/tome
+images:
+- ghcr.io/bndct-devops/tome
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only)
+  frequency: daily
+  optout:
+    env:
+    - TOME_UPDATE_CHECK=false
+  sources:
+  - https://github.com/bndct-devops/tome/blob/HEAD/backend/services/update_check.py
+  - https://github.com/bndct-devops/tome/blob/HEAD/backend/api/meta.py
+- type: telemetry
+  default: 'off'
+  destinations:
+  - pulse.bndct.dev
+  sends: Usage report, only after an admin grants consent in the UI
+  frequency: after consent
+  optout:
+    env:
+    - TOME_TELEMETRY=false
+  sources:
+  - https://github.com/bndct-devops/tome/blob/HEAD/backend/services/telemetry.py
+  - https://github.com/bndct-devops/tome/blob/HEAD/backend/api/telemetry.py
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

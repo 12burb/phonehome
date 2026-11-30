@@ -1,0 +1,22 @@
+id: clipbucket
+name: ClipBucket v5
+category: Media
+repo: https://github.com/MacWarrior/clipbucket-v5
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: git fetch against the project repository when the admin area loads (git-managed installs only)
+  frequency: admin pages
+  optout:
+    ui:
+    - Admin > Settings > enable_update_checker = 0
+  sources:
+  - https://github.com/MacWarrior/clipbucket-v5/blob/HEAD/upload/includes/classes/update.class.php
+  - https://github.com/MacWarrior/clipbucket-v5/blob/HEAD/upload/cb_install/sql/configs.sql
+notes: Google Analytics only when an admin sets a tracking id. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

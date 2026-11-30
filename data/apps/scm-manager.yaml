@@ -1,0 +1,24 @@
+id: scm-manager
+name: SCM-Manager
+category: Developer Tools
+repo: https://github.com/scm-manager/scm-manager
+images:
+- scmmanager/scm-manager
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - scm-manager.org
+  - plugin-center-api.scm-manager.org
+  block: false
+  sends: Release RSS feed fetch for admins (cached) and plugin-center queries
+  frequency: admin pages, cached
+  optout:
+    config:
+    - release-feed-url empty in config
+  sources:
+  - https://github.com/scm-manager/scm-manager/blob/HEAD/scm-webapp/src/main/java/sonia/scm/admin/ReleaseVersionChecker.java
+  - https://github.com/scm-manager/scm-manager/blob/HEAD/scm-core/src/main/java/sonia/scm/config/ScmConfiguration.java
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

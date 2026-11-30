@@ -1,0 +1,11 @@
+id: antragsgruen
+name: Antragsgrün
+category: Community
+repo: https://github.com/CatoTH/antragsgruen
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/CatoTH/antragsgruen/blob/HEAD/components/updater/UpdateChecker.php
+notes: Updater fetches antragsgruen.de only when an admin runs it. No telemetry found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

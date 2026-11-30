@@ -1,0 +1,22 @@
+id: gameap
+name: GameAP
+category: Gaming
+repo: https://github.com/gameap/gameap
+images:
+- gameap/gameap
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.gameap.com
+  sends: Fetches the games/mods catalog from the vendor API (server IP only)
+  frequency: when the catalog is loaded
+  optout:
+    env:
+    - GLOBAL_API_URL=<your mirror>
+  sources:
+  - https://github.com/gameap/gameap/blob/HEAD/internal/config/config.go
+  - https://github.com/gameap/gameap/blob/HEAD/internal/services/cdn_games.go
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

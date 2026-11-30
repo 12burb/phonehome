@@ -1,0 +1,11 @@
+id: this-week-in-past
+name: This Week in Past
+category: Photos
+repo: https://github.com/rouhim/this-week-in-past
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rouhim/this-week-in-past/blob/HEAD/Cargo.toml
+notes: OpenWeatherMap only with your key. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

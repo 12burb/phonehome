@@ -1,0 +1,12 @@
+id: mindwendel
+name: mindwendel
+category: Collaboration
+repo: https://github.com/b310-digital/mindwendel
+images:
+- ghcr.io/b310-digital/mindwendel
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/b310-digital/mindwendel/blob/HEAD/mix.exs
+notes: '''Telemetry'' is Phoenix/Oban local metrics. No vendor telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'
