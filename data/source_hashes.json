@@ -223,6 +223,10 @@
   "fp": "683eab7b7eebb99d",
   "lines": 44
  },
+ "https://help.sonatype.com/en/nexus-repository-telemetry.html": {
+  "fp": "a4991a4d7239ac9e",
+  "lines": 8
+ },
  "https://homarr.dev/docs/management/settings/": {
   "fp": "58d9c993c8901cf2",
   "lines": 11
@@ -2002,6 +2006,26 @@
  "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/util/working.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-bootstrap-spring/src/main/java/org/sonatype/nexus/bootstrap/entrypoint/ApplicationLauncher.java": {
+  "fp": "623469b2fba94b99",
+  "lines": 6
+ },
+ "https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-configuration/src/main/java/org/sonatype/nexus/bootstrap/entrypoint/configuration/NexusProperties.java": {
+  "fp": "f381cee2417cd478",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-rapture/src/main/java/org/sonatype/nexus/rapture/internal/RaptureWebResourceBundle.java": {
+  "fp": "e869ab096ea11aba",
+  "lines": 5
+ },
+ "https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-rapture/src/main/resources/org/sonatype/nexus/rapture/internal/index.vm": {
+  "fp": "2bb0d3e014fa2652",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-rapture/src/main/resources/static/rapture/NX/controller/State.js": {
+  "fp": "cb33d64d774ebc4f",
+  "lines": 5
  },
  "https://raw.githubusercontent.com/sourcegraph/docs/main/docs/admin/pings.mdx": {
   "fp": "f02d831909232160",

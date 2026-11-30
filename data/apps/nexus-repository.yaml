@@ -1,0 +1,48 @@
+id: nexus-repository
+name: Sonatype Nexus Repository (Community Edition)
+category: Developer Tools
+repo: https://github.com/sonatype/nexus-public
+images:
+- sonatype/nexus3
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - nxrm.telemetry.sonatype.com
+  block: false
+  sends: '''Required base telemetry'' uploaded to https://nxrm.telemetry.sonatype.com/production/oss/ingest (and /oss/v2/ingest):
+    daily repository request counts and current component totals for entitlement review, plus high-level configuration choices,
+    feature usage rates, internal error frequency, performance and environment details (memory, thread pools, cloud platform).
+    Sonatype states no usernames, hostnames, URLs, repository or component names are included; the exact payload is viewable
+    at /service/rest/metrics/data'
+  frequency: daily; since 3.97.0 an admin must acknowledge the requirement at onboarding, and Community Edition enters read-only
+    mode after 10 days (pre-3.98) or 30 days (3.98+) of failed uploads
+  optout:
+    config:
+    - 'None for Community Edition: ApplicationLauncher forces nexus.analytics.enabled=true; only a Pro licence with the telemetry
+      opt-out feature disables it'
+  sources:
+  - https://help.sonatype.com/en/nexus-repository-telemetry.html
+  - https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-bootstrap-spring/src/main/java/org/sonatype/nexus/bootstrap/entrypoint/ApplicationLauncher.java
+  - https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-configuration/src/main/java/org/sonatype/nexus/bootstrap/entrypoint/configuration/NexusProperties.java
+- type: telemetry
+  default: 'on'
+  destinations:
+  - nxrm.telemetry.sonatype.com
+  block: false
+  sends: 'Browser-side Gainsight PX (aptrinsic) in-product analytics loaded through the Nexus server''s /service/rest/v1/user-telemetry/{javascript,config,events}
+    proxy: UI page/feature events with edition, version and user type as global context; admin URLs are filtered'
+  frequency: per UI interaction while an admin/user is logged in
+  optout:
+    config:
+    - nexus.analytics.enabled=false in nexus.properties (ignored and forced back to true on Community Edition; honoured on
+      Pro)
+  sources:
+  - https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-rapture/src/main/resources/org/sonatype/nexus/rapture/internal/index.vm
+  - https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-rapture/src/main/java/org/sonatype/nexus/rapture/internal/RaptureWebResourceBundle.java
+  - https://raw.githubusercontent.com/sonatype/nexus-public/main/public/common/components/nexus-rapture/src/main/resources/static/rapture/NX/controller/State.js
+notes: 'Not blocklisted: blocking nxrm.telemetry.sonatype.com puts a Community Edition instance into read-only mode once the
+  grace period lapses. Licensed editions also contact license.telemetry.sonatype.com to check whether telemetry submission
+  is authorised. The browser analytics are relayed by the server, so the upstream Gainsight host does not appear in the public
+  source. Findings are from source and vendor documentation, not a packet capture.'

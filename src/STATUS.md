@@ -42,3 +42,4 @@
 - 336 apps: NetBird management (12h self-hosted stats to metrics.netbird.io, on), Kong OSS (hourly anonymous reports to kong-hf.konghq.com:61833, on).
 - 340 apps: Pomerium (12h PostHog via licensing.pomerium.app, on for official builds), Logto (PostHog only when operator sets key), clean: Hanko, Glances, Casdoor, Apache APISIX. Skipped: Tyk (local request analytics only, not fully inspected), Milvus, OpenSearch.
 - 343 apps: Ory Hydra (SQA via Segment, on), Heimdall (app catalogue fetches from appslist.heimdall.site), clean: Verdaccio.
+- 344 apps: Sonatype Nexus Repository CE (mandatory daily telemetry to nxrm.telemetry.sonatype.com, read-only mode if blocked; Gainsight UI analytics relayed by server).
