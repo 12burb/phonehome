@@ -1,0 +1,23 @@
+id: openitcockpit
+name: openITCOCKPIT
+category: Monitoring
+repo: https://github.com/openITCOCKPIT/openITCOCKPIT
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - packagemanager.openitcockpit.io
+  sends: Daily cron asks the vendor package manager for available modules/version; the request carries your licence key when
+    one is registered
+  frequency: daily (VersionCheck cronjob, 1440 min)
+  optout:
+    ui:
+    - Disable the VersionCheck cronjob in Admin > Cronjobs
+  sources:
+  - https://github.com/openITCOCKPIT/openITCOCKPIT/blob/HEAD/src/Command/VersionCheckCommand.php
+  - https://github.com/openITCOCKPIT/openITCOCKPIT/blob/HEAD/src/itnovum/openITCOCKPIT/Core/PackagemanagerRequestHandler.php
+  - https://github.com/openITCOCKPIT/openITCOCKPIT/blob/HEAD/src/itnovum/openITCOCKPIT/InitialDatabase/Cronjob.php
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

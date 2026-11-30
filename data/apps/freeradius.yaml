@@ -1,0 +1,11 @@
+id: freeradius
+name: FreeRADIUS
+category: Identity
+repo: https://github.com/FreeRADIUS/freeradius-server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/FreeRADIUS/freeradius-server/blob/HEAD/configure.ac
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

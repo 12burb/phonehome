@@ -1,0 +1,11 @@
+id: rudder
+name: Rudder
+category: Configuration Management
+repo: https://github.com/Normation/rudder
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Normation/rudder/blob/HEAD/webapp/sources/rudder/rudder-core/src/main/scala/com/normation/rudder/services/policies/SystemVariableService.scala
+notes: SEND_METRICS is hard-wired to 'no' in the server (issue 25982). No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

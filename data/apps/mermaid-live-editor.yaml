@@ -1,0 +1,12 @@
+id: mermaid-live-editor
+name: Mermaid Live Editor
+category: Diagrams
+repo: https://github.com/mermaid-js/mermaid-live-editor
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mermaid-js/mermaid-live-editor/blob/HEAD/.env
+- https://github.com/mermaid-js/mermaid-live-editor/blob/HEAD/Dockerfile
+notes: MERMAID_ANALYTICS_URL is empty by default. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

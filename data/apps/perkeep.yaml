@@ -1,0 +1,11 @@
+id: perkeep
+name: Perkeep
+category: Storage
+repo: https://github.com/perkeep/perkeep
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/perkeep/perkeep/blob/HEAD/go.mod
+notes: HockeyApp updater is in the iOS client only. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

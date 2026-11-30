@@ -1,0 +1,11 @@
+id: databasus
+name: Databasus
+category: Backup
+repo: https://github.com/databasus/databasus
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/databasus/databasus/blob/HEAD/backend/go.mod
+notes: OpenTelemetry only to your own endpoint. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

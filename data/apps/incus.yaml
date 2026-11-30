@@ -1,0 +1,11 @@
+id: incus
+name: Incus
+category: Virtualization
+repo: https://github.com/lxc/incus
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/lxc/incus/blob/HEAD/go.mod
+notes: Image servers are contacted only when you pull images. No telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

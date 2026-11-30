@@ -1,0 +1,12 @@
+id: itop
+name: iTop
+category: ITSM
+repo: https://github.com/Combodo/iTop
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Combodo/iTop/blob/HEAD/core/config.class.inc.php
+notes: itophub.io links are documentation; extensions are fetched only when an admin uses the hub. No telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

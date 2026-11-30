@@ -1,0 +1,11 @@
+id: cobbler
+name: Cobbler
+category: Provisioning
+repo: https://github.com/cobbler/cobbler
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cobbler/cobbler/blob/HEAD/package.json
+notes: cloud-init phone-home snippet targets your own Cobbler server. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: fluentd
+name: Fluentd
+category: Logging
+repo: https://github.com/fluent/fluentd
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/fluent/fluentd/blob/HEAD/Gemfile
+notes: heartbeat_type is the forward protocol option. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

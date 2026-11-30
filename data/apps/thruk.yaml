@@ -1,0 +1,11 @@
+id: thruk
+name: Thruk
+category: Monitoring
+repo: https://github.com/sni/Thruk
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sni/Thruk/blob/HEAD/docs/Makefile
+notes: '''Check for updates'' is a manual link. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

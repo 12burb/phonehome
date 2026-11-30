@@ -1,0 +1,12 @@
+id: kuvasz
+name: Kuvasz Uptime
+category: Monitoring
+repo: https://github.com/kuvasz-uptime/kuvasz
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kuvasz-uptime/kuvasz/blob/HEAD/app/build.gradle.kts
+- https://github.com/kuvasz-uptime/kuvasz/blob/HEAD/benchmark/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

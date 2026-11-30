@@ -1,0 +1,11 @@
+id: graphite-web
+name: Graphite
+category: Monitoring
+repo: https://github.com/graphite-project/graphite-web
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/graphite-project/graphite-web/blob/HEAD/setup.py
+notes: Sentry only if you configure raven. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

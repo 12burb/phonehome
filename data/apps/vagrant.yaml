@@ -1,0 +1,20 @@
+id: vagrant
+name: HashiCorp Vagrant
+category: DevOps
+repo: https://github.com/hashicorp/vagrant
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - checkpoint-api.hashicorp.com
+  sends: HashiCorp Checkpoint version check with product, version and a persistent checkpoint_signature
+  frequency: on each run (cached)
+  optout:
+    env:
+    - VAGRANT_CHECKPOINT_DISABLE=1
+  sources:
+  - https://github.com/hashicorp/vagrant/blob/HEAD/lib/vagrant/util/checkpoint_client.rb
+notes: CLI tool; included because it is commonly run on servers. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

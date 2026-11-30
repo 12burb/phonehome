@@ -1,0 +1,11 @@
+id: 389ds
+name: 389 Directory Server
+category: Identity
+repo: https://github.com/389ds/389-ds-base
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/389ds/389-ds-base/blob/HEAD/Makefile.am
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

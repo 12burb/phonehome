@@ -1,0 +1,11 @@
+id: step-ca
+name: step-ca
+category: Security
+repo: https://github.com/smallstep/certificates
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/smallstep/certificates/blob/HEAD/cmd/step-ca/main.go
+notes: Explicitly documented as not phoning home (cmd/step-ca/main.go). No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

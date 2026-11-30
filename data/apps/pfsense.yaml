@@ -1,0 +1,12 @@
+id: pfsense
+name: pfSense CE
+category: Networking
+repo: https://github.com/pfsense/pfsense
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pfsense/pfsense/blob/HEAD/composer.json
+notes: Update checks query the pfSense package repository only when the dashboard/update page is used. No telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

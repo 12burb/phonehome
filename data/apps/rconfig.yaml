@@ -1,0 +1,22 @@
+id: rconfig
+name: rConfig
+category: Networking
+repo: https://github.com/rconfig/rconfig
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET repository tags from the GitHub API (server IP only)
+  frequency: weekly (Saturday 03:00)
+  optout:
+    config:
+    - remove CheckForUpdateJob from the scheduler
+  sources:
+  - https://github.com/rconfig/rconfig/blob/HEAD/app/Services/Utilities/VersionCheckService.php
+  - https://github.com/rconfig/rconfig/blob/HEAD/app/Console/Kernel.php
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'
