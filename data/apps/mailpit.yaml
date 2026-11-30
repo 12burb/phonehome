@@ -1,0 +1,29 @@
+id: mailpit
+name: Mailpit
+category: Email
+repo: https://github.com/axllent/mailpit
+images:
+- axllent/mailpit
+- ghcr.io/axllent/mailpit
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side lookup of the latest axllent/mailpit release through the GitHub API (ghru library, base URL https://api.github.com);
+    no instance data beyond the server IP
+  frequency: when the web UI requests /api/v1/info (on UI load), cached for 15 minutes; failures back off up to 30 minutes
+  optout:
+    env:
+    - MP_DISABLE_VERSION_CHECK=true
+    cli:
+    - mailpit --disable-version-check
+  sources:
+  - https://github.com/axllent/mailpit/blob/develop/internal/stats/stats.go
+  - https://github.com/axllent/mailpit/blob/develop/config/config.go
+  - https://github.com/axllent/mailpit/blob/develop/cmd/root.go
+  - https://github.com/axllent/mailpit/blob/develop/server/apiv1/application.go
+notes: No telemetry or analytics found. Link checking, HTML checks and SMTP relay only contact hosts found in captured messages
+  or configured by you. Findings are from source reading, not a packet capture.

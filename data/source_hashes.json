@@ -247,6 +247,22 @@
   "fp": "c564a8112926d252",
   "lines": 8
  },
+ "https://github.com/axllent/mailpit/blob/develop/cmd/root.go": {
+  "fp": "2c13cee96bbf0428",
+  "lines": 19
+ },
+ "https://github.com/axllent/mailpit/blob/develop/config/config.go": {
+  "fp": "c1813916d775c1e3",
+  "lines": 19
+ },
+ "https://github.com/axllent/mailpit/blob/develop/internal/stats/stats.go": {
+  "fp": "8ddf24aee27f7b09",
+  "lines": 8
+ },
+ "https://github.com/axllent/mailpit/blob/develop/server/apiv1/application.go": {
+  "fp": "3514c66d5ec237db",
+  "lines": 1
+ },
  "https://github.com/azukaar/Cosmos-Server/blob/master/src/CRON.go": {
   "fp": "6879e15776ff54ca",
   "lines": 8

@@ -67,3 +67,4 @@
 - Homebox (hourly GitHub check on; analytics to a.sysadmins.zone off by default), OpenProject corrected from clean to admin-only security badge with installation UUID, Kyoo clean.
 - Clean: Gokapi, Cronicle. APITable unresolved: PostHog key and runtime SENTRY_DSN are unset in packages/datasheet/.env (vendor Sentry DSN there is build-time source-map upload only), but server-supplied env defaults were not traced. NocoBase: no vendor telemetry hits in packages/core; not added.
 - Lychee corrected from clean: security-advisory lookup on by default (api.github.com, admin-only, daily cache), release update check off by default. Clean: OpenCloud, Homer.
+- Mailpit (GitHub version lookup on UI load, MP_DISABLE_VERSION_CHECK), clean PiGallery2, Wizarr. GoToSocial/Traccar/Stump: no telemetry hits yet, one search each so far.

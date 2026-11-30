@@ -1,0 +1,15 @@
+id: wizarr
+name: Wizarr
+category: Media
+repo: https://github.com/wizarrrr/wizarr
+images:
+- ghcr.io/wizarrrr/wizarr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Awizarrrr%2Fwizarr+telemetry&type=code
+- https://github.com/search?q=repo%3Awizarrrr%2Fwizarr+sentry&type=code
+- https://github.com/search?q=repo%3Awizarrrr%2Fwizarr+api.github.com&type=code
+notes: No vendor telemetry, Sentry or GitHub update check found; 'telemetry' and 'analytics' hits are the local activity dashboard
+  built from your own media servers. It talks to the Plex/Jellyfin/Emby servers and notification agents you configure. Code-search
+  evidence, not a network capture.
