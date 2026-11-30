@@ -1,0 +1,24 @@
+id: wallos
+name: Wallos
+category: Finance
+repo: https://github.com/ellite/Wallos
+images:
+- bellamy/wallos
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/ellite/Wallos/releases/latest with User-Agent 'Wallos'; the latest version is stored
+    locally to show an update badge. No instance data beyond the request
+  frequency: 'every 6 hours (container cron: 0 */6 * * * checkforupdates.php)'
+  optout:
+    config:
+    - No setting; remove the checkforupdates.php line from /etc/cron.d/cronjobs (mount your own cronjobs file)
+  sources:
+  - https://raw.githubusercontent.com/ellite/Wallos/main/endpoints/cronjobs/checkforupdates.php
+  - https://raw.githubusercontent.com/ellite/Wallos/main/cronjobs
+notes: No telemetry or analytics found. Exchange rates (fixer/apilayer) and AI recommendations (OpenAI/Gemini/OpenRouter)
+  are called only with API keys you enter. Findings are from source reading, not a packet capture.

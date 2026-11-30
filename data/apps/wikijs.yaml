@@ -1,30 +1,48 @@
 id: wikijs
-name: Wiki.js
+name: Wiki.js 2.x
 category: Wiki
 repo: https://github.com/requarks/wiki
 images:
 - requarks/wiki
 - ghcr.io/requarks/wiki
+- lscr.io/linuxserver/wikijs
 calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - graph.requarks.io
+  block: false
+  sends: GraphQL mutations to https://graph.requarks.io with a random clientId (UUID), Wiki.js version, platform (LINUX/WINDOWS/MACOS),
+    OS type+release, CPU architecture, database type and version, Node.js version, plus event category/action/label (setup
+    steps, unhandled errors)
+  frequency: on setup events and unhandled errors while telemetry is enabled; the setup wizard's 'Allow Telemetry' box is
+    pre-checked
+  optout:
+    ui:
+    - Uncheck 'Allow Telemetry' during setup, or Administration > Utilities > Telemetry > disable
+    config:
+    - 'telemetry.isEnabled: false (stored in the DB config); offline: true in config.yml disables all outbound calls'
+  sources:
+  - https://raw.githubusercontent.com/requarks/wiki/v2.5.307/server/core/telemetry.js
+  - https://raw.githubusercontent.com/requarks/wiki/v2.5.307/server/setup.js
+  - https://raw.githubusercontent.com/requarks/wiki/v2.5.307/client/components/setup.vue
+  - https://raw.githubusercontent.com/requarks/wiki/v2.5.307/server/app/data.yml
+  - https://docs.requarks.io/install/config
 - type: update_check
   default: 'on'
   destinations:
   - graph.requarks.io
-  sends: Fetches latest file/locale/version updates
-  frequency: periodic
+  block: false
+  sends: GraphQL checkForUpdates(channel, version) query with the running version and release channel; a separate daily job
+    syncs locale strings from the same endpoint
+  frequency: 'at start-up and every 24 hours (jobs syncGraphUpdates / syncGraphLocales), skipped when offline: true'
   optout:
-    config: 'offline: true in config.yml'
+    config:
+    - 'offline: true in config.yml (or OFFLINE=true)'
   sources:
+  - https://raw.githubusercontent.com/requarks/wiki/v2.5.307/server/jobs/sync-graph-updates.js
+  - https://raw.githubusercontent.com/requarks/wiki/v2.5.307/server/app/data.yml
   - https://docs.requarks.io/install/config
-- type: telemetry
-  default: 'on'
-  destinations:
-  - graph.requarks.io
-  sends: Anonymous telemetry (version, platform) controlled from the admin area
-  frequency: periodic
-  optout:
-    ui: Administration > Utilities > Telemetry > disable
-    config: 'offline: true also prevents outbound requests'
-  sources:
-  - https://docs.requarks.io/install/config
-verified: '2026-11-14'
+verified: '2026-11-30'
+notes: graph.requarks.io also serves locale downloads, so it is not blocklisted. Wiki.js 3.x (branch scarlett) has no telemetry
+  module; its 'analytics' modules are operator-configured site analytics. Findings are from source reading, not a packet capture.
