@@ -4,10 +4,11 @@ category: Social
 repo: https://github.com/misskey-dev/misskey
 images:
 - misskey/misskey
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/misskey-dev/misskey/develop/.config/example.yml
-- https://github.com/search?q=repo%3Amisskey-dev%2Fmisskey+telemetry&type=code
-- https://github.com/search?q=repo%3Amisskey-dev%2Fmisskey+posthog&type=code
-notes: No telemetry; Sentry is optional and off unless you configure a DSN.
+- https://github.com/misskey-dev/misskey/blob/HEAD/packages/frontend/src/telemetry.ts
+notes: No telemetry; Sentry is optional and off unless you configure a DSN. Frontend Sentry only when the instance admin configures
+  sentryForFrontend. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

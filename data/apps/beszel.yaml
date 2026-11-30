@@ -5,10 +5,10 @@ repo: https://github.com/henrygd/beszel
 images:
 - henrygd/beszel
 - henrygd/beszel-agent
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/henrygd/beszel/main/readme.md
-- https://github.com/search?q=repo%3Ahenrygd%2Fbeszel+telemetry&type=code
-- https://github.com/search?q=repo%3Ahenrygd%2Fbeszel+posthog&type=code
-notes: No telemetry found.
+- https://github.com/henrygd/beszel/blob/HEAD/go.mod
+notes: No telemetry found. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

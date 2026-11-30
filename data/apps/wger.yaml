@@ -4,10 +4,10 @@ category: Fitness
 repo: https://github.com/wger-project/wger
 images:
 - wger/server
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/wger-project/wger/master/settings/settings_global.py
-- https://github.com/search?q=repo%3Awger-project%2Fwger+telemetry&type=code
-- https://github.com/search?q=repo%3Awger-project%2Fwger+posthog&type=code
-notes: No telemetry settings found; exercise database sync with wger.de is optional.
+- https://github.com/wger-project/wger/blob/HEAD/manage.py
+notes: No telemetry settings found; exercise database sync with wger.de is optional. Re-verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

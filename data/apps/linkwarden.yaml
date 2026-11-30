@@ -4,10 +4,11 @@ category: Bookmarks
 repo: https://github.com/linkwarden/linkwarden
 images:
 - ghcr.io/linkwarden/linkwarden
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/linkwarden/linkwarden/main/.env.sample
-- https://github.com/search?q=repo%3Alinkwarden%2Flinkwarden+telemetry&type=code
-- https://github.com/search?q=repo%3Alinkwarden%2Flinkwarden+posthog&type=code
-notes: No telemetry found in .env.sample. Archiving fetches the pages you save.
+- https://github.com/linkwarden/linkwarden/blob/HEAD/packages/router/config.tsx
+notes: No telemetry found in .env.sample. Archiving fetches the pages you save. PostHog only with POSTHOG_KEY/POSTHOG_HOST
+  set. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

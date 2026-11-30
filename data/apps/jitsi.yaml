@@ -7,10 +7,10 @@ images:
 - jitsi/prosody
 - jitsi/jicofo
 - jitsi/jvb
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/jitsi/docker-jitsi-meet/master/env.example
-- https://github.com/search?q=repo%3Ajitsi%2Fdocker-jitsi-meet+telemetry&type=code
-- https://github.com/search?q=repo%3Ajitsi%2Fdocker-jitsi-meet+posthog&type=code
-notes: Analytics integrations (rtcstats, Amplitude, Google Analytics) are all commented out/off by default.
+- https://github.com/jitsi/docker-jitsi-meet/blob/HEAD/docker-compose.yml
+notes: Analytics integrations (rtcstats, Amplitude, Google Analytics) are all commented out/off by default. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

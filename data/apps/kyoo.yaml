@@ -8,7 +8,8 @@ calls: []
 sources:
 - https://github.com/zoriya/Kyoo/blob/master/.env.example
 - https://github.com/zoriya/Kyoo/blob/master/api/src/otel.ts
-- https://github.com/search?q=repo%3Azoriya%2FKyoo+analytics&type=code
+- https://github.com/zoriya/Kyoo/blob/HEAD/auth/go.mod
 notes: No vendor telemetry or analytics found. OpenTelemetry export is only active when you set OTEL_EXPORTER_OTLP_ENDPOINT
   (commented out in .env.example). The scanner queries the metadata providers you configure (e.g. TMDB, AniList). Code-search
-  evidence, not a network capture.
+  evidence, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

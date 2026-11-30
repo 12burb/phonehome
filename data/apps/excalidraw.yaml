@@ -4,10 +4,11 @@ category: Diagrams
 repo: https://github.com/excalidraw/excalidraw
 images:
 - excalidraw/excalidraw
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/excalidraw/excalidraw/master/.env.production
-- https://github.com/search?q=repo%3Aexcalidraw%2Fexcalidraw+ENABLE_TRACKING&type=code
+- https://github.com/excalidraw/excalidraw/blob/HEAD/.env.production
 notes: VITE_APP_ENABLE_TRACKING=false in .env.production, so the Docker image ships without analytics; the hosted excalidraw.com
-  build enables it.
+  build enables it. VITE_APP_ENABLE_TRACKING=false in the shipped production env. Re-verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

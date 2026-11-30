@@ -26,6 +26,7 @@ calls:
   - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/librephotos/settings/production.py
   - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/api/error_reports/capture.py
 sources:
-- https://github.com/search?q=repo%3ALibrePhotos%2Flibrephotos+posthog&type=code
+- https://github.com/LibrePhotos/librephotos/blob/HEAD/package.json
 notes: 'No analytics found (posthog: 0). Face/geo/caption models are downloaded on first use from the project''s own hosting
-  as part of normal operation. Findings are from source reading, not a packet capture.'
+  as part of normal operation. Findings are from source reading, not a packet capture. Re-verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

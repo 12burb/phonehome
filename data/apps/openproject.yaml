@@ -26,8 +26,8 @@ calls:
   - https://github.com/opf/openproject/blob/dev/config/constants/settings/definition.rb
   - https://github.com/opf/openproject/blob/dev/docs/installation-and-operations/configuration/README.md
 notes: The badge request is made by the browser, not the server. No other telemetry found in code search. Enterprise token
-  validation contacts OpenProject only if you add a token. Findings are from source reading, not a packet capture.
+  validation contacts OpenProject only if you add a token. Findings are from source reading, not a packet capture. Re-verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
 sources:
 - https://raw.githubusercontent.com/opf/openproject/dev/config/configuration.yml.example
-- https://github.com/search?q=repo%3Aopf%2Fopenproject+telemetry&type=code
-- https://github.com/search?q=repo%3Aopf%2Fopenproject+posthog&type=code
+- https://github.com/opf/openproject/blob/HEAD/Gemfile

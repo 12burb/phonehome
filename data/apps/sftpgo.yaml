@@ -4,10 +4,10 @@ category: Files
 repo: https://github.com/drakkan/sftpgo
 images:
 - drakkan/sftpgo
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/drakkan/sftpgo/main/sftpgo.json
-- https://github.com/search?q=repo%3Adrakkan%2Fsftpgo+telemetry&type=code
-- https://github.com/search?q=repo%3Adrakkan%2Fsftpgo+analytics&type=code
-notes: The "telemetry" package is a local metrics/health HTTP endpoint for the operator, not a phone-home.
+- https://github.com/drakkan/sftpgo/blob/HEAD/go.mod
+notes: The "telemetry" package is a local metrics/health HTTP endpoint for the operator, not a phone-home. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

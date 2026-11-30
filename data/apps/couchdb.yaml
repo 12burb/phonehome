@@ -5,10 +5,10 @@ repo: https://github.com/apache/couchdb
 images:
 - couchdb
 - apache/couchdb
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/apache/couchdb/main/rel/overlay/etc/default.ini
-- https://github.com/search?q=repo%3Aapache%2Fcouchdb+telemetry&type=code
-- https://github.com/search?q=repo%3Aapache%2Fcouchdb+analytics&type=code
-notes: No telemetry or update-check code found.
+- https://github.com/apache/couchdb/blob/HEAD/mix.exs
+notes: No telemetry or update-check code found. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

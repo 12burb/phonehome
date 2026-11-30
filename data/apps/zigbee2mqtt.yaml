@@ -5,10 +5,10 @@ repo: https://github.com/Koenkk/zigbee2mqtt
 images:
 - koenkk/zigbee2mqtt
 - ghcr.io/koenkk/zigbee2mqtt
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/Koenkk/zigbee2mqtt/master/data/configuration.example.yaml
-- https://github.com/search?q=repo%3AKoenkk%2Fzigbee2mqtt+telemetry&type=code
-- https://github.com/search?q=repo%3AKoenkk%2Fzigbee2mqtt+posthog&type=code
-notes: No telemetry found.
+- https://github.com/Koenkk/zigbee2mqtt/blob/HEAD/lib/extension/otaUpdate.ts
+notes: No telemetry found. ota_update checks query device-firmware indexes, which are the feature's purpose. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

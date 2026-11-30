@@ -5,10 +5,10 @@ repo: https://github.com/esphome/esphome
 images:
 - ghcr.io/esphome/esphome
 - esphome/esphome
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/esphome/esphome/dev/esphome/const.py
-- https://github.com/search?q=repo%3Aesphome%2Fesphome+telemetry&type=code
-- https://github.com/search?q=repo%3Aesphome%2Fesphome+posthog&type=code
-notes: No telemetry found in the core constants.
+- https://github.com/esphome/esphome/blob/HEAD/pyproject.toml
+notes: No telemetry found in the core constants. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

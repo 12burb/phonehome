@@ -4,10 +4,13 @@ category: PaaS
 repo: https://github.com/Dokploy/dokploy
 images:
 - dokploy/dokploy
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/Dokploy/dokploy/canary/packages/server/src/utils/tracking/posthog.ts
-- https://github.com/search?q=repo%3ADokploy%2Fdokploy+telemetry&type=code
-- https://github.com/search?q=repo%3ADokploy%2Fdokploy+posthog&type=code
-notes: PostHog key is only used when IS_CLOUD is set; self-hosted instances send nothing (getPostHogKey returns null).
+- https://github.com/Dokploy/dokploy/blob/HEAD/packages/server/src/utils/tracking/posthog.ts
+- https://github.com/Dokploy/dokploy/blob/HEAD/apps/dokploy/components/shared/analytics.tsx
+notes: PostHog key is only used when IS_CLOUD is set; self-hosted instances send nothing (getPostHogKey returns null). The
+  hard-coded PostHog key is only used when IS_CLOUD is set (Dokploy Cloud); self-hosted builds do not initialise PostHog.
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

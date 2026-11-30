@@ -38,7 +38,7 @@ calls:
   - https://raw.githubusercontent.com/owncast/owncast/develop/web/pages/admin/upgrade.tsx
 sources:
 - https://raw.githubusercontent.com/owncast/owncast/develop/README.md
-- https://github.com/search?q=repo%3Aowncast%2Fowncast+telemetry&type=code
-- https://github.com/search?q=repo%3Aowncast%2Fowncast+posthog&type=code
+- https://github.com/owncast/owncast/blob/HEAD/go.mod
 notes: No analytics or usage telemetry found (telemetry/posthog searches). The only outbound calls are the opt-in directory
-  listing and the admin-page release check. Findings are from source reading, not a packet capture.
+  listing and the admin-page release check. Findings are from source reading, not a packet capture. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

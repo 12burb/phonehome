@@ -5,11 +5,12 @@ repo: https://github.com/baptisteArno/typebot.io
 images:
 - baptistearno/typebot-builder
 - baptistearno/typebot-viewer
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/baptisteArno/typebot.io/main/packages/env/src/index.ts
 - https://raw.githubusercontent.com/baptisteArno/typebot.io/main/packages/telemetry/src/trackEvents.ts
-- https://github.com/search?q=repo%3AbaptisteArno%2Ftypebot.io+telemetry&type=code
-- https://github.com/search?q=repo%3AbaptisteArno%2Ftypebot.io+posthog&type=code
-notes: PostHog telemetry runs only if you set NEXT_PUBLIC_POSTHOG_KEY; unset by default.
+- https://github.com/baptisteArno/typebot.io/blob/HEAD/apps/builder/package.json
+notes: PostHog telemetry runs only if you set NEXT_PUBLIC_POSTHOG_KEY; unset by default. @typebot.io/telemetry events go to
+  a PostHog key only when configured. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -4,10 +4,10 @@ category: Media
 repo: https://github.com/gotson/komga
 images:
 - gotson/komga
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/gotson/komga/master/komga/src/main/resources/application.yml
-- https://github.com/search?q=repo%3Agotson%2Fkomga+telemetry&type=code
-- https://github.com/search?q=repo%3Agotson%2Fkomga+posthog&type=code
-notes: No telemetry found.
+- https://github.com/gotson/komga/blob/HEAD/next-ui/src/main.ts
+notes: No telemetry found. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -27,8 +27,8 @@ calls:
   - https://github.com/open-wanderer/wanderer/blob/main/docker-compose.yml
 sources:
 - https://github.com/open-wanderer/wanderer/blob/main/docker-compose.yml
-- https://github.com/search?q=repo%3Aopen-wanderer%2Fwanderer+telemetry+OR+analytics+OR+api.github.com&type=code
-- https://github.com/search?q=repo%3Aopen-wanderer%2Fwanderer+api.github.com&type=code
+- https://github.com/open-wanderer/wanderer/blob/HEAD/db/go.mod
 notes: No telemetry, analytics or update check found. The compose file points geocoding, POI and routing at public OSM-community
   servers (which have their own usage policies); switch them to self-hosted instances via the env vars above (a Valhalla service
-  is sketched in the compose file). Code-search evidence, not a network capture.
+  is sketched in the compose file). Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

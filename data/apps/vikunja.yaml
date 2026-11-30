@@ -4,10 +4,26 @@ category: Tasks
 repo: https://github.com/go-vikunja/vikunja
 images:
 - vikunja/vikunja
-verified: '2026-11-20'
-calls: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'off'
+  destinations:
+  - o1047380.ingest.sentry.io
+  sends: Backend and frontend errors to the vendor's Sentry project (DSN ships as the default) when sentry.enabled / sentry.frontendenabled
+    are turned on
+  frequency: on error when enabled
+  optout:
+    config:
+    - 'sentry.enabled: false (default)'
+    env:
+    - VIKUNJA_SENTRY_ENABLED=false
+  sources:
+  - https://github.com/go-vikunja/vikunja/blob/HEAD/config-raw.json
+  - https://github.com/go-vikunja/vikunja/blob/HEAD/pkg/config/config.go
 sources:
 - https://raw.githubusercontent.com/go-vikunja/vikunja/main/config-raw.json
-- https://github.com/search?q=repo%3Ago-vikunja%2Fvikunja+telemetry&type=code
+- https://github.com/go-vikunja/vikunja/blob/HEAD/go.mod
 notes: Sentry error reporting (API and frontend) ships with upstream DSNs but is disabled by default (sentry.enabled / sentry.frontendenabled
-  = false).
+  = false). Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture. Vendor Sentry DSNs are the defaults but reporting is off unless enabled.

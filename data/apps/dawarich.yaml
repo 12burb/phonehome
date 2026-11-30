@@ -5,15 +5,30 @@ repo: https://github.com/Freika/dawarich
 images:
 - freikin/dawarich
 verified: '2026-11-30'
-calls: []
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - eu.i.posthog.com
+  block: false
+  sends: PostHog browser analytics with the vendor's project key (page views, events) when POSTHOG_ENABLED=true
+  frequency: per page view when enabled
+  optout:
+    env:
+    - POSTHOG_ENABLED=false
+  sources:
+  - https://github.com/Freika/dawarich/blob/HEAD/app/javascript/posthog.js
+  - https://github.com/Freika/dawarich/blob/HEAD/app/views/layouts/application.html.erb
+  - https://github.com/Freika/dawarich/blob/HEAD/config/initializers/posthog.rb
 sources:
 - https://github.com/Freika/dawarich/blob/master/app/services/check_app_version.rb
 - https://github.com/Freika/dawarich/blob/master/config/schedule.yml
 - https://github.com/Freika/dawarich/blob/master/config/initializers/01_constants.rb
 - https://github.com/Freika/dawarich/blob/master/app/services/supporter/verify_email.rb
-- https://github.com/search?q=repo%3AFreika%2Fdawarich+telemetry+path%3Aapp&type=code
-notes: No telemetry or analytics found. A 6-hourly GitHub tag lookup (api.github.com/repos/Freika/dawarich/tags) exists in
-  code but returns early when RAILS_ENV=production, which the Docker image uses, so it does not run on normal installs. Sentry
-  is active only if you set SENTRY_DSN; reverse geocoding goes to the Photon/Nominatim/Geoapify/LocationIQ provider you configure
-  (none by default). verify.dawarich.app is contacted only when you enter a supporter email. Code-search evidence, not a network
-  capture.
+- https://github.com/Freika/dawarich/blob/HEAD/Gemfile
+notes: A 6-hourly GitHub tag lookup (api.github.com/repos/Freika/dawarich/tags) exists in code but returns early when RAILS_ENV=production,
+  which the Docker image uses, so it does not run on normal installs. Sentry is active only if you set SENTRY_DSN; reverse
+  geocoding goes to the Photon/Nominatim/Geoapify/LocationIQ provider you configure (none by default). verify.dawarich.app
+  is contacted only when you enter a supporter email. Code-search evidence, not a network capture. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture. The
+  vendor PostHog key is baked into posthog.js but the script is only included when POSTHOG_ENABLED=true.

@@ -8,8 +8,8 @@ verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/rundeck/rundeck/main/rundeckapp/grails-app/conf/application.yml
-- https://github.com/search?q=repo%3Arundeck%2Frundeck+analytics&type=code
-- https://github.com/search?q=repo%3Arundeck%2Frundeck+api.rundeck.com&type=code
+- https://github.com/rundeck/rundeck/blob/HEAD/build.gradle
 notes: No analytics or update-check code found in the open-source tree. The default Content-Security-Policy whitelists content/data.analytics.rundeck.com
   and api.rundeck.com, but the only api.rundeck.com use is the plugin-repository browser (user-triggered downloads); the analytics
-  hosts appear to be for the commercial edition. Code-search evidence, not a network capture.
+  hosts appear to be for the commercial edition. Code-search evidence, not a network capture. Re-verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

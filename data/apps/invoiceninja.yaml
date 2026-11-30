@@ -21,7 +21,7 @@ calls:
   - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/app/Console/Kernel.php
 notes: White-label licence checks only run when a licence is entered. The same job also normalises local data; it posts nothing.
   The optional hosted PDF generator shares this host, so blocking it is only safe with PDF_GENERATOR=snappdf/phantom. No telemetry/analytics
-  code found beyond the version check (code search).
+  code found beyond the version check (code search). Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.
 sources:
-- https://github.com/search?q=repo%3Ainvoiceninja%2Finvoiceninja+telemetry&type=code
-- https://github.com/search?q=repo%3Ainvoiceninja%2Finvoiceninja+posthog&type=code
+- https://github.com/invoiceninja/invoiceninja/blob/HEAD/package.json

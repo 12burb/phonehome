@@ -5,10 +5,10 @@ repo: https://github.com/TwiN/gatus
 images:
 - twinproduction/gatus
 - ghcr.io/twin/gatus
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/TwiN/gatus/master/config.yaml
-- https://github.com/search?q=repo%3ATwiN%2Fgatus+telemetry&type=code
-- https://github.com/search?q=repo%3ATwiN%2Fgatus+posthog&type=code
-notes: No telemetry found; it only probes the endpoints you configure.
+- https://github.com/TwiN/gatus/blob/HEAD/go.mod
+notes: No telemetry found; it only probes the endpoints you configure. Re-verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

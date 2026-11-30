@@ -4,10 +4,10 @@ category: Social
 repo: https://github.com/LemmyNet/lemmy
 images:
 - dessalines/lemmy
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/LemmyNet/lemmy/main/config/defaults.hjson
-- https://github.com/search?q=repo%3ALemmyNet%2Flemmy+telemetry&type=code
-- https://github.com/search?q=repo%3ALemmyNet%2Flemmy+posthog&type=code
-notes: No telemetry found; federation traffic only.
+- https://github.com/LemmyNet/lemmy/blob/HEAD/docker/lemmy.hjson
+notes: No telemetry found; federation traffic only. Only an optional opentelemetry_url for your own collector. Re-verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

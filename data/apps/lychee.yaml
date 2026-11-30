@@ -51,8 +51,8 @@ calls:
   - https://github.com/LycheeOrg/Lychee/blob/master/config/urls.php
 sources:
 - https://raw.githubusercontent.com/LycheeOrg/Lychee/master/.env.example
-- https://github.com/search?q=repo%3ALycheeOrg%2FLychee+telemetry&type=code
-- https://github.com/search?q=repo%3ALycheeOrg%2FLychee+posthog&type=code
+- https://github.com/LycheeOrg/Lychee/blob/HEAD/.env.example
 notes: No telemetry or analytics found. The security-advisory lookup is on by default; the release update check needs both
   UPDATE_CHECK_ENABLED (default true) and the check_for_updates setting (default off). Findings are from source reading, not
-  a packet capture.
+  a packet capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

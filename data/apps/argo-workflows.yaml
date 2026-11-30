@@ -9,7 +9,7 @@ verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/argoproj/argo-workflows/main/docs/telemetry-configuration.md
-- https://github.com/search?q=repo%3Aargoproj%2Fargo-workflows+posthog&type=code
-- https://github.com/search?q=repo%3Aargoproj%2Fargo-workflows+telemetry&type=code
+- https://github.com/argoproj/argo-workflows/blob/HEAD/go.mod
 notes: The many 'telemetry' hits are the operator-configured OpenTelemetry traces/metrics/logs documentation; no vendor destination
-  or usage reporting found. Code-search evidence, not a network capture.
+  or usage reporting found. Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -4,12 +4,12 @@ category: Backend
 repo: https://github.com/appwrite/appwrite
 images:
 - appwrite/appwrite
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/appwrite/appwrite/main/.env
 - https://raw.githubusercontent.com/appwrite/appwrite/main/app/config/variables.php
-- https://github.com/search?q=repo%3Aappwrite%2Fappwrite+telemetry&type=code
-- https://github.com/search?q=repo%3Aappwrite%2Fappwrite+posthog&type=code
+- https://github.com/appwrite/appwrite/blob/HEAD/.env
 notes: No vendor telemetry found; _APP_USAGE_STATS feeds its own internal usage dashboards (ClickHouse), and the stats queues
-  are disabled for the self-hosted edition.
+  are disabled for the self-hosted edition. _APP_USAGE_STATS is internal usage metering, not vendor telemetry. Re-verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

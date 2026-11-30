@@ -9,11 +9,8 @@ verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/operator-manual/argocd-cmd-params-cm.yaml
-- https://github.com/search?q=repo%3Aargoproj%2Fargo-cd+telemetry&type=code
-- https://github.com/search?q=repo%3Aargoproj%2Fargo-cd+analytics&type=code
-- https://github.com/search?q=repo%3Aargoproj%2Fargo-cd+posthog&type=code
-- https://github.com/search?q=repo%3Aargoproj%2Fargo-cd+segment&type=code
-- https://github.com/search?q=repo%3Aargoproj%2Fargo-cd+%22usage+statistics%22&type=code
+- https://github.com/argoproj/argo-cd/blob/HEAD/go.mod
 notes: No telemetry found; the only "telemetry" options are operator-configured OpenTelemetry exporters (argocd-cmd-params-cm).
-  Code search finds no vendor telemetry (segment hits are path-segment code/docs). Argo CD only talks to the Git/Helm/OCI
-  sources and clusters you configure. Code-search evidence, not a network capture.
+  Argo CD only talks to the Git/Helm/OCI sources and clusters you configure. Code-search evidence, not a network capture.
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

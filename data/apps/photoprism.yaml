@@ -4,11 +4,11 @@ category: Photos
 repo: https://github.com/photoprism/photoprism
 images:
 - photoprism/photoprism
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/photoprism/photoprism/develop/internal/config/flags.go
-- https://github.com/search?q=repo%3Aphotoprism%2Fphotoprism+telemetry&type=code
-- https://github.com/search?q=repo%3Aphotoprism%2Fphotoprism+posthog&type=code
+- https://github.com/photoprism/photoprism/blob/HEAD/go.mod
 notes: No telemetry flag found in the server configuration; map tiles and reverse geocoding use PhotoPrism-run services when
-  those features are used.
+  those features are used. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

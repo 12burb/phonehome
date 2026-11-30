@@ -4,10 +4,10 @@ category: Feeds
 repo: https://github.com/DIYgod/RSSHub
 images:
 - diygod/rsshub
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/DIYgod/RSSHub/master/lib/config.ts
-- https://github.com/search?q=repo%3ADIYgod%2FRSSHub+telemetry&type=code
-- https://github.com/search?q=repo%3ADIYgod%2FRSSHub+posthog&type=code
-notes: Only operator-configured OpenTelemetry exporters; no vendor telemetry found.
+- https://github.com/DIYgod/RSSHub/blob/HEAD/lib/app.ts
+notes: Only operator-configured OpenTelemetry exporters; no vendor telemetry found. Re-verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

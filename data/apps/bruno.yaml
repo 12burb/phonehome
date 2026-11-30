@@ -3,10 +3,11 @@ name: Bruno
 category: Dev tools
 repo: https://github.com/usebruno/bruno
 images: []
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/usebruno/bruno/main/readme.md
-- https://github.com/search?q=repo%3Ausebruno%2Fbruno+telemetry&type=code
-- https://github.com/search?q=repo%3Ausebruno%2Fbruno+posthog&type=code
-notes: Desktop API client; README states no telemetry/cloud sync. Not a server app.
+- https://github.com/usebruno/bruno/blob/HEAD/packages/bruno-electron/src/index.js
+notes: Desktop API client; README states no telemetry/cloud sync. Not a server app. PostHog is used by the desktop Electron
+  app, not the self-hosted components. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

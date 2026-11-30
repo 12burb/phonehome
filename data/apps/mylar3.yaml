@@ -23,6 +23,7 @@ calls:
   - https://raw.githubusercontent.com/mylar3/mylar3/master/mylar/versioncheck.py
   - https://raw.githubusercontent.com/mylar3/mylar3/master/mylar/config.py
 sources:
-- https://github.com/search?q=repo%3Amylar3%2Fmylar3+posthog&type=code
+- https://github.com/mylar3/mylar3/blob/HEAD/lib/rarfile/setup.py
 notes: 'No telemetry or analytics found (posthog: 0). ComicVine/metadata lookups use your own API key. Findings are from source
-  reading, not a packet capture.'
+  reading, not a packet capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.'

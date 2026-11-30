@@ -4,10 +4,10 @@ category: Photos
 repo: https://github.com/ente/ente
 images:
 - ghcr.io/ente-io/server
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/ente/ente/main/server/configurations/local.yaml
-- https://github.com/search?q=repo%3Aente%2Fente+telemetry&type=code
-- https://github.com/search?q=repo%3Aente%2Fente+posthog&type=code
-notes: No telemetry found in the server configuration.
+- https://github.com/ente/ente/blob/HEAD/cli/go.mod
+notes: No telemetry found in the server configuration. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.
