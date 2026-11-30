@@ -1,0 +1,13 @@
+id: go2rtc
+name: go2rtc
+category: Media
+repo: https://github.com/AlexxIT/go2rtc
+images:
+- alexxit/go2rtc
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3AAlexxIT%2Fgo2rtc+telemetry&type=code
+- https://github.com/search?q=repo%3AAlexxIT%2Fgo2rtc+api.github.com&type=code
+notes: No telemetry or update checks found; stream sources are only the ones you configure. Code-search evidence, not a network
+  capture.

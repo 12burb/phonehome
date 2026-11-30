@@ -1,0 +1,12 @@
+id: mediamtx
+name: MediaMTX
+category: Media
+repo: https://github.com/bluenviron/mediamtx
+images:
+- bluenviron/mediamtx
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Abluenviron%2Fmediamtx+telemetry&type=code
+- https://github.com/search?q=repo%3Abluenviron%2Fmediamtx+api.github.com&type=code
+notes: No telemetry, analytics or update checks found. Code-search evidence, not a network capture.

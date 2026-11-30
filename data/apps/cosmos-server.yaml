@@ -1,0 +1,39 @@
+id: cosmos-server
+name: Cosmos Cloud (Cosmos-Server)
+category: Home server OS
+repo: https://github.com/azukaar/Cosmos-Server
+images:
+- azukaar/cosmos-server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - cosmos-cloud.io
+  block: false
+  sends: GET https://cosmos-cloud.io/update-check/cosmos/server?c=<unix time>&version=<running version>; reply drives the
+    'new version' banner (major/minor bumps only)
+  frequency: daily at HH:15, where HH is derived from a hash of the hostname (1-23)
+  optout:
+    ui:
+    - No setting; block cosmos-cloud.io if you do not use Cosmos Cloud features
+  sources:
+  - https://github.com/azukaar/Cosmos-Server/blob/master/src/CRON.go
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/azukaar/cosmos-server/releases (release feed) and, if newer, the release binary;
+    Pro licences query api.cosmos-cloud.io/proupdates instead
+  frequency: daily at 02:00, only when AutoUpdate is on and Cosmos is not running in a container (containers skip the server
+    self-update)
+  optout:
+    config:
+    - 'AutoUpdate: false in cosmos.config.json'
+  sources:
+  - https://github.com/azukaar/Cosmos-Server/blob/master/src/CRON.go
+  - https://github.com/azukaar/Cosmos-Server/blob/master/src/update.go
+notes: The daily licence check (ProcessLicence) returns immediately unless a Cosmos Pro licence is configured. Container image
+  update checks query your configured registries. The cosmos-cloud.io host also serves the vendor site and Pro features, so
+  it is not blocklisted automatically. Findings are from source reading, not a packet capture.

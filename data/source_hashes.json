@@ -195,6 +195,14 @@
   "fp": "c564a8112926d252",
   "lines": 8
  },
+ "https://github.com/azukaar/Cosmos-Server/blob/master/src/CRON.go": {
+  "fp": "6879e15776ff54ca",
+  "lines": 8
+ },
+ "https://github.com/azukaar/Cosmos-Server/blob/master/src/update.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/domoticz/domoticz/blob/development/main/SQLHelper.cpp": {
   "fp": "fede2e9aa664ae89",
   "lines": 42

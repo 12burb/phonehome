@@ -1,0 +1,13 @@
+id: motioneye
+name: motionEye
+category: Media
+repo: https://github.com/motioneye-project/motioneye
+images:
+- ccrisan/motioneye
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Amotioneye-project%2Fmotioneye+telemetry&type=code
+- https://github.com/search?q=repo%3Amotioneye-project%2Fmotioneye+analytics&type=code
+notes: No telemetry or analytics found. Upload-to-cloud features (Google Drive, Dropbox, etc.) are opt-in per camera. Code-search
+  evidence, not a network capture.
