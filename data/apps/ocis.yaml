@@ -4,10 +4,10 @@ category: Files
 repo: https://github.com/owncloud/ocis
 images:
 - owncloud/ocis
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aowncloud%2Focis+telemetry&type=code
-- https://github.com/search?q=repo%3Aowncloud%2Focis+update.owncloud&type=code
+- https://github.com/owncloud/ocis/blob/HEAD/ocis/pkg/command/root.go
 notes: Only operator-configured OpenTelemetry tracing; no vendor telemetry or update check found. Based on a code search of
-  the upstream repo, not a network capture.
+  the upstream repo, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

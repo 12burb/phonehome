@@ -6,6 +6,8 @@ images: []
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/minthcm/minthcm/blob/HEAD/CODE_OF_CONDUCT.md
+- https://github.com/minthcm/minthcm/blob/HEAD/legacy/ModuleInstall/PackageManager/PackageManager.php
 notes: SuiteCRM-derived package-manager depot checks are admin-triggered. No telemetry or update check found. Verified 2026-11-30
-  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture. Package
+  manager update checks are admin-triggered. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

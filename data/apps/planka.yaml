@@ -4,10 +4,9 @@ category: Kanban
 repo: https://github.com/plankanban/planka
 images:
 - ghcr.io/plankanban/planka
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/plankanban/planka/master/docker-compose.yml
-- https://github.com/search?q=repo%3Aplankanban%2Fplanka+telemetry&type=code
-- https://github.com/search?q=repo%3Aplankanban%2Fplanka+posthog&type=code
-notes: No telemetry found in the compose configuration.
+- https://github.com/plankanban/planka/blob/HEAD/package.json
+notes: No telemetry found in the compose configuration. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

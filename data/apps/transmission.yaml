@@ -8,8 +8,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Atransmission%2Ftransmission+posthog&type=code
-- https://github.com/search?q=repo%3Atransmission%2Ftransmission+%22usage+statistics%22&type=code
+- https://github.com/transmission/transmission/blob/HEAD/CMakeLists.txt
 notes: No telemetry or update check in transmission-daemon; 'usage statistics' hits are the local stats window. Peer/tracker/DHT
   traffic and any blocklist URL you configure are not vendor telemetry (the macOS app's Sparkle updater is desktop-only).
-  Code-search evidence, not a network capture.
+  Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

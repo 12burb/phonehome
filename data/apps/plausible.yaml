@@ -5,10 +5,9 @@ repo: https://github.com/plausible/analytics
 images:
 - ghcr.io/plausible/community-edition
 - plausible/analytics
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/plausible/community-edition/v3.0.1/README.md
-- https://github.com/search?q=repo%3Aplausible%2Fanalytics+telemetry&type=code
-- https://github.com/search?q=repo%3Aplausible%2Fanalytics+posthog&type=code
-notes: No telemetry found in the server or the CE install guide.
+- https://github.com/plausible/analytics/blob/HEAD/mix.exs
+notes: No telemetry found in the server or the CE install guide. Re-verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

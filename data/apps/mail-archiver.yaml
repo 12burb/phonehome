@@ -5,8 +5,20 @@ repo: https://github.com/s1t5/mail-archiver
 images:
 - s1t5/mailarchiver
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/s1t5/mail-archiver/blob/HEAD/docker-compose.yml
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Fetches release notes/latest version from the GitHub API (server IP only)
+  frequency: every 6 hours (UpdateCheckIntervalHours)
+  optout:
+    config:
+    - '"ReleaseNotes": {"Enabled": false} in appsettings.json'
+  sources:
+  - https://github.com/s1t5/mail-archiver/blob/HEAD/Models/ReleaseNotesOptions.cs
+  - https://github.com/s1t5/mail-archiver/blob/HEAD/appsettings.json
+notes: Previously recorded as clean; corrected after a local source audit.  Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture. Re-verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

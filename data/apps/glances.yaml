@@ -7,8 +7,6 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Anicolargo%2Fglances+posthog&type=code
-- https://github.com/search?q=repo%3Anicolargo%2Fglances+analytics&type=code
-- https://github.com/search?q=repo%3Anicolargo%2Fglances+telemetry&type=code
-notes: Code search finds no analytics or vendor telemetry; 'telemetry' hits are GPU sensor docs. Optional exporters (InfluxDB,
-  MQTT, etc.) only send to operator-configured targets. Code-search evidence, not a network capture.
+- https://github.com/nicolargo/glances/blob/HEAD/glances/__init__.py
+notes: only send to operator-configured targets. Code-search evidence, not a network capture. Re-verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

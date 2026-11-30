@@ -7,7 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Acrazy-max%2Fdiun+telemetry&type=code
-- https://github.com/search?q=repo%3Acrazy-max%2Fdiun+posthog&type=code
+- https://github.com/crazy-max/diun/blob/HEAD/go.mod
 notes: No telemetry found; 'telemetry' hits are OpenTelemetry modules pulled in as indirect Go dependencies. Registry polling
-  and notifications are the app's function. Code-search evidence, not a network capture.
+  and notifications are the app's function. Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

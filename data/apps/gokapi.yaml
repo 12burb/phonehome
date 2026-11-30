@@ -8,7 +8,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3AForceu%2FGokapi+telemetry&type=code
-- https://github.com/search?q=repo%3AForceu%2FGokapi+api.github.com&type=code
+- https://github.com/Forceu/Gokapi/blob/HEAD/go.mod
 notes: No telemetry or runtime update check found; the only GitHub API call is in a build-time changelog generator. Cloud
-  storage (S3/Backblaze) is used only if you configure it. Code-search evidence, not a network capture.
+  storage (S3/Backblaze) is used only if you configure it. Code-search evidence, not a network capture. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

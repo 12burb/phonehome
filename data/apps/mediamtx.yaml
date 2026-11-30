@@ -7,6 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Abluenviron%2Fmediamtx+telemetry&type=code
-- https://github.com/search?q=repo%3Abluenviron%2Fmediamtx+api.github.com&type=code
-notes: No telemetry, analytics or update checks found. Code-search evidence, not a network capture.
+- https://github.com/bluenviron/mediamtx/blob/HEAD/internal/core/core.go
+- https://github.com/bluenviron/mediamtx/blob/HEAD/internal/upgrade/check_version.go
+notes: No telemetry, analytics or update checks found. Code-search evidence, not a network capture. Version check runs only
+  with the --check-version CLI flag. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

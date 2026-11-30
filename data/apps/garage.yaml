@@ -4,10 +4,10 @@ category: Storage
 repo: https://github.com/deuxfleurs-org/garage
 images:
 - dxflrs/garage
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Adeuxfleurs-org%2Fgarage+telemetry&type=code
-- https://github.com/search?q=repo%3Adeuxfleurs-org%2Fgarage+analytics&type=code
+- https://github.com/deuxfleurs-org/garage/blob/HEAD/Cargo.toml
 notes: Only operator-configured OpenTelemetry/Prometheus endpoints; no vendor telemetry found. Based on a code search of the
-  upstream repo, not a network capture.
+  upstream repo, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

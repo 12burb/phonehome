@@ -8,10 +8,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aprocessone%2Fejabberd+telemetry&type=code
-- https://github.com/search?q=repo%3Aprocessone%2Fejabberd+analytics&type=code
-- https://github.com/search?q=repo%3Aprocessone%2Fejabberd+api.github.com&type=code
+- https://github.com/processone/ejabberd/blob/HEAD/mix.exs
 notes: No telemetry, analytics or update check found by a local grep of the repository. The ejabberd-contrib module manager
   (ext_mod) queries api.github.com only when an admin runs modules_update_specs/module_install. Federation (s2s), STUN/TURN
   and push gateways contact only the servers you configure or that your users federate with. Source reading, not a network
-  capture.
+  capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

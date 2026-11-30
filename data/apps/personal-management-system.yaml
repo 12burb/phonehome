@@ -6,6 +6,7 @@ images: []
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/Volmarg/personal-management-system/blob/HEAD/docker/php-fpm/Dockerfile
+- https://github.com/Volmarg/personal-management-system/blob/HEAD/composer.json
 notes: GitHub release download only in the Docker build. No telemetry or update check found. Verified 2026-11-30 by a local
-  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

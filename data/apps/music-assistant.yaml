@@ -7,10 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Amusic-assistant%2Fserver+sentry_sdk&type=code
-- https://github.com/search?q=repo%3Amusic-assistant%2Fserver+posthog&type=code
-- https://github.com/search?q=repo%3Amusic-assistant%2Fserver+api.github.com&type=code
-- https://github.com/search?q=repo%3Amusic-assistant%2Fserver+telemetry&type=code
+- https://github.com/music-assistant/server/blob/HEAD/pyproject.toml
 notes: No vendor telemetry, crash reporting or update pings found; 'telemetry' hits are AirPlay clock-sync comments. Music/metadata
   providers (Spotify, MusicBrainz, fanart.tv, etc.) are contacted only for the providers you enable. Code-search evidence,
-  not a network capture.
+  not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

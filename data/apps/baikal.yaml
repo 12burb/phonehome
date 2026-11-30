@@ -4,9 +4,9 @@ category: Calendar
 repo: https://github.com/sabre-io/Baikal
 images:
 - ckulka/baikal
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Asabre-io%2FBaikal+telemetry&type=code
-- https://github.com/search?q=repo%3Asabre-io%2FBaikal+analytics&type=code
-notes: No telemetry code found. Based on a code search of the upstream repo, not a network capture.
+- https://github.com/sabre-io/Baikal/blob/HEAD/composer.json
+notes: No telemetry code found. Based on a code search of the upstream repo, not a network capture. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

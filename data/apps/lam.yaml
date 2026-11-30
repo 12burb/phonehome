@@ -7,8 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3ALDAPAccountManager%2Flam+telemetry&type=code
-- https://github.com/search?q=repo%3ALDAPAccountManager%2Flam+analytics&type=code
-- https://github.com/search?q=repo%3ALDAPAccountManager%2Flam+api.github.com&type=code
+- https://github.com/LDAPAccountManager/lam/blob/HEAD/composer.json
 notes: No telemetry, analytics or update check found. Pro-edition features are a separate product. Code-search evidence, not
-  a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).
+  a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py). Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

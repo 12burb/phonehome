@@ -7,8 +7,6 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Avelero-io%2Fvelero+telemetry&type=code
-- https://github.com/search?q=repo%3Avelero-io%2Fvelero+posthog&type=code
-- https://github.com/search?q=repo%3Avelero-io%2Fvelero+%22usage+statistics%22&type=code
-notes: Code search finds no telemetry, analytics or usage reporting; Velero only contacts the object storage and clusters
-  you configure. Code-search evidence, not a network capture.
+- https://github.com/velero-io/velero/blob/HEAD/go.mod
+notes: ' Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

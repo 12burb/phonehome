@@ -7,8 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Amcuadros%2Fofelia+telemetry&type=code
-- https://github.com/search?q=repo%3Amcuadros%2Fofelia+analytics&type=code
-- https://github.com/search?q=repo%3Amcuadros%2Fofelia+api.github.com&type=code
+- https://github.com/mcuadros/ofelia/blob/HEAD/go.mod
 notes: No telemetry, analytics or update check found. Slack/mail notifications go only to endpoints you configure. Code-search
-  evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).
+  evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py). Re-verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

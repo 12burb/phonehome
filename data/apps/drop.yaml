@@ -7,7 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/Drop-OSS/drop/blob/HEAD/Dockerfile
+- https://github.com/Drop-OSS/drop/blob/HEAD/desktop/main/components/GameOptions/Updates.vue
 notes: 'Server: Nuxt telemetry disabled in the image; GiantBomb/Steam metadata with your keys; update checks live in the desktop
   client. No vendor telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
-  URLs; source reading, not a network capture.'
+  URLs; source reading, not a network capture. Update checks exist only in the desktop client. Re-verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

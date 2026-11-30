@@ -7,8 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Athedevs-network%2Fkutt+telemetry&type=code
-- https://github.com/search?q=repo%3Athedevs-network%2Fkutt+analytics&type=code
+- https://github.com/thedevs-network/kutt/blob/HEAD/package.json
 notes: No telemetry, analytics, error reporting or update check found. The repository moved to thedevs-network/kutt; re-verified
   on 2026-11-30 by a local grep of a shallow clone (no matches for telemetry, analytics, sentry or api.github.com anywhere
-  in the tree). Source reading, not a network capture.
+  in the tree). Source reading, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

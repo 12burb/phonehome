@@ -7,8 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Ak3s-io%2Fk3s+telemetry&type=code
-- https://github.com/search?q=repo%3Ak3s-io%2Fk3s+posthog&type=code
-- https://github.com/search?q=repo%3Ak3s-io%2Fk3s+%22usage+statistics%22&type=code
-notes: Code search finds no vendor telemetry (the only 'telemetry' hits are OpenTelemetry go.mod replacements). The embedded
-  Kubernetes components pull images from the registries you configure. Code-search evidence, not a network capture.
+- https://github.com/k3s-io/k3s/blob/HEAD/go.mod
+notes: The embedded Kubernetes components pull images from the registries you configure. Code-search evidence, not a network
+  capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

@@ -4,10 +4,9 @@ category: Finance
 repo: https://github.com/ghostfolio/ghostfolio
 images:
 - ghostfolio/ghostfolio
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/ghostfolio/ghostfolio/main/.env.example
-- https://github.com/search?q=repo%3Aghostfolio%2Fghostfolio+telemetry&type=code
-- https://github.com/search?q=repo%3Aghostfolio%2Fghostfolio+posthog&type=code
-notes: No telemetry variables found. Market data comes from the providers you enable.
+- https://github.com/ghostfolio/ghostfolio/blob/HEAD/package.json
+notes: No telemetry variables found. Market data comes from the providers you enable. Re-verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -6,6 +6,7 @@ images: []
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/svdc1/mirumoji/blob/HEAD/apps/frontend/Dockerfile
+- https://github.com/svdc1/mirumoji/blob/HEAD/apps/frontend/package.json
 notes: OpenAI only with your key. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
-  plus a sweep of hard-coded external URLs; source reading, not a network capture.
+  plus a sweep of hard-coded external URLs; source reading, not a network capture. Re-verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

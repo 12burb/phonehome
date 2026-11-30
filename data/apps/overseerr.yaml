@@ -5,10 +5,20 @@ repo: https://github.com/sct/overseerr
 images:
 - sctx/overseerr
 - fallenbagel/jellyseerr
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/sct/overseerr/develop/README.md
-- https://github.com/search?q=repo%3Asct%2Foverseerr+telemetry&type=code
-- https://github.com/search?q=repo%3Asct%2Foverseerr+analytics&type=code
-notes: No telemetry or analytics code found; only operator-configured Plex/TMDB/*arr API calls.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET sct/overseerr releases from the GitHub API when the web UI loads the status endpoint (server IP only)
+  frequency: on UI status polls
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/sct/overseerr/blob/HEAD/server/api/github.ts
+  - https://github.com/sct/overseerr/blob/HEAD/server/routes/index.ts
+notes: Previously recorded as clean; corrected after a local source audit. Re-verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

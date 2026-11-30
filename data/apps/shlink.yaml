@@ -4,9 +4,9 @@ category: URL shortener
 repo: https://github.com/shlinkio/shlink
 images:
 - shlinkio/shlink
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Ashlinkio%2Fshlink+telemetry&type=code
-- https://github.com/search?q=repo%3Ashlinkio%2Fshlink+analytics&type=code
-notes: No telemetry or update-check code found.
+- https://github.com/shlinkio/shlink/blob/HEAD/config/autoload/installer.global.php
+notes: No telemetry or update-check code found. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

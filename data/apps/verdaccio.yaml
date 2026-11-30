@@ -7,9 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Averdaccio%2Fverdaccio+telemetry&type=code
-- https://github.com/search?q=repo%3Averdaccio%2Fverdaccio+posthog&type=code
-- https://github.com/search?q=repo%3Averdaccio%2Fverdaccio+analytics&type=code
-notes: Code search finds no telemetry or vendor analytics (the only 'analytics' hit is a changelog note that operators may
-  inject their own scripts into the web UI template). Uplink traffic goes to the configured registry (registry.npmjs.org by
-  default) to proxy packages. Code-search evidence, not a network capture.
+- https://github.com/verdaccio/verdaccio/blob/HEAD/package.json
+notes: Uplink traffic goes to the configured registry (registry.npmjs.org by default) to proxy packages. Code-search evidence,
+  not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

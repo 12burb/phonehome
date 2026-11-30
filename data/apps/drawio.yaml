@@ -4,11 +4,10 @@ category: Diagrams
 repo: https://github.com/jgraph/docker-drawio
 images:
 - jgraph/drawio
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/jgraph/docker-drawio/dev/README.md
-- https://github.com/search?q=repo%3Ajgraph%2Fdocker-drawio+telemetry&type=code
-- https://github.com/search?q=repo%3Ajgraph%2Fdocker-drawio+posthog&type=code
+- https://github.com/jgraph/docker-drawio/blob/HEAD/main/Dockerfile
 notes: No telemetry found; cloud-storage integrations are disabled unless you configure OAuth client IDs, and ?offline=1 disables
-  them fully.
+  them fully. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

@@ -7,7 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Amaybe-finance%2Fmaybe+posthog&type=code
-- https://github.com/search?q=repo%3Amaybe-finance%2Fmaybe+sentry&type=code
+- https://github.com/maybe-finance/maybe/blob/HEAD/Gemfile
 notes: No PostHog or Sentry code found in the open-source repo (archived by the vendor in 2025; self-hosted builds still run).
   Bank sync via Plaid and the Synth/OpenAI providers happen only when you add keys. Code-search evidence, not a network capture.
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

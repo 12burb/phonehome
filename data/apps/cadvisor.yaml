@@ -4,9 +4,9 @@ category: Monitoring
 repo: https://github.com/google/cadvisor
 images:
 - gcr.io/cadvisor/cadvisor
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Agoogle%2Fcadvisor+telemetry&type=code
-- https://github.com/search?q=repo%3Agoogle%2Fcadvisor+analytics&type=code
-notes: No phone-home code found. Based on a code search of the upstream repo, not a network capture.
+- https://github.com/google/cadvisor/blob/HEAD/go.mod
+notes: No phone-home code found. Based on a code search of the upstream repo, not a network capture. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

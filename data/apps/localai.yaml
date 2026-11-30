@@ -5,10 +5,9 @@ repo: https://github.com/mudler/LocalAI
 images:
 - localai/localai
 - quay.io/go-skynet/local-ai
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/mudler/LocalAI/master/README.md
-- https://github.com/search?q=repo%3Amudler%2FLocalAI+telemetry&type=code
-- https://github.com/search?q=repo%3Amudler%2FLocalAI+posthog&type=code
-notes: No telemetry found. Model downloads come from the galleries you select.
+- https://github.com/mudler/LocalAI/blob/HEAD/go.mod
+notes: No telemetry found. Model downloads come from the galleries you select. Re-verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

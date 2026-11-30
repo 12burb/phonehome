@@ -4,9 +4,9 @@ category: Privacy frontends
 repo: https://github.com/redlib-org/redlib
 images:
 - quay.io/redlib/redlib
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aredlib-org%2Fredlib+telemetry&type=code
-- https://github.com/search?q=repo%3Aredlib-org%2Fredlib+analytics&type=code
-notes: No telemetry code found. Based on a code search of the upstream repo, not a network capture.
+- https://github.com/redlib-org/redlib/blob/HEAD/Cargo.toml
+notes: No telemetry code found. Based on a code search of the upstream repo, not a network capture. Re-verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

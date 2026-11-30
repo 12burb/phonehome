@@ -7,12 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+telemetry&type=code
-- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+analytics&type=code
-- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+api.github.com&type=code
-- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+sentry&type=code
-- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+posthog&type=code
-- https://github.com/search?q=repo%3Abigbluebutton%2Fbigbluebutton+segment+path%3Abigbluebutton-html5&type=code
+- https://github.com/bigbluebutton/bigbluebutton/blob/HEAD/docs/package.json
 notes: No telemetry, analytics or update check found in the core repository; the only GitHub API use is a code-review helper
   script. Install-time scripts (bbb-install) and TURN/STUN servers you configure are separate from the running application.
   Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

@@ -4,10 +4,9 @@ category: Dashboard
 repo: https://github.com/glanceapp/glance
 images:
 - glanceapp/glance
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/glanceapp/glance/main/README.md
-- https://github.com/search?q=repo%3Aglanceapp%2Fglance+telemetry&type=code
-- https://github.com/search?q=repo%3Aglanceapp%2Fglance+posthog&type=code
-notes: No telemetry found; widgets fetch only the feeds/APIs you configure.
+- https://github.com/glanceapp/glance/blob/HEAD/go.mod
+notes: No telemetry found; widgets fetch only the feeds/APIs you configure. Re-verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

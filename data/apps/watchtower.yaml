@@ -7,7 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Acontainrrr%2Fwatchtower+telemetry&type=code
-- https://github.com/search?q=repo%3Acontainrrr%2Fwatchtower+analytics&type=code
+- https://github.com/containrrr/watchtower/blob/HEAD/go.mod
 notes: No telemetry or analytics found. Its job is to poll container registries (Docker Hub etc.) for new image digests, which
-  is application traffic, not vendor telemetry. Code-search evidence, not a network capture.
+  is application traffic, not vendor telemetry. Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

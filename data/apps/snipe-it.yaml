@@ -4,10 +4,9 @@ category: Asset management
 repo: https://github.com/grokability/snipe-it
 images:
 - snipe/snipe-it
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/grokability/snipe-it/master/.env.example
-- https://github.com/search?q=repo%3Agrokability%2Fsnipe-it+telemetry&type=code
-- https://github.com/search?q=repo%3Agrokability%2Fsnipe-it+posthog&type=code
-notes: No telemetry variables found.
+- https://github.com/grokability/snipe-it/blob/HEAD/package.json
+notes: No telemetry variables found. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

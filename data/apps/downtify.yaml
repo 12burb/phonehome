@@ -5,8 +5,21 @@ repo: https://github.com/henriquesebastiao/downtify
 images:
 - henriquesebastiao/downtify
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/henriquesebastiao/downtify/blob/HEAD/Dockerfile
-notes: Deezer/Spotify APIs are the app's purpose. No telemetry or update check found. Verified 2026-11-30 by a local grep
-  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API (server IP only)
+  frequency: hourly
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/update_check.py
+  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/api.py
+notes: Previously recorded as clean; corrected after a local source audit. Deezer/Spotify APIs are the app's purpose. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

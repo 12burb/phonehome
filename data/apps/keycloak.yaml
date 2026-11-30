@@ -4,9 +4,10 @@ category: Identity
 repo: https://github.com/keycloak/keycloak
 images:
 - quay.io/keycloak/keycloak
-verified: '2026-11-14'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Akeycloak%2Fkeycloak+telemetry&type=code
-- https://github.com/search?q=repo%3Akeycloak%2Fkeycloak+posthog&type=code
+- https://github.com/keycloak/keycloak/blob/HEAD/pom.xml
 notes: No vendor telemetry. The "telemetry" options are OpenTelemetry exporters that send only to endpoints you configure.
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

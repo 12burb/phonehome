@@ -7,10 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aquickwit-oss%2Fquickwit+QW_DISABLE_TELEMETRY&type=code
-- https://github.com/search?q=repo%3Aquickwit-oss%2Fquickwit+telemetry.quickwit.io&type=code
-- https://github.com/quickwit-oss/quickwit/blob/main/CHANGELOG.md
+- https://github.com/quickwit-oss/quickwit/blob/HEAD/quickwit/Cargo.toml
 notes: 'The main branch no longer contains the quickwit-telemetry crate (QW_DISABLE_TELEMETRY, telemetry.quickwit.io) that
   shipped in earlier releases (CHANGELOG: ''Remove the legacy telemetry crate'', #6431); remaining ''telemetry'' code is the
   operator-configured OpenTelemetry exporter. If you run an older release, set QW_DISABLE_TELEMETRY=1. Code-search evidence,
-  not a network capture.'
+  not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.'

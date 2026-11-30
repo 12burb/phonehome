@@ -7,8 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Astonith404%2Fpingvin-share+posthog&type=code
-- https://github.com/search?q=repo%3Astonith404%2Fpingvin-share+telemetry&type=code
-- https://github.com/search?q=repo%3Astonith404%2Fpingvin-share+api.github.com&type=code
+- https://github.com/stonith404/pingvin-share/blob/HEAD/package.json
 notes: 'No telemetry, analytics or update check found (posthog, telemetry, api.github.com searches: 0). Optional SMTP/OAuth
-  providers are whatever you configure. Code-search evidence, not a network capture.'
+  providers are whatever you configure. Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

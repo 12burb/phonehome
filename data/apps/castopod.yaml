@@ -7,9 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aad-aures%2Fcastopod+telemetry&type=code
-- https://github.com/search?q=repo%3Aad-aures%2Fcastopod+api.github.com&type=code
-- https://github.com/search?q=repo%3Aad-aures%2Fcastopod+castopod.org+path%3Aapp&type=code
+- https://github.com/ad-aures/castopod/blob/HEAD/package.json
 notes: No vendor telemetry or update check found; 'analytics' in this project is the built-in, locally stored listener analytics
   for your own podcasts. Fediverse federation and links to podcast platforms contact only the services you enable or link.
   Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

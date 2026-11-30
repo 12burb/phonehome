@@ -7,7 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3AAppFlowy-IO%2FAppFlowy-Cloud+posthog&type=code
-- https://github.com/search?q=repo%3AAppFlowy-IO%2FAppFlowy-Cloud+analytics&type=code
+- https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/HEAD/Cargo.toml
 notes: No vendor telemetry found in the self-hosted backend (the AppFlowy desktop/mobile clients are separate and not covered
-  here). Code-search evidence, not a network capture.
+  here). Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

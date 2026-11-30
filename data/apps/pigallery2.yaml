@@ -7,9 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Abpatrik%2Fpigallery2+telemetry&type=code
-- https://github.com/search?q=repo%3Abpatrik%2Fpigallery2+analytics&type=code
-- https://github.com/search?q=repo%3Abpatrik%2Fpigallery2+api.github.com&type=code
+- https://github.com/bpatrik/pigallery2/blob/HEAD/package.json
 notes: No telemetry or update checks found. The only 'analytics' reference is Server-customHTMLHead, which lets the operator
   inject their own snippet (empty by default). Map tiles load from the tile provider configured for the map view. Code-search
-  evidence, not a network capture.
+  evidence, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

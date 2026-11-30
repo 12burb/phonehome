@@ -7,10 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Amumble-voip%2Fmumble+telemetry&type=code
-- https://github.com/search?q=repo%3Amumble-voip%2Fmumble+analytics&type=code
-- https://github.com/search?q=repo%3Amumble-voip%2Fmumble+mumble.info&type=code
-- https://github.com/search?q=repo%3Amumble-voip%2Fmumble+api.github.com&type=code
+- https://github.com/mumble-voip/mumble/blob/HEAD/CMakeLists.txt
 notes: No telemetry, analytics or update check found in the server. Listing the server on the public server list (registerName/registerUrl
   settings) is off until you fill in those settings; the desktop client's update check and usage statistics are separate client
   settings. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).
+  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

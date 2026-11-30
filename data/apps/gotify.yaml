@@ -4,10 +4,9 @@ category: Notifications
 repo: https://github.com/gotify/server
 images:
 - gotify/server
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/gotify/server/master/README.md
-- https://github.com/search?q=repo%3Agotify%2Fserver+telemetry&type=code
-- https://github.com/search?q=repo%3Agotify%2Fserver+posthog&type=code
-notes: No telemetry found.
+- https://github.com/gotify/server/blob/HEAD/go.mod
+notes: No telemetry found. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

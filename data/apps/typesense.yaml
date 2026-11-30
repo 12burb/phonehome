@@ -4,9 +4,10 @@ category: Search
 repo: https://github.com/typesense/typesense
 images:
 - typesense/typesense
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Atypesense%2Ftypesense+telemetry&type=code
-- https://github.com/search?q=repo%3Atypesense%2Ftypesense+%22phone+home%22&type=code
+- https://github.com/typesense/typesense/blob/HEAD/include/embedder_manager.h
 notes: No telemetry, analytics or version-check code found. Based on a code search of the upstream repo, not a network capture.
+  models.typesense.org is contacted only when you enable built-in embedding models. Re-verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

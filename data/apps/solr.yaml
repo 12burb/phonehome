@@ -7,7 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aapache%2Fsolr+telemetry&type=code
-- https://github.com/search?q=repo%3Aapache%2Fsolr+api.github.com&type=code
+- https://github.com/apache/solr/blob/HEAD/build.gradle
 notes: No vendor telemetry or update checks; 'telemetry' hits are the operator-configured OpenTelemetry tracing/metrics module.
-  Code-search evidence, not a network capture.
+  Code-search evidence, not a network capture. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

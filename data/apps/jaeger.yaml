@@ -5,10 +5,9 @@ repo: https://github.com/jaegertracing/jaeger
 images:
 - jaegertracing/jaeger
 - jaegertracing/all-in-one
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/jaegertracing/jaeger/main/README.md
-- https://github.com/search?q=repo%3Ajaegertracing%2Fjaeger+telemetry&type=code
-- https://github.com/search?q=repo%3Ajaegertracing%2Fjaeger+analytics&type=code
-notes: No telemetry or analytics code found; Jaeger receives traces, it does not report home.
+- https://github.com/jaegertracing/jaeger/blob/HEAD/go.mod
+notes: No telemetry or analytics code found; Jaeger receives traces, it does not report home. Re-verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

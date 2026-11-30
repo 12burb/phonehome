@@ -4,10 +4,9 @@ category: Reverse proxy
 repo: https://github.com/caddyserver/caddy
 images:
 - caddy
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://raw.githubusercontent.com/caddyserver/caddy/master/README.md
-- https://github.com/search?q=repo%3Acaddyserver%2Fcaddy+telemetry&type=code
-- https://github.com/search?q=repo%3Acaddyserver%2Fcaddy+posthog&type=code
-notes: No telemetry (removed in v2). Contacts ACME CAs only for the certificates you request.
+- https://github.com/caddyserver/caddy/blob/HEAD/go.mod
+notes: No telemetry (removed in v2). Contacts ACME CAs only for the certificates you request. Re-verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
