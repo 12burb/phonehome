@@ -1,0 +1,25 @@
+id: writefreely
+name: WriteFreely
+category: Publishing
+repo: https://github.com/writefreely/writefreely
+images:
+- writeas/writefreely
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: prompt
+  destinations:
+  - version.writefreely.org
+  sends: GET https://version.writefreely.org (latest version string); no instance identifier beyond HTTP metadata
+  frequency: at most every 12 hours when the admin dashboard asks whether updates are available
+  optout:
+    config:
+    - config.ini [app] update_checks = false
+    cli:
+    - answer 'No' to 'Automatically check for updates' in `writefreely config start`
+  sources:
+  - https://raw.githubusercontent.com/writefreely/writefreely/develop/updates.go
+  - https://raw.githubusercontent.com/writefreely/writefreely/develop/config/config.go
+  - https://raw.githubusercontent.com/writefreely/writefreely/develop/config/setup.go
+notes: The interactive setup asks whether to enable update checks; the Docker image's generated config inherits that answer.
+  Findings are from source reading, not a packet capture.

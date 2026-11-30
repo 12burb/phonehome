@@ -1,0 +1,24 @@
+id: dolibarr
+name: Dolibarr ERP/CRM
+category: Business
+repo: https://github.com/Dolibarr/dolibarr
+images:
+- dolibarr/dolibarr
+- tuxgasy/dolibarr
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - sourceforge.net
+  sends: GET https://sourceforge.net/projects/dolibarr/rss (release feed) from the server; no instance identifier beyond HTTP
+    metadata
+  frequency: only when an admin clicks 'Get last version' on Home > System information > Dolibarr (action=getlastversion);
+    no background check found
+  optout:
+    ui: Do not click the button; no setting needed
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/Dolibarr/dolibarr/develop/htdocs/admin/system/dolibarr.php
+notes: No automatic vendor call found in the admin system page; the fetch is explicitly user-initiated. Findings are from
+  source reading, not a packet capture.

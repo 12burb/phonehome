@@ -1,0 +1,26 @@
+id: teable
+name: Teable
+category: Database
+repo: https://github.com/teableio/teable
+images:
+- ghcr.io/teableio/teable
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - us.i.posthog.com
+  - www.googletagmanager.com
+  sends: Product analytics (PostHog) and Google Analytics/Umami page views only when POSTHOG_KEY / GA_ID / UMAMI_WEBSITE_ID
+    are set; all are empty or commented out in the shipped .env.example
+  frequency: only when configured
+  optout:
+    config:
+    - Leave POSTHOG_KEY, GA_ID and UMAMI_WEBSITE_ID unset in .env (the default)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/teableio/teable/develop/apps/nextjs-app/.env.example
+sources:
+- https://raw.githubusercontent.com/teableio/teable/develop/apps/nextjs-app/.env.example
+notes: No vendor analytics key is embedded in the example environment; analytics are operator-configured. Finding is from
+  source/config reading, not a packet capture.
