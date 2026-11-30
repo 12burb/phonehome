@@ -1,7 +1,7 @@
 """Monthly re-verification: fetch every source URL, extract the telemetry-relevant lines,
 and compare against data/source_hashes.json. Prints a Markdown report and exits 1 when
 anything changed or vanished, so CI can open an issue."""
-import os, re, sys, json, hashlib, urllib.request, html
+import os, re, sys, json, hashlib, time, urllib.request, html
 from .registry import load_apps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
