@@ -163,6 +163,26 @@
   "fp": "19723f7488275860",
   "lines": 6
  },
+ "https://github.com/Flagsmith/flagsmith/blob/main/api/app/settings/common.py": {
+  "fp": "8a9df41832bef249",
+  "lines": 41
+ },
+ "https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/apps.py": {
+  "fp": "66d6101e9a354394",
+  "lines": 9
+ },
+ "https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/models.py": {
+  "fp": "0a2df724d9bfceb6",
+  "lines": 2
+ },
+ "https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/serializers.py": {
+  "fp": "370bbde8c5bc12ac",
+  "lines": 3
+ },
+ "https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/telemetry.py": {
+  "fp": "a4c9724d490c1989",
+  "lines": 9
+ },
  "https://github.com/Flomp/wanderer/blob/main/docker-compose.yml": {
   "fp": "9843ed032e5b6435",
   "lines": 2
@@ -274,6 +294,30 @@
  "https://github.com/SonarSource/sonarqube/blob/master/server/sonar-process/src/main/java/org/sonar/process/ProcessProperties.java": {
   "fp": "f75251f65d9feace",
   "lines": 7
+ },
+ "https://github.com/Sylius/Sylius/blob/2.1/src/Sylius/Bundle/CoreBundle/DependencyInjection/Configuration.php": {
+  "fp": "c3be3dbbef3ff55b",
+  "lines": 3
+ },
+ "https://github.com/Sylius/Sylius/blob/2.1/src/Sylius/Bundle/CoreBundle/Telemetry/EventListener/TelemetryListener.php": {
+  "fp": "0c9a8be6ac5ea9a7",
+  "lines": 3
+ },
+ "https://github.com/Sylius/Sylius/blob/2.1/src/Sylius/Component/Core/Telemetry/Cache/TelemetryCache.php": {
+  "fp": "05fefab388a901bd",
+  "lines": 5
+ },
+ "https://github.com/Sylius/Sylius/blob/2.1/src/Sylius/Component/Core/Telemetry/Generator/InstallationIdGenerator.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Sylius/Sylius/blob/2.1/src/Sylius/Component/Core/Telemetry/TelemetryOrchestrator.php": {
+  "fp": "8064e2c5d7335197",
+  "lines": 1
+ },
+ "https://github.com/Sylius/Sylius/blob/2.1/src/Sylius/Component/Core/Telemetry/TelemetrySendManager.php": {
+  "fp": "36da73f31db75da2",
+  "lines": 5
  },
  "https://github.com/airsonic-advanced/airsonic-advanced/blob/master/airsonic-main/src/main/java/org/airsonic/player/controller/HelpController.java": {
   "fp": "e3b0c44298fc1c14",
@@ -438,6 +482,10 @@
  "https://github.com/homarr-labs/homarr/blob/dev/packages/analytics/src/client.ts": {
   "fp": "f96f08e18da52aab",
   "lines": 1
+ },
+ "https://github.com/igniterealtime/Openfire/blob/main/xmppserver/src/main/java/org/jivesoftware/openfire/update/UpdateManager.java": {
+  "fp": "ffb5f56582df487a",
+  "lines": 4
  },
  "https://github.com/jhuckaby/Cronicle/blob/master/README.md": {
   "fp": "6b83ac607b7590f3",

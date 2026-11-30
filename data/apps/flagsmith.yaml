@@ -1,0 +1,29 @@
+id: flagsmith
+name: Flagsmith
+category: Feature flags
+repo: https://github.com/Flagsmith/flagsmith
+images:
+- flagsmith/flagsmith
+- flagsmith/flagsmith-api
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.flagsmith.com
+  block: false
+  sends: JSON POST with counts of organisations, projects, environments, features, segments and users, plus the DEBUG flag
+    and ENV name; Flagsmith records the sending IP on receipt
+  frequency: after every database migration run (post_migrate), i.e. on each start of the API container that runs migrations
+  optout:
+    env:
+    - ENABLE_TELEMETRY=False
+  sources:
+  - https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/apps.py
+  - https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/telemetry.py
+  - https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/models.py
+  - https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/serializers.py
+  - https://github.com/Flagsmith/flagsmith/blob/main/api/app/settings/common.py
+notes: A second, daily usage-snapshot push (per-project API call counts) only runs when CONTROL_PLANE_URL is set and an enterprise
+  licence is installed, so it is off for plain self-hosters. api.flagsmith.com is also the SaaS API that SDKs may legitimately
+  use, so it is not blocklisted. Findings are from source reading, not a network capture.

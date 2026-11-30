@@ -1,0 +1,14 @@
+id: opencart
+name: OpenCart
+category: E-commerce
+repo: https://github.com/opencart/opencart
+images:
+- bitnami/opencart
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aopencart%2Fopencart+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Aopencart%2Fopencart+telemetry&type=code
+notes: No telemetry or analytics found; 'telemetry' matches are inside vendored AWS SDK classes. The admin Marketplace/extension
+  installer contacts the OpenCart marketplace API only when you use it with an API key. Code-search evidence, not a network
+  capture.

@@ -1,0 +1,13 @@
+id: evershop
+name: EverShop
+category: E-commerce
+repo: https://github.com/evershopcommerce/evershop
+images:
+- evershop/evershop
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aevershopcommerce%2Fevershop+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Aevershopcommerce%2Fevershop+telemetry&type=code
+notes: No telemetry, analytics or update check found (the only match is a Stripe CLI opt-out in e2e tests). Payment gateways
+  are contacted only when configured. Code-search evidence, not a network capture.

@@ -1,0 +1,25 @@
+id: openfire
+name: Openfire
+category: Chat
+repo: https://github.com/igniterealtime/Openfire
+images:
+- igniterealtime/openfire
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.igniterealtime.org
+  block: false
+  sends: 'Two XML POSTs to /projects/openfire/versions.jsp: a server-version request carrying the running Openfire version,
+    and an available-plugins request carrying the server locale; plus the server IP. Admins are notified in the console when
+    updates exist.'
+  frequency: shortly after start-up and then every 48 hours (update.frequency, minimum 12h)
+  optout:
+    config:
+    - System property update.service-enabled=false (Admin Console > Server > Server Manager > System Properties)
+  sources:
+  - https://github.com/igniterealtime/Openfire/blob/main/xmppserver/src/main/java/org/jivesoftware/openfire/update/UpdateManager.java
+notes: update.notify-admins (default true) only controls the in-console notice. The same URL serves the admin console's plugin
+  list, so blocking it also breaks plugin browsing; use the property instead. Findings are from source reading, not a network
+  capture.
