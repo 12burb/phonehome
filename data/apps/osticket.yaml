@@ -1,0 +1,14 @@
+id: osticket
+name: osTicket
+category: Helpdesk
+repo: https://github.com/osTicket/osTicket
+images:
+- osticket/osticket
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/osTicket/osTicket/blob/HEAD/include/cli/modules/i18n.php
+- https://github.com/osTicket/osTicket/blob/HEAD/include/class.osticket.php
+notes: No telemetry, analytics or update check found; the only osticket.com API reference is the Crowdin CLI tool used by
+  translators. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

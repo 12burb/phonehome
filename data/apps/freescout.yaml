@@ -1,0 +1,42 @@
+id: freescout
+name: FreeScout
+category: Helpdesk
+repo: https://github.com/freescout-help-desk/freescout
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GitHub API request for the latest freescout-help-desk/freescout release (server IP only)
+  frequency: when an admin clicks 'Check for updates' on Manage > System or runs `php artisan freescout:update`; no scheduled
+    check found
+  optout:
+    env:
+    - APP_DISABLE_UPDATING=true
+  sources:
+  - https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Http/Controllers/SystemController.php
+  - https://github.com/freescout-help-desk/freescout/blob/HEAD/config/app.php
+  - https://github.com/freescout-help-desk/freescout/blob/HEAD/overrides/codedge/laravel-selfupdater/src/SourceRepositoryTypes/GithubRepositoryType.php
+  - https://github.com/freescout-help-desk/freescout/blob/HEAD/config/self-update.php
+- type: cloud_feature
+  default: 'on'
+  destinations:
+  - api.freescout.net
+  - cdn.freescout.net
+  block: false
+  sends: POST to https://api.freescout.net/wp-json/ with your app URL and the license key and alias of each installed official
+    (paid) module, to validate licenses
+  frequency: daily at a time derived from APP_KEY, only when official modules with licenses are installed
+  optout:
+    ui:
+    - Do not install paid modules from freescout.net
+  sources:
+  - https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Console/Kernel.php
+  - https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Console/Commands/ModuleCheckLicenses.php
+  - https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Misc/WpApi.php
+notes: No usage telemetry or analytics found. The Modules page fetches the module catalogue from freescout.net when opened.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

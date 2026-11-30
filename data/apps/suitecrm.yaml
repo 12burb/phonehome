@@ -1,0 +1,28 @@
+id: suitecrm
+name: SuiteCRM 8
+category: CRM
+repo: https://github.com/salesagility/SuiteCRM-Core
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - updates.sugarcrm.com
+  sends: 'SOAP call ''sugarHome'' to https://updates.sugarcrm.com/heartbeat/soap.php with an obfuscated system report: total/registered/admin
+    user counts, system name, SuiteCRM version/flavor, DB type and version, OS and version, distro name, timezone and latest
+    tracker id (usage fields are included while ''send statistics'' is on)'
+  frequency: when an admin opens Admin > SuiteCRM Updates and when the upgrade wizard finishes; no background scheduler found
+  optout:
+    ui:
+    - Admin > SuiteCRM Updates > untick 'send statistics' / set checks to manual
+    config:
+    - $sugar_config['sugarbeet'] = false in config_override.php
+  sources:
+  - https://github.com/salesagility/SuiteCRM-Core/blob/HEAD/public/legacy/modules/Administration/updater_utils.php
+  - https://github.com/salesagility/SuiteCRM-Core/blob/HEAD/public/legacy/modules/Administration/Updater.php
+  - https://github.com/salesagility/SuiteCRM-Core/blob/HEAD/public/legacy/modules/UpgradeWizard/end.php
+notes: Inherited SugarCRM CE 'heartbeat' code in the legacy tree. The 'Automatically check for updates' setting defaults to
+  automatic but no scheduler job calling it was found. public/legacy/modules/SecurityGroups/VersionCheck.php can query eggsurplus.com/version.php;
+  no caller found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

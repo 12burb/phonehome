@@ -367,6 +367,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/OpenHands/OpenHands/blob/HEAD/config/defaults.json": {
+  "fp": "790726556577ed85",
+  "lines": 1
+ },
+ "https://github.com/OpenHands/OpenHands/blob/HEAD/scripts/static-server.mjs": {
+  "fp": "d0dee07b5dfefb1f",
+  "lines": 19
+ },
+ "https://github.com/OpenHands/OpenHands/blob/HEAD/src/services/telemetry.ts": {
+  "fp": "084a3b39fac1eb42",
+  "lines": 199
+ },
  "https://github.com/Piwigo/Piwigo/blob/master/admin/include/updates.class.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -767,6 +779,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/espocrm/espocrm/blob/HEAD/application/Espo/Core/Console/Commands/Upgrade.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/ether/etherpad/blob/HEAD/settings.json.template": {
   "fp": "4b3c0c73229a67bf",
   "lines": 21
@@ -790,6 +806,34 @@
  "https://github.com/firefly-iii/firefly-iii/blob/HEAD/config/firefly.php": {
   "fp": "4a60600fc60f5953",
   "lines": 6
+ },
+ "https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Console/Commands/ModuleCheckLicenses.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Console/Kernel.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Http/Controllers/SystemController.php": {
+  "fp": "217f008a57ce8552",
+  "lines": 2
+ },
+ "https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Misc/WpApi.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/freescout-help-desk/freescout/blob/HEAD/config/app.php": {
+  "fp": "7f38ec5ece03160f",
+  "lines": 9
+ },
+ "https://github.com/freescout-help-desk/freescout/blob/HEAD/config/self-update.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/freescout-help-desk/freescout/blob/HEAD/overrides/codedge/laravel-selfupdater/src/SourceRepositoryTypes/GithubRepositoryType.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/gethomepage/homepage/blob/HEAD/src/components/version.jsx": {
   "fp": "6462eb28bdfed977",
@@ -830,6 +874,10 @@
  "https://github.com/igniterealtime/Openfire/blob/main/xmppserver/src/main/java/org/jivesoftware/openfire/update/UpdateManager.java": {
   "fp": "ffb5f56582df487a",
   "lines": 4
+ },
+ "https://github.com/infiniflow/ragflow/blob/HEAD/cmd/ragflow_server.go": {
+  "fp": "8cbc8f3d98c9af0b",
+  "lines": 2
  },
  "https://github.com/jhuckaby/Cronicle/blob/master/README.md": {
   "fp": "6b83ac607b7590f3",
@@ -1031,6 +1079,14 @@
   "fp": "cee6094421750a29",
   "lines": 30
  },
+ "https://github.com/osTicket/osTicket/blob/HEAD/include/class.osticket.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/osTicket/osTicket/blob/HEAD/include/cli/modules/i18n.php": {
+  "fp": "40ec373e5405221d",
+  "lines": 9
+ },
  "https://github.com/paperless-ngx/paperless-ngx/blob/HEAD/paperless.conf.example": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1178,6 +1234,18 @@
  "https://github.com/saleor/saleor/blob/main/saleor/settings.py": {
   "fp": "6792bab219f66e84",
   "lines": 39
+ },
+ "https://github.com/salesagility/SuiteCRM-Core/blob/HEAD/public/legacy/modules/Administration/Updater.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/salesagility/SuiteCRM-Core/blob/HEAD/public/legacy/modules/Administration/updater_utils.php": {
+  "fp": "c02ca9d0c6215099",
+  "lines": 9
+ },
+ "https://github.com/salesagility/SuiteCRM-Core/blob/HEAD/public/legacy/modules/UpgradeWizard/end.php": {
+  "fp": "161cc00f749d8c0c",
+  "lines": 1
  },
  "https://github.com/seerr-team/seerr/blob/HEAD/server/api/github.ts": {
   "fp": "e3b0c44298fc1c14",

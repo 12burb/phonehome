@@ -1,0 +1,13 @@
+id: espocrm
+name: EspoCRM
+category: CRM
+repo: https://github.com/espocrm/espocrm
+images:
+- espocrm/espocrm
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/espocrm/espocrm/blob/HEAD/application/Espo/Core/Console/Commands/Upgrade.php
+notes: No telemetry, analytics or automatic update check found. The manual `php command.php upgrade` fetches packages from
+  s.espocrm.com; the Google static-maps URL is used only if you configure address maps. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,30 @@
+id: openhands-agent-canvas
+name: OpenHands Agent Canvas
+category: AI
+repo: https://github.com/OpenHands/OpenHands
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - z.openhands.dev
+  sends: 'posthog-js events to https://z.openhands.dev (OpenHands'' reverse proxy to PostHog US, vendor project key in config/defaults.json):
+    a ''canvas_install'' event with platform on first use regardless of consent; page views, sessions and product events only
+    after the consent modal is accepted'
+  frequency: install event once; other events continuously while consent is granted
+  optout:
+    env:
+    - VITE_DO_NOT_TRACK=1 (source build)
+    - AGENT_CANVAS_DISABLE_TELEMETRY=1 (static server)
+    cli:
+    - --disable-telemetry (static server)
+    ui:
+    - Decline the telemetry consent modal (install event still sent); browser Do Not Track
+  sources:
+  - https://github.com/OpenHands/OpenHands/blob/HEAD/src/services/telemetry.ts
+  - https://github.com/OpenHands/OpenHands/blob/HEAD/config/defaults.json
+  - https://github.com/OpenHands/OpenHands/blob/HEAD/scripts/static-server.mjs
+notes: The OpenHands/OpenHands repository (formerly All-Hands-AI/OpenHands) now holds Agent Canvas, the web/desktop control
+  center; the agent runtime lives in separate repositories and is not covered here. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
