@@ -1,0 +1,14 @@
+id: icinga2
+name: Icinga 2
+category: Monitoring
+repo: https://github.com/Icinga/icinga2
+images:
+- icinga/icinga2
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Icinga/icinga2/blob/HEAD/lib/icingadb/icingadbchecktask.cpp
+- https://github.com/Icinga/icinga2/blob/HEAD/lib/base/application-environment.cpp
+notes: No vendor telemetry, analytics or update check found; the 'telemetry heartbeat' is an internal Icinga DB Redis stream.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

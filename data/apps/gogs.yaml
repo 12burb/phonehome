@@ -1,0 +1,14 @@
+id: gogs
+name: Gogs
+category: Git forge
+repo: https://github.com/gogs/gogs
+images:
+- gogs/gogs
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gogs/gogs/blob/HEAD/conf/app.ini
+- https://github.com/gogs/gogs/blob/HEAD/internal/telemetry/traces.go
+notes: No telemetry, analytics or update check found. The internal 'telemetry' package is OpenTelemetry tracing that exports
+  only when OTEL_EXPORTER_OTLP_ENDPOINT is set. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

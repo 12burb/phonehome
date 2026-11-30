@@ -1,0 +1,27 @@
+id: urbackup
+name: UrBackup Server
+category: Backup
+repo: https://github.com/uroni/urbackup_backend
+images:
+- uroni/urbackup-server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - update.urbackup.org
+  block: false
+  sends: GET http://update.urbackup.org/2.5.x/server_version_info.properties and client update files (server IP only; plain
+    HTTP)
+  frequency: during the daily cleanup run
+  optout:
+    ui:
+    - 'Settings > General > Server: disable ''Download client from update server'' (download_client) and ''Show server updates''
+      (show_server_updates); ''Autoupdate clients'' controls pushing them'
+  sources:
+  - https://github.com/uroni/urbackup_backend/blob/HEAD/urbackupserver/server_update.cpp
+  - https://github.com/uroni/urbackup_backend/blob/HEAD/urbackupserver/server_cleanup.cpp
+  - https://github.com/uroni/urbackup_backend/blob/HEAD/urbackupserver/server_settings.cpp
+notes: 'Not blocklisted: blocking also stops the signed client-update downloads the server distributes to backup clients.
+  No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.'

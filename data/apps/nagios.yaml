@@ -1,0 +1,25 @@
+id: nagios
+name: Nagios Core
+category: Monitoring
+repo: https://github.com/NagiosEnterprises/nagioscore
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.nagios.org
+  sends: POST https://api.nagios.org/versioncheck/ with v=1, product=nagios, a persistent random uid (update_uid, saved in
+    the retention file), the running version, firstcheck/last_version after upgrades; bare_update_check=1 omits the version
+  frequency: at least 22 hours apart plus random jitter, while the daemon runs
+  optout:
+    config:
+    - check_for_updates=0 in nagios.cfg
+  sources:
+  - https://github.com/NagiosEnterprises/nagioscore/blob/HEAD/base/utils.c
+  - https://github.com/NagiosEnterprises/nagioscore/blob/HEAD/include/defaults.h
+  - https://github.com/NagiosEnterprises/nagioscore/blob/HEAD/sample-config/nagios.cfg.in
+  - https://github.com/NagiosEnterprises/nagioscore/blob/HEAD/xdata/xrddefault.c
+notes: The web UI also links to nagios.org/checkforupdates with the version in the URL (clicked by the user, not automatic).
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

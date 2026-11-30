@@ -5,10 +5,12 @@ repo: https://github.com/ansible/awx
 images:
 - ghcr.io/ansible/awx
 - quay.io/ansible/awx
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://raw.githubusercontent.com/ansible/awx/devel/awx/settings/defaults.py
 - https://github.com/search?q=repo%3Aansible%2Fawx+telemetry&type=code
 - https://github.com/search?q=repo%3Aansible%2Fawx+posthog&type=code
-notes: Insights/Automation Analytics collection is off by default (INSIGHTS_TRACKING_STATE = False) and requires Red Hat credentials.
+notes: 'Insights/Automation Analytics collection is off by default (INSIGHTS_TRACKING_STATE = False) and requires Red Hat
+  credentials. Re-verified 2026-11-30 by local grep: AUTOMATION_ANALYTICS_URL and INSIGHTS_URL_BASE default to placeholder
+  example.* hosts and PENDO_TRACKING_STATE is ''off''.'

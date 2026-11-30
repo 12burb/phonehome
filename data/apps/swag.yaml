@@ -1,0 +1,14 @@
+id: swag
+name: SWAG (linuxserver)
+category: Reverse proxy
+repo: https://github.com/linuxserver/docker-swag
+images:
+- lscr.io/linuxserver/swag
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/linuxserver/docker-swag/blob/HEAD/readme-vars.yml
+- https://github.com/linuxserver/docker-swag/blob/HEAD/root/etc/s6-overlay/s6-rc.d/init-certbot-config/run
+notes: No telemetry or analytics; outbound traffic is to Let's Encrypt/ZeroSSL and the DNS providers you configure for certificates.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

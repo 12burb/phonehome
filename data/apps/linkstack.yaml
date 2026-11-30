@@ -1,0 +1,24 @@
+id: linkstack
+name: LinkStack
+category: Social
+repo: https://github.com/LinkStackOrg/LinkStack
+images:
+- linkstackorg/linkstack
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - version.linkstack.org
+  sends: Server-side GET https://version.linkstack.org/ (server IP only) to compare with the local version.json
+  frequency: on every admin page load while NOTIFY_UPDATES is true (default)
+  optout:
+    env:
+    - NOTIFY_UPDATES=false
+  sources:
+  - https://github.com/LinkStackOrg/LinkStack/blob/HEAD/resources/views/layouts/sidebar.blade.php
+  - https://github.com/LinkStackOrg/LinkStack/blob/HEAD/.env
+  - https://github.com/LinkStackOrg/LinkStack/blob/HEAD/app/Functions/functions.php
+notes: The updater page additionally fetches from update.linkstack.org / pre-update.linkstack.org when an admin runs an update
+  (UPDATE_SERVER, VERSION_SERVER, PRE_UPDATE_SERVER env overrides). No analytics found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

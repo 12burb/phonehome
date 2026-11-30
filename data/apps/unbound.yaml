@@ -1,0 +1,13 @@
+id: unbound
+name: Unbound
+category: Networking
+repo: https://github.com/NLnetLabs/unbound
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/NLnetLabs/unbound/blob/HEAD/doc/example.conf.in
+- https://github.com/NLnetLabs/unbound/blob/HEAD/configure.ac
+notes: No telemetry or update check found in the resolver; it only talks to the DNS servers it resolves against (and the root
+  trust-anchor update per RFC 5011). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

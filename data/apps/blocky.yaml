@@ -1,0 +1,15 @@
+id: blocky
+name: Blocky
+category: Networking
+repo: https://github.com/0xERR0R/blocky
+images:
+- spx01/blocky
+- ghcr.io/0xerr0r/blocky
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/0xERR0R/blocky/blob/HEAD/config/config.go
+- https://github.com/0xERR0R/blocky/blob/HEAD/.goreleaser.yml
+notes: No telemetry, analytics or update check found; the only outbound requests are to the upstream resolvers and blocklist
+  URLs you configure. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

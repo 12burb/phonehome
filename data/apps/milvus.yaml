@@ -1,0 +1,14 @@
+id: milvus
+name: Milvus
+category: Database
+repo: https://github.com/milvus-io/milvus
+images:
+- milvusdb/milvus
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/milvus-io/milvus/blob/HEAD/configs/milvus.yaml
+- https://github.com/milvus-io/milvus/blob/HEAD/internal/featureusage/counters.go
+notes: No vendor telemetry or update check found; 'featureUsage' counters are local metrics (common.security.featureUsageEnabled
+  defaults to false) and the client telemetry service is between your client and your server. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

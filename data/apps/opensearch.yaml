@@ -1,0 +1,12 @@
+id: opensearch
+name: OpenSearch
+category: Search
+repo: https://github.com/opensearch-project/OpenSearch
+images:
+- opensearchproject/opensearch
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/opensearch-project/OpenSearch/blob/HEAD/distribution/src/config/opensearch.yml
+notes: No vendor telemetry or update check found in the core engine. Dashboards is covered separately. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
