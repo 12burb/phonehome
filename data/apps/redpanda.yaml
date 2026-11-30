@@ -1,0 +1,28 @@
+id: redpanda
+name: Redpanda
+category: Messaging
+repo: https://github.com/redpanda-data/redpanda
+images:
+- redpandadata/redpanda
+- docker.redpanda.com/redpandadata/redpanda
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - m.rp.vectorized.io
+  sends: 'Cluster metrics report POSTed to https://m.rp.vectorized.io/v2 by the controller leader: persistent cluster UUID,
+    topic and partition counts, per-node cpu_count, is_alive, Redpanda version and logical version, uptime, and Kubernetes
+    chart/operator/k8s versions when the REDPANDA_METRICS_K8S_* env vars are set'
+  frequency: every 24 hours (metrics_reporter_report_interval), evaluated on a 1-minute tick
+  optout:
+    cli:
+    - rpk cluster config set enable_metrics_reporter false
+    config:
+    - 'enable_metrics_reporter: false (cluster config); metrics_reporter_url can point elsewhere'
+  sources:
+  - https://raw.githubusercontent.com/redpanda-data/redpanda/dev/src/v/config/configuration.cc
+  - https://raw.githubusercontent.com/redpanda-data/redpanda/dev/src/v/cluster/metrics_reporter.cc
+notes: Config text says the reporter 'exports to Redpanda Data a set of customer usage metrics'; it is separate from the Prometheus
+  monitoring endpoints. rpk's own usage stats (rpk.enable_usage_stats) were not inspected. Findings are from source reading,
+  not a packet capture.

@@ -1827,6 +1827,14 @@
   "fp": "d7c68cd17b1e7e5c",
   "lines": 95
  },
+ "https://raw.githubusercontent.com/redpanda-data/redpanda/dev/src/v/cluster/metrics_reporter.cc": {
+  "fp": "c5f4c49b43c7dad0",
+  "lines": 71
+ },
+ "https://raw.githubusercontent.com/redpanda-data/redpanda/dev/src/v/config/configuration.cc": {
+  "fp": "adb422ccd7a93269",
+  "lines": 151
+ },
  "https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/backend/src/core/config/configuration.service.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0

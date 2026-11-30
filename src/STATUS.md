@@ -37,3 +37,4 @@
 - 330 apps: XWiki (daily Active Installs 2 ping, on), DokuWiki (daily update feed on, popularity opt-in), pgAdmin (versions.json on UI load), Koel (GitHub tags). Skipped: Dawarich (no telemetry code found), Semaphore UI/Scrypted/Shinobi/CloudBeaver (not inspected).
 - 331 apps: Stirling-PDF (prompted PostHog server metrics every 2 h + Scarf pixel). Skipped: Semaphore UI (CheckUpdate has no caller found), Heimdall (no scheduled vendor call found).
 - 333 apps: Cal.com (Jitsu page/event telemetry to t.calendso.com, on), Runtipi (opt-in Sentry, GitHub version lookups). Skipped: Docuseal (only product URLs found), Actual Budget sync-server (no telemetry config found).
+- 334 apps: Redpanda (daily cluster metrics report to m.rp.vectorized.io, on).
