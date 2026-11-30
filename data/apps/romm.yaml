@@ -1,0 +1,40 @@
+id: romm
+name: RomM
+category: Media
+repo: https://github.com/rommapp/romm
+images:
+- rommapp/romm
+- ghcr.io/rommapp/romm
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: The web UI fetches https://api.github.com/repos/rommapp/romm/releases (per_page=10) from the browser to show a new-version
+    banner and changelog; no instance data beyond the browser request
+  frequency: when the UI loads, until that version is dismissed (dismissal stored in localStorage)
+  optout:
+    ui:
+    - Dismiss the banner (stored per browser); no server-side switch found
+  sources:
+  - https://raw.githubusercontent.com/rommapp/romm/master/frontend/src/components/Notifications/NewVersionBanner.vue
+  - https://raw.githubusercontent.com/rommapp/romm/master/frontend/src/components/Dialogs/ChangelogDialog.vue
+- type: crash_report
+  default: 'off'
+  destinations:
+  - sentry.io
+  block: false
+  sends: Backend exceptions tagged with the RomM version, only if the operator sets SENTRY_DSN (empty by default, SDK is not
+    even imported otherwise)
+  frequency: on error, when configured
+  optout:
+    env:
+    - SENTRY_DSN= (leave unset, the default)
+  sources:
+  - https://raw.githubusercontent.com/rommapp/romm/master/backend/config/__init__.py
+  - https://raw.githubusercontent.com/rommapp/romm/master/backend/utils/sentry.py
+notes: No vendor analytics found; @posthog/coherence in package.json is a dev-only dependency, not a tracker. Metadata lookups
+  (IGDB, ScreenScraper, etc.) use your own API keys. The bundled ROM converter CLI is run with --no-update-check. Findings
+  are from source reading, not a packet capture.

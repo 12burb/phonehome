@@ -1,0 +1,28 @@
+id: autobrr
+name: autobrr
+category: Downloads
+repo: https://github.com/autobrr/autobrr
+images:
+- ghcr.io/autobrr/autobrr
+- lscr.io/linuxserver/autobrr
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.autobrr.com
+  sends: GET https://api.autobrr.com/repos/autobrr/autobrr/releases/latest (a vendor-run GitHub API proxy) with User-Agent
+    'autobrr/<version> (<os>/<arch>)'; no other instance data
+  frequency: once, 5 seconds after start-up, when checkForUpdates is true; also when you click Check for updates in the UI
+  optout:
+    config:
+    - checkForUpdates = false in config.toml
+    env:
+    - AUTOBRR__CHECK_FOR_UPDATES=false
+  sources:
+  - https://raw.githubusercontent.com/autobrr/autobrr/develop/internal/application/application.go
+  - https://raw.githubusercontent.com/autobrr/autobrr/develop/pkg/version/version.go
+  - https://raw.githubusercontent.com/autobrr/autobrr/develop/internal/meta/meta.go
+  - https://raw.githubusercontent.com/autobrr/autobrr/develop/internal/config/config.go
+notes: No telemetry or analytics found; IRC, indexer and download-client traffic is whatever you configure. Findings are from
+  source reading, not a packet capture.

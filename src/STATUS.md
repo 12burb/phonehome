@@ -50,3 +50,4 @@
 - 367 apps: Owncast (opt-in directory ping, admin-page GitHub check); clean Standard Notes server, Cockpit, Redmine, AppFlowy Cloud, Argo Workflows. Lowcoder deferred (posthog commented out; deploymentId usage unverified).
 - 368 apps: NZBGet (update check off by default), Stash (About-page GitHub check only); Owncast updated with directory ping; Whisparr folded into the *arr entry.
 - qBittorrent (Win/mac-only update check), Transmission, Deluge, Tube Archivist added.
+- PairDrop (Google STUN default), Pelican, RomM, autobrr added.
