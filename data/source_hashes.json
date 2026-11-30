@@ -1295,10 +1295,6 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
- "https://github.com/Safe3/uusec-waf/blob/HEAD/docker/docker-compose.yml": {
-  "fp": "e3b0c44298fc1c14",
-  "lines": 0
- },
  "https://github.com/SamR1/FitTrackee/blob/HEAD/fittrackee/config.py": {
   "fp": "c0c1684018b12ef3",
   "lines": 8
@@ -2179,9 +2175,9 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
- "https://github.com/bigbluebutton/bigbluebutton/blob/HEAD/docs/package.json": {
-  "fp": "e3b0c44298fc1c14",
-  "lines": 0
+ "https://github.com/bigbluebutton/bigbluebutton/blob/HEAD/akka-bbb-apps/build.sbt": {
+  "fp": "c8abb5e4447324bf",
+  "lines": 4
  },
  "https://github.com/bigcapitalhq/bigcapital/blob/HEAD/.env.example": {
   "fp": "ca607ea0958618ff",
@@ -3970,6 +3966,10 @@
  "https://github.com/jech/galene/blob/HEAD/galene.go": {
   "fp": "b2df7e2811f938dc",
   "lines": 1
+ },
+ "https://github.com/jellyfin/jellyfin/blob/HEAD/Jellyfin.Server/Jellyfin.Server.csproj": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/jelmer/xandikos/blob/HEAD/pyproject.toml": {
   "fp": "e3b0c44298fc1c14",
@@ -5974,6 +5974,10 @@
  "https://github.com/s1t5/mail-archiver/blob/HEAD/Models/ReleaseNotesOptions.cs": {
   "fp": "f19f706482169d9d",
   "lines": 2
+ },
+ "https://github.com/s1t5/mail-archiver/blob/HEAD/Services/VersionUpdateService.cs": {
+  "fp": "faa76577350e4c25",
+  "lines": 3
  },
  "https://github.com/s1t5/mail-archiver/blob/HEAD/appsettings.json": {
   "fp": "0dd7e926e597b82d",

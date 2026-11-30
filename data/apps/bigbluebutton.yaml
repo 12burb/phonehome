@@ -7,7 +7,7 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/bigbluebutton/bigbluebutton/blob/HEAD/docs/package.json
+- https://github.com/bigbluebutton/bigbluebutton/blob/HEAD/akka-bbb-apps/build.sbt
 notes: No telemetry, analytics or update check found in the core repository; the only GitHub API use is a code-review helper
   script. Install-time scripts (bbb-install) and TURN/STUN servers you configure are separate from the running application.
   Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).

@@ -5,10 +5,10 @@ repo: https://github.com/jellyfin/jellyfin
 images:
 - jellyfin/jellyfin
 - lscr.io/linuxserver/jellyfin
-verified: '2026-11-14'
+verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Ajellyfin%2Fjellyfin+telemetry&type=code
-- https://github.com/search?q=repo%3Ajellyfin%2Fjellyfin+posthog&type=code
+- https://github.com/jellyfin/jellyfin/blob/HEAD/Jellyfin.Server/Jellyfin.Server.csproj
 notes: No usage telemetry found. Plugin catalogue and metadata providers (TMDb, OMDb, MusicBrainz) are contacted only when
-  those features are used.
+  those features are used. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.
