@@ -1,0 +1,14 @@
+id: flaresolverr
+name: FlareSolverr
+category: Media
+repo: https://github.com/FlareSolverr/FlareSolverr
+images:
+- flaresolverr/flaresolverr
+- ghcr.io/flaresolverr/flaresolverr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3AFlareSolverr%2FFlareSolverr+telemetry&type=code
+- https://github.com/search?q=repo%3AFlareSolverr%2FFlareSolverr+analytics&type=code
+notes: No telemetry or analytics found; the embedded browser only visits the URLs your indexers request. Code-search evidence,
+  not a network capture.

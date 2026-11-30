@@ -62,3 +62,4 @@
 - Merged duplicate ids (cal-com->calcom, invoice-ninja->invoiceninja); added Airsonic-Advanced (weekly GitHub release check) and clean PostgREST, Flame, Statping-ng, Yacht, Maybe, ONLYOFFICE Docs.
 - Clean batch: RustDesk Server, Guacamole, CloudBeaver, Remotely, borgmatic, Boundary, Solr, Quickwit (telemetry crate removed from main).
 - Added Domoticz (12h check with Unique_ID header, disabled in Docker), Z-Wave JS UI (prompted stats to stats.zwave-js.io), CasaOS (api.casaos.io version check), Cosmos (daily cosmos-cloud.io check); clean MediaMTX, go2rtc, motionEye.
+- Jackett (1h then daily GitHub check + auto-update), clean FlareSolverr, The Lounge. ArchiveBox skipped: Sentry plugin lives in the external abx_plugins package; SENTRY_ENABLED default not established from this repo.

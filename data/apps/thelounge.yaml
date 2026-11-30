@@ -1,0 +1,13 @@
+id: thelounge
+name: The Lounge
+category: Chat
+repo: https://github.com/thelounge/thelounge
+images:
+- thelounge/thelounge
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Athelounge%2Fthelounge+telemetry&type=code
+- https://github.com/search?q=repo%3Athelounge%2Fthelounge+analytics&type=code
+notes: No telemetry, analytics or update pings found. Link previews fetch the URLs pasted in chat (prefetch setting) and connect
+  to the IRC networks you add. Code-search evidence, not a network capture.

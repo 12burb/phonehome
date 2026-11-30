@@ -151,6 +151,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/Jackett/Jackett/blob/master/src/Jackett.Common/Models/Config/ServerConfig.cs": {
+  "fp": "3d82a498fafbf9a1",
+  "lines": 6
+ },
+ "https://github.com/Jackett/Jackett/blob/master/src/Jackett.Common/Services/UpdateService.cs": {
+  "fp": "8ca169a11efe95ef",
+  "lines": 9
+ },
  "https://github.com/Kareadita/Kavita/blob/develop/Kavita.Common/Configuration.cs": {
   "fp": "910082b58479dcdb",
   "lines": 2
@@ -2796,7 +2804,7 @@
   "lines": 30
  },
  "https://www.activepieces.com/docs/install/configuration/environment-variables": {
-  "fp": "3b863237d4560083",
+  "fp": "750d08966802600b",
   "lines": 11
  },
  "https://www.cockroachlabs.com/docs/stable/diagnostics-reporting": {

@@ -1,0 +1,25 @@
+id: jackett
+name: Jackett
+category: Media
+repo: https://github.com/Jackett/Jackett
+images:
+- lscr.io/linuxserver/jackett
+- linuxserver/jackett
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/Jackett/Jackett/releases; when a newer build exists it downloads the release asset
+    from github.com and restarts itself (auto-update). No instance data beyond IP/User-Agent
+  frequency: 1 hour after start-up, then every 24 hours
+  optout:
+    ui:
+    - 'Dashboard > untick ''Automatic updates'' (UpdateDisabled: true in ServerConfig.json)'
+  sources:
+  - https://github.com/Jackett/Jackett/blob/master/src/Jackett.Common/Services/UpdateService.cs
+  - https://github.com/Jackett/Jackett/blob/master/src/Jackett.Common/Models/Config/ServerConfig.cs
+notes: UpdateDisabled is a plain bool, so updates are enabled unless you turn them off. Indexer traffic goes only to the trackers
+  you configure. Findings are from source reading, not a packet capture.
