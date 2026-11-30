@@ -1,0 +1,28 @@
+id: heimdall
+name: Heimdall
+category: Dashboard
+repo: https://github.com/linuxserver/Heimdall
+images:
+- linuxserver/heimdall
+- lscr.io/linuxserver/heimdall
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - appslist.heimdall.site
+  sends: GET https://appslist.heimdall.site/list.json (supported-app catalogue) and files/<sha>.zip (per-app icon/class bundles)
+    for the apps you add; no instance identifier beyond HTTP metadata
+  frequency: when an app is added or looked up with a missing/outdated bundle, and a full refresh of every in-use app (1 s
+    apart) after a version upgrade (UpdateApps job)
+  optout:
+    env:
+    - APP_SOURCE=https://your-mirror/ (point the catalogue at a local copy)
+  sources:
+  - https://raw.githubusercontent.com/linuxserver/Heimdall/2.x/config/app.php
+  - https://raw.githubusercontent.com/linuxserver/Heimdall/2.x/app/SupportedApps.php
+  - https://raw.githubusercontent.com/linuxserver/Heimdall/2.x/app/Application.php
+  - https://raw.githubusercontent.com/linuxserver/Heimdall/2.x/app/Jobs/UpdateApps.php
+  - https://raw.githubusercontent.com/linuxserver/Heimdall/2.x/app/Providers/AppServiceProvider.php
+notes: Enhanced-app live stats (getLiveStats) talk only to the services you configure. No analytics or vendor telemetry found
+  in code search. Findings are from source reading, not a packet capture.
