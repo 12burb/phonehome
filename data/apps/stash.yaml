@@ -1,0 +1,25 @@
+id: stash
+name: Stash
+category: Media
+repo: https://github.com/stashapp/stash
+images:
+- stashapp/stash
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET of the stashapp/stash releases/tags on https://api.github.com (no instance data) to show whether
+    a newer build exists
+  frequency: only when the Settings > About panel is opened (GraphQL latestversion query); no background schedule
+  optout:
+    ui:
+    - None needed; avoid opening Settings > About
+  sources:
+  - https://raw.githubusercontent.com/stashapp/stash/develop/internal/api/check_version.go
+  - https://raw.githubusercontent.com/stashapp/stash/develop/ui/v2.5/src/components/Settings/SettingsAboutPanel.tsx
+  - https://raw.githubusercontent.com/stashapp/stash/develop/ui/v2.5/src/core/StashService.ts
+notes: 'No analytics or usage telemetry found (posthog / ''usage statistics'' searches: 0). Scraper and plugin package indexes
+  are fetched from GitHub only when you browse them. Findings are from source reading, not a packet capture.'

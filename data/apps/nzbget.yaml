@@ -1,0 +1,27 @@
+id: nzbget
+name: NZBGet (nzbgetcom fork)
+category: Downloads
+repo: https://github.com/nzbgetcom/nzbget
+images:
+- nzbgetcom/nzbget
+- lscr.io/linuxserver/nzbget
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - nzbget.com
+  sends: When UpdateCheck is set to stable or testing, the web UI asks the daemon (readurl RPC) to fetch https://nzbget.com/info/nzbget-version.json
+    and the package's update-info-link (e.g. nzbget-version-linux.json); plain GET with a cache-busting timestamp, no instance
+    data
+  frequency: on web-UI load, at most once per 12 hours, only when UpdateCheck != none (default none)
+  optout:
+    config:
+    - UpdateCheck=none in nzbget.conf (the default)
+    ui:
+    - 'Settings > Check and Update > UpdateCheck: None'
+  sources:
+  - https://raw.githubusercontent.com/nzbgetcom/nzbget/develop/daemon/main/Options.cpp
+  - https://raw.githubusercontent.com/nzbgetcom/nzbget/develop/webui/config.js
+  - https://raw.githubusercontent.com/nzbgetcom/nzbget/develop/platforms/linux/package-info.json
+notes: No telemetry or analytics found. Findings are from source reading, not a packet capture.
