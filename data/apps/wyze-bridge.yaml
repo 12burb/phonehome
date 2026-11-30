@@ -1,0 +1,24 @@
+id: wyze-bridge
+name: Docker Wyze Bridge
+category: Home Automation
+repo: https://github.com/mrlt8/docker-wyze-bridge
+images:
+- mrlt8/wyze-bridge
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: The browser fetches https://api.github.com/repos/mrlt8/docker-wyze-bridge/releases/latest (browser IP only)
+  frequency: only when the user clicks 'Check for updates' in the web UI
+  optout:
+    ui:
+    - do not click 'Check for updates'
+  sources:
+  - https://github.com/mrlt8/docker-wyze-bridge/blob/HEAD/app/static/site.js
+  - https://github.com/mrlt8/docker-wyze-bridge/blob/HEAD/app/templates/base.html
+notes: No telemetry found. The bridge itself talks to Wyze's cloud APIs to authenticate and fetch camera credentials, which
+  is its purpose. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

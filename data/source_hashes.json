@@ -28,12 +28,12 @@
   "lines": 0
  },
  "https://coder.com/docs/code-server/FAQ": {
-  "fp": "9354ba3732a1e56b",
-  "lines": 2
+  "fp": "784f240872f71117",
+  "lines": 18
  },
  "https://coder.com/docs/reference/cli/server": {
-  "fp": "9354ba3732a1e56b",
-  "lines": 2
+  "fp": "42d20b360fc29b03",
+  "lines": 72
  },
  "https://develop.sentry.dev/self-hosted/configuration/": {
   "fp": "279534dae713a86a",
@@ -1039,6 +1039,14 @@
   "fp": "c5230de7f5be144c",
   "lines": 73
  },
+ "https://github.com/dullage/flatnotes/blob/HEAD/client/components/toastui/baseOptions.js": {
+  "fp": "418a28f3afc27c1f",
+  "lines": 1
+ },
+ "https://github.com/dullage/flatnotes/blob/HEAD/server/main.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/eikek/docspell/blob/HEAD/modules/joex/src/main/resources/reference.conf": {
   "fp": "6ff67fae3a6e7d73",
   "lines": 9
@@ -1446,6 +1454,14 @@
  "https://github.com/monetr/monetr/blob/HEAD/compose/docker-compose.monetr.yaml.in": {
   "fp": "658c8558eaef7cf5",
   "lines": 2
+ },
+ "https://github.com/mrlt8/docker-wyze-bridge/blob/HEAD/app/static/site.js": {
+  "fp": "169de199d7fb2868",
+  "lines": 6
+ },
+ "https://github.com/mrlt8/docker-wyze-bridge/blob/HEAD/app/templates/base.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/mtlynch/picoshare/blob/HEAD/Dockerfile": {
   "fp": "e3b0c44298fc1c14",

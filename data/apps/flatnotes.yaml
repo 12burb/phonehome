@@ -1,0 +1,13 @@
+id: flatnotes
+name: flatnotes
+category: Productivity
+repo: https://github.com/dullage/flatnotes
+images:
+- dullage/flatnotes
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dullage/flatnotes/blob/HEAD/server/main.py
+- https://github.com/dullage/flatnotes/blob/HEAD/client/components/toastui/baseOptions.js
+notes: No telemetry, analytics or update check found; the bundled Toast UI editor has usageStatistics disabled. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
