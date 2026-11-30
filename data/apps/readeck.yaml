@@ -1,0 +1,12 @@
+id: readeck
+name: Readeck
+category: Read-it-later
+repo: https://codeberg.org/readeck/readeck
+images:
+- codeberg.org/readeck/readeck
+verified: '2026-11-30'
+calls: []
+sources:
+- https://codeberg.org/readeck/readeck/src/branch/main/configs/configs.go
+notes: No telemetry, analytics or update check found; the only outbound requests fetch the articles you save. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,14 @@
+id: librespeed
+name: LibreSpeed
+category: Monitoring
+repo: https://github.com/librespeed/speedtest
+images:
+- ghcr.io/librespeed/speedtest
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/librespeed/speedtest/blob/HEAD/docker/entrypoint.sh
+- https://github.com/librespeed/speedtest/blob/HEAD/Dockerfile
+notes: No vendor telemetry; the 'telemetry' option stores test results in your own database and is off by default in the Docker
+  image (TELEMETRY=false). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

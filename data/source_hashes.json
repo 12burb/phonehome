@@ -7,6 +7,10 @@
   "fp": "d1cbb42b42481f4b",
   "lines": 91
  },
+ "https://codeberg.org/readeck/readeck/src/branch/main/configs/configs.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/README.md": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -464,6 +468,14 @@
   "lines": 0
  },
  "https://github.com/PrestaShop/PrestaShop/blob/HEAD/src/Core/Currency/ExchangeRateProvider.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/ShinobiCCTV/Shinobi/blob/HEAD/camera.js": {
+  "fp": "f9ee28047fde37a0",
+  "lines": 10
+ },
+ "https://github.com/ShinobiCCTV/Shinobi/blob/HEAD/conf.sample.json": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -1054,6 +1066,14 @@
  "https://github.com/keeweb/keeweb/blob/HEAD/app/scripts/const/links.js": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/librespeed/speedtest/blob/HEAD/Dockerfile": {
+  "fp": "f167cde8c8ce4e57",
+  "lines": 1
+ },
+ "https://github.com/librespeed/speedtest/blob/HEAD/docker/entrypoint.sh": {
+  "fp": "f470c9cc9d955a90",
+  "lines": 18
  },
  "https://github.com/linuxserver/docker-swag/blob/HEAD/readme-vars.yml": {
   "fp": "d0a478da22b801f6",

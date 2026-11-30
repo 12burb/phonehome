@@ -1,0 +1,14 @@
+id: shinobi
+name: Shinobi
+category: Home automation
+repo: https://github.com/ShinobiCCTV/Shinobi
+images:
+- shinobisystems/shinobi
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ShinobiCCTV/Shinobi/blob/HEAD/camera.js
+- https://github.com/ShinobiCCTV/Shinobi/blob/HEAD/conf.sample.json
+notes: No telemetry, analytics or update check found in the server code; install scripts download FFmpeg and packages at install
+  time. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.
