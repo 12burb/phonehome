@@ -1,0 +1,26 @@
+id: zoraxy
+name: Zoraxy
+category: Reverse proxy
+repo: https://github.com/tobychui/zoraxy
+images:
+- zoraxydocker/zoraxy
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - checkip.amazonaws.com
+  block: false
+  sends: GET http://checkip.amazonaws.com/ (plain HTTP) to learn the server's public IP for loopback detection; also during
+    the ACME wizard
+  frequency: at start-up and every 12 hours
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/access/loopback.go
+  - https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/access/access.go
+  - https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/acme/acmewizard/acmewizard.go
+notes: No telemetry or GitHub update check found in the Go source; the Google Tag Manager snippet exists only in an example
+  Cloudflare-style blocklist template. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

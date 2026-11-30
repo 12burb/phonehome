@@ -531,6 +531,14 @@
   "fp": "1bfe961e0a85017a",
   "lines": 3
  },
+ "https://github.com/ZoneMinder/zoneminder/blob/HEAD/scripts/ZoneMinder/lib/ZoneMinder/ConfigData.pm.in": {
+  "fp": "6b7e6ec5c8330555",
+  "lines": 43
+ },
+ "https://github.com/ZoneMinder/zoneminder/blob/HEAD/scripts/zmtelemetry.pl.in": {
+  "fp": "faabe42e578a885d",
+  "lines": 52
+ },
  "https://github.com/actualbudget/actual/blob/HEAD/packages/desktop-client/src/app/appSlice.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -967,6 +975,10 @@
   "fp": "edfb69a686e244fe",
   "lines": 5
  },
+ "https://github.com/gnmyt/myspeed/blob/HEAD/server/routes/system.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/gogs/gogs/blob/HEAD/conf/app.ini": {
   "fp": "ecbf067616529780",
   "lines": 15
@@ -1035,6 +1047,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/keeweb/keeweb/blob/HEAD/app/scripts/comp/app/updater.js": {
+  "fp": "76ac7df53381f85a",
+  "lines": 5
+ },
+ "https://github.com/keeweb/keeweb/blob/HEAD/app/scripts/const/links.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/linuxserver/docker-swag/blob/HEAD/readme-vars.yml": {
   "fp": "d0a478da22b801f6",
   "lines": 11
@@ -1087,6 +1107,18 @@
   "fp": "1c91f3c6fbc31c06",
   "lines": 1
  },
+ "https://github.com/matrix-org/dendrite/blob/HEAD/dendrite-sample.yaml": {
+  "fp": "80a8e9141fac936b",
+  "lines": 18
+ },
+ "https://github.com/matrix-org/dendrite/blob/HEAD/setup/config/config_global.go": {
+  "fp": "2d0f0fd3a64e67a1",
+  "lines": 14
+ },
+ "https://github.com/matrix-org/dendrite/blob/HEAD/userapi/util/phonehomestats.go": {
+  "fp": "bc45473b63ab8498",
+  "lines": 16
+ },
  "https://github.com/mealie-recipes/mealie/blob/HEAD/mealie/core/release_checker.py": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1110,6 +1142,18 @@
  "https://github.com/milvus-io/milvus/blob/HEAD/internal/featureusage/counters.go": {
   "fp": "ee41a5ec1363f09f",
   "lines": 16
+ },
+ "https://github.com/miroslavpejic85/mirotalksfu/blob/HEAD/.env.template": {
+  "fp": "41ac63b83c4b7026",
+  "lines": 13
+ },
+ "https://github.com/miroslavpejic85/mirotalksfu/blob/HEAD/app/src/Server.js": {
+  "fp": "e006c395ae93f336",
+  "lines": 42
+ },
+ "https://github.com/miroslavpejic85/mirotalksfu/blob/HEAD/app/src/config.template.js": {
+  "fp": "4ad2a93ef9418648",
+  "lines": 56
  },
  "https://github.com/moghtech/komodo/blob/HEAD/bin/core/src/report.rs": {
   "fp": "e0c8b28c97f3584c",
@@ -1577,6 +1621,18 @@
  },
  "https://github.com/timvisee/send/blob/HEAD/server/config.js": {
   "fp": "f48b630da68ca21d",
+  "lines": 1
+ },
+ "https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/access/access.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/access/loopback.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/tobychui/zoraxy/blob/HEAD/src/mod/acme/acmewizard/acmewizard.go": {
+  "fp": "f2e5ee773158c475",
   "lines": 1
  },
  "https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/config/Keys.java": {
@@ -2436,8 +2492,8 @@
   "lines": 5
  },
  "https://raw.githubusercontent.com/comet-ml/opik/main/apps/opik-backend/config.yml": {
-  "fp": "b08bac05ddd7f8f7",
-  "lines": 168
+  "fp": "0f3052e6ed2b9fa1",
+  "lines": 171
  },
  "https://raw.githubusercontent.com/concourse/concourse/master/atc/atccmd/command.go": {
   "fp": "4908d34e3960a181",

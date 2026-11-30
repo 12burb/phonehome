@@ -1,0 +1,24 @@
+id: dendrite
+name: Dendrite
+category: Chat
+repo: https://github.com/matrix-org/dendrite
+images:
+- matrixdotorg/dendrite-monolith
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - panopticon.matrix.org
+  sends: 'Only if report_stats is enabled: phone-home statistics with the server name, active user counts and deployment details
+    to https://panopticon.matrix.org/push'
+  frequency: periodic while enabled
+  optout:
+    config:
+    - 'global.report_stats.enabled: false (default)'
+  sources:
+  - https://github.com/matrix-org/dendrite/blob/HEAD/setup/config/config_global.go
+  - https://github.com/matrix-org/dendrite/blob/HEAD/dendrite-sample.yaml
+  - https://github.com/matrix-org/dendrite/blob/HEAD/userapi/util/phonehomestats.go
+notes: Off by default. Federation traffic goes only to the homeservers your users interact with. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

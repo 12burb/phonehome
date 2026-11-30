@@ -1,0 +1,22 @@
+id: myspeed
+name: MySpeed
+category: Monitoring
+repo: https://github.com/gnmyt/myspeed
+images:
+- germannewsmaker/myspeed
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/gnmyt/myspeed/releases/latest (server IP only)
+  frequency: when the web UI requests /api/system/version
+  optout:
+    ui:
+    - No switch found (PREVIEW_MODE=true skips it)
+  sources:
+  - https://github.com/gnmyt/myspeed/blob/HEAD/server/routes/system.js
+notes: Speed tests themselves contact the test providers you choose (Ookla, LibreSpeed, Cloudflare). Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

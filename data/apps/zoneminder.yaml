@@ -1,0 +1,24 @@
+id: zoneminder
+name: ZoneMinder
+category: Home automation
+repo: https://github.com/ZoneMinder/zoneminder
+images:
+- zoneminderhq/zoneminder
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - telemetry.zoneminder.com
+  sends: 'Only if ZM_TELEMETRY_DATA is enabled: zmtelemetry.pl posts a persistent uuid, timezone, monitor/event counts, architecture,
+    version, memory, CPU count, event-server flag and per-monitor details to https://telemetry.zoneminder.com/index.php'
+  frequency: every 14 days when enabled (ZM_TELEMETRY_INTERVAL)
+  optout:
+    ui:
+    - Options > System > TELEMETRY_DATA off (default)
+  sources:
+  - https://github.com/ZoneMinder/zoneminder/blob/HEAD/scripts/zmtelemetry.pl.in
+  - https://github.com/ZoneMinder/zoneminder/blob/HEAD/scripts/ZoneMinder/lib/ZoneMinder/ConfigData.pm.in
+notes: Off by default. No update check found in the current tree (ZM_CHECK_FOR_UPDATES is handled by the same telemetry daemon
+  only when enabled). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

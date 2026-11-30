@@ -1,0 +1,14 @@
+id: keeweb
+name: KeeWeb (web)
+category: Passwords
+repo: https://github.com/keeweb/keeweb
+images:
+- antelle/keeweb
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/keeweb/keeweb/blob/HEAD/app/scripts/comp/app/updater.js
+- https://github.com/keeweb/keeweb/blob/HEAD/app/scripts/const/links.js
+notes: The self-hosted web build has no telemetry; its updater is enabled only in the desktop app (Launcher), where it fetches
+  https://app.keeweb.info/update.json every 24 hours. Cloud storage providers are contacted only if you connect them. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
