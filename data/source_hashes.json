@@ -963,7 +963,7 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
- "https://github.com/Webreaper/Damselfly/blob/HEAD/Damselfly.Core.Constants/BasketChangeType.cs": {
+ "https://github.com/Webreaper/Damselfly/blob/HEAD/Damselfly.Web.Server/appsettings.json": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -3347,7 +3347,7 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
- "https://github.com/sbondCo/Watcharr/blob/HEAD/ATTRIBUTION.md": {
+ "https://github.com/sbondCo/Watcharr/blob/HEAD/server/activity/activity.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
