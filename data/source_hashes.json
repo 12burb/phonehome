@@ -407,6 +407,14 @@
   "fp": "626a54237a3c6d77",
   "lines": 2
  },
+ "https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/api/error_reports/capture.py": {
+  "fp": "54fc6e48e68d1224",
+  "lines": 30
+ },
+ "https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/librephotos/settings/production.py": {
+  "fp": "c99c41e9e21e3080",
+  "lines": 26
+ },
  "https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Common/Cloud/LidarrCloudRequestBuilder.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0

@@ -53,3 +53,4 @@
 - PairDrop (Google STUN default), Pelican, RomM, autobrr added.
 - Pingvin Share, copyparty, Music Assistant added as clean.
 - Backrest (restic download at first start) added.
+- LibrePhotos (opt-in error reports), Nitter, Shiori, Joplin Server added.

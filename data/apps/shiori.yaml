@@ -1,0 +1,13 @@
+id: shiori
+name: Shiori
+category: Bookmarks
+repo: https://github.com/go-shiori/shiori
+images:
+- ghcr.io/go-shiori/shiori
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Ago-shiori%2Fshiori+telemetry&type=code
+- https://github.com/search?q=repo%3Ago-shiori%2Fshiori+api.github.com&type=code
+notes: No telemetry, analytics or update check found; the only 'telemetry' hits are OpenTelemetry dependency entries in go.mod.
+  Archiving fetches the pages you bookmark. Code-search evidence, not a network capture.

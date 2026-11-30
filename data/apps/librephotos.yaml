@@ -1,0 +1,31 @@
+id: librephotos
+name: LibrePhotos
+category: Photos
+repo: https://github.com/LibrePhotos/librephotos
+images:
+- reallibrephotos/librephotos
+- reallibrephotos/librephotos-frontend
+- reallibrephotos/librephotos-proxy
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'off'
+  destinations:
+  - errors.librephotos.app
+  block: true
+  sends: Scrubbed Sentry error events from the backend and web app (stack traces, LibrePhotos version; no performance tracing,
+    breadcrumbs, request bodies or local variables). Events are stored locally and only sent when an admin sets the ERROR_REPORTING
+    site setting to the maintainers' server or to their own SENTRY_DSN, or clicks Send on the Error reports page
+  frequency: on error, only after an admin opts in (or once per manual Send)
+  optout:
+    config:
+    - Leave the ERROR_REPORTING site setting off (the default)
+    env:
+    - ERROR_REPORTING_MAINTAINERS_DSN= (removes the 'share with maintainers' option entirely)
+  sources:
+  - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/librephotos/settings/production.py
+  - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/api/error_reports/capture.py
+sources:
+- https://github.com/search?q=repo%3ALibrePhotos%2Flibrephotos+posthog&type=code
+notes: 'No analytics found (posthog: 0). Face/geo/caption models are downloaded on first use from the project''s own hosting
+  as part of normal operation. Findings are from source reading, not a packet capture.'
