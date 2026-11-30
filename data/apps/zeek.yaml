@@ -1,0 +1,12 @@
+id: zeek
+name: Zeek
+category: Security
+repo: https://github.com/zeek/zeek
+images:
+- zeek/zeek
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/zeek/zeek/blob/HEAD/src/main.cc
+notes: No vendor telemetry or update check; the 'telemetry' framework exposes local Prometheus-style metrics. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

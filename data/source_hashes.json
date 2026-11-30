@@ -395,6 +395,18 @@
   "fp": "c884767df30bbf5a",
   "lines": 6
  },
+ "https://github.com/MISP/MISP/blob/HEAD/app/Lib/Dashboard/MispAdminHealthWidget.php": {
+  "fp": "f73354ee1f747fd3",
+  "lines": 12
+ },
+ "https://github.com/MISP/MISP/blob/HEAD/app/Lib/Tools/GitTool.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/MISP/MISP/blob/HEAD/app/Model/Server.php": {
+  "fp": "df25d2dfc8cebd65",
+  "lines": 182
+ },
  "https://github.com/Mailtrain-org/mailtrain/blob/HEAD/client/src/settings/Update.js": {
   "fp": "c77becce70af7693",
   "lines": 1
@@ -439,6 +451,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/OISF/suricata/blob/HEAD/src/suricata.c": {
+  "fp": "6061c3433801c7a9",
+  "lines": 54
+ },
  "https://github.com/Ombi-app/Ombi/blob/HEAD/src/Ombi.Core/Engine/V2/MovieSearchEngineV2.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -446,6 +462,14 @@
  "https://github.com/Ombi-app/Ombi/blob/HEAD/src/Ombi/Controllers/V2/SystemController.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/OpenCTI-Platform/opencti/blob/HEAD/docs/docs/reference/usage-telemetry.md": {
+  "fp": "3a242c7d92234dcd",
+  "lines": 24
+ },
+ "https://github.com/OpenCTI-Platform/opencti/blob/HEAD/opencti-platform/opencti-graphql/src/manager/telemetryManager.ts": {
+  "fp": "f16fac910b680518",
+  "lines": 255
  },
  "https://github.com/OpenHands/OpenHands/blob/HEAD/config/defaults.json": {
   "fp": "790726556577ed85",
@@ -550,6 +574,10 @@
  "https://github.com/Unmanic/unmanic/blob/HEAD/unmanic/libs/sentry.py": {
   "fp": "1bfe961e0a85017a",
   "lines": 3
+ },
+ "https://github.com/YunoHost/yunohost/blob/HEAD/src/settings.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/ZoneMinder/zoneminder/blob/HEAD/scripts/ZoneMinder/lib/ZoneMinder/ConfigData.pm.in": {
   "fp": "6b7e6ec5c8330555",
@@ -1015,6 +1043,14 @@
   "fp": "edfb69a686e244fe",
   "lines": 5
  },
+ "https://github.com/getumbrel/umbrel/blob/HEAD/packages/umbreld/source/modules/update/routes.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/getumbrel/umbrel/blob/HEAD/packages/umbreld/source/modules/update/update.ts": {
+  "fp": "6586f992155de975",
+  "lines": 1
+ },
  "https://github.com/gnmyt/myspeed/blob/HEAD/server/routes/system.js": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1026,6 +1062,10 @@
  "https://github.com/gogs/gogs/blob/HEAD/internal/telemetry/traces.go": {
   "fp": "6dcfacc17b5d17c5",
   "lines": 5
+ },
+ "https://github.com/greenbone/gvmd/blob/HEAD/src/debug_utils.c": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/hcengineering/huly-selfhost/blob/HEAD/traefik/template-compose.yaml": {
   "fp": "fae6ff68857687d3",
@@ -1843,6 +1883,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/uvdesk/community-skeleton/blob/HEAD/src/Console/Wizard/ConfigureHelpdesk.php": {
+  "fp": "33d20bbb92da6b2c",
+  "lines": 4
+ },
  "https://github.com/valeriansaliou/sonic/blob/HEAD/config.cfg": {
   "fp": "84b467fd3cc33930",
   "lines": 2
@@ -1879,6 +1923,22 @@
   "fp": "15b67df3ae8d4d38",
   "lines": 1
  },
+ "https://github.com/webmin/webmin/blob/HEAD/webmin/config": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/webmin/webmin/blob/HEAD/webmin/edit_upgrade.cgi": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/webmin/webmin/blob/HEAD/webmin/upgrade.cgi": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/webmin/webmin/blob/HEAD/webmin/webmin-lib.pl": {
+  "fp": "94940bf9450442c6",
+  "lines": 3
+ },
  "https://github.com/wekan/wekan/blob/HEAD/server/statistics.js": {
   "fp": "397494090176a81f",
   "lines": 31
@@ -1902,6 +1962,14 @@
  "https://github.com/wizarrrr/wizarr/blob/HEAD/app/tasks/update_check.py": {
   "fp": "0b70e5d830bec88c",
   "lines": 1
+ },
+ "https://github.com/ytti/oxidized/blob/HEAD/lib/oxidized.rb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/zeek/zeek/blob/HEAD/src/main.cc": {
+  "fp": "eabd39a176004d85",
+  "lines": 3
  },
  "https://github.com/zitadel/zitadel/blob/HEAD/cmd/defaults.yaml": {
   "fp": "bf31a47c7254c388",

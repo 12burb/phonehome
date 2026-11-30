@@ -1,0 +1,12 @@
+id: oxidized
+name: Oxidized
+category: Networking
+repo: https://github.com/ytti/oxidized
+images:
+- oxidized/oxidized
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ytti/oxidized/blob/HEAD/lib/oxidized.rb
+notes: No telemetry, analytics or update check found; it connects only to the devices and sources you configure. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

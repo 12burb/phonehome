@@ -1,0 +1,22 @@
+id: umbrelos
+name: umbrelOS
+category: Home server OS
+repo: https://github.com/getumbrel/umbrel
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.umbrel.com
+  sends: GET https://api.umbrel.com/latest-release with the detected device id (hardware model), platform and release channel
+  frequency: when the UI, CLI or MCP tool checks for OS updates
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/getumbrel/umbrel/blob/HEAD/packages/umbreld/source/modules/update/update.ts
+  - https://github.com/getumbrel/umbrel/blob/HEAD/packages/umbreld/source/modules/update/routes.ts
+notes: The app store loads from apps.umbrel.com and the photos map feature asks api.umbrel.com about weekly for tile locations;
+  both are core features. No PostHog/analytics found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

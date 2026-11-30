@@ -1,0 +1,13 @@
+id: gvmd
+name: Greenbone Vulnerability Manager (gvmd)
+category: Security
+repo: https://github.com/greenbone/gvmd
+images:
+- greenbone/gvmd
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/greenbone/gvmd/blob/HEAD/src/debug_utils.c
+notes: No telemetry or update check in gvmd; Sentry is initialised only if SENTRY_DSN_GVMD is set. Feed downloads are done
+  by the separate greenbone-feed-sync tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,13 @@
+id: suricata
+name: Suricata
+category: Security
+repo: https://github.com/OISF/suricata
+images:
+- jasonish/suricata
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/OISF/suricata/blob/HEAD/src/suricata.c
+notes: No telemetry, analytics or update check in the engine; rule downloads are done by the separate suricata-update tool.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

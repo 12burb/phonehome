@@ -1,0 +1,12 @@
+id: yunohost
+name: YunoHost
+category: Home server OS
+repo: https://github.com/YunoHost/yunohost
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/YunoHost/yunohost/blob/HEAD/src/settings.py
+notes: No telemetry or analytics found in the core; package updates come from YunoHost's apt repository and the optional DynDNS
+  feature talks to dyndns.yunohost.org only if you register a domain there. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

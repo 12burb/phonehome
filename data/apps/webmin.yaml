@@ -1,0 +1,24 @@
+id: webmin
+name: Webmin
+category: IT management
+repo: https://github.com/webmin/webmin
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - download.webmin.com
+  sends: GET https://download.webmin.com/updates/updates.txt (server IP only) to list available module updates
+  frequency: 'when an admin opens Webmin Configuration > Upgrade Webmin, or on the schedule you create there (scheduled checking
+    is off by default: update=0)'
+  optout:
+    ui:
+    - Leave 'Scheduled update checking' disabled (default)
+  sources:
+  - https://github.com/webmin/webmin/blob/HEAD/webmin/webmin-lib.pl
+  - https://github.com/webmin/webmin/blob/HEAD/webmin/upgrade.cgi
+  - https://github.com/webmin/webmin/blob/HEAD/webmin/config
+  - https://github.com/webmin/webmin/blob/HEAD/webmin/edit_upgrade.cgi
+notes: No telemetry or analytics found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
