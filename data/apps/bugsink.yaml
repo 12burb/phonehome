@@ -1,0 +1,25 @@
+id: bugsink
+name: Bugsink
+category: Monitoring
+repo: https://github.com/bugsink/bugsink
+images:
+- bugsink/bugsink
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - www.bugsink.com
+  block: false
+  sends: 'JSON POST to https://www.bugsink.com/phonehome/v1/: persistent installation_id, Bugsink and Python versions, BASE_URL
+    and SITE_TITLE of your instance, database vendor/version, machine arch, user/active-user/project/team counts; the response
+    can carry vendor messages shown in the UI'
+  frequency: at most once an hour, triggered by UI page views (phone_home decorator)
+  optout:
+    config:
+    - PHONEHOME = False in bugsink_conf.py / Django settings
+  sources:
+  - https://raw.githubusercontent.com/bugsink/bugsink/main/phonehome/tasks.py
+  - https://raw.githubusercontent.com/bugsink/bugsink/main/phonehome/utils.py
+  - https://raw.githubusercontent.com/bugsink/bugsink/main/bugsink/app_settings.py
+notes: Sends your instance's public BASE_URL, so it is not anonymous. Findings are from source reading, not a packet capture.

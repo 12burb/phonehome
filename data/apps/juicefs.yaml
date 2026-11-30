@@ -1,0 +1,25 @@
+id: juicefs
+name: JuiceFS (Community Edition)
+category: Storage
+repo: https://github.com/juicedata/juicefs
+images:
+- juicedata/mount
+- juicedata/juicefs-csi-driver
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - juicefs.com
+  block: false
+  sends: 'Usage report POSTed to https://juicefs.com/report-usage: volume UUID, session id, used bytes, used inodes, JuiceFS
+    version, uptime, metadata-engine type and object-store type'
+  frequency: hourly while a volume is mounted
+  optout:
+    cli:
+    - juicefs mount --no-usage-report ...
+  sources:
+  - https://raw.githubusercontent.com/juicedata/juicefs/main/pkg/usage/usage.go
+  - https://raw.githubusercontent.com/juicedata/juicefs/main/cmd/flags.go
+  - https://raw.githubusercontent.com/juicedata/juicefs/main/cmd/mount.go
+notes: juicefs.com is the vendor's main site, so it is not blocklisted. Findings are from source reading, not a packet capture.

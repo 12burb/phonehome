@@ -1,0 +1,28 @@
+id: longhorn
+name: Longhorn
+category: Storage
+repo: https://github.com/longhorn/longhorn
+images:
+- longhornio/longhorn-manager
+- longhornio/longhorn-ui
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - longhorn-upgrade-responder.rancher.io
+  block: true
+  sends: 'POST to https://longhorn-upgrade-responder.rancher.io/v1/checkupgrade with the Longhorn app version plus ''extra
+    info'': Longhorn namespace UID (stable installation id), node count, distro, image registry, Kubernetes version and node
+    provider, host arch/kernel release/OS distro, counts of backing images and orphans, volume counts and averages (size,
+    actual size, snapshots, replicas)'
+  frequency: hourly (upgradeCheckInterval = time.Hour) while the Upgrade Checker setting is on
+  optout:
+    config:
+    - 'Longhorn setting upgrade-checker: false (Settings > General > Enable Upgrade Checker); upgrade-responder-url can point
+      at a self-hosted responder'
+  sources:
+  - https://raw.githubusercontent.com/longhorn/longhorn-manager/master/types/setting.go
+  - https://raw.githubusercontent.com/longhorn/longhorn-manager/master/controller/setting_controller.go
+notes: The responder is a Rancher/SUSE-run service; disabling the checker only hides new-version notifications in the UI.
+  Findings are from source reading, not a packet capture.

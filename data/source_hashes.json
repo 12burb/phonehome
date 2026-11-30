@@ -759,6 +759,18 @@
   "fp": "a5cd95442e7a8436",
   "lines": 64
  },
+ "https://raw.githubusercontent.com/bugsink/bugsink/main/bugsink/app_settings.py": {
+  "fp": "2d7a1793c6e5aac6",
+  "lines": 6
+ },
+ "https://raw.githubusercontent.com/bugsink/bugsink/main/phonehome/tasks.py": {
+  "fp": "6d772db46d4d5c43",
+  "lines": 10
+ },
+ "https://raw.githubusercontent.com/bugsink/bugsink/main/phonehome/utils.py": {
+  "fp": "bcd32ef62c958e25",
+  "lines": 6
+ },
  "https://raw.githubusercontent.com/caddyserver/caddy/master/README.md": {
   "fp": "1a041572c397b657",
   "lines": 1
@@ -782,6 +794,10 @@
  "https://raw.githubusercontent.com/comet-ml/opik/main/apps/opik-backend/config.yml": {
   "fp": "b08bac05ddd7f8f7",
   "lines": 168
+ },
+ "https://raw.githubusercontent.com/concourse/concourse/master/atc/atccmd/command.go": {
+  "fp": "4908d34e3960a181",
+  "lines": 5
  },
  "https://raw.githubusercontent.com/coollabsio/coolify/v4.x/app/Console/Commands/Init.php": {
   "fp": "fcc4e2a10accbfa0",
@@ -1315,6 +1331,42 @@
   "fp": "5698fd84fa663e03",
   "lines": 15
  },
+ "https://raw.githubusercontent.com/juicedata/juicefs/main/cmd/flags.go": {
+  "fp": "d322f09d647e3f15",
+  "lines": 65
+ },
+ "https://raw.githubusercontent.com/juicedata/juicefs/main/cmd/mount.go": {
+  "fp": "dccddf2a753a2268",
+  "lines": 7
+ },
+ "https://raw.githubusercontent.com/juicedata/juicefs/main/pkg/usage/usage.go": {
+  "fp": "e8cf5b906fa955e4",
+  "lines": 12
+ },
+ "https://raw.githubusercontent.com/k0sproject/k0s/main/Makefile": {
+  "fp": "08458d13a719872d",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/k0sproject/k0s/main/docs/configuration.md": {
+  "fp": "3a49663c20eaed99",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/k0sproject/k0s/main/internal/telemetry/component.go": {
+  "fp": "807ea95ce7089e07",
+  "lines": 12
+ },
+ "https://raw.githubusercontent.com/k0sproject/k0s/main/internal/telemetry/segment.go": {
+  "fp": "fd08217e08c535c9",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/k0sproject/k0s/main/internal/telemetry/telemetry.go": {
+  "fp": "aa18d8d1af049a78",
+  "lines": 17
+ },
+ "https://raw.githubusercontent.com/k0sproject/k0s/main/pkg/apis/k0s/v1beta1/telemetry.go": {
+  "fp": "8f02913c18815af4",
+  "lines": 15
+ },
  "https://raw.githubusercontent.com/karakeep-app/karakeep/main/.env.sample": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1474,6 +1526,14 @@
  "https://raw.githubusercontent.com/logto-io/logto/master/packages/shared/src/node/env/GlobalValues.ts": {
   "fp": "96a245ce170e791e",
   "lines": 22
+ },
+ "https://raw.githubusercontent.com/longhorn/longhorn-manager/master/controller/setting_controller.go": {
+  "fp": "d6189c466e20ce42",
+  "lines": 21
+ },
+ "https://raw.githubusercontent.com/longhorn/longhorn-manager/master/types/setting.go": {
+  "fp": "94d33ecaf5c426eb",
+  "lines": 58
  },
  "https://raw.githubusercontent.com/louislam/dockge/master/compose.yaml": {
   "fp": "e3b0c44298fc1c14",
@@ -1970,6 +2030,26 @@
  "https://raw.githubusercontent.com/searxng/searxng/master/searx/settings.yml": {
   "fp": "daecd5015dc55044",
   "lines": 10
+ },
+ "https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/telemetry/proto/telemetry.proto": {
+  "fp": "ccdaa44b90ecafc5",
+  "lines": 10
+ },
+ "https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/command/master.go": {
+  "fp": "ffb0ea1858f90330",
+  "lines": 23
+ },
+ "https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/server/master_server.go": {
+  "fp": "f689f170f7eacd3b",
+  "lines": 17
+ },
+ "https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/telemetry/client.go": {
+  "fp": "e2de02713e8bc3b9",
+  "lines": 16
+ },
+ "https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/telemetry/collector.go": {
+  "fp": "623031ac58b51be0",
+  "lines": 25
  },
  "https://raw.githubusercontent.com/sissbruecker/linkding/master/bookmarks/settings/base.py": {
   "fp": "5094046fac9e48fc",

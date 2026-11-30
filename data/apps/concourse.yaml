@@ -1,0 +1,25 @@
+id: concourse
+name: Concourse CI
+category: CI/CD
+repo: https://github.com/concourse/concourse
+images:
+- concourse/concourse
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - telemetry.concourse-ci.org
+  sends: One plain-HTTP GET to http://telemetry.concourse-ci.org/?version=<concourse version> when the web node starts; nothing
+    else
+  frequency: once at startup, only when the hidden --telemetry-opt-in flag is set
+  optout:
+    cli:
+    - leave --telemetry-opt-in unset (default)
+    env:
+    - CONCOURSE_TELEMETRY_OPT_IN=false
+  sources:
+  - https://raw.githubusercontent.com/concourse/concourse/master/atc/atccmd/command.go
+  - https://github.com/search?q=repo%3Aconcourse%2Fconcourse+telemetry&type=code
+notes: Opt-in version reporting; code search finds no other vendor telemetry. Findings are from source reading, not a packet
+  capture.

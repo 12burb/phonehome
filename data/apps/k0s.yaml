@@ -1,0 +1,30 @@
+id: k0s
+name: k0s
+category: Infrastructure
+repo: https://github.com/k0sproject/k0s
+images:
+- k0sproject/k0s
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - api.segment.io
+  block: false
+  sends: '''cluster-heartbeat'' Segment event (write key injected into official release builds via SEGMENT_TOKEN): cluster
+    id, storage type, control-plane and worker node counts, per-worker OS image/arch/cpus/memory/container runtime, total
+    CPU and memory, k0s version and host CPU arch'
+  frequency: every 10 minutes while spec.telemetry.enabled is true
+  optout:
+    config:
+    - 'spec.telemetry.enabled: false in k0s.yaml (the code default)'
+  sources:
+  - https://raw.githubusercontent.com/k0sproject/k0s/main/pkg/apis/k0s/v1beta1/telemetry.go
+  - https://raw.githubusercontent.com/k0sproject/k0s/main/internal/telemetry/telemetry.go
+  - https://raw.githubusercontent.com/k0sproject/k0s/main/internal/telemetry/component.go
+  - https://raw.githubusercontent.com/k0sproject/k0s/main/internal/telemetry/segment.go
+  - https://raw.githubusercontent.com/k0sproject/k0s/main/Makefile
+  - https://raw.githubusercontent.com/k0sproject/k0s/main/docs/configuration.md
+notes: The CRD default and DefaultClusterTelemetry() are false, while docs/configuration.md still says telemetry is on by
+  default; older releases enabled it. Check `spec.telemetry.enabled` in your config. Findings are from source reading, not
+  a packet capture.

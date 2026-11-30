@@ -1,0 +1,27 @@
+id: seaweedfs
+name: SeaweedFS
+category: Storage
+repo: https://github.com/seaweedfs/seaweedfs
+images:
+- chrislusf/seaweedfs
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.seaweedfs.com
+  sends: 'Protobuf POST from the master leader to https://telemetry.seaweedfs.com/api/collect: persistent topology id, SeaweedFS
+    version, OS, volume-server/filer/broker counts, total disk bytes, total volume count and timestamp; only sent once the
+    cluster stores at least MinDiskBytes'
+  frequency: every 24 hours after a 61 s start-up delay (StartPeriodicCollection)
+  optout:
+    cli:
+    - weed master -telemetry=false (or -telemetry.url="")
+  sources:
+  - https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/command/master.go
+  - https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/server/master_server.go
+  - https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/telemetry/client.go
+  - https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/weed/telemetry/collector.go
+  - https://raw.githubusercontent.com/seaweedfs/seaweedfs/master/telemetry/proto/telemetry.proto
+notes: 'Flag help text: ''report anonymous cluster statistics to telemetry.url, use -telemetry=false to opt out''. Findings
+  are from source reading, not a packet capture.'
