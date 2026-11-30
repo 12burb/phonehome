@@ -1,0 +1,39 @@
+id: cal-com
+name: Cal.com
+category: Scheduling
+repo: https://github.com/calcom/cal.com
+images:
+- calcom/cal.com
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - t.calendso.com
+  sends: 'Jitsu events sent with an embedded server key to https://t.calendso.com from the Next.js app: page_view on every
+    route, plus api_call, booking_confirmed/cancelled, login, signup, embed_view, onboarding, team/org created, license_key_created
+    and similar events; each event carries the page route, the instance''s full URL (protocol + host + path) and document
+    encoding, so the self-hosted hostname is disclosed'
+  frequency: on every page view and tracked action
+  optout:
+    env:
+    - CALCOM_TELEMETRY_DISABLED=1
+  sources:
+  - https://raw.githubusercontent.com/calcom/cal.com/main/packages/lib/telemetry.ts
+  - https://raw.githubusercontent.com/calcom/cal.com/main/.env.example
+  - https://raw.githubusercontent.com/calcom/cal.com/main/README.md
+- type: telemetry
+  default: 'off'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog product analytics only when NEXT_PUBLIC_POSTHOG_KEY/HOST are set (empty in .env.example)
+  frequency: only when configured
+  optout:
+    config:
+    - Leave NEXT_PUBLIC_POSTHOG_KEY unset (default)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/calcom/cal.com/main/.env.example
+notes: README documents CALCOM_TELEMETRY_DISABLED as the switch for 'anonymous usage data'. Enterprise licence checks against
+  console.cal.com apply only when a licence key is configured and were not inspected here. Findings are from source reading,
+  not a packet capture.

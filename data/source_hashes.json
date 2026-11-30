@@ -759,6 +759,14 @@
   "fp": "b0c80e6a26b182b8",
   "lines": 15
  },
+ "https://raw.githubusercontent.com/calcom/cal.com/main/README.md": {
+  "fp": "f950834353baff9d",
+  "lines": 5
+ },
+ "https://raw.githubusercontent.com/calcom/cal.com/main/packages/lib/telemetry.ts": {
+  "fp": "075f65b991b0ce79",
+  "lines": 4
+ },
  "https://raw.githubusercontent.com/chroma-core/chroma/main/chromadb/config.py": {
   "fp": "8c757d48085a23ee",
   "lines": 5
