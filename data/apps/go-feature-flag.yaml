@@ -1,0 +1,12 @@
+id: go-feature-flag
+name: GO Feature Flag
+category: Developer Tools
+repo: https://github.com/thomaspoignant/go-feature-flag
+images:
+- gofeatureflag/go-feature-flag
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/thomaspoignant/go-feature-flag/blob/HEAD/cmd/relayproxy/main.go
+notes: No telemetry or update check found; GitHub retriever fetches only the flag files you configure. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

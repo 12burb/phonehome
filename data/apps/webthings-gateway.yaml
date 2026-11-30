@@ -1,0 +1,24 @@
+id: webthings-gateway
+name: WebThings Gateway
+category: Home Automation
+repo: https://github.com/WebThingsIO/gateway
+images:
+- webthingsio/gateway
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.webthings.io
+  sends: GET /releases with the gateway User-Agent (version, platform); the add-on list is fetched from /addons
+  frequency: daily (systemd timer on the Raspberry Pi image) and when the Settings page loads
+  optout:
+    config:
+    - updates.url in config/local.json (no dedicated switch found)
+  sources:
+  - https://github.com/WebThingsIO/gateway/blob/HEAD/config/default.js
+  - https://github.com/WebThingsIO/gateway/blob/HEAD/src/controllers/updates_controller.ts
+  - https://github.com/WebThingsIO/gateway/blob/HEAD/tools/check-for-update.js
+  - https://github.com/WebThingsIO/gateway/blob/HEAD/image/stage3/02-systemd-units/files/etc/systemd/system/webthings-gateway.check-for-update.timer
+notes: The same host runs the optional remote-access (PageKite) registration. No telemetry found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

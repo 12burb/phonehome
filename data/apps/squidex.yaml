@@ -1,0 +1,13 @@
+id: squidex
+name: Squidex
+category: CMS
+repo: https://github.com/Squidex/squidex
+images:
+- squidex/squidex
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Squidex/squidex/blob/HEAD/backend/extensions/Squidex.Extensions/APM/Otlp/OtlpPlugin.cs
+notes: APM exporters (Application Insights, OTLP, Stackdriver) and Prerender are operator-configured. No telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

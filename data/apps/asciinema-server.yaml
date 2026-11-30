@@ -1,0 +1,14 @@
+id: asciinema-server
+name: asciinema server
+category: Developer Tools
+repo: https://github.com/asciinema/asciinema-server
+images:
+- ghcr.io/asciinema/asciinema-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/asciinema/asciinema-server/blob/HEAD/config/runtime.exs
+- https://github.com/asciinema/asciinema-server/blob/HEAD/lib/asciinema/application.ex
+notes: '''Telemetry'' is the local Erlang :telemetry metrics library; Sentry only with SENTRY_DSN. No vendor telemetry or
+  update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.'

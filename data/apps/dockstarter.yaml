@@ -1,0 +1,21 @@
+id: dockstarter
+name: DockSTARTer
+category: Dashboard
+repo: https://github.com/GhostWriters/DockSTARTer
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: git fetch of the DockSTARTer repository (client IP only)
+  frequency: at most every 15 minutes when the script runs
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/GhostWriters/DockSTARTer/blob/HEAD/main.sh
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

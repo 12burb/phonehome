@@ -1,0 +1,12 @@
+id: wayback
+name: Wayback
+category: Archiving
+repo: https://github.com/wabarc/wayback
+images:
+- wabarc/wayback
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/wabarc/wayback/blob/HEAD/docker-compose.yml
+notes: No telemetry or update check found; archiving services are called when you archive. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

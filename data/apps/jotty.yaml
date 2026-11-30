@@ -1,0 +1,23 @@
+id: jotty
+name: Jotty
+category: Notes
+repo: https://github.com/fccview/jotty
+images:
+- fccview/jotty
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest fccview/jotty release from the GitHub API (server IP only)
+  frequency: only when 'Check for updates' is clicked in the About dialog
+  optout:
+    ui:
+    - do not click 'Check for updates'
+  sources:
+  - https://github.com/fccview/jotty/blob/HEAD/app/_server/actions/github/index.ts
+  - https://github.com/fccview/jotty/blob/HEAD/app/_components/GlobalComponents/Modals/AboutModal.tsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

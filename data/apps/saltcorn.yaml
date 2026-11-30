@@ -1,0 +1,13 @@
+id: saltcorn
+name: Saltcorn
+category: Developer Tools
+repo: https://github.com/saltcorn/saltcorn
+images:
+- saltcorn/saltcorn
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/saltcorn/saltcorn/blob/HEAD/packages/server/routes/admin.ts
+- https://github.com/saltcorn/saltcorn/blob/HEAD/packages/saltcorn-cli/src/commands/dev/post-release.js
+notes: The npm registry is queried only when an admin opens the upgrade dialog or installs plugins. No telemetry found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

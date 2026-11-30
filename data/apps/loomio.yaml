@@ -1,0 +1,13 @@
+id: loomio
+name: Loomio
+category: Community
+repo: https://github.com/loomio/loomio
+images:
+- loomio/loomio
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/loomio/loomio/blob/HEAD/app/views/basic_layout.rb
+- https://github.com/loomio/loomio/blob/HEAD/app/models/boot/site.rb
+notes: Plausible loads only when PLAUSIBLE_SRC and PLAUSIBLE_SITE are set. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

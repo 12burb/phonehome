@@ -1,0 +1,12 @@
+id: sqlpage
+name: SQLPage
+category: Developer Tools
+repo: https://github.com/sqlpage/SQLPage
+images:
+- lovasoa/sqlpage
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sqlpage/SQLPage/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found; map tiles load only when you use the map component. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

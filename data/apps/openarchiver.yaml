@@ -1,0 +1,22 @@
+id: openarchiver
+name: Open Archiver
+category: Email
+repo: https://github.com/LogicLabs-OU/OpenArchiver
+images:
+- logiclabshq/open-archiver
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest OpenArchiver release from the GitHub API (server IP only)
+  frequency: on page loads, at most hourly
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/LogicLabs-OU/OpenArchiver/blob/HEAD/packages/frontend/src/routes/+layout.server.ts
+notes: Seat accounting reports to a licence server only when a licence is configured. No telemetry found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

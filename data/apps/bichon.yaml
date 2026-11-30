@@ -1,0 +1,23 @@
+id: bichon
+name: Bichon
+category: Email
+repo: https://github.com/rustmailer/bichon
+images:
+- rustmailer/bichon
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest rustmailer/bichon release from the GitHub API (server IP only)
+  frequency: when the admin UI requests system notifications
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/rustmailer/bichon/blob/HEAD/crates/core/src/version/mod.rs
+  - https://github.com/rustmailer/bichon/blob/HEAD/crates/server/src/rest/api/system.rs
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

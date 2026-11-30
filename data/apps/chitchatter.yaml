@@ -1,0 +1,11 @@
+id: chitchatter
+name: Chitchatter
+category: Communication
+repo: https://github.com/jeremyckahn/chitchatter
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jeremyckahn/chitchatter/blob/HEAD/src/index.tsx
+notes: No telemetry or update check found; WebRTC/STUN use is the app's purpose. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

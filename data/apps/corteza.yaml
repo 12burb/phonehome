@@ -1,0 +1,13 @@
+id: corteza
+name: Corteza
+category: Business
+repo: https://github.com/cortezaproject/corteza
+images:
+- cortezaproject/corteza
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cortezaproject/corteza/blob/HEAD/server/pkg/options/options.gen.go
+- https://github.com/cortezaproject/corteza/blob/HEAD/server/.env.example
+notes: Sentry only with SENTRY_DSN (unset). No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

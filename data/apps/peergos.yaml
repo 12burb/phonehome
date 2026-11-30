@@ -1,0 +1,12 @@
+id: peergos
+name: Peergos
+category: Files
+repo: https://github.com/Peergos/Peergos
+images:
+- peergos/peergos
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Peergos/Peergos/blob/HEAD/src/peergos/server/cfapi/WindowsVersionCheck.java
+notes: No telemetry or update check found; 'WindowsVersionCheck' is a local OS capability check. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

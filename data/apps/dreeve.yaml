@@ -1,0 +1,24 @@
+id: dreeve
+name: Dreeve
+category: Fitness
+repo: https://github.com/dreeveapp/dreeve
+images:
+- dreeveapp/dreeve
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest dreeveapp/dreeve release from the GitHub API (server IP only)
+  frequency: scheduled cron action and when the UI asks
+  optout:
+    config:
+    - disable the appUpdateAvailableNotification cron action
+  sources:
+  - https://github.com/dreeveapp/dreeve/blob/HEAD/src/Domain/Integration/GitHub/GitHub.php
+  - https://github.com/dreeveapp/dreeve/blob/HEAD/src/Console/Notification/AppUpdateAvailableNotificationConsoleCommand.php
+  - https://github.com/dreeveapp/dreeve/blob/HEAD/src/Infrastructure/Daemon/Cron/CronActionId.php
+notes: Strava and other activity sources are the app's purpose. No telemetry found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

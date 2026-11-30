@@ -1,0 +1,12 @@
+id: wildduck
+name: WildDuck
+category: Email
+repo: https://github.com/zone-eu/wildduck
+images:
+- ghcr.io/zone-eu/wildduck
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/zone-eu/wildduck/blob/HEAD/lib/cert-handler.js
+notes: No telemetry or update check found; pwnedpasswords lookups happen only if that check is enabled. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

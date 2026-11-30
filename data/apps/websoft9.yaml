@@ -1,0 +1,21 @@
+id: websoft9
+name: Websoft9
+category: Dashboard
+repo: https://github.com/Websoft9/websoft9
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - artifact.websoft9.com
+  sends: GET /websoft9/<channel>/version.json (server IP only); cached 24 hours
+  frequency: at start and when the settings API or CLI asks
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Websoft9/websoft9/blob/HEAD/apphub/src/services/release_checker.py
+  - https://github.com/Websoft9/websoft9/blob/HEAD/apphub/src/main.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

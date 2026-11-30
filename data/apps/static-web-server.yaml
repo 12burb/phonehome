@@ -1,0 +1,12 @@
+id: static-web-server
+name: Static Web Server
+category: Web Server
+repo: https://github.com/static-web-server/static-web-server
+images:
+- joseluisq/static-web-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/static-web-server/static-web-server/blob/HEAD/scripts/ci/get_latest_release.sh
+notes: No telemetry or update check found; GitHub API use is in CI scripts only. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

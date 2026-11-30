@@ -1,0 +1,35 @@
+id: retrom
+name: Retrom
+category: Gaming
+repo: https://github.com/JMBeresford/retrom
+images:
+- ghcr.io/jmberesford/retrom-service
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: GET version-announcements.json from the project repository (server and browser IP only)
+  frequency: at service start and on client load
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/JMBeresford/retrom/blob/HEAD/packages/service/src/lib.rs
+  - https://github.com/JMBeresford/retrom/blob/HEAD/packages/client-web/src/components/prompts/version-checks/announcements.tsx
+- type: telemetry
+  default: 'off'
+  destinations: []
+  sends: OpenTelemetry traces only when OTEL_EXPORTER_OTLP_ENDPOINT is configured; the client prompts before enabling its
+    telemetry setting
+  frequency: n/a
+  optout:
+    config:
+    - telemetry.enabled false (default)
+  sources:
+  - https://github.com/JMBeresford/retrom/blob/HEAD/packages/service/src/main.rs
+  - https://github.com/JMBeresford/retrom/blob/HEAD/packages/client-web/src/components/modals/config/client/general-config.tsx
+notes: Metadata providers (IGDB, Steam) are called with your own credentials. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

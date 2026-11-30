@@ -1,0 +1,22 @@
+id: mstream
+name: mStream
+category: Media
+repo: https://github.com/IrosTheBeggar/mStream
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: GET the release manifest from github.com/<repo>/releases/latest/download (server IP only); may stage and apply the
+    update automatically
+  frequency: daily
+  optout:
+    config:
+    - 'updates.check: false in the mStream config (mode ''auto'' is the default)'
+  sources:
+  - https://github.com/IrosTheBeggar/mStream/blob/HEAD/src/util/update-check.js
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

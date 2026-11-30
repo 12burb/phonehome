@@ -1,0 +1,22 @@
+id: ech0
+name: Ech0
+category: Social
+repo: https://github.com/lin-snow/Ech0
+images:
+- sn0wl1n/ech0
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Each browser fetches the project's GitHub repository info (stars) from the GitHub API (browser IP)
+  frequency: on page load
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/lin-snow/Ech0/blob/HEAD/web/src/service/api/echo.ts
+notes: No telemetry found; the update script's GitHub calls run only when you invoke it. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

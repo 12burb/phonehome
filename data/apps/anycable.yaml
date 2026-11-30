@@ -1,0 +1,25 @@
+id: anycable
+name: AnyCable-Go
+category: Developer Tools
+repo: https://github.com/anycable/anycable
+images:
+- anycable/anycable-go
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.anycable.io
+  sends: A 'boot' event with AnyCable version, OS, mruby support and CI flag, then usage measurements, each carrying a random
+    distinct id and a hashed 'cluster fingerprint' derived from the configuration
+  frequency: at start, then usage every 30 minutes
+  optout:
+    env:
+    - ANYCABLE_DISABLE_TELEMETRY=true
+  sources:
+  - https://github.com/anycable/anycable/blob/HEAD/telemetry/telemetry.go
+  - https://github.com/anycable/anycable/blob/HEAD/telemetry/config.go
+  - https://github.com/anycable/anycable/blob/HEAD/cli/runner_options.go
+  - https://github.com/anycable/anycable/blob/HEAD/cmd/anycable-go/main.go
+notes: ANYCABLE_TELEMETRY_URL redirects the destination. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

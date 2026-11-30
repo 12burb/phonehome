@@ -1,0 +1,13 @@
+id: documize
+name: Documize Community
+category: Documents
+repo: https://github.com/documize/community
+images:
+- debmahanti/documize
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/documize/community/blob/HEAD/core/database/scripts/postgresql/db_00001.sql
+notes: '''Analytics'' is the built-in content statistics permission; Trello calls only via your integration. No telemetry
+  or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.'

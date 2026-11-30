@@ -1,0 +1,14 @@
+id: artalk
+name: Artalk
+category: Communication
+repo: https://github.com/ArtalkJS/Artalk
+images:
+- artalk/artalk-go
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ArtalkJS/Artalk/blob/HEAD/ui/artalk/src/plugins/version-check.ts
+- https://github.com/ArtalkJS/Artalk/blob/HEAD/conf/artalk.example.yml
+notes: The frontend 'versionCheck' compares the embedded widget version with the server's own API version; no external call.
+  No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

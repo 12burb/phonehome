@@ -1,0 +1,22 @@
+id: bytestash
+name: ByteStash
+category: Developer Tools
+repo: https://github.com/jordan-dalby/ByteStash
+images:
+- ghcr.io/jordan-dalby/bytestash
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser GET of the ByteStash releases list from the GitHub API (browser IP)
+  frequency: only when the changelog dialog is opened
+  optout:
+    ui:
+    - do not open the changelog dialog
+  sources:
+  - https://github.com/jordan-dalby/ByteStash/blob/HEAD/client/src/components/common/modals/ChangelogModal.tsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

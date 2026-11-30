@@ -1,0 +1,13 @@
+id: aleph
+name: Aleph
+category: Data
+repo: https://github.com/alephdata/aleph
+images:
+- ghcr.io/alephdata/aleph
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/alephdata/aleph/blob/HEAD/aleph.env.tmpl
+- https://github.com/alephdata/aleph/blob/HEAD/aleph/wsgi.py
+notes: Sentry runs only with SENTRY_DSN (empty by default). No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

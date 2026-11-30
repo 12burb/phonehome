@@ -1,0 +1,11 @@
+id: sogo
+name: SOGo
+category: Email
+repo: https://github.com/Alinto/sogo
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Alinto/sogo/blob/HEAD/SoObjects/SOGo/SOGoSystemDefaults.m
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

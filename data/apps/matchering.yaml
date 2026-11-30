@@ -1,0 +1,13 @@
+id: matchering
+name: Matchering
+category: Media
+repo: https://github.com/sergree/matchering
+images:
+- sergree/matchering-web
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sergree/matchering/blob/HEAD/index.html
+notes: The Cloudflare Web Analytics beacon is on the project landing page (index.html), not the web app. No telemetry or update
+  check found in the library. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

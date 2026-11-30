@@ -1,0 +1,22 @@
+id: phpbb
+name: phpBB
+category: Community
+repo: https://github.com/phpbb/phpbb
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - version.phpbb.com
+  sends: GET /phpbb/versions.json (server IP only)
+  frequency: cron task every 60 minutes (version_check_interval), plus ACP page loads
+  optout:
+    config:
+    - none found for the core check; extension checks can be disabled per extension
+  sources:
+  - https://github.com/phpbb/phpbb/blob/HEAD/phpBB/phpbb/version_helper.php
+  - https://github.com/phpbb/phpbb/blob/HEAD/phpBB/phpbb/cron/task/core/version_check.php
+  - https://github.com/phpbb/phpbb/blob/HEAD/phpBB/install/schemas/schema_data.sql
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.
