@@ -21,22 +21,25 @@ calls:
   - https://github.com/freescout-help-desk/freescout/blob/HEAD/config/app.php
   - https://github.com/freescout-help-desk/freescout/blob/HEAD/overrides/codedge/laravel-selfupdater/src/SourceRepositoryTypes/GithubRepositoryType.php
   - https://github.com/freescout-help-desk/freescout/blob/HEAD/config/self-update.php
-- type: cloud_feature
+- type: telemetry
   default: 'on'
   destinations:
   - api.freescout.net
   - cdn.freescout.net
   block: false
-  sends: POST to https://api.freescout.net/wp-json/ with your app URL and the license key and alias of each installed official
-    (paid) module, to validate licenses
-  frequency: daily at a time derived from APP_KEY, only when official modules with licenses are installed
+  sends: Daily POST to https://api.freescout.net/wp-json/ (modules endpoint, action check_licenses) carrying your instance
+    URL and, for each installed official module, its license key and alias. The request is sent even when no paid modules
+    are installed, so the vendor sees the instance URL daily.
+  frequency: daily, at a minute/hour derived from APP_KEY (runs whenever APP_KEY is set)
   optout:
     ui:
-    - Do not install paid modules from freescout.net
+    - No switch found; the command is scheduled unconditionally
+    config:
+    - Set app.freescout_api to a local URL via a config override, or block the host (only affects paid-module license checks)
   sources:
   - https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Console/Kernel.php
   - https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Console/Commands/ModuleCheckLicenses.php
   - https://github.com/freescout-help-desk/freescout/blob/HEAD/app/Misc/WpApi.php
-notes: No usage telemetry or analytics found. The Modules page fetches the module catalogue from freescout.net when opened.
-  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
-  capture.
+notes: No usage telemetry or analytics beyond the daily license call. The Modules page fetches the module catalogue from freescout.net
+  when opened. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.
