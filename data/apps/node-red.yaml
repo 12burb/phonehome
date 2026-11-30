@@ -4,18 +4,33 @@ category: Automation
 repo: https://github.com/node-red/node-red
 images:
 - nodered/node-red
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls:
 - type: telemetry
   default: prompt
   destinations:
   - telemetry.nodered.org
-  sends: Anonymous ping with Node-RED/Node.js version, OS, installed node counts and editor metrics; the editor asks for consent
-    on first open
-  frequency: periodic when enabled
+  block: true
+  sends: JSON POST to https://telemetry.nodered.org/ping with a per-install instanceId, OS type/release/arch, Node.js version
+    and Node-RED version (User-Agent Node-RED/<version>); the metrics directory contains only these three collectors, no flow
+    or node data. The reply carries the latest version, which drives the 'update available' notice (Node-RED 4.1+)
+  frequency: daily at a fixed time starting 30 minutes after start-up, only after you answer 'Yes, enable notifications' in
+    the editor's first-run dialog (nothing is sent until consent)
   optout:
-    config: 'telemetry: { enabled: false } in settings.js'
-    ui: Decline the consent prompt or User Settings > Telemetry
+    cli:
+    - node-red --no-telemetry (locks it off)
+    env:
+    - NODE_RED_DISABLE_TELEMETRY=1
+    config:
+    - 'telemetry: { enabled: false } in settings.js'
+    ui:
+    - Decline the 'Enable Update Notifications' dialog, or User Settings > Update Notifications off
   sources:
-  - https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/node-red/settings.js
   - https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/index.js
+  - https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/metrics/01-core.js
+  - https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/metrics/02-os.js
+  - https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/metrics/03-env.js
+  - https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/node-red/settings.js
+  - https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/editor-client/locales/en-US/editor.json
+notes: Opening Manage palette fetches https://catalogue.nodered.org/catalogue.json (editorTheme.palette.catalogues) and installs
+  from npm; no background calls otherwise. Findings are from source reading, not a packet capture.

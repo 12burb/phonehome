@@ -1847,9 +1847,25 @@
   "fp": "b1d36be5971aef8c",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/editor-client/locales/en-US/editor.json": {
+  "fp": "d00e873c1c9d4166",
+  "lines": 22
+ },
  "https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/index.js": {
   "fp": "9feccdfea3472bc2",
   "lines": 21
+ },
+ "https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/metrics/01-core.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/metrics/02-os.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/@node-red/runtime/lib/telemetry/metrics/03-env.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/node-red/node-red/master/packages/node_modules/node-red/settings.js": {
   "fp": "ec5dde20c70e54f5",
