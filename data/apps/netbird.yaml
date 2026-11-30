@@ -1,17 +1,28 @@
 id: netbird
-name: NetBird Management
+name: NetBird (management server)
 category: Networking
 repo: https://github.com/netbirdio/netbird
 images:
 - netbirdio/management
 - netbirdio/signal
 - netbirdio/dashboard
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/management.go
-- https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/telemetry/app_metrics.go
-- https://github.com/search?q=repo%3Anetbirdio%2Fnetbird+telemetry&type=code
-- https://github.com/search?q=repo%3Anetbirdio%2Fnetbird+posthog&type=code
-notes: Management metrics are Prometheus/OpenTelemetry on a local port; no vendor endpoint found. Downloads the GeoLite database
-  unless --disable-geolite-update.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - metrics.netbird.io
+  sends: '''self-hosted stats'' event POSTed to https://metrics.netbird.io/capture/ (PostHog-style payload) with a persistent
+    installation id as distinct_id: management version, uptime, counts of accounts, users, service users, peers (incl. SSH-enabled
+    and login-expiration-enabled), active peer versions/OS, setup-key usage, rules/policies (incl. posture checks), groups,
+    routes, nameservers, IdP manager type and IdP user count, service/MCP feature usage counters'
+  frequency: every 12 hours (defaultPushInterval; NETBIRD_METRICS_INTERVAL_IN_SECONDS overrides)
+  optout:
+    cli:
+    - netbird-mgmt management --disable-anonymous-metrics
+  sources:
+  - https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/metrics/selfhosted.go
+  - https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/root.go
+  - https://raw.githubusercontent.com/netbirdio/netbird/main/management/internals/server/server.go
+notes: Only the self-hosted management server reports; the flag defaults to false (metrics enabled). Clients talk to the operator's
+  own management/signal/relay servers. Findings are from source reading, not a packet capture.

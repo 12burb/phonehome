@@ -1,28 +1,30 @@
 id: kong
 name: Kong Gateway (OSS)
-category: Infrastructure
+category: API Gateway
 repo: https://github.com/Kong/kong
 images:
 - kong
 - kong/kong-gateway
-- kong/kong
-verified: '2026-11-29'
+verified: '2026-11-30'
 calls:
 - type: telemetry
   default: 'on'
   destinations:
   - kong-hf.konghq.com
-  sends: 'Anonymous report pings over TLS (port 61833): Kong version, hostname, unique node id, cluster id, database type,
-    role, which listeners are enabled (admin, admin GUI, proxy, stream), request/stream counters by protocol, Go/Wasm plugin
-    request counts, route-cache hit counters, plus error stack traces on crashes'
-  frequency: on start and every 3600 s (PING_INTERVAL)
+  sends: 'Anonymous reports: a TLS TCP ping to kong-hf.konghq.com:61833 containing Kong version, hostname, CPU core count,
+    uname, database mode, role, KIC flag, listener flags (admin/admin GUI/proxy/stream), a unique node id and cluster id,
+    request counters by protocol (http/https/grpc/ws), stream counters, Go/Wasm plugin request counts and AI plugin prompt/response
+    token counts; also error stack traces per kong.conf.default'
+  frequency: hourly (PING_INTERVAL = 3600) plus start/stop signals
   optout:
-    config: anonymous_reports = off in kong.conf
+    config:
+    - 'kong.conf: anonymous_reports = off'
     env:
     - KONG_ANONYMOUS_REPORTS=off
   sources:
-  - https://raw.githubusercontent.com/Kong/kong/master/kong.conf.default
   - https://raw.githubusercontent.com/Kong/kong/master/kong/reports.lua
   - https://raw.githubusercontent.com/Kong/kong/master/kong/constants.lua
-notes: Any kong.conf property can be set as an environment variable prefixed with KONG_. The report is a syslog-style TCP/TLS
-  message, not HTTP, so DNS-blocking kong-hf.konghq.com is the only network-level block.
+  - https://raw.githubusercontent.com/Kong/kong/master/kong.conf.default
+  - https://raw.githubusercontent.com/Kong/kong/master/kong/tools/system.lua
+notes: The report is a raw TLS socket rather than HTTP, so DNS blocking of kong-hf.konghq.com is the practical network-level
+  block. Findings are from source reading, not a packet capture.

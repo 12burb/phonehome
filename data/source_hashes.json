@@ -383,6 +383,10 @@
   "fp": "78d7e8c52ed22761",
   "lines": 20
  },
+ "https://raw.githubusercontent.com/Kong/kong/master/kong/tools/system.lua": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/Leantime/leantime/master/app/Domain/Reports/Services/Reports.php": {
   "fp": "1b029715e9f6dfd8",
   "lines": 79
@@ -1619,13 +1623,17 @@
   "fp": "b9f549801181254f",
   "lines": 23
  },
- "https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/management.go": {
-  "fp": "c7055049d2d00307",
-  "lines": 6
+ "https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/root.go": {
+  "fp": "beec697831a850a8",
+  "lines": 9
  },
- "https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/telemetry/app_metrics.go": {
-  "fp": "a4f01ce4768a631e",
-  "lines": 5
+ "https://raw.githubusercontent.com/netbirdio/netbird/main/management/internals/server/server.go": {
+  "fp": "74a8ca0c29dee407",
+  "lines": 16
+ },
+ "https://raw.githubusercontent.com/netbirdio/netbird/main/management/server/metrics/selfhosted.go": {
+  "fp": "b6bfed3d973d0676",
+  "lines": 8
  },
  "https://raw.githubusercontent.com/netbox-community/netbox/main/netbox/netbox/configuration_example.py": {
   "fp": "b1d36be5971aef8c",
