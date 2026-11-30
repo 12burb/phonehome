@@ -175,6 +175,34 @@
   "fp": "487ea2fe91393477",
   "lines": 6
  },
+ "https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/big_bucket/bigbucket.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/helpers/helpers.py": {
+  "fp": "f529161e011e9671",
+  "lines": 8
+ },
+ "https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/shared/tasks.py": {
+  "fp": "4cfb5537403a2d10",
+  "lines": 18
+ },
+ "https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/web/routes/api/crafty/announcements/index.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/famedly/conduit/-/raw/master/conduit-example.toml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/famedly/conduit/-/raw/master/src/config/mod.rs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://gitlab.com/famedly/conduit/-/raw/master/src/database/mod.rs": {
+  "fp": "f8b695b13a00fc30",
+  "lines": 2
+ },
  "https://gitlab.com/glitchtip/glitchtip-backend/-/raw/master/glitchtip/settings.py": {
   "fp": "a87aace2c35375e7",
   "lines": 35
@@ -354,6 +382,14 @@
  "https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Common/Cloud/LidarrCloudRequestBuilder.cs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Core/Jobs/TaskManager.cs": {
+  "fp": "8366f0a2f8929e1f",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Core/Update/UpdatePackageProvider.cs": {
+  "fp": "c045844fcfcd0bcd",
+  "lines": 6
  },
  "https://raw.githubusercontent.com/LimeSurvey/LimeSurvey/master/application/config/config-defaults.php": {
   "fp": "064b9b8aea7d5ace",
@@ -1642,6 +1678,38 @@
  "https://raw.githubusercontent.com/sissbruecker/linkding/master/bookmarks/settings/base.py": {
   "fp": "5094046fac9e48fc",
   "lines": 5
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/job/cron.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/cloud_service.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/mount.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/updater.go": {
+  "fp": "108f111c8c2732a9",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/updater_release.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/util/cloud.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/util/rhy.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/util/working.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/sourcegraph/docs/main/docs/admin/pings.mdx": {
   "fp": "f02d831909232160",

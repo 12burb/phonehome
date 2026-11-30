@@ -1,0 +1,48 @@
+id: siyuan
+name: SiYuan
+category: Notes
+repo: https://github.com/siyuan-note/siyuan
+images:
+- b3log/siyuan
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - ld246.com
+  - siyuan-cloud.liuyun.io
+  sends: GET <cloud server>/apis/siyuan/version?ver=<kernel version> with User-Agent 'SiYuan/<ver> <container>/<os>' (container
+    is 'docker' for the image); the response carries version info, announcements and bazaar hash. Cloud server is ld246.com
+    (China region) or siyuan-cloud.liuyun.io (North America) depending on the cloud-region setting (CurrentCloudRegion defaults
+    to 0 = China, ld246.com)
+  frequency: refreshed every 6 hours by RefreshRhyResultJob (forced) and read every 2 hours by the announcement job; results
+    cached 6 h (24 h in Docker)
+  optout:
+    config:
+    - No dedicated switch found in kernel/conf/system.go; set System > Network proxy to an unreachable proxy or block the
+      two hosts (this also breaks SiYuan cloud sync/account features)
+  block: true
+  sources:
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/util/rhy.go
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/util/cloud.go
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/job/cron.go
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/cloud_service.go
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/util/working.go
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  sends: GET api.github.com/repos/siyuan-note/siyuan/releases (6 h cache) when a release check runs; on desktop builds every
+    6 h, in Docker only when the user opens the help document or About > Check update
+  frequency: 'desktop: every 6 h (RefreshCheckJob6H); Docker/server: on demand (install-package download is skipped for non-desktop
+    containers)'
+  optout:
+    ui: Settings > About > 'Automatically download update installation package' off (desktop); no automatic GitHub call in
+      Docker beyond the help-document trigger
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/updater.go
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/updater_release.go
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/master/kernel/model/mount.go
+notes: The kernel is shared between the desktop app and the Docker image; cloud sync, account login and AI features talk to
+  the same vendor hosts only when configured/logged in. Payload above is from source reading, not a packet capture.

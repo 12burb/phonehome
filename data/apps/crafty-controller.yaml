@@ -1,0 +1,57 @@
+id: crafty-controller
+name: Crafty Controller
+category: Gaming
+repo: https://gitlab.com/crafty-controller/crafty-4
+images:
+- registry.gitlab.com/crafty-controller/crafty-4
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - gitlab.com
+  sends: GET gitlab.com/api/v4/projects/20430749/repository/tags (latest Crafty tag); no instance identifier beyond HTTP metadata
+  frequency: on startup and every 12 hours (crafty_maintenance job)
+  optout:
+    config:
+    - No switch found in source; the job is registered unconditionally in tasks.py
+  block: false
+  sources:
+  - https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/helpers/helpers.py
+  - https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/shared/tasks.py
+- type: external_asset
+  default: 'on'
+  destinations:
+  - craftycontrol.com
+  sends: GET craftycontrol.com/notify to fetch vendor announcements shown on the dashboard; request carries only HTTP metadata
+    (server IP, python-requests UA)
+  frequency: each time the announcements API is loaded (dashboard)
+  optout:
+    config:
+    - No switch found in source
+  block: true
+  sources:
+  - https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/helpers/helpers.py
+  - https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/web/routes/api/crafty/announcements/index.py
+- type: external_asset
+  default: 'on'
+  destinations:
+  - ntp.org
+  - google.com
+  - gravatar.com
+  - jars.arcadiatech.org
+  sends: Connectivity probes GET https://ntp.org then https://google.com (check_internet); HEAD to gravatar.com with the SHA-256
+    Gravatar hash of each user's e-mail (refresh_gravatar); GET jars.arcadiatech.org to refresh the 'big bucket' server-jar
+    catalogue
+  frequency: gravatar + internet probe on startup and every 12 h; big bucket catalogue on startup and every 12 h
+  optout:
+    config:
+    - big_bucket_repo setting changes the jar catalogue host; no switch found for the Gravatar refresh or the connectivity
+      probe
+  block: false
+  sources:
+  - https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/helpers/helpers.py
+  - https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/shared/tasks.py
+  - https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/big_bucket/bigbucket.py
+notes: Minecraft server panel. Hosts above are multipurpose (gitlab.com, google.com, gravatar.com) so only craftycontrol.com
+  goes on the blocklist. Findings are from source reading, not a packet capture.

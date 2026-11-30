@@ -20,7 +20,8 @@ calls:
   - readarr.servarr.com
   sends: Anonymous usage data and Sentry error reports (Send Anonymous Usage Data setting); update requests carry version,
     OS, architecture, runtime version and database type
-  frequency: continuous
+  frequency: continuous; the ApplicationUpdateCheck task runs every 6 hours and its request carries version, os, arch, runtime,
+    runtimeVer, dbType and (when analytics are on) an `active` flag
   optout:
     ui: Settings > General > Analytics > Send Anonymous Usage Data (off)
     env:
@@ -38,4 +39,6 @@ calls:
   - https://raw.githubusercontent.com/Prowlarr/Prowlarr/develop/src/NzbDrone.Common/Cloud/ProwlarrCloudRequestBuilder.cs
   - https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Common/Cloud/LidarrCloudRequestBuilder.cs
   - https://raw.githubusercontent.com/Readarr/Readarr/develop/src/NzbDrone.Common/Cloud/ReadarrCloudRequestBuilder.cs
-verified: '2026-11-20'
+  - https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Core/Update/UpdatePackageProvider.cs
+  - https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Core/Jobs/TaskManager.cs
+verified: '2026-11-30'

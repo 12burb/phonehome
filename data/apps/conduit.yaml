@@ -1,0 +1,26 @@
+id: conduit
+name: Conduit (Matrix homeserver)
+category: Communication
+repo: https://gitlab.com/famedly/conduit
+images:
+- matrixconduit/matrix-conduit
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - conduit.rs
+  sends: Hourly GET https://conduit.rs/check-for-updates/stable; no instance identifier beyond ordinary HTTP metadata (reqwest
+    client, server IP). New entries are logged as admin-room notices
+  frequency: every hour while the server runs
+  optout:
+    config:
+    - allow_check_for_updates = false in conduit.toml
+    env:
+    - CONDUIT_ALLOW_CHECK_FOR_UPDATES=false
+  sources:
+  - https://gitlab.com/famedly/conduit/-/raw/master/src/config/mod.rs
+  - https://gitlab.com/famedly/conduit/-/raw/master/src/database/mod.rs
+  - https://gitlab.com/famedly/conduit/-/raw/master/conduit-example.toml
+notes: Config field is `#[serde(default = "true_fn")] allow_check_for_updates`; env override follows Conduit's CONDUIT_ prefix
+  mapping of config keys.
