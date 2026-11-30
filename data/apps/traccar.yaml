@@ -1,0 +1,27 @@
+id: traccar
+name: Traccar
+category: Location
+repo: https://github.com/traccar/traccar
+images:
+- traccar/traccar
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - www.traccar.org
+  block: false
+  sends: 'Daily aggregate POST (form fields): server version, capture time, active users, active devices, API requests, messages
+    received/stored, mail/SMS sent, geocoder and geolocation request counts, JSON map of protocols in use with device counts,
+    and JSON of position attribute keys in use. Upstream states no sensitive data such as locations is included; your server
+    IP is visible to the receiver'
+  frequency: once per day (on the first request after the calendar day changes, when the daily statistics row is rolled over)
+  optout:
+    config:
+    - 'traccar.xml: <entry key=''server.statistics''></entry> (set to empty to disable, or point at your own collector)'
+  sources:
+  - https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/database/StatisticsManager.java
+  - https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/config/Keys.java
+notes: Geocoding, geolocation (cell/wifi), map tiles, SMS and email go only to the providers you configure. The statistics
+  endpoint (www.traccar.org) is also the project's documentation host, so it is not blocklisted; disable via the config key
+  instead.

@@ -1,0 +1,26 @@
+id: stump
+name: Stump
+category: Media
+repo: https://github.com/stumpapp/stump
+images:
+- aaronleopold/stump
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET of the latest stumpapp/stump release from the GitHub API with User-Agent 'stumpapp/stump'; no instance data beyond
+    the server IP
+  frequency: when an admin opens Settings > Server > General in the web UI (the page calls /api/v2/check-for-update); not
+    scheduled
+  optout:
+    ui:
+    - No switch; avoid the server settings page or block api.github.com for the container (also breaks nothing else in Stump)
+  sources:
+  - https://github.com/stumpapp/stump/blob/main/apps/server/src/routers/api/v2/mod.rs
+  - https://github.com/stumpapp/stump/blob/main/packages/client/src/queries/server.ts
+  - https://github.com/stumpapp/stump/blob/main/packages/browser/src/scenes/settings/server/general/GeneralServerSettingsScene.tsx
+notes: No telemetry or analytics found; metadata and OPDS features only contact your own libraries. Code-search evidence,
+  not a network capture.

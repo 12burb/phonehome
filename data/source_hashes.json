@@ -135,6 +135,22 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/Freika/dawarich/blob/master/app/services/check_app_version.rb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Freika/dawarich/blob/master/app/services/supporter/verify_email.rb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Freika/dawarich/blob/master/config/initializers/01_constants.rb": {
+  "fp": "8e932cd3abfbd45b",
+  "lines": 1
+ },
+ "https://github.com/Freika/dawarich/blob/master/config/schedule.yml": {
+  "fp": "47a7e7946fd4ee8e",
+  "lines": 3
+ },
  "https://github.com/IceWhaleTech/CasaOS/blob/main/build/sysroot/etc/casaos/casaos.conf.sample": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -311,6 +327,18 @@
   "fp": "94b5ea14e874af64",
   "lines": 2
  },
+ "https://github.com/docusealco/docuseal/blob/master/app/javascript/rollbar.js": {
+  "fp": "8878942c8f5e9193",
+  "lines": 1
+ },
+ "https://github.com/docusealco/docuseal/blob/master/app/views/layouts/plain.html.erb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/docusealco/docuseal/blob/master/lib/docuseal.rb": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/domoticz/domoticz/blob/development/main/SQLHelper.cpp": {
   "fp": "fede2e9aa664ae89",
   "lines": 42
@@ -371,6 +399,18 @@
   "fp": "ebdff052c2e1ab99",
   "lines": 15
  },
+ "https://github.com/stumpapp/stump/blob/main/apps/server/src/routers/api/v2/mod.rs": {
+  "fp": "2e3f8835db437660",
+  "lines": 3
+ },
+ "https://github.com/stumpapp/stump/blob/main/packages/browser/src/scenes/settings/server/general/GeneralServerSettingsScene.tsx": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/stumpapp/stump/blob/main/packages/client/src/queries/server.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/sysadminsmedia/homebox/blob/main/backend/app/api/main.go": {
   "fp": "7b4489198a969f89",
   "lines": 4
@@ -394,6 +434,14 @@
  "https://github.com/sysadminsmedia/homebox/blob/main/docs/src/content/docs/en/quick-start/install.mdx": {
   "fp": "c27b8340531dd761",
   "lines": 3
+ },
+ "https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/config/Keys.java": {
+  "fp": "e7e0da59d0bb145e",
+  "lines": 100
+ },
+ "https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/database/StatisticsManager.java": {
+  "fp": "a98994ee46d51ca9",
+  "lines": 33
  },
  "https://github.com/traefik/traefik/blob/master/docs/content/contributing/data-collection.md": {
   "fp": "9ac15fb7b95511c9",
