@@ -1,0 +1,13 @@
+id: borgmatic
+name: borgmatic
+category: Backup
+repo: https://github.com/borgmatic-collective/borgmatic
+images:
+- ghcr.io/borgmatic-collective/borgmatic
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aborgmatic-collective%2Fborgmatic+telemetry&type=code
+- https://github.com/search?q=repo%3Aborgmatic-collective%2Fborgmatic+analytics&type=code
+notes: No telemetry; monitoring hooks (Healthchecks, Cronitor, ntfy, etc.) fire only to URLs you configure. Code-search evidence,
+  not a network capture.

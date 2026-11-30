@@ -60,3 +60,4 @@
 - Kanboard, Scrypted added as clean. Organizr skipped: GitHub/api.organizr.app calls found are user-triggered (plugin browser, SMTP preset); no background check located.
 - Nginx UI (release lookups routed via cloud.nginxui.com, user-triggered), clean Watchtower, Diun, Kener added. GoCD skipped: the old datasharing.gocd.org usage reporting is no longer in the tree (0 hits, files 404).
 - Merged duplicate ids (cal-com->calcom, invoice-ninja->invoiceninja); added Airsonic-Advanced (weekly GitHub release check) and clean PostgREST, Flame, Statping-ng, Yacht, Maybe, ONLYOFFICE Docs.
+- Clean batch: RustDesk Server, Guacamole, CloudBeaver, Remotely, borgmatic, Boundary, Solr, Quickwit (telemetry crate removed from main).

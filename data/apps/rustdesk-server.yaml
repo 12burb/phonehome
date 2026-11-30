@@ -1,0 +1,13 @@
+id: rustdesk-server
+name: RustDesk Server (hbbs/hbbr)
+category: Remote access
+repo: https://github.com/rustdesk/rustdesk-server
+images:
+- rustdesk/rustdesk-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Arustdesk%2Frustdesk-server+telemetry&type=code
+- https://github.com/search?q=repo%3Arustdesk%2Frustdesk-server+analytics&type=code
+notes: No telemetry or analytics in the OSS relay/rendezvous server. Covers the server only; the RustDesk clients are separate.
+  Code-search evidence, not a network capture.

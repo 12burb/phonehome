@@ -1,0 +1,13 @@
+id: cloudbeaver
+name: CloudBeaver (Community)
+category: Database
+repo: https://github.com/dbeaver/cloudbeaver
+images:
+- dbeaver/cloudbeaver
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Adbeaver%2Fcloudbeaver+telemetry&type=code
+- https://github.com/search?q=repo%3Adbeaver%2Fcloudbeaver+analytics&type=code
+notes: No telemetry or analytics found; the only hits disable Yarn's build-time telemetry. Driver downloads happen when you
+  add a database driver that is not bundled. Code-search evidence, not a network capture.
