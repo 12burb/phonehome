@@ -1,0 +1,28 @@
+id: nginx-ui
+name: Nginx UI
+category: Networking
+repo: https://github.com/0xJacky/nginx-ui
+images:
+- uozi/nginx-ui
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - cloud.nginxui.com
+  sends: GET for the latest GitHub release / dev build of nginx-ui; every GitHub API URL is hard-coded behind the vendor's
+    Cloudflare Worker (https://cloud.nginxui.com/ + api.github.com URL), so the worker sees your IP, User-Agent and release
+    channel. No instance identifier is added
+  frequency: only when an admin opens System > Upgrade or the node Batch Upgrader (GET /api/upgrade/release); no scheduled
+    background check was found in internal/cron
+  optout:
+    ui:
+    - Do not open the Upgrade page; there is no setting that disables the lookup
+  sources:
+  - https://github.com/0xJacky/nginx-ui/blob/dev/internal/version/url.go
+  - https://github.com/0xJacky/nginx-ui/blob/dev/internal/version/release.go
+  - https://github.com/0xJacky/nginx-ui/blob/dev/api/system/router.go
+  - https://github.com/0xJacky/nginx-ui/blob/dev/app/src/views/system/Upgrade.vue
+notes: Binary downloads during an upgrade also go through the configured http.github_proxy (docs suggest cloud.nginxui.com).
+  Certificate issuance (ACME), 30-min/6-h cron jobs, are operator-configured and unrelated. Findings are from source reading,
+  not a packet capture.

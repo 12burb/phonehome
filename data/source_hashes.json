@@ -119,6 +119,22 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/0xJacky/nginx-ui/blob/dev/api/system/router.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/0xJacky/nginx-ui/blob/dev/app/src/views/system/Upgrade.vue": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/0xJacky/nginx-ui/blob/dev/internal/version/release.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/0xJacky/nginx-ui/blob/dev/internal/version/url.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/Kareadita/Kavita/blob/develop/Kavita.Common/Configuration.cs": {
   "fp": "910082b58479dcdb",
   "lines": 2
@@ -248,7 +264,7 @@
   "lines": 4
  },
  "https://nocodb.com/docs/self-hosting/environment-variables": {
-  "fp": "df67feef0e1f9227",
+  "fp": "ef861a15943e8dc6",
   "lines": 17
  },
  "https://payloadcms.com/docs/configuration/overview": {

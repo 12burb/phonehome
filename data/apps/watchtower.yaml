@@ -1,0 +1,13 @@
+id: watchtower
+name: Watchtower
+category: Containers
+repo: https://github.com/containrrr/watchtower
+images:
+- containrrr/watchtower
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Acontainrrr%2Fwatchtower+telemetry&type=code
+- https://github.com/search?q=repo%3Acontainrrr%2Fwatchtower+analytics&type=code
+notes: No telemetry or analytics found. Its job is to poll container registries (Docker Hub etc.) for new image digests, which
+  is application traffic, not vendor telemetry. Code-search evidence, not a network capture.

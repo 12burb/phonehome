@@ -1,0 +1,13 @@
+id: kener
+name: Kener
+category: Monitoring
+repo: https://github.com/rajnandan1/kener
+images:
+- rajnandan1/kener
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Arajnandan1%2Fkener+telemetry&type=code
+- https://github.com/search?q=repo%3Arajnandan1%2Fkener+posthog&type=code
+notes: No vendor telemetry. Analytics snippets (PostHog, Umami, Amplitude, Clarity, OpenPanel) are injected into the status
+  page only when the operator configures analytics.* in the site settings. Code-search evidence, not a network capture.
