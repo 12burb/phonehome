@@ -1,0 +1,34 @@
+id: meshcentral
+name: MeshCentral
+category: Remote access
+repo: https://github.com/Ylianst/MeshCentral
+images:
+- ghcr.io/ylianst/meshcentral
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - registry.npmjs.org
+  sends: '`npm view meshcentral dist-tags.latest` from the server host (npm''s request to the registry, no MeshCentral identifier)'
+  frequency: only when an admin runs the serverversion/serverupdate command or opens the server-update view
+  optout:
+    config:
+    - 'config.json: settings.npmPath / npmProxy to route it; otherwise block the registry'
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/Ylianst/MeshCentral/master/meshcentral.js
+  - https://raw.githubusercontent.com/Ylianst/MeshCentral/master/meshuser.js
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - alt.meshcentral.com
+  sends: Push-notification relay for the Android agent (device tokens and notification payloads) when the public relay is
+    configured
+  frequency: per push notification
+  optout:
+    config:
+    - Do not set settings.firebaseRelay in config.json (off by default)
+  sources:
+  - https://raw.githubusercontent.com/Ylianst/MeshCentral/master/meshcentral.js
+notes: MeshCentral otherwise serves everything itself; agent binaries are shipped inside the npm package.

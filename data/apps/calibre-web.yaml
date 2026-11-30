@@ -1,0 +1,24 @@
+id: calibre-web
+name: Calibre-Web
+category: Media
+repo: https://github.com/janeczku/calibre-web
+images:
+- crocodilestick/calibre-web-automated
+- lscr.io/linuxserver/calibre-web
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  sends: Plain GitHub API requests for the latest release/nightly commits; GitHub sees server IP and user agent, no instance
+    identifier
+  frequency: only when an admin opens the About page or clicks 'Check for update' (background thread waits for that request)
+  optout:
+    ui: 'Nothing to disable: the check is admin-triggered; block api.github.com if the server should never reach GitHub'
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/updater.py
+  - https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/admin.py
+notes: Metadata providers (Google Books, Amazon, Douban, ComicVine, etc.) are called when a user edits a book and searches
+  metadata; that is user-initiated and not counted here.

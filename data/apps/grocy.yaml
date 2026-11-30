@@ -1,0 +1,23 @@
+id: grocy
+name: Grocy
+category: Home
+repo: https://github.com/grocy/grocy
+images:
+- lscr.io/linuxserver/grocy
+verified: '2026-11-30'
+calls:
+- type: cloud_feature
+  default: 'on'
+  destinations:
+  - world.openfoodfacts.org
+  sends: The scanned barcode digits (GET /api/v2/product/<barcode>) with a Grocy user agent, when a barcode is not already
+    known to your instance
+  frequency: on unknown barcode scan
+  optout:
+    config:
+    - 'config.php: Setting(''STOCK_BARCODE_LOOKUP_PLUGIN'', '''')'
+  sources:
+  - https://raw.githubusercontent.com/grocy/grocy/master/config-dist.php
+  - https://raw.githubusercontent.com/grocy/grocy/master/plugins/OpenFoodFactsBarcodeLookupPlugin.php
+notes: No usage reporting or automatic update check found in the application service or config; the only outbound call is
+  the Open Food Facts barcode lookup plugin shipped as default.

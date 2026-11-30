@@ -1,0 +1,14 @@
+id: livekit
+name: LiveKit Server
+category: Media
+repo: https://github.com/livekit/livekit
+images:
+- livekit/livekit-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://raw.githubusercontent.com/livekit/livekit/master/pkg/telemetry/analyticsservice.go
+- https://raw.githubusercontent.com/livekit/livekit/master/pkg/config/config.go
+notes: The internal 'telemetry' package only forwards analytics to an AnalyticsRecorderService client, which is nil in the
+  open-source server, so events are dropped; no vendor destination or update check found in the server config. Source-inspection
+  finding, not a packet capture.

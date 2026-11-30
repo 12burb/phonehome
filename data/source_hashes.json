@@ -24,7 +24,7 @@
   "lines": 18
  },
  "https://developers.chatwoot.com/self-hosted/telemetry": {
-  "fp": "dd4c2436b4e4df50",
+  "fp": "6fa75272184b6597",
   "lines": 16
  },
  "https://doc.traefik.io/traefik/contributing/data-collection/": {
@@ -56,7 +56,7 @@
   "lines": 3
  },
  "https://docs.ghost.org/config#privacy": {
-  "fp": "f7e541caddefddd5",
+  "fp": "0c968b145bf7fbdf",
   "lines": 10
  },
  "https://docs.gitlab.com/administration/settings/usage_statistics/": {
@@ -84,7 +84,7 @@
   "lines": 18
  },
  "https://docs.n8n.io/hosting/configuration/environment-variables/deployment/": {
-  "fp": "4c2a43407db077be",
+  "fp": "f7f982fb0786a263",
   "lines": 1
  },
  "https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html": {
@@ -96,7 +96,7 @@
   "lines": 75
  },
  "https://docs.prefect.io/v3/develop/settings-ref": {
-  "fp": "f37619ddce278c2e",
+  "fp": "8140539dd7bd4787",
   "lines": 39
  },
  "https://docs.requarks.io/install/config": {
@@ -360,8 +360,8 @@
   "lines": 30
  },
  "https://raw.githubusercontent.com/Mailu/Mailu/master/core/admin/mailu/configuration.py": {
-  "fp": "8abc78b42173b6fa",
-  "lines": 5
+  "fp": "4f43939f0f90b85b",
+  "lines": 6
  },
  "https://raw.githubusercontent.com/Mailu/Mailu/master/core/admin/mailu/manage.py": {
   "fp": "ba164cfe17b07f9d",
@@ -491,6 +491,14 @@
   "fp": "369ee50a83a862cd",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/Ylianst/MeshCentral/master/meshcentral.js": {
+  "fp": "e7c8ca33692673e5",
+  "lines": 21
+ },
+ "https://raw.githubusercontent.com/Ylianst/MeshCentral/master/meshuser.js": {
+  "fp": "cfb10bf6236ac060",
+  "lines": 67
+ },
  "https://raw.githubusercontent.com/actualbudget/actual/master/packages/sync-server/src/load-config.js": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -544,8 +552,8 @@
   "lines": 32
  },
  "https://raw.githubusercontent.com/authelia/authelia/master/config.template.yml": {
-  "fp": "cf5b8e5e28c653bd",
-  "lines": 48
+  "fp": "46eb46cdec02718d",
+  "lines": 50
  },
  "https://raw.githubusercontent.com/automatisch/automatisch/main/packages/backend/src/config/app.js": {
   "fp": "8a1970a0ea792c11",
@@ -971,6 +979,14 @@
   "fp": "f80f642697f01761",
   "lines": 19
  },
+ "https://raw.githubusercontent.com/grocy/grocy/master/config-dist.php": {
+  "fp": "788976d9e19ce9cb",
+  "lines": 12
+ },
+ "https://raw.githubusercontent.com/grocy/grocy/master/plugins/OpenFoodFactsBarcodeLookupPlugin.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/grokability/snipe-it/master/.env.example": {
   "fp": "29653ca5dac6a72f",
   "lines": 2
@@ -1067,6 +1083,14 @@
   "fp": "f1e78a7270cdfe15",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/admin.py": {
+  "fp": "1a7c9f0c7c8bedb1",
+  "lines": 10
+ },
+ "https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/updater.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/jgraph/docker-drawio/dev/README.md": {
   "fp": "0b0b50f37822b722",
   "lines": 7
@@ -1140,8 +1164,8 @@
   "lines": 17
  },
  "https://raw.githubusercontent.com/langgenius/dify/main/api/configs/feature/__init__.py": {
-  "fp": "41b39e534cf82a25",
-  "lines": 42
+  "fp": "3beb985b6e01af13",
+  "lines": 43
  },
  "https://raw.githubusercontent.com/langgenius/dify/main/api/controllers/console/system.py": {
   "fp": "e3b0c44298fc1c14",
@@ -1174,6 +1198,14 @@
  "https://raw.githubusercontent.com/linkwarden/linkwarden/main/.env.sample": {
   "fp": "3ad49ce6957c1323",
   "lines": 3
+ },
+ "https://raw.githubusercontent.com/livekit/livekit/master/pkg/config/config.go": {
+  "fp": "86cab1b6c746670d",
+  "lines": 14
+ },
+ "https://raw.githubusercontent.com/livekit/livekit/master/pkg/telemetry/analyticsservice.go": {
+  "fp": "73717d72a86057db",
+  "lines": 31
  },
  "https://raw.githubusercontent.com/lldap/lldap/main/lldap_config.docker_template.toml": {
   "fp": "e3b0c44298fc1c14",
@@ -1435,6 +1467,10 @@
   "fp": "436de8faea1efd75",
   "lines": 17
  },
+ "https://raw.githubusercontent.com/passbolt/passbolt_api/master/src/Service/Healthcheck/Application/LatestVersionApplicationHealthcheck.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/percona/pmm/main/managed/models/settings.go": {
   "fp": "dd6d6a11802de138",
   "lines": 9
@@ -1538,6 +1574,14 @@
  "https://raw.githubusercontent.com/redis/redis/unstable/redis.conf": {
   "fp": "d7c68cd17b1e7e5c",
   "lines": 95
+ },
+ "https://raw.githubusercontent.com/rybbit-io/rybbit/master/server/src/lib/const.ts": {
+  "fp": "ab069bd71597b0a6",
+  "lines": 6
+ },
+ "https://raw.githubusercontent.com/rybbit-io/rybbit/master/server/src/services/telemetryService.ts": {
+  "fp": "7716d6c9ef3f1b74",
+  "lines": 36
  },
  "https://raw.githubusercontent.com/sabnzbd/sabnzbd/develop/sabnzbd/cfg.py": {
   "fp": "a2d5e24252e8bfdb",
@@ -1776,7 +1820,7 @@
   "lines": 25
  },
  "https://trigger.dev/docs/self-hosting/docker": {
-  "fp": "c79caafd36eea56f",
+  "fp": "04c8fb2919be6add",
   "lines": 11
  },
  "https://weaviate.io/developers/weaviate/config-refs/env-vars": {
@@ -1792,11 +1836,11 @@
   "lines": 30
  },
  "https://www.activepieces.com/docs/install/configuration/environment-variables": {
-  "fp": "194b10005edc4622",
+  "fp": "3b863237d4560083",
   "lines": 11
  },
  "https://www.cockroachlabs.com/docs/stable/diagnostics-reporting": {
-  "fp": "1521edeae4c16d87",
+  "fp": "9220b7e366adc4cf",
   "lines": 19
  },
  "https://www.comet.com/docs/opik/self-host/configure/anonymous_usage_statistics.md": {
@@ -1816,7 +1860,7 @@
   "lines": 2
  },
  "https://www.meilisearch.com/docs/learn/resources/telemetry": {
-  "fp": "b114e893cf8aa173",
+  "fp": "45cf8508ff5c3a58",
   "lines": 17
  },
  "https://www.ory.com/docs/ecosystem/sqa": {

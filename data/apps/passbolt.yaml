@@ -1,0 +1,24 @@
+id: passbolt
+name: Passbolt CE
+category: Passwords
+repo: https://github.com/passbolt/passbolt_api
+images:
+- passbolt/passbolt
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - github.com
+  sends: TCP reachability probe to github.com:443 then GET /repos/passbolt/passbolt_api/releases/latest; GitHub sees server
+    IP and user agent only
+  frequency: whenever the healthcheck runs (bin/cake passbolt healthcheck, the admin Server Status page, or a cron you set
+    up)
+  optout:
+    cli: bin/cake passbolt healthcheck --no-application (skips the version check; the web healthcheck cannot skip it)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/passbolt/passbolt_api/master/src/Service/Healthcheck/Application/LatestVersionApplicationHealthcheck.php
+notes: No usage reporting found in the CE codebase config; the optional --no-application flag is documented in passbolt's
+  healthcheck command help, verify on your version.
