@@ -5,9 +5,21 @@ repo: https://github.com/rustdesk/rustdesk-server
 images:
 - rustdesk/rustdesk-server
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Arustdesk%2Frustdesk-server+telemetry&type=code
-- https://github.com/search?q=repo%3Arustdesk%2Frustdesk-server+analytics&type=code
-notes: No telemetry or analytics in the OSS relay/rendezvous server. Covers the server only; the RustDesk clients are separate.
-  Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.rustdesk.com
+  sends: POST https://api.rustdesk.com/version/latest with OS distribution id, OS version, CPU architecture, a device_id (machine
+    fingerprint) and type 'rustdesk-server'; a newer version is only logged
+  frequency: when hbbs starts and then every 24 hours
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/rustdesk/rustdesk-server/blob/HEAD/src/common.rs
+  - https://github.com/rustdesk/rustdesk-server/blob/HEAD/src/main.rs
+  - https://github.com/rustdesk/hbb_common/blob/HEAD/src/lib.rs
+notes: 'Corrects an earlier ''clean'' entry after a local grep of a shallow clone on 2026-11-30: the version check carries
+  a machine fingerprint. The request is built in the shared hbb_common library. No other telemetry or analytics found in the
+  OSS relay/rendezvous server. Covers the server only; the RustDesk clients are separate. Source reading, not a network capture.'
