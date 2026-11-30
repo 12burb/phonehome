@@ -1,0 +1,36 @@
+id: smf
+name: Simple Machines Forum
+category: Community
+repo: https://github.com/SimpleMachines/SMF
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.simplemachines.org
+  block: false
+  sends: Daily scheduled task downloads admin info files including current-version.js from simplemachines.org (server IP only)
+  frequency: daily
+  optout:
+    ui:
+    - Admin > Scheduled Tasks > disable 'Fetch Simple Machines files'
+  sources:
+  - https://github.com/SimpleMachines/SMF/blob/HEAD/Sources/Tasks/FetchSMFiles.php
+  - https://github.com/SimpleMachines/SMF/blob/HEAD/Sources/Db/Schema/v3_0/ScheduledTasks.php
+- type: telemetry
+  default: 'off'
+  destinations:
+  - www.simplemachines.org
+  block: false
+  sends: Forum statistics (member/post/board counts and versions) to the SMF statistics collector when enabled
+  frequency: when enabled
+  optout:
+    ui:
+    - Leave 'Allow Simple Machines to collect basic stats' unticked at install / disable enable_sm_stats
+  sources:
+  - https://github.com/SimpleMachines/SMF/blob/HEAD/Sources/Statistics.php
+  - https://github.com/SimpleMachines/SMF/blob/HEAD/Sources/Actions/SmStats.php
+  - https://github.com/SimpleMachines/SMF/blob/HEAD/Sources/Maintenance/Tools/Install.php
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

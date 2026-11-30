@@ -1,0 +1,21 @@
+id: davmail
+name: DavMail
+category: Email
+repo: https://github.com/mguessan/davmail
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - davmail.sourceforge.net
+  sends: GET version.txt at startup (client IP only)
+  frequency: startup
+  optout:
+    config:
+    - davmail.disableUpdateCheck=true
+  sources:
+  - https://github.com/mguessan/davmail/blob/HEAD/src/java/davmail/DavGateway.java
+  - https://github.com/mguessan/davmail/blob/HEAD/src/java/davmail/Settings.java
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

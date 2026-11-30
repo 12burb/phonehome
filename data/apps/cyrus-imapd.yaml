@@ -1,0 +1,11 @@
+id: cyrus-imapd
+name: Cyrus IMAP
+category: Email
+repo: https://github.com/cyrusimap/cyrus-imapd
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cyrusimap/cyrus-imapd/blob/HEAD/imap/telemetry.c
+notes: '''telemetry'' is the local protocol-logging feature. No vendor telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

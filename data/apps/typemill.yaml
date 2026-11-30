@@ -1,0 +1,23 @@
+id: typemill
+name: Typemill
+category: CMS
+repo: https://github.com/typemill/typemill
+images:
+- typemill/typemill
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - typemill.net
+  - plugins.typemill.net
+  block: false
+  sends: Admin system page posts the running Typemill version and installed plugin/theme list to typemill.net/api/v1/checkversion
+  frequency: admin system page loads
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/typemill/typemill/blob/HEAD/system/typemill/Controllers/ControllerApiSystemVersions.php
+notes: service.typemill.net is contacted only for paid-licence checks. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,23 @@
+id: graphweaver
+name: Graphweaver
+category: Developer Tools
+repo: https://github.com/exogee-technology/graphweaver
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - graphweaver.com
+  block: false
+  sends: The admin UI sidebar loads https://graphweaver.com/logo.svg?hostname=<your admin UI hostname> in every admin user's
+    browser; the UI itself says the image is loaded 'for analytics purposes'
+  frequency: each admin UI load
+  optout:
+    config:
+    - none found (fork the admin-ui-components config)
+  sources:
+  - https://github.com/exogee-technology/graphweaver/blob/HEAD/src/packages/admin-ui-components/src/side-bar/component.tsx
+  - https://github.com/exogee-technology/graphweaver/blob/HEAD/src/packages/admin-ui-components/src/config.ts
+notes: Not blocklisted because graphweaver.com is also the documentation site. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

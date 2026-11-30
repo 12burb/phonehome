@@ -1,0 +1,22 @@
+id: mafl
+name: Mafl
+category: Dashboard
+repo: https://github.com/hywax/mafl
+images:
+- hywax/mafl
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest Mafl release (server IP only); cached 24 hours
+  frequency: daily
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/hywax/mafl/blob/HEAD/src/server/api/update.ts
+notes: Weather widget calls OpenWeatherMap only with your key. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

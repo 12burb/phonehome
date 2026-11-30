@@ -1,0 +1,24 @@
+id: movary
+name: Movary
+category: Media
+repo: https://github.com/leepeuker/movary
+images:
+- leepeuker/movary
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server fetches the latest Movary release and the settings page browser fetches the release list (IP only)
+  frequency: settings page loads
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/leepeuker/movary/blob/HEAD/src/Api/Github/GithubApi.php
+  - https://github.com/leepeuker/movary/blob/HEAD/src/HttpController/Web/SettingsController.php
+  - https://github.com/leepeuker/movary/blob/HEAD/public/js/settings-app.js
+notes: TMDB/Trakt/Plex/Jellyfin are contacted with your credentials. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: wondercms
+name: WonderCMS
+category: CMS
+repo: https://github.com/WonderCMS/wondercms
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: GET the version file from the WonderCMS repository while logged in as admin (server IP only)
+  frequency: admin sessions
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/WonderCMS/wondercms/blob/HEAD/index.php
+notes: Themes/plugins lists are also fetched from the project's GitHub CDN repo. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

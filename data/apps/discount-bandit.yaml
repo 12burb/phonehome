@@ -1,0 +1,23 @@
+id: discount-bandit
+name: Discount Bandit
+category: Shopping
+repo: https://github.com/Cybrarist/Discount-Bandit
+images:
+- cybrarist/discount-bandit
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Fetches the community store definitions from the GitHub API (server IP only)
+  frequency: when stores are listed
+  optout:
+    env:
+    - COMMUNITY_STORE_GITHUB_REPO=<your own repo>
+  sources:
+  - https://github.com/Cybrarist/Discount-Bandit/blob/HEAD/config/settings.php
+  - https://github.com/Cybrarist/Discount-Bandit/blob/HEAD/app/Helpers/StoreHelper.php
+notes: Retailer sites are scraped as the app's purpose. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

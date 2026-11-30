@@ -1,0 +1,35 @@
+id: reaparr
+name: Reaparr
+category: Media
+repo: https://github.com/Reaparr/Reaparr
+images:
+- ghcr.io/reaparr/reaparr
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Scheduled job lists Reaparr releases on the GitHub API (server IP only)
+  frequency: scheduled job
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Reaparr/Reaparr/blob/HEAD/src/Application/_Shared/Config/Quartz/BackgroundJobsSetup.cs
+- type: telemetry
+  default: 'off'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog events only in builds compiled with TELEMETRY_HOST/TELEMETRY_PROJECT_TOKEN (empty in the Dockerfile)
+  frequency: n/a
+  optout:
+    config:
+    - Build without TELEMETRY_HOST
+  sources:
+  - https://github.com/Reaparr/Reaparr/blob/HEAD/docker/Dockerfile
+  - https://github.com/Reaparr/Reaparr/blob/HEAD/src/Domain/Telemetry/TelemetryProtocol.cs
+  - https://github.com/Reaparr/Reaparr/blob/HEAD/src/AppHost/AppHost.csproj
+notes: Whether the published image was built with telemetry props could not be determined from source. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

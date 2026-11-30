@@ -1,0 +1,36 @@
+id: atheos
+name: Atheos IDE
+category: Developer Tools
+repo: https://github.com/Atheos/Atheos
+images:
+- hlsiira/atheos
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - www.atheos.io
+  block: false
+  sends: When enabled, posts a random install uuid, installed/running versions and timezone to www.atheos.io/analytics; state
+    starts as UNKNOWN and admins are asked
+  frequency: when the analytics component refreshes
+  optout:
+    ui:
+    - Settings > Analytics > disable
+  sources:
+  - https://github.com/Atheos/Atheos/blob/HEAD/components/analytics/class.analytics.php
+  - https://github.com/Atheos/Atheos/blob/HEAD/components/settings/panels/analytics.php
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: GET the .version file from the project repository (server IP only)
+  frequency: admin sessions
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Atheos/Atheos/blob/HEAD/components/update/class.update.php
+notes: Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

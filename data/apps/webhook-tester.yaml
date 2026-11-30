@@ -1,0 +1,24 @@
+id: webhook-tester
+name: WebHook Tester
+category: Developer Tools
+repo: https://github.com/tarampampam/webhook-tester
+images:
+- tarampampam/webhook-tester
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: The UI asks the server for the latest version on every load; the server follows github.com/<repo>/releases/latest
+    (server IP only)
+  frequency: each UI load
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/tarampampam/webhook-tester/blob/HEAD/internal/version/latest.go
+  - https://github.com/tarampampam/webhook-tester/blob/HEAD/web/src/screens/layout.tsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

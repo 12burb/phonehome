@@ -1,0 +1,13 @@
+id: drop
+name: Drop
+category: Gaming
+repo: https://github.com/Drop-OSS/drop
+images:
+- registry.gitlab.com/drop-oss/drop
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Drop-OSS/drop/blob/HEAD/Dockerfile
+notes: 'Server: Nuxt telemetry disabled in the image; GiantBomb/Steam metadata with your keys; update checks live in the desktop
+  client. No vendor telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.'

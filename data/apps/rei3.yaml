@@ -1,0 +1,23 @@
+id: rei3
+name: REI3
+category: Business
+repo: https://github.com/r3-team/r3
+images:
+- rei3/rei3
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - rei3.de
+  block: false
+  sends: GET rei3.de/version?old=<running version>
+  frequency: daily scheduler task
+  optout:
+    ui:
+    - Admin > Scheduler > disable 'updateCheck' / change updateCheckUrl
+  sources:
+  - https://github.com/r3-team/r3/blob/HEAD/scheduler/scheduler_update.go
+  - https://github.com/r3-team/r3/blob/HEAD/db/db_initialize/db_initialize.go
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

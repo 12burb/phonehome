@@ -1,0 +1,23 @@
+id: handbrake-web
+name: HandBrake Web
+category: Media
+repo: https://github.com/TheNickOfTime/handbrake-web
+images:
+- thenickoftime/handbrake-web-server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest release from the GitHub API at server startup and when the UI asks (server IP only)
+  frequency: startup
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/TheNickOfTime/handbrake-web/blob/HEAD/server/src/scripts/version.ts
+  - https://github.com/TheNickOfTime/handbrake-web/blob/HEAD/server/src/server-startup.ts
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

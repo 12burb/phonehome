@@ -1,0 +1,23 @@
+id: booklogr
+name: BookLogr
+category: Books
+repo: https://github.com/Mozzo1000/booklogr
+images:
+- mozzo1000/booklogr
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser GET of the latest release from the GitHub API (browser IP only)
+  frequency: when the update component renders
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Mozzo1000/booklogr/blob/HEAD/web/src/services/github.service.jsx
+  - https://github.com/Mozzo1000/booklogr/blob/HEAD/web/src/components/CheckUpdate.jsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.
