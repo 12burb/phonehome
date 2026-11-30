@@ -1,0 +1,13 @@
+id: appflowy-cloud
+name: AppFlowy Cloud (self-hosted)
+category: Notes
+repo: https://github.com/AppFlowy-IO/AppFlowy-Cloud
+images:
+- appflowyinc/appflowy_cloud
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3AAppFlowy-IO%2FAppFlowy-Cloud+posthog&type=code
+- https://github.com/search?q=repo%3AAppFlowy-IO%2FAppFlowy-Cloud+analytics&type=code
+notes: No vendor telemetry found in the self-hosted backend (the AppFlowy desktop/mobile clients are separate and not covered
+  here). Code-search evidence, not a network capture.

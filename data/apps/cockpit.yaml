@@ -1,0 +1,13 @@
+id: cockpit
+name: Cockpit
+category: Infrastructure
+repo: https://github.com/cockpit-project/cockpit
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Acockpit-project%2Fcockpit+telemetry&type=code
+- https://github.com/search?q=repo%3Acockpit-project%2Fcockpit+analytics&type=code
+notes: 'No telemetry or analytics: the only hits are Firefox preferences in the cockpit-desktop launcher/tests that turn Firefox''s
+  own telemetry off, and an old ABRT translation string. Cockpit talks only to the hosts you log into. Code-search evidence,
+  not a network capture.'

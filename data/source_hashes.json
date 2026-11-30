@@ -711,6 +711,10 @@
   "fp": "19a16f96703ae5a9",
   "lines": 32
  },
+ "https://raw.githubusercontent.com/argoproj/argo-workflows/main/docs/telemetry-configuration.md": {
+  "fp": "dbd94fa77548df4b",
+  "lines": 20
+ },
  "https://raw.githubusercontent.com/authelia/authelia/master/config.template.yml": {
   "fp": "46eb46cdec02718d",
   "lines": 50

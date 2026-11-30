@@ -1,0 +1,15 @@
+id: argo-workflows
+name: Argo Workflows
+category: CI/CD
+repo: https://github.com/argoproj/argo-workflows
+images:
+- quay.io/argoproj/workflow-controller
+- quay.io/argoproj/argocli
+verified: '2026-11-30'
+calls: []
+sources:
+- https://raw.githubusercontent.com/argoproj/argo-workflows/main/docs/telemetry-configuration.md
+- https://github.com/search?q=repo%3Aargoproj%2Fargo-workflows+posthog&type=code
+- https://github.com/search?q=repo%3Aargoproj%2Fargo-workflows+telemetry&type=code
+notes: The many 'telemetry' hits are the operator-configured OpenTelemetry traces/metrics/logs documentation; no vendor destination
+  or usage reporting found. Code-search evidence, not a network capture.

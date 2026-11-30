@@ -47,3 +47,4 @@
 - 356 apps: clean Argo CD, Flux, Tekton, Velero, k3s, restic (code search). Bugsink gained the PHONEHOME env opt-out.
 - 357 apps: clean Uptrace, OpenSearch Dashboards (telemetry plugin manifest disabled). Kubero skipped (only app-template hits).
 - 361 apps: Proxmox VE (daily appliance index + subscription re-check only with a key), Harness/Gitness (daily stats to stats.drone.ci, on), AFFiNE (Sentry in official builds, GA4 operator-keyed), Rundeck community clean.
+- 367 apps: Owncast (opt-in directory ping, admin-page GitHub check); clean Standard Notes server, Cockpit, Redmine, AppFlowy Cloud, Argo Workflows. Lowcoder deferred (posthog commented out; deploymentId usage unverified).
