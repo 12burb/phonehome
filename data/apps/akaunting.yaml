@@ -3,11 +3,23 @@ name: Akaunting
 category: Finance
 repo: https://github.com/akaunting/akaunting
 images:
-- docker.io/akaunting/akaunting
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/akaunting/akaunting/master/.env.example
-- https://github.com/search?q=repo%3Aakaunting%2Fakaunting+telemetry&type=code
-- https://github.com/search?q=repo%3Aakaunting%2Fakaunting+posthog&type=code
-notes: No telemetry variables found. App marketplace features contact akaunting.com when used.
+- akaunting/akaunting
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.akaunting.com
+  sends: 'Every call to Akaunting''s API (version checks for core and each installed app, app-store pages) carries an Information
+    header with: server IP, site URL (Referer), API key, counts of companies, users, invoices and customers, PHP extensions,
+    Akaunting/Laravel/PHP/MySQL versions and language; the version URL itself embeds Akaunting, PHP and MySQL versions and
+    the company count'
+  frequency: version results cached for 6 hours, so roughly every 6 hours of admin use
+  optout:
+    ui: No switch; block api.akaunting.com (this also disables the app store and update notices)
+  sources:
+  - https://raw.githubusercontent.com/akaunting/akaunting/master/app/Utilities/Versions.php
+  - https://raw.githubusercontent.com/akaunting/akaunting/master/app/Traits/SiteApi.php
+  - https://raw.githubusercontent.com/akaunting/akaunting/master/app/Utilities/Info.php
+notes: 'This is a version check in name, but the payload is closer to usage telemetry: business counts and the server IP go
+  to Akaunting on each request.'

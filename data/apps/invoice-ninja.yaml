@@ -1,0 +1,23 @@
+id: invoice-ninja
+name: Invoice Ninja (v5 self-hosted)
+category: Finance
+repo: https://github.com/invoiceninja/invoiceninja
+images:
+- invoiceninja/invoiceninja
+- invoiceninja/invoiceninja-debian
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pdf.invoicing.co
+  sends: Plain GET of /api/version (latest version string); no instance identifier beyond IP/user agent
+  frequency: daily (Laravel scheduler)
+  optout:
+    ui: No switch; block pdf.invoicing.co if you do not use Invoice Ninja's hosted PDF service
+  sources:
+  - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/app/Jobs/Util/VersionCheck.php
+  - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/config/ninja.php
+  - https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/app/Console/Kernel.php
+notes: White-label licence checks only run when a licence is entered. The same job also normalises local data; it posts nothing.
+  The optional hosted PDF generator shares this host, so blocking it is only safe with PDF_GENERATOR=snappdf/phantom.

@@ -279,6 +279,18 @@
   "fp": "3a0fb4c0f5351c67",
   "lines": 13
  },
+ "https://raw.githubusercontent.com/DependencyTrack/dependency-track/master/src/main/java/org/dependencytrack/tasks/TaskScheduler.java": {
+  "fp": "3a0122a06c19ef03",
+  "lines": 40
+ },
+ "https://raw.githubusercontent.com/DependencyTrack/dependency-track/master/src/main/java/org/dependencytrack/tasks/TelemetrySubmissionTask.java": {
+  "fp": "d185624c132177db",
+  "lines": 36
+ },
+ "https://raw.githubusercontent.com/DependencyTrack/dependency-track/master/src/main/resources/application.properties": {
+  "fp": "fe4a045b022eb708",
+  "lines": 12
+ },
  "https://raw.githubusercontent.com/Dokploy/dokploy/canary/packages/server/src/utils/tracking/posthog.ts": {
   "fp": "4a156901ed4408c6",
   "lines": 1
@@ -507,9 +519,17 @@
   "fp": "28d137a9555028cf",
   "lines": 1
  },
- "https://raw.githubusercontent.com/akaunting/akaunting/master/.env.example": {
+ "https://raw.githubusercontent.com/akaunting/akaunting/master/app/Traits/SiteApi.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://raw.githubusercontent.com/akaunting/akaunting/master/app/Utilities/Info.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/akaunting/akaunting/master/app/Utilities/Versions.php": {
+  "fp": "7b3a3548b158803d",
+  "lines": 5
  },
  "https://raw.githubusercontent.com/ansible/awx/devel/awx/settings/defaults.py": {
   "fp": "0ac190e51c0422e1",
@@ -1075,6 +1095,18 @@
   "fp": "7f8704b50a325fcb",
   "lines": 1
  },
+ "https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/app/Console/Kernel.php": {
+  "fp": "c45db1ea29c65ccf",
+  "lines": 5
+ },
+ "https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/app/Jobs/Util/VersionCheck.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/invoiceninja/invoiceninja/v5-stable/config/ninja.php": {
+  "fp": "f5e6fa244729ce02",
+  "lines": 3
+ },
  "https://raw.githubusercontent.com/iv-org/invidious/master/config/config.example.yml": {
   "fp": "eeaf83d1f2474484",
   "lines": 19
@@ -1175,9 +1207,17 @@
   "fp": "8e93118647666d24",
   "lines": 3
  },
- "https://raw.githubusercontent.com/librenms/librenms/master/doc/General/Callback-Stats-and-Privacy.md": {
-  "fp": "f2732c1336ec43c5",
-  "lines": 8
+ "https://raw.githubusercontent.com/librenms/librenms/master/daily.php": {
+  "fp": "271857aa937b7a72",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/librenms/librenms/master/daily.sh": {
+  "fp": "f4bb513f00ca8693",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/librenms/librenms/master/resources/definitions/config_definitions.json": {
+  "fp": "261aa3a7c5eb7934",
+  "lines": 47
  },
  "https://raw.githubusercontent.com/lightdash/lightdash/main/packages/backend/src/config/parseConfig.ts": {
   "fp": "4917d555c9fe7b63",
@@ -1599,6 +1639,14 @@
   "fp": "5094046fac9e48fc",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/sourcegraph/docs/main/docs/admin/pings.mdx": {
+  "fp": "f02d831909232160",
+  "lines": 38
+ },
+ "https://raw.githubusercontent.com/sourcegraph/sourcegraph-public-snapshot/main/internal/updatecheck/client.go": {
+  "fp": "d44e35d2f811b3c5",
+  "lines": 174
+ },
  "https://raw.githubusercontent.com/stalwartlabs/stalwart/main/crates/common/src/manager/application.rs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1775,9 +1823,21 @@
   "fp": "1b67d111232e5ec2",
   "lines": 2
  },
- "https://raw.githubusercontent.com/zabbix/zabbix/master/conf/zabbix_server.conf": {
-  "fp": "0a3a68a2509fa583",
-  "lines": 24
+ "https://raw.githubusercontent.com/zabbix/zabbix/master/src/zabbix_server/server.c": {
+  "fp": "044b278594957c69",
+  "lines": 42
+ },
+ "https://raw.githubusercontent.com/zabbix/zabbix/master/ui/app/controllers/CControllerSoftwareVersionCheckGet.php": {
+  "fp": "14c6e43ca75b4bf0",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/zabbix/zabbix/master/ui/app/controllers/CControllerSoftwareVersionCheckUpdate.php": {
+  "fp": "2f45b04b4932a257",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/zabbix/zabbix/master/ui/js/class.software-version-check.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/zadam/trilium/master/README.md": {
   "fp": "4dda22fdc1574ea1",
