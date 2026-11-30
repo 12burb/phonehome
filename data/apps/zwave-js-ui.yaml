@@ -1,0 +1,32 @@
+id: zwave-js-ui
+name: Z-Wave JS UI
+category: Home automation
+repo: https://github.com/zwave-js/zwave-js-ui
+images:
+- zwavejs/zwave-js-ui
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - stats.zwave-js.io
+  block: true
+  sends: 'POST to https://stats.zwave-js.io/statistics: salted SHA-256 hash of the Z-Wave home id, driver version, application
+    name/version, Node.js version, OS, CPU arch, and for every node its manufacturer id, product type, product id and firmware
+    version. No names, locations or values'
+  frequency: once the network is ready, then every 23 hours (retries up to 6 h apart); only after you answer the usage-statistics
+    dialog shown on first UI open (enableStatistics is undefined until then)
+  optout:
+    ui:
+    - Decline the first-run dialog, or Settings > General > Enable statistics off
+    config:
+    - 'enableStatistics: false in settings.json'
+  sources:
+  - https://github.com/zwave-js/node-zwave-js/blob/master/packages/zwave-js/src/lib/telemetry/statistics.ts
+  - https://github.com/zwave-js/node-zwave-js/blob/master/packages/zwave-js/src/lib/driver/Driver.ts
+  - https://github.com/zwave-js/zwave-js-ui/blob/master/docs/usage_stats.md
+  - https://github.com/zwave-js/zwave-js-ui/blob/master/src/stores/base.js
+  - https://github.com/zwave-js/zwave-js-ui/blob/master/api/lib/ZwaveClient.ts
+notes: The statistics backend is run by the Z-Wave JS project (github.com/zwave-js/statistics-server). No Sentry or other
+  error reporting was found in the UI code (the docs mention Sentry only for the project's own infrastructure). Device config
+  DB updates are fetched from GitHub only when you click Update. Findings are from source reading, not a packet capture.

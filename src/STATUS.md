@@ -61,3 +61,4 @@
 - Nginx UI (release lookups routed via cloud.nginxui.com, user-triggered), clean Watchtower, Diun, Kener added. GoCD skipped: the old datasharing.gocd.org usage reporting is no longer in the tree (0 hits, files 404).
 - Merged duplicate ids (cal-com->calcom, invoice-ninja->invoiceninja); added Airsonic-Advanced (weekly GitHub release check) and clean PostgREST, Flame, Statping-ng, Yacht, Maybe, ONLYOFFICE Docs.
 - Clean batch: RustDesk Server, Guacamole, CloudBeaver, Remotely, borgmatic, Boundary, Solr, Quickwit (telemetry crate removed from main).
+- Added Domoticz (12h check with Unique_ID header, disabled in Docker), Z-Wave JS UI (prompted stats to stats.zwave-js.io), CasaOS (api.casaos.io version check), Cosmos (daily cosmos-cloud.io check); clean MediaMTX, go2rtc, motionEye.

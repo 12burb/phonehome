@@ -135,6 +135,22 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/IceWhaleTech/CasaOS/blob/main/build/sysroot/etc/casaos/casaos.conf.sample": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/IceWhaleTech/CasaOS/blob/main/pkg/utils/httper/httper.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/IceWhaleTech/CasaOS/blob/main/route/v1/system.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/IceWhaleTech/CasaOS/blob/main/service/casa.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/Kareadita/Kavita/blob/develop/Kavita.Common/Configuration.cs": {
   "fp": "910082b58479dcdb",
   "lines": 2
@@ -179,6 +195,18 @@
   "fp": "c564a8112926d252",
   "lines": 8
  },
+ "https://github.com/domoticz/domoticz/blob/development/main/SQLHelper.cpp": {
+  "fp": "fede2e9aa664ae89",
+  "lines": 42
+ },
+ "https://github.com/domoticz/domoticz/blob/development/main/domoticz.cpp": {
+  "fp": "ce5e8261ef7789f9",
+  "lines": 10
+ },
+ "https://github.com/domoticz/domoticz/blob/development/main/mainworker.cpp": {
+  "fp": "c5230de7f5be144c",
+  "lines": 73
+ },
  "https://github.com/homarr-labs/homarr/blob/dev/packages/analytics/src/client.ts": {
   "fp": "f96f08e18da52aab",
   "lines": 1
@@ -214,6 +242,26 @@
  "https://github.com/umami-software/umami/blob/master/src/lib/config.ts": {
   "fp": "487ea2fe91393477",
   "lines": 6
+ },
+ "https://github.com/zwave-js/node-zwave-js/blob/master/packages/zwave-js/src/lib/driver/Driver.ts": {
+  "fp": "ffab6c18734dbf58",
+  "lines": 203
+ },
+ "https://github.com/zwave-js/node-zwave-js/blob/master/packages/zwave-js/src/lib/telemetry/statistics.ts": {
+  "fp": "ef4fc43bbc1e6d08",
+  "lines": 9
+ },
+ "https://github.com/zwave-js/zwave-js-ui/blob/master/api/lib/ZwaveClient.ts": {
+  "fp": "25f8b36b9332f463",
+  "lines": 93
+ },
+ "https://github.com/zwave-js/zwave-js-ui/blob/master/docs/usage_stats.md": {
+  "fp": "d03799d813b934d9",
+  "lines": 3
+ },
+ "https://github.com/zwave-js/zwave-js-ui/blob/master/src/stores/base.js": {
+  "fp": "f16be6957d808f45",
+  "lines": 18
  },
  "https://gitlab.com/crafty-controller/crafty-4/-/raw/master/app/classes/big_bucket/bigbucket.py": {
   "fp": "e3b0c44298fc1c14",

@@ -1,0 +1,28 @@
+id: casaos
+name: CasaOS
+category: Home server OS
+repo: https://github.com/IceWhaleTech/CasaOS
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.casaos.io
+  block: true
+  sends: GET https://api.casaos.io/casaos-api/token, then GET /casaos-api/v1/sys/version with that token in Authorization;
+    only IP and Go HTTP user agent, no device identifier was found in the request
+  frequency: whenever the web UI asks the backend for a version check (GET /v1/sys/version); the vendor response is cached
+    for 20 minutes
+  optout:
+    config:
+    - Set ServerApi under [server] in /etc/casaos/casaos.conf to an empty or local URL
+  sources:
+  - https://github.com/IceWhaleTech/CasaOS/blob/main/service/casa.go
+  - https://github.com/IceWhaleTech/CasaOS/blob/main/route/v1/system.go
+  - https://github.com/IceWhaleTech/CasaOS/blob/main/pkg/utils/httper/httper.go
+  - https://github.com/IceWhaleTech/CasaOS/blob/main/build/sysroot/etc/casaos/casaos.conf.sample
+notes: CasaOS is installed natively (no Docker image). The install/upgrade shell scripts query api.github.com for releases
+  when you run them; the App Store fetches its catalogue from the store URLs configured in the app-management service (default
+  IceWhale's). Blocking api.casaos.io only disables the 'new version available' notice. Findings are from source reading,
+  not a packet capture.

@@ -1,0 +1,30 @@
+id: domoticz
+name: Domoticz
+category: Home automation
+repo: https://github.com/domoticz/domoticz
+images:
+- domoticz/domoticz
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.domoticz.com
+  block: false
+  sends: GET https://www.domoticz.com/download.php?channel=<stable|beta>&type=version&system=<os>&machine=<arch> with request
+    headers Unique_ID (persistent install id from the database), App_Version, App_Revision, System_Name, Machine and Type
+    (channel)
+  frequency: every 12 hours from the main worker (minute_counter % 720), plus whenever an admin clicks Check for update
+  optout:
+    ui:
+    - Setup > Settings > System > untick 'Automatically check for updates' (UseAutoUpdate)
+    cli:
+    - domoticz -noupdates
+  sources:
+  - https://github.com/domoticz/domoticz/blob/development/main/mainworker.cpp
+  - https://github.com/domoticz/domoticz/blob/development/main/domoticz.cpp
+  - https://github.com/domoticz/domoticz/blob/development/main/SQLHelper.cpp
+notes: The updater is compiled out of the official Docker image (AreWeRunningInDocker() sets g_bUseUpdater=false), so containers
+  do not make this call; native installs on Linux x86_64/arm/aarch64 and Windows do. UseAutoUpdate is created as 1 on first
+  start. Blocking www.domoticz.com also blocks the vendor website and forum. Findings are from source reading, not a packet
+  capture.
