@@ -1,0 +1,24 @@
+id: recipya
+name: Recipya
+category: Recipes
+repo: https://github.com/reaper47/recipya
+images:
+- reaper99/recipya
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest reaper47/recipya release from the GitHub API (server IP only)
+  frequency: every 3 days and on demand from Settings > About
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/reaper47/recipya/blob/HEAD/internal/jobs/jobs.go
+  - https://github.com/reaper47/recipya/blob/HEAD/internal/services/files.go
+  - https://github.com/reaper47/recipya/blob/HEAD/internal/services/sqlite_service.go
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

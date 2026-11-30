@@ -1,0 +1,13 @@
+id: openremote
+name: OpenRemote
+category: Home Automation
+repo: https://github.com/openremote/openremote
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/openremote/openremote/blob/HEAD/manager/src/main/java/org/openremote/manager/Main.java
+- https://github.com/openremote/openremote/blob/HEAD/build.gradle
+notes: OpenWeatherMap only with your key; yarn telemetry refers to the build tool. No vendor telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

@@ -451,6 +451,18 @@
   "fp": "094371c73ff0cbc4",
   "lines": 29
  },
+ "https://github.com/Drakkar-Software/OctoBot/blob/HEAD/octobot/community/authentication.py": {
+  "fp": "2c7dd0529a8010d3",
+  "lines": 4
+ },
+ "https://github.com/Drakkar-Software/OctoBot/blob/HEAD/octobot/community/community_bot_stats.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/Drakkar-Software/OctoBot/blob/HEAD/octobot/constants.py": {
+  "fp": "00f646b5c6b25294",
+  "lines": 3
+ },
  "https://github.com/Drop-OSS/drop/blob/HEAD/Dockerfile": {
   "fp": "e9b8bac1fc761168",
   "lines": 1
@@ -1316,6 +1328,10 @@
   "lines": 3
  },
  "https://github.com/SimpleMachines/SMF/blob/HEAD/Sources/Tasks/FetchSMFiles.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/SinTan1729/chhoto-url/blob/HEAD/Cargo.toml": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -4119,6 +4135,10 @@
   "fp": "ff52a8968f95d977",
   "lines": 3
  },
+ "https://github.com/lichess-org/lila/blob/HEAD/conf/base.conf": {
+  "fp": "5c1e4600c69bc5c5",
+  "lines": 2
+ },
  "https://github.com/liketrek/TREK/blob/HEAD/server/src/nest/admin/admin.controller.ts": {
   "fp": "234996baa2096669",
   "lines": 9
@@ -4875,6 +4895,14 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/openremote/openremote/blob/HEAD/build.gradle": {
+  "fp": "61a6fc6da2f82505",
+  "lines": 15
+ },
+ "https://github.com/openremote/openremote/blob/HEAD/manager/src/main/java/org/openremote/manager/Main.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/openreplay/openreplay/blob/main/api/chalicelib/core/telemetry.py": {
   "fp": "f28d70b4b00d9981",
   "lines": 3
@@ -5334,6 +5362,18 @@
  "https://github.com/reactive-resume/reactive-resume/blob/HEAD/apps/server/src/static/web.ts": {
   "fp": "db220066c3e6945e",
   "lines": 4
+ },
+ "https://github.com/reaper47/recipya/blob/HEAD/internal/jobs/jobs.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/reaper47/recipya/blob/HEAD/internal/services/files.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/reaper47/recipya/blob/HEAD/internal/services/sqlite_service.go": {
+  "fp": "9c7308e1e91b5e93",
+  "lines": 31
  },
  "https://github.com/recurser/string-is/blob/HEAD/Dockerfile": {
   "fp": "c15ae2951c58e036",
@@ -6280,6 +6320,14 @@
   "lines": 20
  },
  "https://github.com/traggo/server/blob/HEAD/main.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/trailbaseio/trailbase/blob/HEAD/Cargo.toml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/trailbaseio/trailbase/blob/HEAD/crates/core/src/lib.rs": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -8108,8 +8156,8 @@
   "lines": 4
  },
  "https://raw.githubusercontent.com/librenms/librenms/master/doc/General/Callback-Stats-and-Privacy.md": {
-  "fp": "f2732c1336ec43c5",
-  "lines": 8
+  "fp": "035e35b937a05f7f",
+  "lines": 7
  },
  "https://raw.githubusercontent.com/librenms/librenms/master/resources/definitions/config_definitions.json": {
   "fp": "261aa3a7c5eb7934",

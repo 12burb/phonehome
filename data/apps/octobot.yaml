@@ -1,0 +1,27 @@
+id: octobot
+name: OctoBot
+category: Finance
+repo: https://github.com/Drakkar-Software/OctoBot
+images:
+- drakkarsoftware/octobot
+verified: '2026-11-30'
+calls:
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - www.octobot.cloud
+  - nwhpvrguwcihhizrnyoe.supabase.co
+  block: false
+  sends: Bot config, profile name, profitability and portfolio are pushed to the OctoBot Cloud account backend periodically,
+    only after you log in to an OctoBot account
+  frequency: periodic (TIMER_BETWEEN_METRICS_UPTIME_UPDATE) while logged in
+  optout:
+    config:
+    - do not log in to OctoBot Cloud; COMMUNITY_SERVER_URL/COMMUNITY_BACKEND_URL env override the hosts
+  sources:
+  - https://github.com/Drakkar-Software/OctoBot/blob/HEAD/octobot/community/community_bot_stats.py
+  - https://github.com/Drakkar-Software/OctoBot/blob/HEAD/octobot/community/authentication.py
+  - https://github.com/Drakkar-Software/OctoBot/blob/HEAD/octobot/constants.py
+notes: A binary self-updater queries the GitHub releases API when invoked; its automatic trigger was not confirmed in source.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.
