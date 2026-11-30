@@ -1,0 +1,32 @@
+id: shopware
+name: Shopware 6
+category: E-commerce
+repo: https://github.com/shopware/shopware
+images:
+- dockware/dev
+- shopware/docker-base
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - data.shopware.io
+  sends: 'Only after an admin accepts the ''backend_data'' usage-data consent: batched records of allow-listed shop entities
+    (collected by a scheduled task and sent with a persistent Shopware-Shop-Id header); accepting or revoking consent itself
+    posts app_url, licence host, shop_id and Shopware version'
+  frequency: scheduled task (CollectEntityDataTask) once consent is accepted; nothing is sent while consent is unanswered
+    or revoked
+  optout:
+    ui:
+    - Decline/revoke in Administration > Settings > System > Usage data
+    config:
+    - 'shopware.usage_data.collection_enabled: false and shopware.usage_data.gateway.dispatch_enabled: false in config/packages/shopware.yaml'
+  sources:
+  - https://github.com/shopware/shopware/blob/trunk/src/Core/Framework/Resources/config/packages/shopware.yaml
+  - https://github.com/shopware/shopware/blob/trunk/src/Core/System/UsageData/Services/EntityDispatchService.php
+  - https://github.com/shopware/shopware/blob/trunk/src/Core/System/UsageData/Consent/ConsentReporter.php
+  - https://github.com/shopware/shopware/blob/trunk/src/Core/System/Consent/Definition/BackendData.php
+  - https://github.com/shopware/shopware/blob/trunk/src/Core/System/UsageData/Client/GatewayClient.php
+notes: The Administration also talks to Shopware's store/update APIs (api.shopware.com) for extension listings, licence checks
+  and update notices when admins use those screens; that is operator-driven and not recorded as telemetry here. Findings are
+  from source reading, not a network capture.

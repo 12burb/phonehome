@@ -579,6 +579,26 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/shopware/shopware/blob/trunk/src/Core/Framework/Resources/config/packages/shopware.yaml": {
+  "fp": "d20f9aec51d8caea",
+  "lines": 16
+ },
+ "https://github.com/shopware/shopware/blob/trunk/src/Core/System/Consent/Definition/BackendData.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/shopware/shopware/blob/trunk/src/Core/System/UsageData/Client/GatewayClient.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/shopware/shopware/blob/trunk/src/Core/System/UsageData/Consent/ConsentReporter.php": {
+  "fp": "2a5cf6d204ac57e1",
+  "lines": 7
+ },
+ "https://github.com/shopware/shopware/blob/trunk/src/Core/System/UsageData/Services/EntityDispatchService.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/solidtime-io/solidtime/blob/main/app/Console/Commands/SelfHost/SelfHostCheckForUpdateCommand.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
