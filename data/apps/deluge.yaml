@@ -1,0 +1,13 @@
+id: deluge
+name: Deluge
+category: Downloads
+repo: https://github.com/deluge-torrent/deluge
+images:
+- lscr.io/linuxserver/deluge
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Adeluge-torrent%2Fdeluge+posthog&type=code
+- https://github.com/search?q=repo%3Adeluge-torrent%2Fdeluge+analytics&type=code
+notes: No telemetry, analytics or update pings found; Deluge only talks to the trackers/peers of your torrents. Code-search
+  evidence, not a network capture.

@@ -1,0 +1,28 @@
+id: qbittorrent
+name: qBittorrent / qbittorrent-nox
+category: Downloads
+repo: https://github.com/qbittorrent/qBittorrent
+images:
+- lscr.io/linuxserver/qbittorrent
+- hotio/qbittorrent
+- qbittorrentofficial/qbittorrent-nox
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.qbittorrent.org
+  - qbittorrent.github.io
+  sends: GET https://www.qbittorrent.org/versions.json (fallback qbittorrent.github.io) to compare the running version; no
+    instance data. Compiled only into the Windows and macOS GUI builds (programupdater.cpp is added under those platforms
+    only), so Linux desktop builds and qbittorrent-nox/Docker never do this
+  frequency: at GUI start-up on Windows/macOS when 'Check for program updates' is enabled
+  optout:
+    ui:
+    - Options > Behavior > 'Check for program updates' off (Windows/macOS only)
+  sources:
+  - https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/src/gui/CMakeLists.txt
+  - https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/src/gui/programupdater.cpp
+  - https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/src/gui/mainwindow.cpp
+notes: 'No analytics or telemetry found (analytics search: 0 relevant hits). BitTorrent peer/tracker/DHT traffic is inherent
+  to the protocol and not vendor telemetry. Findings are from source reading, not a packet capture.'

@@ -2071,6 +2071,18 @@
   "fp": "2947ea0caa63331d",
   "lines": 4
  },
+ "https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/src/gui/CMakeLists.txt": {
+  "fp": "9aab27abc8db8a41",
+  "lines": 18
+ },
+ "https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/src/gui/mainwindow.cpp": {
+  "fp": "eae18739e88c652c",
+  "lines": 23
+ },
+ "https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/src/gui/programupdater.cpp": {
+  "fp": "4811cbebfb15d79a",
+  "lines": 1
+ },
  "https://raw.githubusercontent.com/qdrant/qdrant/master/config/config.yaml": {
   "fp": "54e178cc72d15043",
   "lines": 25

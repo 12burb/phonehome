@@ -49,3 +49,4 @@
 - 361 apps: Proxmox VE (daily appliance index + subscription re-check only with a key), Harness/Gitness (daily stats to stats.drone.ci, on), AFFiNE (Sentry in official builds, GA4 operator-keyed), Rundeck community clean.
 - 367 apps: Owncast (opt-in directory ping, admin-page GitHub check); clean Standard Notes server, Cockpit, Redmine, AppFlowy Cloud, Argo Workflows. Lowcoder deferred (posthog commented out; deploymentId usage unverified).
 - 368 apps: NZBGet (update check off by default), Stash (About-page GitHub check only); Owncast updated with directory ping; Whisparr folded into the *arr entry.
+- qBittorrent (Win/mac-only update check), Transmission, Deluge, Tube Archivist added.
