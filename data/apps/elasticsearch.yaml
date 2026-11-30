@@ -1,0 +1,27 @@
+id: elasticsearch
+name: Elasticsearch
+category: Search
+repo: https://github.com/elastic/elasticsearch
+images:
+- elasticsearch
+- docker.elastic.co/elasticsearch/elasticsearch
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - geoip.elastic.co
+  sends: 'GeoIP database downloader: GET https://geoip.elastic.co/v1/database (database list) and GeoLite2 City/Country/ASN
+    chunk downloads once an ingest pipeline uses a geoip/ip_location processor (eager download is off by default); no instance
+    identifier beyond HTTP metadata'
+  frequency: every 3 days (ingest.geoip.downloader.poll.interval, minimum 1d) while a geoip processor exists
+  optout:
+    config:
+    - 'elasticsearch.yml: ingest.geoip.downloader.enabled: false'
+    - 'ingest.geoip.downloader.endpoint: <your own mirror>'
+  sources:
+  - https://raw.githubusercontent.com/elastic/elasticsearch/main/modules/ip-location/src/main/java/org/elasticsearch/ingest/geoip/GeoIpDownloader.java
+  - https://raw.githubusercontent.com/elastic/elasticsearch/main/modules/ip-location/src/main/java/org/elasticsearch/ingest/geoip/GeoIpDownloaderTaskExecutor.java
+notes: No usage-telemetry destination found in the inspected modules; X-Pack usage statistics are gathered locally for the
+  _xpack/usage API and are shipped only if an operator configures monitoring to Elastic Cloud. Findings are from source reading,
+  not a packet capture.

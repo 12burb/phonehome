@@ -38,3 +38,4 @@
 - 331 apps: Stirling-PDF (prompted PostHog server metrics every 2 h + Scarf pixel). Skipped: Semaphore UI (CheckUpdate has no caller found), Heimdall (no scheduled vendor call found).
 - 333 apps: Cal.com (Jitsu page/event telemetry to t.calendso.com, on), Runtipi (opt-in Sentry, GitHub version lookups). Skipped: Docuseal (only product URLs found), Actual Budget sync-server (no telemetry config found).
 - 334 apps: Redpanda (daily cluster metrics report to m.rp.vectorized.io, on).
+- 335 apps: Elasticsearch (GeoIP DB downloader to geoip.elastic.co every 3 days, on). Skipped: Logto, Milvus, OpenSearch, Kafka, Pulsar, NiFi, Flink, Spark (no vendor call known; not inspected).
