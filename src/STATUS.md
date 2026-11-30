@@ -44,3 +44,4 @@
 - 343 apps: Ory Hydra (SQA via Segment, on), Heimdall (app catalogue fetches from appslist.heimdall.site), clean: Verdaccio.
 - 344 apps: Sonatype Nexus Repository CE (mandatory daily telemetry to nxrm.telemetry.sonatype.com, read-only mode if blocked; Gainsight UI analytics relayed by server).
 - 350 apps: Longhorn (hourly upgrade check with cluster stats), JuiceFS (hourly usage report), SeaweedFS (cluster stats to telemetry.seaweedfs.com, on), Bugsink (hourly phone-home incl. BASE_URL, on), k0s (Segment heartbeat, off by default in code), Concourse (opt-in version ping). Clean candidates not yet written: Argo CD, Flux, Tekton, Velero, k3s, restic, Uptrace.
+- 356 apps: clean Argo CD, Flux, Tekton, Velero, k3s, restic (code search). Bugsink gained the PHONEHOME env opt-out.

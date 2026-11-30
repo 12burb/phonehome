@@ -18,8 +18,11 @@ calls:
   optout:
     config:
     - PHONEHOME = False in bugsink_conf.py / Django settings
+    env:
+    - PHONEHOME=false (Docker image; read by the bundled settings template)
   sources:
   - https://raw.githubusercontent.com/bugsink/bugsink/main/phonehome/tasks.py
   - https://raw.githubusercontent.com/bugsink/bugsink/main/phonehome/utils.py
   - https://raw.githubusercontent.com/bugsink/bugsink/main/bugsink/app_settings.py
+  - https://raw.githubusercontent.com/bugsink/bugsink/main/bugsink/conf_templates/docker.py.template
 notes: Sends your instance's public BASE_URL, so it is not anonymous. Findings are from source reading, not a packet capture.

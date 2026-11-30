@@ -703,10 +703,6 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
- "https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/operator-manual/argocd-cmd-params-cm.yaml": {
-  "fp": "19a16f96703ae5a9",
-  "lines": 32
- },
  "https://raw.githubusercontent.com/authelia/authelia/master/config.template.yml": {
   "fp": "46eb46cdec02718d",
   "lines": 50
@@ -762,6 +758,10 @@
  "https://raw.githubusercontent.com/bugsink/bugsink/main/bugsink/app_settings.py": {
   "fp": "2d7a1793c6e5aac6",
   "lines": 6
+ },
+ "https://raw.githubusercontent.com/bugsink/bugsink/main/bugsink/conf_templates/docker.py.template": {
+  "fp": "9422364607d47d4c",
+  "lines": 2
  },
  "https://raw.githubusercontent.com/bugsink/bugsink/main/phonehome/tasks.py": {
   "fp": "6d772db46d4d5c43",

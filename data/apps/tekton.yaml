@@ -1,0 +1,14 @@
+id: tekton
+name: Tekton Pipelines
+category: CI/CD
+repo: https://github.com/tektoncd/pipeline
+images:
+- gcr.io/tekton-releases/github.com/tektoncd/pipeline/cmd/controller
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Atektoncd%2Fpipeline+telemetry&type=code
+- https://github.com/search?q=repo%3Atektoncd%2Fpipeline+posthog&type=code
+- https://github.com/search?q=repo%3Atektoncd%2Fpipeline+%22usage+statistics%22&type=code
+notes: Code search finds only locally exported OpenTelemetry/Prometheus metrics on the controller's port 9090; no vendor telemetry.
+  Code-search evidence, not a network capture.
