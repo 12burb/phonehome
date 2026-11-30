@@ -10,24 +10,49 @@ calls:
   default: 'on'
   destinations:
   - i.umami.is
-  sends: Telemetry pixel loaded by the admin UI plus a build event
-  frequency: on admin page load and on build
+  sends: The dashboard loads /telemetry.js, which adds a zero-size image https://i.umami.is/a.png?v=<Umami version> to the
+    page, so the vendor sees the browser's IP, user agent and the Umami version (and, subject to the browser's referrer policy,
+    the instance origin). Public share pages are excluded
+  frequency: on every dashboard load in a production build
   optout:
     env:
     - DISABLE_TELEMETRY=1
-    - PRIVATE_MODE=1 (also disables the pixel)
+    - PRIVATE_MODE=1
   sources:
-  - https://github.com/umami-software/umami/blob/master/src/lib/config.ts
-  - https://raw.githubusercontent.com/umami-software/umami/master/src/lib/constants.ts
+  - https://github.com/umami-software/umami/blob/master/src/app/api/scripts/telemetry/route.ts
+  - https://github.com/umami-software/umami/blob/master/src/app/(main)/App.tsx
+  - https://github.com/umami-software/umami/blob/master/src/lib/constants.ts
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.umami.is
+  block: false
+  sends: POST https://api.umami.is/v1/telemetry with type 'build' and Umami version, Node.js version, OS platform/arch/type/version,
+    is_docker and is_ci flags. Sent by the postbuild script, so it fires where the app is built (the published Docker image
+    was built by the vendor)
+  frequency: once per build (npm run build), not at runtime
+  optout:
+    env:
+    - DISABLE_TELEMETRY=1
+  sources:
+  - https://github.com/umami-software/umami/blob/master/scripts/telemetry.js
+  - https://github.com/umami-software/umami/blob/master/scripts/postbuild.js
 - type: update_check
   default: 'on'
   destinations:
   - api.umami.is
-  sends: Version for update notices
-  frequency: periodic
+  block: false
+  sends: Browser GET https://api.umami.is/v1/updates?v=<current version>; reply carries the latest version and release URL
+    for the update banner
+  frequency: when an admin user loads the dashboard (not for other users or share pages)
   optout:
     env:
     - DISABLE_UPDATES=1
+    - PRIVATE_MODE=1
   sources:
+  - https://github.com/umami-software/umami/blob/master/src/store/version.ts
+  - https://github.com/umami-software/umami/blob/master/src/app/(main)/UpdateNotice.tsx
   - https://github.com/umami-software/umami/blob/master/src/lib/config.ts
-verified: '2026-11-14'
+verified: '2026-11-30'
+notes: Both runtime calls are made by the browser viewing the dashboard, not by the server. Site favicons in the UI are fetched
+  from icons.duckduckgo.com. Findings are from source reading, not a packet capture.

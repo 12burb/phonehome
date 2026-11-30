@@ -1,0 +1,29 @@
+id: checkmate
+name: Checkmate
+category: Monitoring
+repo: https://github.com/bluewave-labs/Checkmate
+images:
+- ghcr.io/bluewave-labs/checkmate
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - checkmate-telemetry.bluewave-labs.workers.dev
+  block: true
+  sends: JSON POST to https://checkmate-telemetry.bluewave-labs.workers.dev/v1/heartbeat with a random per-install instanceId,
+    Checkmate version, deployment type (docker or source), queue mode (primary or worker), Node.js version, OS platform, CPU
+    architecture and the number of monitors of each type. Per the README the receiver adds an approximate country/city derived
+    from the IP; no URLs, hostnames or monitor names are sent
+  frequency: once a day (per the README)
+  optout:
+    env:
+    - TELEMETRY_ENABLED=false
+  sources:
+  - https://github.com/bluewave-labs/Checkmate/blob/develop/server/src/domain/telemetry/telemetry.type.ts
+  - https://github.com/bluewave-labs/Checkmate/blob/develop/server/src/domain/telemetry/telemetry.service.ts
+  - https://github.com/bluewave-labs/Checkmate/blob/develop/server/src/domain/app-settings/app-settings.service.ts
+  - https://github.com/bluewave-labs/Checkmate/blob/develop/README.md
+notes: Set TELEMETRY_ENABLED=false on every server container. TELEMETRY_URL can point the heartbeat at your own collector.
+  Read from the develop branch; older releases may not include the heartbeat. Findings are from source reading, not a packet
+  capture.

@@ -1,0 +1,34 @@
+id: bitwarden
+name: Bitwarden (official self-hosted server)
+category: Security
+repo: https://github.com/bitwarden/server
+images:
+- ghcr.io/bitwarden/self-host
+- bitwarden/self-host
+verified: '2026-11-30'
+calls:
+- type: cloud_feature
+  default: 'on'
+  destinations:
+  - push.bitwarden.com
+  - identity.bitwarden.com
+  block: false
+  sends: Mobile push relay through Bitwarden's cloud. Device registration (push/register) sends the device id and identifier,
+    push token, device type, user id, organization ids and your installation id; each sync event (push/send) sends the notification
+    type, target user/organization/installation id, device id, client type and the notification payload. Requests are authenticated
+    with the installation id and key via identity.bitwarden.com
+  frequency: on device login/registration and on every vault change that triggers a sync notification
+  optout:
+    config:
+    - 'push_notifications: false in ./bwdata/config.yml, then rebuild'
+    - Leave globalSettings__pushRelayBaseUri unset (relay is only registered when it and the installation key are present)
+  sources:
+  - https://github.com/bitwarden/server/blob/main/util/Setup/Configuration.cs
+  - https://github.com/bitwarden/server/blob/main/util/Setup/EnvironmentFileBuilder.cs
+  - https://github.com/bitwarden/server/blob/main/src/Core/Platform/Push/Engines/RelayPushEngine.cs
+  - https://github.com/bitwarden/server/blob/main/src/Core/Platform/PushRegistration/RelayPushRegistrationService.cs
+  - https://github.com/bitwarden/server/blob/main/src/Core/Platform/Push/README.md
+  - https://github.com/bitwarden/server/blob/main/src/Core/Settings/GlobalSettings.cs
+notes: Installing requires an installation id and key issued by bitwarden.com. Disabling the relay stops live sync on the
+  mobile apps (manual sync still works). Licence validation and billing sync for paid plans were not inspected. Vaultwarden
+  is a separate entry. Findings are from source reading, not a packet capture.

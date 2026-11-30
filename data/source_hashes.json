@@ -211,6 +211,46 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/bitwarden/server/blob/main/src/Core/Platform/Push/Engines/RelayPushEngine.cs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/bitwarden/server/blob/main/src/Core/Platform/Push/README.md": {
+  "fp": "a6caf86bab42697d",
+  "lines": 4
+ },
+ "https://github.com/bitwarden/server/blob/main/src/Core/Platform/PushRegistration/RelayPushRegistrationService.cs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/bitwarden/server/blob/main/src/Core/Settings/GlobalSettings.cs": {
+  "fp": "a249249c88f6a7e3",
+  "lines": 12
+ },
+ "https://github.com/bitwarden/server/blob/main/util/Setup/Configuration.cs": {
+  "fp": "4d36bdddcbccda25",
+  "lines": 1
+ },
+ "https://github.com/bitwarden/server/blob/main/util/Setup/EnvironmentFileBuilder.cs": {
+  "fp": "1cc4fa888b44bc9e",
+  "lines": 2
+ },
+ "https://github.com/bluewave-labs/Checkmate/blob/develop/README.md": {
+  "fp": "53fb2025c03efcc8",
+  "lines": 20
+ },
+ "https://github.com/bluewave-labs/Checkmate/blob/develop/server/src/domain/app-settings/app-settings.service.ts": {
+  "fp": "2a04332349525e21",
+  "lines": 4
+ },
+ "https://github.com/bluewave-labs/Checkmate/blob/develop/server/src/domain/telemetry/telemetry.service.ts": {
+  "fp": "34153db5189ade7b",
+  "lines": 11
+ },
+ "https://github.com/bluewave-labs/Checkmate/blob/develop/server/src/domain/telemetry/telemetry.type.ts": {
+  "fp": "94b5ea14e874af64",
+  "lines": 2
+ },
  "https://github.com/domoticz/domoticz/blob/development/main/SQLHelper.cpp": {
   "fp": "fede2e9aa664ae89",
   "lines": 42
@@ -255,9 +295,37 @@
   "fp": "9ac15fb7b95511c9",
   "lines": 20
  },
+ "https://github.com/umami-software/umami/blob/master/scripts/postbuild.js": {
+  "fp": "8c25cd3ccb76c30b",
+  "lines": 3
+ },
+ "https://github.com/umami-software/umami/blob/master/scripts/telemetry.js": {
+  "fp": "d19334c1b1bd837e",
+  "lines": 2
+ },
+ "https://github.com/umami-software/umami/blob/master/src/app/(main)/App.tsx": {
+  "fp": "d67a0edb9e4b88a6",
+  "lines": 1
+ },
+ "https://github.com/umami-software/umami/blob/master/src/app/(main)/UpdateNotice.tsx": {
+  "fp": "3040cbbef7e4ec5e",
+  "lines": 3
+ },
+ "https://github.com/umami-software/umami/blob/master/src/app/api/scripts/telemetry/route.ts": {
+  "fp": "8edaa88861d05a75",
+  "lines": 4
+ },
  "https://github.com/umami-software/umami/blob/master/src/lib/config.ts": {
   "fp": "487ea2fe91393477",
   "lines": 6
+ },
+ "https://github.com/umami-software/umami/blob/master/src/lib/constants.ts": {
+  "fp": "db734bbc8fa51db7",
+  "lines": 1
+ },
+ "https://github.com/umami-software/umami/blob/master/src/store/version.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/zwave-js/node-zwave-js/blob/master/packages/zwave-js/src/lib/driver/Driver.ts": {
   "fp": "ffab6c18734dbf58",
@@ -2614,10 +2682,6 @@
  "https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/.env.example": {
   "fp": "99eb8506c4ad5034",
   "lines": 3
- },
- "https://raw.githubusercontent.com/umami-software/umami/master/src/lib/constants.ts": {
-  "fp": "db734bbc8fa51db7",
-  "lines": 1
  },
  "https://raw.githubusercontent.com/uptrace/uptrace/master/config/uptrace.yml": {
   "fp": "22b5e0483650ab6c",
