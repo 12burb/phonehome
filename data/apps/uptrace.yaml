@@ -1,0 +1,14 @@
+id: uptrace
+name: Uptrace
+category: Observability
+repo: https://github.com/uptrace/uptrace
+images:
+- uptrace/uptrace
+verified: '2026-11-30'
+calls: []
+sources:
+- https://raw.githubusercontent.com/uptrace/uptrace/master/config/uptrace.yml
+- https://github.com/search?q=repo%3Auptrace%2Fuptrace+posthog&type=code
+- https://github.com/search?q=repo%3Auptrace%2Fuptrace+%22usage+statistics%22&type=code
+notes: 'No vendor telemetry found: the shipped config''s only ''telemetry'' section sends Uptrace''s own internal OTLP metrics
+  to its own listen.grpc.addr. Code-search evidence, not a network capture.'

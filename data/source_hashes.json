@@ -1799,6 +1799,22 @@
   "fp": "b8ef2ce3a989b4ac",
   "lines": 118
  },
+ "https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/config/opensearch_dashboards.yml": {
+  "fp": "532c73b930051ee3",
+  "lines": 28
+ },
+ "https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/src/plugins/telemetry/common/constants.ts": {
+  "fp": "26a39bec78d098cd",
+  "lines": 11
+ },
+ "https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/src/plugins/telemetry/opensearch_dashboards_back.json": {
+  "fp": "97165eb87257fab6",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/src/plugins/telemetry/server/config.ts": {
+  "fp": "00036f671654ac6f",
+  "lines": 6
+ },
  "https://raw.githubusercontent.com/opf/openproject/dev/config/configuration.yml.example": {
   "fp": "0caf1a95383ed05e",
   "lines": 13
@@ -2230,6 +2246,10 @@
  "https://raw.githubusercontent.com/umami-software/umami/master/src/lib/constants.ts": {
   "fp": "db734bbc8fa51db7",
   "lines": 1
+ },
+ "https://raw.githubusercontent.com/uptrace/uptrace/master/config/uptrace.yml": {
+  "fp": "22b5e0483650ab6c",
+  "lines": 8
  },
  "https://raw.githubusercontent.com/usebruno/bruno/main/readme.md": {
   "fp": "e3b0c44298fc1c14",

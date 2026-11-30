@@ -1,0 +1,16 @@
+id: opensearch-dashboards
+name: OpenSearch Dashboards
+category: Observability
+repo: https://github.com/opensearch-project/OpenSearch-Dashboards
+images:
+- opensearchproject/opensearch-dashboards
+verified: '2026-11-30'
+calls: []
+sources:
+- https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/src/plugins/telemetry/opensearch_dashboards_back.json
+- https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/src/plugins/telemetry/server/config.ts
+- https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/src/plugins/telemetry/common/constants.ts
+- https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/config/opensearch_dashboards.yml
+notes: The Kibana-derived telemetry plugin (24h reports to telemetry.opensearch.org, optIn default true) is still in the tree,
+  but its plugin manifest is renamed to opensearch_dashboards_back.json, so the plugin is not discovered or loaded and nothing
+  is sent. data.search.usageTelemetry only records counters locally. Code-reading evidence, not a network capture.
