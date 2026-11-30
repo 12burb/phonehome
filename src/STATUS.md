@@ -69,3 +69,4 @@
 - Lychee corrected from clean: security-advisory lookup on by default (api.github.com, admin-only, daily cache), release update check off by default. Clean: OpenCloud, Homer.
 - Mailpit (GitHub version lookup on UI load, MP_DISABLE_VERSION_CHECK), clean PiGallery2, Wizarr. GoToSocial/Traccar/Stump: no telemetry hits yet, one search each so far.
 - Traccar daily stats to www.traccar.org (server.statistics), Stump settings-page GitHub check; clean DocuSeal, Dawarich (GitHub check disabled in production), KitchenOwl, Castopod, AdventureLog.
+- docker-mailserver daily GitHub release check (ENABLE_UPDATE_CHECK), mailcow admin-dashboard GitHub check, SnappyMail admin-panel checks, Roundcube spell.roundcube.net (opt-in spellcheck); clean Postal, SilverBullet, OwnTracks Recorder, Papermerge, Teedy, GoToSocial (Codeberg sources; GitHub repo gone).

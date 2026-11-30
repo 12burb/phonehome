@@ -7,6 +7,22 @@
   "fp": "d1cbb42b42481f4b",
   "lines": 91
  },
+ "https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/README.md": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/docs/advanced/tracing.md": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/example/config.yaml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/internal/observability/otel.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://coder.com/docs/code-server/FAQ": {
   "fp": "784f240872f71117",
   "lines": 18
@@ -327,6 +343,22 @@
   "fp": "94b5ea14e874af64",
   "lines": 2
  },
+ "https://github.com/docker-mailserver/docker-mailserver/blob/master/docs/content/config/environment.md": {
+  "fp": "f592c84a5baab023",
+  "lines": 64
+ },
+ "https://github.com/docker-mailserver/docker-mailserver/blob/master/mailserver.env": {
+  "fp": "1b2469c029107985",
+  "lines": 44
+ },
+ "https://github.com/docker-mailserver/docker-mailserver/blob/master/rootfs/usr/local/lib/dms/startup/variables-stack.sh": {
+  "fp": "e04e5b9e629f8333",
+  "lines": 8
+ },
+ "https://github.com/docker-mailserver/docker-mailserver/blob/master/rootfs/usr/local/lib/dms/update-check.sh": {
+  "fp": "45918976e6227f55",
+  "lines": 2
+ },
  "https://github.com/docusealco/docuseal/blob/master/app/javascript/rollbar.js": {
   "fp": "8878942c8f5e9193",
   "lines": 1
@@ -362,6 +394,14 @@
  "https://github.com/jupyterhub/jupyterhub/blob/main/docs/source/reference/event-logging.md": {
   "fp": "c24f719483d1a074",
   "lines": 2
+ },
+ "https://github.com/mailcow/mailcow-dockerized/blob/master/data/web/inc/ajax/update_check.php": {
+  "fp": "26efbb199f0990a8",
+  "lines": 1
+ },
+ "https://github.com/mailcow/mailcow-dockerized/blob/master/data/web/js/site/dashboard.js": {
+  "fp": "d7d5a409d0204dcb",
+  "lines": 6
  },
  "https://github.com/navidrome/navidrome/blob/master/consts/consts.go": {
   "fp": "e1aea7e0649d8a05",
@@ -399,6 +439,14 @@
   "fp": "ebdff052c2e1ab99",
   "lines": 15
  },
+ "https://github.com/roundcube/roundcubemail/blob/master/config/defaults.inc.php": {
+  "fp": "140ac5c54d143efa",
+  "lines": 29
+ },
+ "https://github.com/roundcube/roundcubemail/blob/master/program/lib/Roundcube/spellchecker/googie.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/stumpapp/stump/blob/main/apps/server/src/routers/api/v2/mod.rs": {
   "fp": "2e3f8835db437660",
   "lines": 3
@@ -434,6 +482,22 @@
  "https://github.com/sysadminsmedia/homebox/blob/main/docs/src/content/docs/en/quick-start/install.mdx": {
   "fp": "c27b8340531dd761",
   "lines": 3
+ },
+ "https://github.com/the-djmaze/snappymail/blob/master/dev/Settings/Admin/About.js": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Actions/AdminExtensions.php": {
+  "fp": "ecfd0816c39b2f96",
+  "lines": 4
+ },
+ "https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/ActionsAdmin.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/snappymail/repository.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/traccar/traccar/blob/master/src/main/java/org/traccar/config/Keys.java": {
   "fp": "e7e0da59d0bb145e",

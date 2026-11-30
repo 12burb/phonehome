@@ -1,0 +1,29 @@
+id: snappymail
+name: SnappyMail
+category: Email
+repo: https://github.com/the-djmaze/snappymail
+images:
+- djmaze/snappymail
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - snappymail.eu
+  block: false
+  sends: 'Admin panel > About: GET of the latest release from the GitHub API with User-Agent ''SnappyMail/<version>'' (falls
+    back to snappymail.eu/repository/v2/core.json). Admin panel > Extensions: GET snappymail.eu/repository/v2/packages.json
+    (cached 1 hour). Only the server IP and version are disclosed'
+  frequency: when an admin opens the About or Extensions tab of the admin panel; not scheduled
+  optout:
+    ui:
+    - No switch found; checks run only inside the admin panel (disable the panel with [security] allow_admin_panel = Off if
+      unused)
+  sources:
+  - https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/snappymail/repository.php
+  - https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/ActionsAdmin.php
+  - https://github.com/the-djmaze/snappymail/blob/master/dev/Settings/Admin/About.js
+  - https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Actions/AdminExtensions.php
+notes: No telemetry or analytics found in the webmail itself; mail, contacts (CardDAV) and OAuth traffic go only to servers
+  you or your users configure. Findings are from source reading, not a network capture.

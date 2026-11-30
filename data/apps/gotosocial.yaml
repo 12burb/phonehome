@@ -1,0 +1,18 @@
+id: gotosocial
+name: GoToSocial
+category: Social
+repo: https://codeberg.org/superseriousbusiness/gotosocial
+images:
+- superseriousbusiness/gotosocial
+- codeberg.org/superseriousbusiness/gotosocial
+verified: '2026-11-30'
+calls: []
+sources:
+- https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/example/config.yaml
+- https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/internal/observability/otel.go
+- https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/docs/advanced/tracing.md
+- https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/README.md
+notes: No telemetry, analytics or update check found (grep of a fresh clone for telemetry/analytics/api.github.com/update-check
+  matched only the OpenTelemetry observability code). tracing-enabled and metrics-enabled default to false and export only
+  to the OTEL_* endpoint you configure. Federation traffic goes to the fediverse instances your users interact with. Development
+  moved from GitHub to Codeberg; the GitHub repo no longer exists. Code-grep evidence, not a network capture.

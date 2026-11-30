@@ -1,0 +1,29 @@
+id: mailcow
+name: 'mailcow: dockerized'
+category: Email
+repo: https://github.com/mailcow/mailcow-dockerized
+images:
+- mailcow/php-fpm
+- mailcow/nginx
+- mailcow/dovecot
+- mailcow/postfix
+- mailcow/rspamd
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET of the latest release and of the running version's release from the GitHub API, User-Agent 'mailcow-update-check';
+    sends only the server IP. A separate browser-side fetch to api.github.com happens when an admin clicks a release tag to
+    view its changelog
+  frequency: when an admin opens the dashboard on the master branch; result cached in Redis for 1 hour (5 minutes on failure)
+  optout:
+    ui:
+    - No switch found; the check runs only for admin role on the master branch (not nightly/legacy)
+  sources:
+  - https://github.com/mailcow/mailcow-dockerized/blob/master/data/web/inc/ajax/update_check.php
+  - https://github.com/mailcow/mailcow-dockerized/blob/master/data/web/js/site/dashboard.js
+notes: No telemetry found. DNS blocklists, ClamAV/Rspamd rule updates, Let's Encrypt and the mailcow update.sh script (run
+  manually) are part of operating the stack, not vendor telemetry. Findings are from source reading, not a network capture.

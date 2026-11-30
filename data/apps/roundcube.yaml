@@ -1,0 +1,26 @@
+id: roundcube
+name: Roundcube Webmail
+category: Email
+repo: https://github.com/roundcube/roundcubemail
+images:
+- roundcube/roundcubemail
+verified: '2026-11-30'
+calls:
+- type: cloud_feature
+  default: 'off'
+  destinations:
+  - spell.roundcube.net
+  block: false
+  sends: 'When a user runs spell check: the full text being composed (XML spellrequest), the language, a key derived from
+    the Roundcube user id, and User-Agent ''Roundcube Webmail/<version> (Googiespell Wrapper)'''
+  frequency: only when a user clicks spell check (or spellcheck_before_send is enabled); never scheduled
+  optout:
+    config:
+    - enable_spellcheck = false (default) or set spellcheck_uri to your own googie-compatible/Nox/After the Deadline server,
+      or spellcheck_engine = 'pspell'/'enchant' for local checking
+  sources:
+  - https://github.com/roundcube/roundcubemail/blob/master/config/defaults.inc.php
+  - https://github.com/roundcube/roundcubemail/blob/master/program/lib/Roundcube/spellchecker/googie.php
+notes: No telemetry or update check found. Spell checking is disabled by default; if you turn it on without changing the engine,
+  composed text is posted to the Roundcube-hosted spell.roundcube.net. OAuth logins go to the provider you configure. Findings
+  are from source reading, not a network capture.

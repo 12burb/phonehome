@@ -1,0 +1,28 @@
+id: docker-mailserver
+name: docker-mailserver
+category: Email
+repo: https://github.com/docker-mailserver/docker-mailserver
+images:
+- ghcr.io/docker-mailserver/docker-mailserver
+- mailserver/docker-mailserver
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: 'GET https://github.com/docker-mailserver/docker-mailserver/releases/latest with Accept: application/json (curl default
+    User-Agent); no instance data beyond the server IP. If a newer version exists, an email is sent to POSTMASTER_ADDRESS'
+  frequency: on container start, then every UPDATE_CHECK_INTERVAL (default 1d)
+  optout:
+    env:
+    - ENABLE_UPDATE_CHECK=0
+  sources:
+  - https://github.com/docker-mailserver/docker-mailserver/blob/master/rootfs/usr/local/lib/dms/update-check.sh
+  - https://github.com/docker-mailserver/docker-mailserver/blob/master/rootfs/usr/local/lib/dms/startup/variables-stack.sh
+  - https://github.com/docker-mailserver/docker-mailserver/blob/master/mailserver.env
+  - https://github.com/docker-mailserver/docker-mailserver/blob/master/docs/content/config/environment.md
+notes: No telemetry found. DNS blocklists (Spamhaus etc.), ClamAV signature updates, Rspamd rule updates and Let's Encrypt
+  are part of running a mail server and are governed by their own ENABLE_* switches; they are not vendor telemetry. Findings
+  are from source reading, not a network capture.
