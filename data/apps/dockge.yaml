@@ -4,10 +4,18 @@ category: Docker management
 repo: https://github.com/louislam/dockge
 images:
 - louislam/dockge
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/louislam/dockge/master/compose.yaml
-- https://github.com/search?q=repo%3Alouislam%2Fdockge+telemetry&type=code
-- https://github.com/search?q=repo%3Alouislam%2Fdockge+posthog&type=code
-notes: No telemetry found.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - dockge.kuma.pet
+  sends: GET https://dockge.kuma.pet/version (server IP and User-Agent only)
+  frequency: at start-up and every 48 hours
+  optout:
+    ui:
+    - Settings > General > untick 'Check update' (checkUpdate)
+  sources:
+  - https://github.com/louislam/dockge/blob/HEAD/backend/check-version.ts
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Source reading,
+  not a network capture.

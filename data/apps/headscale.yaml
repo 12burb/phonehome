@@ -4,9 +4,23 @@ category: Networking
 repo: https://github.com/juanfont/headscale
 images:
 - headscale/headscale
-verified: '2026-11-14'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Ajuanfont%2Fheadscale+telemetry&type=code
-- https://github.com/search?q=repo%3Ajuanfont%2Fheadscale+posthog&type=code
-notes: No telemetry found in the Go server.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GitHub tag lookup for juanfont/headscale (IP address only) to print an 'update available' notice
+  frequency: on each headscale CLI invocation, on Linux/macOS release builds
+  optout:
+    config:
+    - 'disable_check_updates: true in config.yaml'
+    env:
+    - HEADSCALE_DISABLE_CHECK_UPDATES=true
+  sources:
+  - https://github.com/juanfont/headscale/blob/HEAD/cmd/headscale/cli/root.go
+  - https://github.com/juanfont/headscale/blob/HEAD/docs/ref/config-example.yaml
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found in the Go
+  server. DERP map updates fetch controlplane.tailscale.com/derpmap/default unless you change derp.urls. Source reading, not
+  a network capture.

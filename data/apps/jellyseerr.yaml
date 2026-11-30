@@ -4,10 +4,23 @@ category: Media
 repo: https://github.com/seerr-team/seerr
 images:
 - fallenbagel/jellyseerr
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/seerr-team/seerr/develop/README.md
-- https://github.com/search?q=repo%3Aseerr-team%2Fseerr+telemetry&type=code
-- https://github.com/search?q=repo%3Aseerr-team%2Fseerr+posthog&type=code
-notes: No telemetry found. It talks to TMDB and your Plex/Jellyfin/*arr servers for its core function.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GETs to api.github.com for the project's releases/commits (server IP only) to compute 'update available'
+    and commits behind
+  frequency: when the web UI requests /api/v1/status (each page load), cached server-side, while the version check setting
+    is on (default)
+  optout:
+    ui:
+    - Settings > General > disable the version check (main.versionCheck)
+  sources:
+  - https://github.com/seerr-team/seerr/blob/HEAD/server/api/github.ts
+  - https://github.com/seerr-team/seerr/blob/HEAD/server/routes/index.ts
+  - https://github.com/seerr-team/seerr/blob/HEAD/server/lib/settings/index.ts
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. It talks
+  to TMDB and your Plex/Jellyfin/*arr servers for its core function. Source reading, not a network capture.

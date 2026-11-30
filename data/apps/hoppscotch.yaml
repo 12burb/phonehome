@@ -4,10 +4,21 @@ category: Dev tools
 repo: https://github.com/hoppscotch/hoppscotch
 images:
 - hoppscotch/hoppscotch
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/hoppscotch/hoppscotch/main/.env.example
-- https://github.com/search?q=repo%3Ahoppscotch%2Fhoppscotch+telemetry&type=code
-- https://github.com/search?q=repo%3Ahoppscotch%2Fhoppscotch+posthog&type=code
-notes: No telemetry variables in the self-host .env.example.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - eu.posthog.com
+  block: false
+  sends: 'Only if an admin enables analytics collection: a weekly PostHog event ''sh_instance'' with edition type, total user
+    count, total workspace count and version, under a persistent ANALYTICS_USER_ID (vendor PostHog key embedded in source)'
+  frequency: weekly, only when enabled
+  optout:
+    ui:
+    - 'Admin dashboard > Settings: leave ''Allow analytics collection'' off (ALLOW_ANALYTICS_COLLECTION defaults to false)'
+  sources:
+  - https://github.com/hoppscotch/hoppscotch/blob/HEAD/packages/hoppscotch-backend/src/posthog/posthog.service.ts
+  - https://github.com/hoppscotch/hoppscotch/blob/HEAD/packages/hoppscotch-backend/src/infra-config/helper.ts
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The default proxy setting points
+  at proxy.hoppscotch.io, which is used only if a user turns the proxy interceptor on. Source reading, not a network capture.

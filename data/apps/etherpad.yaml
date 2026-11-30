@@ -4,10 +4,24 @@ category: Collaboration
 repo: https://github.com/ether/etherpad
 images:
 - etherpad/etherpad
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/ether/etherpad/develop/settings.json.template
-- https://github.com/search?q=repo%3Aether%2Fetherpad+telemetry&type=code
-- https://github.com/search?q=repo%3Aether%2Fetherpad+posthog&type=code
-notes: No telemetry found in the settings template.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - etherpad.org
+  block: false
+  sends: GET https://etherpad.org/ep_infos/info.json with User-Agent Etherpad/<version>
+  frequency: hourly
+  optout:
+    env:
+    - PRIVACY_UPDATE_CHECK=false
+    config:
+    - 'privacy.updateCheck: false in settings.json'
+  sources:
+  - https://github.com/ether/etherpad/blob/HEAD/src/node/utils/UpdateCheck.ts
+  - https://github.com/ether/etherpad/blob/HEAD/settings.json.template
+  - https://github.com/ether/etherpad/blob/HEAD/src/node/utils/Settings.ts
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. privacy.pluginCatalog (default
+  true) separately controls fetching the plugin catalogue in the admin UI. No telemetry found. Source reading, not a network
+  capture.

@@ -5,11 +5,21 @@ repo: https://github.com/pixelfed/pixelfed
 images:
 - zknt/pixelfed
 - ghcr.io/pixelfed/pixelfed
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/pixelfed/pixelfed/dev/config/instance.php
-- https://raw.githubusercontent.com/pixelfed/pixelfed/dev/.env.example
-- https://github.com/search?q=repo%3Apixelfed%2Fpixelfed+telemetry&type=code
-- https://github.com/search?q=repo%3Apixelfed%2Fpixelfed+posthog&type=code
-notes: No telemetry found; federation traffic only.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - versions.pixelfed.org
+  sends: GET https://versions.pixelfed.org/versions.json (server IP only)
+  frequency: after composer install, by the software-update refresh command, and when the admin dashboard asks for the update
+    status (cached)
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/pixelfed/pixelfed/blob/HEAD/app/Services/Internal/SoftwareUpdateService.php
+  - https://github.com/pixelfed/pixelfed/blob/HEAD/app/Http/Controllers/SoftwareUpdateController.php
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. BeagleService also fetches suggested
+  rules and discover posts from beagle.pixelfed.net for some admin/discover views (conditions not itemised here). No telemetry
+  found; federation traffic only. Source reading, not a network capture.

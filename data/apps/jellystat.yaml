@@ -4,9 +4,20 @@ category: Media
 repo: https://github.com/CyferShepard/Jellystat
 images:
 - cyfershepard/jellystat
-verified: '2026-11-20'
-calls: []
-sources:
-- https://github.com/search?q=repo%3ACyferShepard%2FJellystat+telemetry&type=code
-- https://github.com/search?q=repo%3ACyferShepard%2FJellystat+analytics&type=code
-notes: No telemetry code found. Based on a code search of the upstream repo, not a network capture.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/cyfershepard/Jellystat/contents/package.json (server IP only)
+  frequency: when the UI calls /api/CheckForUpdates (About page and version card)
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/CyferShepard/Jellystat/blob/HEAD/backend/version-control.js
+  - https://github.com/CyferShepard/Jellystat/blob/HEAD/backend/routes/api.js
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry code found. Source
+  reading, not a network capture.

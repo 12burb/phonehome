@@ -5,11 +5,21 @@ repo: https://github.com/mastodon/mastodon
 images:
 - ghcr.io/mastodon/mastodon
 - tootsuite/mastodon
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/mastodon/mastodon/main/.env.production.sample
-- https://github.com/search?q=repo%3Amastodon%2Fmastodon+telemetry&type=code
-- https://github.com/search?q=repo%3Amastodon%2Fmastodon+posthog&type=code
-notes: No telemetry found; federation traffic goes only to instances you interact with. Optional StatsD/OpenTelemetry export
-  is to endpoints you configure.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.joinmastodon.org
+  sends: GET https://api.joinmastodon.org/update-check?version=<running version> with User-Agent 'Mastodon update checker'
+  frequency: every 30 minutes (Sidekiq scheduler)
+  optout:
+    env:
+    - UPDATE_CHECK_URL= (set to empty)
+  sources:
+  - https://github.com/mastodon/mastodon/blob/HEAD/app/services/software_update_check_service.rb
+  - https://github.com/mastodon/mastodon/blob/HEAD/config/mastodon.yml
+  - https://github.com/mastodon/mastodon/blob/HEAD/config/sidekiq.yml
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The setup wizard asks whether
+  to enable this and writes an empty UPDATE_CHECK_URL if you decline. No telemetry found; federation traffic goes only to
+  instances you interact with. Source reading, not a network capture.
