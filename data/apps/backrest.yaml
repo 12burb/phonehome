@@ -1,0 +1,31 @@
+id: backrest
+name: Backrest
+category: Backup
+repo: https://github.com/garethgeorge/backrest
+images:
+- garethgeorge/backrest
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - github.com
+  - objects.githubusercontent.com
+  block: false
+  sends: On first start, if no restic binary is configured, downloads a pinned restic release (and its checksums) from https://github.com/restic/restic/releases/download/...;
+    plain download, no instance data
+  frequency: once per Backrest/restic version, only when the managed binary is missing
+  optout:
+    env:
+    - BACKREST_RESTIC_COMMAND=/usr/bin/restic (use your own restic binary)
+    cli:
+    - --restic-cmd /path/to/restic
+  sources:
+  - https://raw.githubusercontent.com/garethgeorge/backrest/main/internal/resticinstaller/resticinstaller.go
+  - https://raw.githubusercontent.com/garethgeorge/backrest/main/internal/resticinstaller/urls.go
+  - https://raw.githubusercontent.com/garethgeorge/backrest/main/internal/env/environment.go
+sources:
+- https://github.com/search?q=repo%3Agarethgeorge%2Fbackrest+posthog&type=code
+- https://github.com/search?q=repo%3Agarethgeorge%2Fbackrest+telemetry&type=code
+notes: 'No telemetry, analytics or update pings found (posthog: 0; ''telemetry'' hits are OpenTelemetry dependency entries).
+  Backup traffic goes only to the repositories you configure. Findings are from source reading, not a packet capture.'
