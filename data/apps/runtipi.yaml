@@ -1,0 +1,41 @@
+id: runtipi
+name: Runtipi
+category: Homelab
+repo: https://github.com/runtipi/runtipi
+images:
+- ghcr.io/runtipi/runtipi
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: prompt
+  destinations:
+  - o4504242900238336.ingest.us.sentry.io
+  sends: 'Sentry error reports (release = Runtipi version, exception stack traces and request context) using a DSN embedded
+    in the backend; the client starts with enabled: false and is turned on only when the welcome screen''s ''Enable error
+    reporting'' switch or ALLOW_ERROR_MONITORING=true (production) enables it'
+  frequency: on errors, once enabled
+  optout:
+    ui: 'Welcome screen: leave ''Enable error reporting'' off (default) or change it later in Settings'
+    env:
+    - ALLOW_ERROR_MONITORING=false
+  sources:
+  - https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/backend/src/instrument.ts
+  - https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/backend/src/core/config/configuration.service.ts
+  - https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/backend/src/modules/system/instance.service.ts
+  - https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/frontend/src/components/welcome/welcome.tsx
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  sends: GitHub API lookups of the latest runtipi/runtipi release and releases since the running version when the dashboard
+    requests version info; no instance identifier beyond HTTP metadata
+  frequency: when the dashboard asks for version info (result cached)
+  optout:
+    config:
+    - no dedicated switch found; block api.github.com at the network level if required (also breaks app-store updates)
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/backend/src/modules/system/instance.service.ts
+  - https://raw.githubusercontent.com/runtipi/runtipi/develop/packages/backend/src/utils/github/github.service.ts
+notes: Error reporting is opt-in via the first-run welcome screen; the Sentry DSN is Runtipi's own project. App-store catalogues
+  are cloned from GitHub repositories the operator configures. Findings are from source reading, not a packet capture.
