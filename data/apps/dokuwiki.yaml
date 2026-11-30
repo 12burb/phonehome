@@ -1,0 +1,38 @@
+id: dokuwiki
+name: DokuWiki
+category: Wiki
+repo: https://github.com/dokuwiki/dokuwiki
+images:
+- lscr.io/linuxserver/dokuwiki
+- bitnami/dokuwiki
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - update.dokuwiki.org
+  sends: GET https://update.dokuwiki.org/check/<updateVersion> (a release-message feed id, currently 58) when an admin views
+    the wiki; no instance identifier beyond HTTP metadata
+  frequency: at most daily (cached .updmsg file, re-fetched when older than 24 h or after the core files change)
+  optout:
+    config:
+    - 'conf/local.php: $conf[''updatecheck''] = 0;'
+    ui: Admin > Configuration Settings > 'Automatically check for new releases' (updatecheck)
+  sources:
+  - https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/inc/infoutils.php
+  - https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/conf/dokuwiki.php
+- type: telemetry
+  default: 'off'
+  destinations:
+  - update.dokuwiki.org
+  sends: 'Popularity Feedback (opt-in): POST to update.dokuwiki.org/popularity.php with anon_id (md5 of the auth cookie salt),
+    DokuWiki version, language, auth type and template, page/media/cache/index/meta/attic counts and sizes, user_count, edits_per_day,
+    installed plugin list, PHP/PCRE and OS details'
+  frequency: monthly once auto-submit is enabled (30-day interval, run from the indexer task)
+  optout:
+    ui: 'Admin > Popularity Feedback: leave ''Send data monthly'' unchecked (default)'
+  sources:
+  - https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/lib/plugins/popularity/helper.php
+  - https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/lib/plugins/popularity/action.php
+notes: Update check only pulls a short message feed; popularity reporting is off until an admin enables auto-submit. Findings
+  are from source reading, not a packet capture.

@@ -811,6 +811,22 @@
   "fp": "402127e7bba545ec",
   "lines": 25
  },
+ "https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/conf/dokuwiki.php": {
+  "fp": "8f9798985e24d8bc",
+  "lines": 2
+ },
+ "https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/inc/infoutils.php": {
+  "fp": "6d49fe04c116f2da",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/lib/plugins/popularity/action.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/dokuwiki/dokuwiki/master/lib/plugins/popularity/helper.php": {
+  "fp": "e2b4d0a753c8704b",
+  "lines": 4
+ },
  "https://raw.githubusercontent.com/dolthub/dolt/main/go/cmd/dolt/commands/send_metrics.go": {
   "fp": "e96ecbac787fc2d3",
   "lines": 7
@@ -1291,6 +1307,10 @@
   "fp": "7683461e9a170a56",
   "lines": 5
  },
+ "https://raw.githubusercontent.com/koel/koel/master/app/Services/ApplicationInformationService.php": {
+  "fp": "fb6abbf22808382d",
+  "lines": 1
+ },
  "https://raw.githubusercontent.com/kopia/kopia/master/cli/update_check.go": {
   "fp": "4cc074e75a7b04fb",
   "lines": 8
@@ -1671,6 +1691,18 @@
   "fp": "df9e9dfeed49b7df",
   "lines": 17
  },
+ "https://raw.githubusercontent.com/pgadmin-org/pgadmin4/master/web/config.py": {
+  "fp": "4407f6eccffa3ff3",
+  "lines": 24
+ },
+ "https://raw.githubusercontent.com/pgadmin-org/pgadmin4/master/web/pgadmin/browser/static/js/browser.js": {
+  "fp": "9eb829d0264ce89c",
+  "lines": 5
+ },
+ "https://raw.githubusercontent.com/pgadmin-org/pgadmin4/master/web/pgadmin/misc/__init__.py": {
+  "fp": "ee4b2ae1c313c413",
+  "lines": 4
+ },
  "https://raw.githubusercontent.com/photoprism/photoprism/develop/internal/config/flags.go": {
   "fp": "db47c906ad22a79a",
   "lines": 304
@@ -2010,6 +2042,34 @@
  "https://raw.githubusercontent.com/writefreely/writefreely/develop/updates.go": {
   "fp": "f2ffd028f028c862",
   "lines": 4
+ },
+ "https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/ActiveInstallsInitializerListener.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/DefaultActiveInstallsConfiguration.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/DefaultElasticsearchClientManager.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/data/DistributionPingDataProvider.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/data/DocumentsPingDataProvider.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/data/ExtensionPingDataProvider.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-tools/xwiki-platform-tool-configuration-resources/src/main/resources/xwiki.properties.vm": {
+  "fp": "68237e879774e964",
+  "lines": 28
  },
  "https://raw.githubusercontent.com/yugabyte/yugabyte-db/master/src/yb/server/call_home.cc": {
   "fp": "1b67d111232e5ec2",

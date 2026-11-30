@@ -1,0 +1,31 @@
+id: xwiki
+name: XWiki
+category: Wiki
+repo: https://github.com/xwiki/xwiki-platform
+images:
+- xwiki
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - extensions.xwiki.org
+  sends: 'Active Installs 2 ping indexed into an Elasticsearch endpoint at https://extensions.xwiki.org/activeinstalls2 (User-Agent
+    XWikiActiveInstalls2): persistent instance id, distribution id/version/features, installed extensions with versions, document
+    counts (total and per wiki), database product name/version, servlet container name/version, Java vendor/spec version,
+    OS name/arch/version, memory, timestamps'
+  frequency: daily (scheduleAtFixedRate, 'One ping every day'), starting at application ready
+  optout:
+    config:
+    - 'xwiki.properties: activeinstalls2.pingURL= (empty value disables the client)'
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/DefaultActiveInstallsConfiguration.java
+  - https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/ActiveInstallsInitializerListener.java
+  - https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/DefaultElasticsearchClientManager.java
+  - https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/data/DistributionPingDataProvider.java
+  - https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/data/ExtensionPingDataProvider.java
+  - https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-core/xwiki-platform-activeinstalls2/xwiki-platform-activeinstalls2-api/src/main/java/org/xwiki/activeinstalls2/internal/data/DocumentsPingDataProvider.java
+  - https://raw.githubusercontent.com/xwiki/xwiki-platform/master/xwiki-platform-tools/xwiki-platform-tool-configuration-resources/src/main/resources/xwiki.properties.vm
+notes: extensions.xwiki.org also serves the Extension Manager repository, so it is not blocklisted; blocking it breaks extension
+  installs. Findings are from source reading, not a packet capture.

@@ -1,0 +1,25 @@
+id: pgadmin
+name: pgAdmin 4
+category: Database
+repo: https://github.com/pgadmin-org/pgadmin4
+images:
+- dpage/pgadmin4
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.pgadmin.org
+  sends: Server-side GET https://www.pgadmin.org/versions.json?version=<pgAdmin version> when the browser UI loads (misc/upgrade_check)
+    and the per-user 'check for updates' preference is enabled; no instance identifier beyond HTTP metadata
+  frequency: on each browser load of the pgAdmin UI (triggered from browser.js)
+  optout:
+    config:
+    - 'config_local.py: UPGRADE_CHECK_ENABLED = False'
+    ui: File > Preferences > Miscellaneous > disable the update check preference
+  sources:
+  - https://raw.githubusercontent.com/pgadmin-org/pgadmin4/master/web/config.py
+  - https://raw.githubusercontent.com/pgadmin-org/pgadmin4/master/web/pgadmin/misc/__init__.py
+  - https://raw.githubusercontent.com/pgadmin-org/pgadmin4/master/web/pgadmin/browser/static/js/browser.js
+notes: www.pgadmin.org is the project website, not a dedicated telemetry host; blocking it only breaks the version check and
+  docs links. Findings are from source reading, not a packet capture.

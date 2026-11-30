@@ -34,3 +34,4 @@
 - 322 apps: Meltano (Snowplow to sp.meltano.com, on), Filestash (opt-in access-log telemetry incl. client IPs). Not found: Pydio Cells update URL, Cachet beacon (v3), Karakeep.
 - 325 apps: WriteFreely (prompted 12h version check), Dolibarr (manual sourceforge RSS only), Teable (analytics operator-configured). Skipped: GoToSocial, Castopod (no vendor call found), Speedtest Tracker (config path 404).
 - 326 apps: Weblate (PyPI version check via deploy system check). Skipped: Overleaf CE (no analytics in settings.js), Gitpod/Theia/Drone/Concourse (not inspected).
+- 330 apps: XWiki (daily Active Installs 2 ping, on), DokuWiki (daily update feed on, popularity opt-in), pgAdmin (versions.json on UI load), Koel (GitHub tags). Skipped: Dawarich (no telemetry code found), Semaphore UI/Scrypted/Shinobi/CloudBeaver (not inspected).

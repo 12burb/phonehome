@@ -1,0 +1,23 @@
+id: koel
+name: Koel
+category: Media
+repo: https://github.com/koel/koel
+images:
+- phanan/koel
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  sends: GET https://api.github.com/repos/koel/koel/tags to show the latest version to admins; no instance identifier beyond
+    HTTP metadata
+  frequency: cached for one day
+  optout:
+    config:
+    - no dedicated switch found; block api.github.com at the network level if required
+  block: false
+  sources:
+  - https://raw.githubusercontent.com/koel/koel/master/app/Services/ApplicationInformationService.php
+notes: No vendor-run telemetry destination found in the inspected service; the only external call is the GitHub tags lookup.
+  Findings are from source reading, not a packet capture.
