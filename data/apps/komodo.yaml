@@ -5,10 +5,21 @@ repo: https://github.com/moghtech/komodo
 images:
 - ghcr.io/moghtech/komodo-core
 - ghcr.io/moghtech/komodo-periphery
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/moghtech/komodo/main/config/core.config.toml
-- https://github.com/search?q=repo%3Amoghtech%2Fkomodo+telemetry&type=code
-- https://github.com/search?q=repo%3Amoghtech%2Fkomodo+posthog&type=code
-notes: Only operator-configured OpenTelemetry exporters; no vendor telemetry found.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - mogh.tech
+  block: false
+  sends: 'Only when reporting_enabled is set: a daily signed ''semi-anonymous'' report POSTed to https://mogh.tech/report/komodo,
+    identified only by the reporting key pair (the report fields are not itemised here)'
+  frequency: daily, only when enabled
+  optout:
+    config:
+    - Leave reporting_enabled unset/false in core.config.toml (KOMODO_REPORTING_ENABLED), the default
+  sources:
+  - https://github.com/moghtech/komodo/blob/HEAD/bin/core/src/report.rs
+  - https://github.com/moghtech/komodo/blob/HEAD/client/core/rs/src/entities/config/core.rs
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. Otherwise only operator-configured
+  OpenTelemetry exporters; no default-on vendor telemetry found. Source reading, not a network capture.

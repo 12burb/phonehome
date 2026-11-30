@@ -4,9 +4,25 @@ category: Documents
 repo: https://github.com/paperless-ngx/paperless-ngx
 images:
 - ghcr.io/paperless-ngx/paperless-ngx
-verified: '2026-11-14'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Apaperless-ngx%2Fpaperless-ngx+telemetry&type=code
-- https://github.com/search?q=repo%3Apaperless-ngx%2Fpaperless-ngx+posthog&type=code
-notes: No telemetry found in the Python backend.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: prompt
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/paperless-ngx/paperless-ngx/releases/latest (server IP only), requested
+    by the web UI through /api/remote_version/
+  frequency: when the web UI loads, only if update checking is enabled; the result is cached server-side
+  optout:
+    env:
+    - PAPERLESS_ENABLE_UPDATE_CHECK=false
+    ui:
+    - Settings > General > untick 'Enable update checking' (the UI asks on first use while the env var is unset)
+  sources:
+  - https://github.com/paperless-ngx/paperless-ngx/blob/HEAD/src/documents/views.py
+  - https://github.com/paperless-ngx/paperless-ngx/blob/HEAD/src/paperless/settings/__init__.py
+  - https://github.com/paperless-ngx/paperless-ngx/blob/HEAD/paperless.conf.example
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found in the backend.
+  Mail, Tika/Gotenberg and optional AI/LLM features contact only the services you configure. Source reading, not a network
+  capture.

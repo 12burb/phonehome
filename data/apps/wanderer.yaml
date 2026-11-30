@@ -1,7 +1,7 @@
 id: wanderer
 name: wanderer
 category: Fitness
-repo: https://github.com/Flomp/wanderer
+repo: https://github.com/open-wanderer/wanderer
 images:
 - flomp/wanderer-web
 - flomp/wanderer-db
@@ -24,11 +24,11 @@ calls:
     - VALHALLA_URL=<your own instance>
     - NOMINATIM_URL=<your own instance>
   sources:
-  - https://github.com/Flomp/wanderer/blob/main/docker-compose.yml
+  - https://github.com/open-wanderer/wanderer/blob/main/docker-compose.yml
 sources:
-- https://github.com/Flomp/wanderer/blob/main/docker-compose.yml
-- https://github.com/search?q=repo%3AFlomp%2Fwanderer+telemetry+OR+analytics+OR+api.github.com&type=code
-- https://github.com/search?q=repo%3AFlomp%2Fwanderer+api.github.com&type=code
+- https://github.com/open-wanderer/wanderer/blob/main/docker-compose.yml
+- https://github.com/search?q=repo%3Aopen-wanderer%2Fwanderer+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Aopen-wanderer%2Fwanderer+api.github.com&type=code
 notes: No telemetry, analytics or update check found. The compose file points geocoding, POI and routing at public OSM-community
   servers (which have their own usage policies); switch them to self-hosted instances via the env vars above (a Valhalla service
   is sketched in the compose file). Code-search evidence, not a network capture.

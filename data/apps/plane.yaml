@@ -5,10 +5,24 @@ repo: https://github.com/makeplane/plane
 images:
 - makeplane/plane-backend
 - makeplane/plane-frontend
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/makeplane/plane/preview/apps/api/plane/settings/common.py
-- https://github.com/search?q=repo%3Amakeplane%2Fplane+telemetry&type=code
-- https://github.com/search?q=repo%3Amakeplane%2Fplane+posthog&type=code
-notes: ANALYTICS_SECRET_KEY/ANALYTICS_BASE_API default to False, so no analytics endpoint is configured in Community Edition.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.plane.so
+  sends: 'OTLP metrics (gRPC by default) tagged with instance_id, instance_name, current/latest version, edition and your
+    domain (host of WEB_URL): total users, workspaces, projects, issues, modules, cycles and pages, plus per-workspace counts'
+  frequency: every 360 minutes (METRICS_PUSH_INTERVAL_MINUTES) from the Celery beat worker, while instance telemetry is enabled
+  optout:
+    ui:
+    - Untick 'Allow Plane to collect anonymous usage events' at instance setup, or God mode > General > Telemetry off (is_telemetry_enabled)
+  sources:
+  - https://github.com/makeplane/plane/blob/HEAD/apps/api/plane/license/bgtasks/telemetry_metrics.py
+  - https://github.com/makeplane/plane/blob/HEAD/apps/api/plane/utils/otlp_endpoints.py
+  - https://github.com/makeplane/plane/blob/HEAD/apps/api/plane/celery.py
+  - https://github.com/makeplane/plane/blob/HEAD/apps/api/plane/license/models/instance.py
+  - https://github.com/makeplane/plane/blob/HEAD/apps/admin/components/instance/setup-form.tsx
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The telemetry box is pre-checked
+  at setup and the model default is True. OTLP_ENDPOINT overrides the destination. ANALYTICS_SECRET_KEY/ANALYTICS_BASE_API
+  (a separate analytics hook) default to empty. Source reading, not a network capture.

@@ -4,9 +4,22 @@ category: Media
 repo: https://github.com/Ombi-app/Ombi
 images:
 - lscr.io/linuxserver/ombi
-verified: '2026-11-20'
-calls: []
-sources:
-- https://github.com/search?q=repo%3AOmbi-app%2FOmbi+telemetry&type=code
-- https://github.com/search?q=repo%3AOmbi-app%2FOmbi+analytics&type=code
-notes: No telemetry or analytics code found.
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: Server-side GETs of README.md / Seasonal.md from raw.githubusercontent.com/Ombi-app/Ombi.News (server IP only) for
+    the in-app news and seasonal content
+  frequency: when the UI requests the news feed or seasonal movie list
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/Ombi-app/Ombi/blob/HEAD/src/Ombi/Controllers/V2/SystemController.cs
+  - https://github.com/Ombi-app/Ombi/blob/HEAD/src/Ombi.Core/Engine/V2/MovieSearchEngineV2.cs
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry or analytics code
+  found. Metadata (TMDb, TheTVDB, etc.) and notification providers are contacted as part of normal use. Source reading, not
+  a network capture.

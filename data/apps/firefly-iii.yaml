@@ -4,10 +4,21 @@ category: Finance
 repo: https://github.com/firefly-iii/firefly-iii
 images:
 - fireflyiii/core
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/firefly-iii/firefly-iii/main/.env.example
-- https://github.com/search?q=repo%3Afirefly-iii%2Ffirefly-iii+telemetry&type=code
-- https://github.com/search?q=repo%3Afirefly-iii%2Ffirefly-iii+posthog&type=code
-notes: No vendor telemetry; TRACKER_URL/TRACKER_SITE_ID are blank unless you point them at your own analytics.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: prompt
+  destinations:
+  - version.firefly-iii.org
+  sends: GET https://version.firefly-iii.org/index.json (server IP and User-Agent) to compare against the installed version
+  frequency: only after an admin grants permission (permission_update_check = 1); then via the update-check cron job or the
+    Administration > Updates page
+  optout:
+    ui:
+    - 'Administration > Updates: answer ''no'' / set ''Check for updates'' to disabled (permission_update_check = 0)'
+  sources:
+  - https://github.com/firefly-iii/firefly-iii/blob/HEAD/config/firefly.php
+  - https://github.com/firefly-iii/firefly-iii/blob/HEAD/app/Console/Commands/Tools/ChecksForUpdates.php
+  - https://github.com/firefly-iii/firefly-iii/blob/HEAD/app/Support/Cronjobs/UpdateCheckCronjob.php
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No vendor telemetry; TRACKER_URL/TRACKER_SITE_ID
+  are blank unless you point them at your own analytics. Source reading, not a network capture.

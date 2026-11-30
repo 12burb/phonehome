@@ -1,7 +1,7 @@
 id: calcom
 name: Cal.com
 category: Scheduling
-repo: https://github.com/calcom/cal.com
+repo: https://github.com/calcom/cal.diy
 images:
 - calcom/cal.com
 verified: '2026-11-30'
@@ -19,9 +19,9 @@ calls:
     env:
     - CALCOM_TELEMETRY_DISABLED=1
   sources:
-  - https://raw.githubusercontent.com/calcom/cal.com/main/packages/lib/telemetry.ts
-  - https://raw.githubusercontent.com/calcom/cal.com/main/.env.example
-  - https://raw.githubusercontent.com/calcom/cal.com/main/README.md
+  - https://raw.githubusercontent.com/calcom/cal.diy/main/packages/lib/telemetry.ts
+  - https://raw.githubusercontent.com/calcom/cal.diy/main/.env.example
+  - https://raw.githubusercontent.com/calcom/cal.diy/main/README.md
 - type: telemetry
   default: 'off'
   destinations:
@@ -33,7 +33,7 @@ calls:
     - Leave NEXT_PUBLIC_POSTHOG_KEY unset (default)
   block: false
   sources:
-  - https://raw.githubusercontent.com/calcom/cal.com/main/.env.example
+  - https://raw.githubusercontent.com/calcom/cal.diy/main/.env.example
 notes: README documents CALCOM_TELEMETRY_DISABLED as the switch for 'anonymous usage data'. Enterprise licence checks against
   console.cal.com apply only when a licence key is configured and were not inspected here. Findings are from source reading,
   not a packet capture.

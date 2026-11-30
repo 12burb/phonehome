@@ -5,10 +5,21 @@ repo: https://github.com/casdoor/casdoor
 images:
 - casbin/casdoor
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Acasdoor%2Fcasdoor+posthog&type=code
-- https://github.com/search?q=repo%3Acasdoor%2Fcasdoor+analytics&type=code
-- https://github.com/search?q=repo%3Acasdoor%2Fcasdoor+telemetry&type=code
-notes: Code search finds only operator-configured OpenTelemetry collector endpoints (controllers/entry_opentelemetry.go) and
-  a CRA HTML template comment; no vendor telemetry destination. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/casdoor/casdoor/releases/latest with User-Agent casdoor/<version>
+  frequency: when a global admin opens the System Info page (/api/get-upgrade-info); result cached 1 hour (10 minutes after
+    an error)
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/casdoor/casdoor/blob/HEAD/upgrade/upgrade.go
+  - https://github.com/casdoor/casdoor/blob/HEAD/controllers/system_info.go
+  - https://github.com/casdoor/casdoor/blob/HEAD/web/src/pages/SystemInfoPage.tsx
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No vendor telemetry destination
+  found; OpenTelemetry goes only to a collector you configure. Source reading, not a network capture.

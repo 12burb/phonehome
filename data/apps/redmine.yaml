@@ -5,8 +5,19 @@ repo: https://github.com/redmine/redmine
 images:
 - redmine
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Aredmine%2Fredmine+telemetry&type=code
-- https://github.com/search?q=repo%3Aredmine%2Fredmine+analytics&type=code
-notes: No telemetry, analytics or update pings found in the Redmine tree. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - www.redmine.org
+  block: false
+  sends: Browser-side JSONP request to https://www.redmine.org/plugins/check_updates carrying the names and versions of your
+    installed plugins
+  frequency: only when an admin clicks 'Check for updates' on Administration > Plugins
+  optout:
+    ui:
+    - Do not click 'Check for updates'
+  sources:
+  - https://github.com/redmine/redmine/blob/HEAD/app/views/admin/plugins.html.erb
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry, analytics or automatic
+  update pings found in the Redmine tree. Source reading, not a network capture.

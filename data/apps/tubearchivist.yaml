@@ -5,10 +5,21 @@ repo: https://github.com/tubearchivist/tubearchivist
 images:
 - bbilly1/tubearchivist
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Atubearchivist%2Ftubearchivist+telemetry&type=code
-- https://github.com/search?q=repo%3Atubearchivist%2Ftubearchivist+api.github.com&type=code
-- https://github.com/search?q=repo%3Atubearchivist%2Ftubearchivist+releases%2Flatest&type=code
-notes: No vendor telemetry or runtime update check found; the only GitHub API call downloads yt-dlp FFmpeg builds while the
-  Docker image is built. Runtime traffic goes to YouTube via yt-dlp. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.tubearchivist.com
+  block: false
+  sends: GET https://www.tubearchivist.com/api/release/latest/ with the Tube Archivist User-Agent (which carries the version);
+    the reply sets the 'new version' notice
+  frequency: at start-up and then on the default 'version_check' schedule
+  optout:
+    ui:
+    - 'Settings > Scheduling: remove/disable the version check task (no env switch found)'
+  sources:
+  - https://github.com/tubearchivist/tubearchivist/blob/HEAD/backend/appsettings/src/config.py
+  - https://github.com/tubearchivist/tubearchivist/blob/HEAD/backend/config/management/commands/ta_startup.py
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. www.tubearchivist.com is the
+  project website, so it is not blocklisted. No vendor telemetry found; yt-dlp contacts YouTube for the channels you subscribe
+  to. Source reading, not a network capture.

@@ -4,10 +4,27 @@ category: Collaboration
 repo: https://github.com/cryptpad/cryptpad
 images:
 - cryptpad/cryptpad
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/cryptpad/cryptpad/main/config/config.example.js
-- https://github.com/search?q=repo%3Acryptpad%2Fcryptpad+telemetry&type=code
-- https://github.com/search?q=repo%3Acryptpad%2Fcryptpad+posthog&type=code
-notes: No telemetry options in the example config.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - accounts.cryptpad.fr
+  sends: POST https://accounts.cryptpad.fr/api/getauthorized with the CryptPad version, install method, your instance's domain/subdomain
+    and both origins (httpUnsafeOrigin, httpSafeOrigin), instance purpose, and the admin email only if 'consent to contact'
+    is set; if you opt in to listing or aggregate statistics it also sends instance name/description/limits and registered-user
+    and peak-connection counts. The reply tells the admin panel whether an update is available.
+  frequency: daily
+  optout:
+    config:
+    - 'blockDailyCheck: true in config/config.js'
+    ui:
+    - Admin panel > Network > 'Disable server telemetry' (blockDailyCheck)
+  sources:
+  - https://github.com/cryptpad/server/blob/HEAD/storage/commands/quota.js
+  - https://github.com/cryptpad/cryptpad/blob/HEAD/CHANGELOG.md
+  - https://github.com/cryptpad/cryptpad/blob/HEAD/www/admin/inner.js
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The server logic now ships as
+  the separate npm package cryptpad-server (github.com/cryptpad/server), which is why a grep of the main repository misses
+  it; verified in the published 1.0.8 build. Aggregate statistics and public listing are separate opt-ins. Source reading,
+  not a network capture.

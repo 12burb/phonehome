@@ -4,10 +4,19 @@ category: Bookmarks
 repo: https://github.com/karakeep-app/karakeep
 images:
 - ghcr.io/karakeep-app/karakeep
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/karakeep-app/karakeep/main/.env.sample
-- https://github.com/search?q=repo%3Akarakeep-app%2Fkarakeep+telemetry&type=code
-- https://github.com/search?q=repo%3Akarakeep-app%2Fkarakeep+posthog&type=code
-notes: No telemetry variables in .env.sample. Optional AI tagging calls the OpenAI/Ollama endpoint you configure.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser-side GET https://api.github.com/repos/karakeep-app/karakeep/releases/latest from the admin's browser
+  frequency: when an admin opens the admin overview (server stats) page
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/karakeep-app/karakeep/blob/HEAD/apps/web/components/admin/BasicStats.tsx
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Optional
+  AI tagging calls the OpenAI/Ollama endpoint you configure. Source reading, not a network capture.

@@ -1,14 +1,14 @@
 id: velero
 name: Velero
 category: Backup
-repo: https://github.com/vmware-tanzu/velero
+repo: https://github.com/velero-io/velero
 images:
 - velero/velero
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Avmware-tanzu%2Fvelero+telemetry&type=code
-- https://github.com/search?q=repo%3Avmware-tanzu%2Fvelero+posthog&type=code
-- https://github.com/search?q=repo%3Avmware-tanzu%2Fvelero+%22usage+statistics%22&type=code
+- https://github.com/search?q=repo%3Avelero-io%2Fvelero+telemetry&type=code
+- https://github.com/search?q=repo%3Avelero-io%2Fvelero+posthog&type=code
+- https://github.com/search?q=repo%3Avelero-io%2Fvelero+%22usage+statistics%22&type=code
 notes: Code search finds no telemetry, analytics or usage reporting; Velero only contacts the object storage and clusters
   you configure. Code-search evidence, not a network capture.

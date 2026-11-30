@@ -1,13 +1,13 @@
 id: jellyseerr
 name: Jellyseerr
 category: Media
-repo: https://github.com/fallenbagel/jellyseerr
+repo: https://github.com/seerr-team/seerr
 images:
 - fallenbagel/jellyseerr
 verified: '2026-11-20'
 calls: []
 sources:
-- https://raw.githubusercontent.com/fallenbagel/jellyseerr/develop/README.md
-- https://github.com/search?q=repo%3Afallenbagel%2Fjellyseerr+telemetry&type=code
-- https://github.com/search?q=repo%3Afallenbagel%2Fjellyseerr+posthog&type=code
+- https://raw.githubusercontent.com/seerr-team/seerr/develop/README.md
+- https://github.com/search?q=repo%3Aseerr-team%2Fseerr+telemetry&type=code
+- https://github.com/search?q=repo%3Aseerr-team%2Fseerr+posthog&type=code
 notes: No telemetry found. It talks to TMDB and your Plex/Jellyfin/*arr servers for its core function.

@@ -1,7 +1,7 @@
 id: crater
 name: Crater
 category: Finance
-repo: https://github.com/crater-invoice/crater
+repo: https://github.com/crater-invoice-inc/crater
 images:
 - craterapp/crater
 verified: '2026-11-30'
@@ -18,10 +18,10 @@ calls:
     ui:
     - Do not use Settings > Update App
   sources:
-  - https://github.com/crater-invoice/crater/blob/HEAD/app/Space/Updater.php
-  - https://github.com/crater-invoice/crater/blob/HEAD/app/Space/SiteApi.php
-  - https://github.com/crater-invoice/crater/blob/HEAD/config/crater.php
-  - https://github.com/crater-invoice/crater/blob/HEAD/app/Http/Controllers/V1/Admin/Update/CheckVersionController.php
+  - https://github.com/crater-invoice-inc/crater/blob/HEAD/app/Space/Updater.php
+  - https://github.com/crater-invoice-inc/crater/blob/HEAD/app/Space/SiteApi.php
+  - https://github.com/crater-invoice-inc/crater/blob/HEAD/config/crater.php
+  - https://github.com/crater-invoice-inc/crater/blob/HEAD/app/Http/Controllers/V1/Admin/Update/CheckVersionController.php
 notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. The project is
   unmaintained (see InvoiceShelf). No scheduled update check, telemetry or analytics found by a local grep. Exchange-rate
   and payment providers are contacted only when configured. Source reading, not a network capture.

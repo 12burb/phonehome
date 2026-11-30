@@ -4,10 +4,21 @@ category: Monitoring
 repo: https://github.com/SigNoz/signoz
 images:
 - signoz/signoz
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/SigNoz/signoz/main/pkg/analytics/config.go
-- https://github.com/search?q=repo%3ASigNoz%2Fsignoz+telemetry&type=code
-- https://github.com/search?q=repo%3ASigNoz%2Fsignoz+posthog&type=code
-notes: Analytics (Segment) is disabled by default in the analytics config.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser-side GET https://api.github.com/repos/signoz/signoz/releases/latest from each logged-in user's browser
+  frequency: when the web UI loads
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/SigNoz/signoz/blob/HEAD/frontend/src/api/v1/version/getLatestVersion.ts
+  - https://github.com/SigNoz/signoz/blob/HEAD/frontend/src/container/AppLayout/index.tsx
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The request comes from the browser,
+  so a server-side firewall rule does not stop it. Server-side analytics (Segment) is disabled by default in the analytics
+  config; licence checks (license.signoz.io) apply to the enterprise build. Source reading, not a network capture.

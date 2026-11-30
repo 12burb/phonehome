@@ -1,13 +1,13 @@
 id: librechat
 name: LibreChat
 category: AI
-repo: https://github.com/danny-avila/LibreChat
+repo: https://github.com/LibreChat-AI/LibreChat
 images:
 - ghcr.io/danny-avila/librechat
 verified: '2026-11-29'
 calls: []
 sources:
-- https://raw.githubusercontent.com/danny-avila/LibreChat/main/librechat.example.yaml
-- https://raw.githubusercontent.com/danny-avila/LibreChat/main/.env.example
+- https://raw.githubusercontent.com/LibreChat-AI/LibreChat/main/librechat.example.yaml
+- https://raw.githubusercontent.com/LibreChat-AI/LibreChat/main/.env.example
 notes: Backend OpenTelemetry, browser RUM/session replay and Google Tag Manager are all opt-in and point at operator-supplied
   collectors/IDs; no vendor endpoint is baked in.

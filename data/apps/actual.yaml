@@ -5,10 +5,23 @@ repo: https://github.com/actualbudget/actual
 images:
 - actualbudget/actual-server
 - ghcr.io/actualbudget/actual
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/actualbudget/actual/master/packages/sync-server/src/load-config.js
-- https://github.com/search?q=repo%3Aactualbudget%2Factual+telemetry&type=code
-- https://github.com/search?q=repo%3Aactualbudget%2Factual+posthog&type=code
-notes: No telemetry found in the sync-server configuration.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Client-side GET https://api.github.com/repos/actualbudget/actual/releases/latest from the browser/desktop client
+    (client IP and User-Agent only); skipped in the native mobile apps
+  frequency: when the app loads, while 'Notify when an update is available' is on (the default)
+  optout:
+    ui:
+    - 'Settings: untick ''Notify when an update is available'' (notifyWhenUpdateIsAvailable)'
+  sources:
+  - https://github.com/actualbudget/actual/blob/HEAD/packages/desktop-client/src/util/versions.ts
+  - https://github.com/actualbudget/actual/blob/HEAD/packages/desktop-client/src/app/appSlice.ts
+  - https://github.com/actualbudget/actual/blob/HEAD/packages/loot-core/src/server/preferences/app.ts
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The request comes from the client,
+  not the sync server, so a server-side firewall rule does not stop it. No telemetry found in the client or sync server; bank-sync
+  providers (GoCardless, SimpleFIN, Pluggy) are contacted only when configured. Source reading, not a network capture.

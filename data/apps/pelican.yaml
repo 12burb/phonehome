@@ -1,7 +1,7 @@
 id: pelican
 name: Pelican Panel
 category: Game servers
-repo: https://github.com/pelican-dev/panel
+repo: https://github.com/pelican/panel
 images:
 - ghcr.io/pelican-dev/panel
 verified: '2026-11-30'
@@ -20,9 +20,9 @@ calls:
     - No switch found; block api.github.com for the panel container if unwanted (the in-panel updater then cannot download
       releases)
   sources:
-  - https://raw.githubusercontent.com/pelican-dev/panel/main/app/Services/Helpers/SoftwareVersionService.php
+  - https://raw.githubusercontent.com/pelican/panel/main/app/Services/Helpers/SoftwareVersionService.php
 sources:
-- https://github.com/search?q=repo%3Apelican-dev%2Fpanel+telemetry&type=code
-- https://github.com/search?q=repo%3Apelican-dev%2Fpanel+pelican.dev&type=code
+- https://github.com/search?q=repo%3Apelican%2Fpanel+telemetry&type=code
+- https://github.com/search?q=repo%3Apelican%2Fpanel+pelican.dev&type=code
 notes: 'No telemetry or analytics found (telemetry and pelican.dev code searches: 0). Unlike Pterodactyl, no telemetry command
   exists. Findings are from source reading, not a packet capture.'

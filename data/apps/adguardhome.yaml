@@ -4,10 +4,24 @@ category: Networking
 repo: https://github.com/AdguardTeam/AdGuardHome
 images:
 - adguard/adguardhome
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/README.md
-- https://github.com/search?q=repo%3AAdguardTeam%2FAdGuardHome+telemetry&type=code
-- https://github.com/search?q=repo%3AAdguardTeam%2FAdGuardHome+posthog&type=code
-notes: No usage telemetry found. It downloads the filter lists you enable and checks its own update channel.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - static.adtidy.org
+  sends: Server-side GET https://static.adtidy.org/adguardhome/<channel>/version.json (no instance data beyond the server
+    IP and HTTP client User-Agent)
+  frequency: when the admin web UI loads (it calls /control/version.json) or 'Check for updates' is clicked; release and beta
+    channels only
+  optout:
+    cli:
+    - --no-check-update
+  sources:
+  - https://github.com/AdguardTeam/AdGuardHome/blob/HEAD/internal/updater/updater.go
+  - https://github.com/AdguardTeam/AdGuardHome/blob/HEAD/internal/home/home.go
+  - https://github.com/AdguardTeam/AdGuardHome/blob/HEAD/internal/home/controlupdate.go
+  - https://github.com/AdguardTeam/AdGuardHome/blob/HEAD/internal/home/options.go
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No usage telemetry found. It
+  also downloads the filter lists you enable and talks to the upstream DNS servers you configure. Source reading, not a network
+  capture.

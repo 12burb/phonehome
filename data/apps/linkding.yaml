@@ -4,10 +4,19 @@ category: Bookmarks
 repo: https://github.com/sissbruecker/linkding
 images:
 - sissbruecker/linkding
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/sissbruecker/linkding/master/bookmarks/settings/base.py
-- https://github.com/search?q=repo%3Asissbruecker%2Flinkding+telemetry&type=code
-- https://github.com/search?q=repo%3Asissbruecker%2Flinkding+analytics&type=code
-notes: No telemetry code found (the only match is the docs-site build tool, which is not shipped).
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/sissbruecker/linkding/releases/latest (server IP and User-Agent only)
+  frequency: when the Settings page is opened; result cached for one hour
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/sissbruecker/linkding/blob/HEAD/bookmarks/views/settings.py
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Favicon/preview
+  providers and website snapshots contact the URLs you bookmark. Source reading, not a network capture.

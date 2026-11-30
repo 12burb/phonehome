@@ -4,10 +4,22 @@ category: Networking
 repo: https://github.com/pi-hole/pi-hole
 images:
 - pihole/pihole
-verified: '2026-11-14'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Api-hole%2Fpi-hole+telemetry&type=code
-- https://raw.githubusercontent.com/pi-hole/docker-pi-hole/master/README.md
-notes: No telemetry found. Gravity updates download the blocklists you configure; version checks query GitHub for the update
-  notice in the admin UI.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: curl GETs of api.github.com/repos/pi-hole/{pi-hole,web,FTL}/releases/latest (IP address and curl User-Agent only)
+    to populate the update notice in the admin UI
+  frequency: daily at 17:59 and at every reboot (pihole updatechecker cron job)
+  optout:
+    config:
+    - Remove or comment the 'pihole updatechecker' lines in /etc/cron.d/pihole (no built-in switch found)
+  sources:
+  - https://github.com/pi-hole/pi-hole/blob/HEAD/advanced/Scripts/updatecheck.sh
+  - https://github.com/pi-hole/pi-hole/blob/HEAD/advanced/Templates/pihole.cron
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Gravity
+  updates download the blocklists you configure; upstream DNS servers are the ones you choose. Source reading, not a network
+  capture.

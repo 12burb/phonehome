@@ -5,9 +5,21 @@ repo: https://github.com/mealie-recipes/mealie
 images:
 - ghcr.io/mealie-recipes/mealie
 - hkotel/mealie
-verified: '2026-11-14'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Amealie-recipes%2Fmealie+telemetry&type=code
-- https://github.com/search?q=repo%3Amealie-recipes%2Fmealie+posthog&type=code
-notes: No telemetry found. Recipe import fetches the URLs you give it.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/mealie-recipes/mealie/releases/latest (server IP and HTTP client User-Agent
+    only)
+  frequency: when an admin opens the About / site-settings page; result cached in memory
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/mealie-recipes/mealie/blob/HEAD/mealie/core/release_checker.py
+  - https://github.com/mealie-recipes/mealie/blob/HEAD/mealie/routes/admin/admin_about.py
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Recipe import
+  fetches the URLs you give it. Source reading, not a network capture.

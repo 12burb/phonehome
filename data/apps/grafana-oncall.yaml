@@ -1,7 +1,7 @@
 id: grafana-oncall
 name: Grafana OnCall (OSS)
 category: Monitoring
-repo: https://github.com/grafana/oncall
+repo: https://github.com/grafana-cold-storage/oncall
 images:
 - grafana/oncall
 verified: '2026-11-29'
@@ -18,7 +18,7 @@ calls:
     - SEND_ANONYMOUS_USAGE_STATS=false
   block: false
   sources:
-  - https://raw.githubusercontent.com/grafana/oncall/dev/engine/settings/base.py
-  - https://raw.githubusercontent.com/grafana/oncall/dev/engine/apps/oss_installation/usage_stats.py
-  - https://raw.githubusercontent.com/grafana/oncall/dev/engine/apps/oss_installation/tasks.py
+  - https://raw.githubusercontent.com/grafana-cold-storage/oncall/dev/engine/settings/base.py
+  - https://raw.githubusercontent.com/grafana-cold-storage/oncall/dev/engine/apps/oss_installation/usage_stats.py
+  - https://raw.githubusercontent.com/grafana-cold-storage/oncall/dev/engine/apps/oss_installation/tasks.py
 notes: Grafana OnCall OSS is in maintenance mode; the setting is also editable as a live setting in the UI.

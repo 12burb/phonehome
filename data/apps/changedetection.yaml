@@ -5,10 +5,23 @@ repo: https://github.com/dgtlmoon/changedetection.io
 images:
 - dgtlmoon/changedetection.io
 - ghcr.io/dgtlmoon/changedetection.io
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/dgtlmoon/changedetection.io/master/README.md
-- https://github.com/search?q=repo%3Adgtlmoon%2Fchangedetection.io+telemetry&type=code
-- https://github.com/search?q=repo%3Adgtlmoon%2Fchangedetection.io+posthog&type=code
-notes: No telemetry found; it fetches only the pages you watch.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - changedetection.io
+  block: false
+  sends: POST https://changedetection.io/check-ver.php with the running version, a persistent app_guid (random UUID stored
+    in the datastore) and watch_count (number of watches you have); TLS certificate verification is disabled for this request
+  frequency: at start-up and then every 24 hours
+  optout:
+    env:
+    - DISABLE_VERSION_CHECK=true
+  sources:
+  - https://github.com/dgtlmoon/changedetection.io/blob/HEAD/changedetectionio/flask_app.py
+  - https://github.com/dgtlmoon/changedetection.io/blob/HEAD/changedetectionio/store/__init__.py
+notes: 'Corrects an earlier ''clean'' entry: the version check carries a persistent instance id and your watch count, so it
+  is more than a plain update check. changedetection.io is also the project website, so it is not blocklisted; use the env
+  var. Otherwise it fetches only the pages you watch and the notification/LLM endpoints you configure. Source reading of a
+  local clone on 2026-11-30, not a network capture.'

@@ -4,10 +4,24 @@ category: Video
 repo: https://github.com/Chocobozzz/PeerTube
 images:
 - chocobozzz/peertube
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/Chocobozzz/PeerTube/develop/config/default.yaml
-- https://github.com/search?q=repo%3AChocobozzz%2FPeerTube+telemetry&type=code
-- https://github.com/search?q=repo%3AChocobozzz%2FPeerTube+posthog&type=code
-notes: No telemetry; OpenTelemetry metrics/tracing are off and self-configured, the P2P tracker is local.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - joinpeertube.org
+  block: false
+  sends: GET https://joinpeertube.org/api/v1/versions.json (server IP and User-Agent); admins are notified when a newer PeerTube
+    exists
+  frequency: daily (scheduler)
+  optout:
+    config:
+    - 'peertube.check_latest_version.enabled: false in production.yaml'
+  sources:
+  - https://github.com/Chocobozzz/PeerTube/blob/HEAD/config/default.yaml
+  - https://github.com/Chocobozzz/PeerTube/blob/HEAD/server/core/lib/schedulers/peertube-version-check-scheduler.ts
+  - https://github.com/Chocobozzz/PeerTube/blob/HEAD/server/core/initializers/constants.ts
+notes: 'Corrects an earlier ''clean'' entry after a local grep of a shallow clone on 2026-11-30. The plugin index (plugins.index.url,
+  packages.joinpeertube.org by default) is also polled every 4 hours for plugin/theme updates; disable with plugins.index.enabled:
+  false. No telemetry; OpenTelemetry metrics/tracing are off and self-configured, federation contacts the instances you follow.
+  Source reading, not a network capture.'

@@ -5,10 +5,23 @@ repo: https://github.com/advplyr/audiobookshelf
 images:
 - ghcr.io/advplyr/audiobookshelf
 - advplyr/audiobookshelf
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/advplyr/audiobookshelf/master/readme.md
-- https://github.com/search?q=repo%3Aadvplyr%2Faudiobookshelf+telemetry&type=code
-- https://github.com/search?q=repo%3Aadvplyr%2Faudiobookshelf+posthog&type=code
-notes: No telemetry found; metadata lookups go to the providers you pick.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser-side GET https://api.github.com/repos/advplyr/audiobookshelf/releases from each logged-in user's browser
+    (browser IP and User-Agent only)
+  frequency: when the web client loads, at most once every 5 minutes per browser (cached in localStorage)
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/advplyr/audiobookshelf/blob/HEAD/client/plugins/version.js
+  - https://github.com/advplyr/audiobookshelf/blob/HEAD/client/store/index.js
+  - https://github.com/advplyr/audiobookshelf/blob/HEAD/client/layouts/default.vue
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The request comes from the browser,
+  not the server, so a server-side firewall rule does not stop it. No telemetry found; metadata lookups go to the providers
+  you pick. Source reading, not a network capture.

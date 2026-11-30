@@ -4,10 +4,25 @@ category: Auth
 repo: https://github.com/zitadel/zitadel
 images:
 - ghcr.io/zitadel/zitadel
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/zitadel/zitadel/main/cmd/defaults.yaml
-- https://github.com/search?q=repo%3Azitadel%2Fzitadel+telemetry&type=code
-- https://github.com/search?q=repo%3Azitadel%2Fzitadel+posthog&type=code
-notes: OpenTelemetry trace/metric exporters are "none" by default and only ever go to endpoints you configure.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - zitadel.com
+  block: false
+  sends: 'ServicePing reports to https://zitadel.com/api/ping: base information (ZITADEL version and the id, creation date
+    and domains of every instance) and resource counts (users, organisations, projects and other resources)'
+  frequency: 'daily at a randomised time (ServicePing.Interval: ''@daily''), up to 5 attempts per report'
+  optout:
+    env:
+    - ZITADEL_SERVICEPING_ENABLED=false
+    config:
+    - 'ServicePing.Enabled: false (or ServicePing.Telemetry.ResourceCount.Enabled: false to drop only the counts)'
+  sources:
+  - https://github.com/zitadel/zitadel/blob/HEAD/cmd/defaults.yaml
+  - https://github.com/zitadel/zitadel/blob/HEAD/cmd/start/start.go
+  - https://github.com/zitadel/zitadel/blob/HEAD/internal/serviceping/report.go
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. zitadel.com is also the vendor
+  website, so it is not blocklisted; use the setting. OpenTelemetry trace/metric exporters are 'none' by default and only
+  go to endpoints you configure. Source reading, not a network capture.

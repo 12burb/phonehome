@@ -6,11 +6,22 @@ images:
 - baserow/baserow
 - baserow/backend
 - baserow/web-frontend
-verified: '2026-11-29'
-calls: []
-sources:
-- https://raw.githubusercontent.com/bram2w/baserow/develop/backend/src/baserow/config/settings/base.py
-- https://raw.githubusercontent.com/bram2w/baserow/develop/docs/installation/configuration.md
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - api.baserow.io
+  sends: 'Only when the user ticks the permission box in the onboarding wizard: POST /api/saas/onboarding/additional-details/
+    with the user''s email, team type, role, company size, country, how they found Baserow and the persistent instance_id'
+  frequency: once, at onboarding, if the user consents
+  optout:
+    ui:
+    - Leave the 'share with Baserow' option unticked during onboarding
+  sources:
+  - https://gitlab.com/baserow/baserow/-/blob/develop/backend/src/baserow/core/user/handler.py
+  - https://gitlab.com/baserow/baserow/-/blob/develop/backend/src/baserow/core/utils.py
 notes: Backend telemetry is OpenTelemetry to an operator-configured collector (BASEROW_ENABLE_OTEL, off by default) and PostHog
-  is only enabled when POSTHOG_PROJECT_API_KEY is set (empty by default). Based on a code search of the GitHub mirror, not
-  a network capture; the hosted/SaaS build may differ.
+  is only enabled when POSTHOG_PROJECT_API_KEY is set (empty by default). Premium/enterprise licence registration contacts
+  api.baserow.io only when you register a licence. Re-verified on 2026-11-30 by a local grep of a shallow clone of the GitLab
+  repository; source reading, not a network capture. The hosted/SaaS build may differ.

@@ -4,10 +4,10 @@ category: Error tracking
 repo: https://gitlab.com/glitchtip/glitchtip-backend
 images:
 - glitchtip/glitchtip
-verified: '2026-11-20'
+verified: '2026-11-30'
 calls: []
 sources:
 - https://gitlab.com/glitchtip/glitchtip-backend/-/raw/master/glitchtip/settings.py
-- https://github.com/search?q=repo%3Aglitchtip%2Fglitchtip-backend+telemetry&type=code
-- https://github.com/search?q=repo%3Aglitchtip%2Fglitchtip-backend+posthog&type=code
-notes: No telemetry found in settings.
+notes: No telemetry, analytics or update check found; re-verified on 2026-11-30 by a local grep of a shallow clone. SENTRY_DSN
+  (error reporting of GlitchTip itself), the Chatwoot help widget and Stripe billing are all off unless you configure them.
+  Source reading, not a network capture.

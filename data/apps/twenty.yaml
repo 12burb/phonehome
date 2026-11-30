@@ -4,10 +4,23 @@ category: CRM
 repo: https://github.com/twentyhq/twenty
 images:
 - twentycrm/twenty
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-server/.env.example
-- https://github.com/search?q=repo%3Atwentyhq%2Ftwenty+telemetry&type=code
-- https://github.com/search?q=repo%3Atwentyhq%2Ftwenty+posthog&type=code
-notes: ANALYTICS_ENABLED is unset/false by default in .env.example.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - twenty-telemetry.com
+  sends: 'POST https://twenty-telemetry.com/api/v2/selfHostingEvent on every user sign-up: the new user''s email, first and
+    last name, locale, user/workspace ids, plus your SERVER_URL and SERVER_ID'
+  frequency: each time a user signs up
+  optout:
+    env:
+    - TELEMETRY_ENABLED=false
+  sources:
+  - https://github.com/twentyhq/twenty/blob/HEAD/packages/twenty-server/src/engine/core-modules/telemetry/telemetry.service.ts
+  - https://github.com/twentyhq/twenty/blob/HEAD/packages/twenty-server/src/engine/api/graphql/workspace-query-runner/listeners/telemetry.listener.ts
+  - https://github.com/twentyhq/twenty/blob/HEAD/packages/twenty-server/src/engine/core-modules/auth/services/sign-in-up.service.ts
+  - https://github.com/twentyhq/twenty/blob/HEAD/packages/twenty-server/src/engine/core-modules/twenty-config/config-variables.ts
+notes: 'Corrects an earlier ''clean'' entry after a local grep of a shallow clone on 2026-11-30: ANALYTICS_ENABLED (product
+  analytics) is false by default, but the separate TELEMETRY_ENABLED flag defaults to true and sends sign-up details including
+  the user''s email and name. Source reading, not a network capture.'

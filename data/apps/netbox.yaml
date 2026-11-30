@@ -5,10 +5,21 @@ repo: https://github.com/netbox-community/netbox
 images:
 - netboxcommunity/netbox
 - docker.io/netboxcommunity/netbox
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/netbox-community/netbox/main/netbox/netbox/configuration_example.py
-- https://github.com/search?q=repo%3Anetbox-community%2Fnetbox+telemetry&type=code
-- https://github.com/search?q=repo%3Anetbox-community%2Fnetbox+posthog&type=code
-notes: RELEASE_CHECK_URL is None by default, so no update check unless you set it.
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - census.netbox.oss.netboxlabs.com
+  sends: GET https://census.netbox.oss.netboxlabs.com/api/v1/ with version, python_version and a persistent deployment_id
+  frequency: daily, from the system housekeeping job
+  optout:
+    config:
+    - CENSUS_REPORTING_ENABLED = False
+    - ISOLATED_DEPLOYMENT = True
+  sources:
+  - https://github.com/netbox-community/netbox/blob/HEAD/netbox/core/jobs.py
+  - https://github.com/netbox-community/netbox/blob/HEAD/netbox/netbox/settings.py
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. The release check is separate
+  and off by default (RELEASE_CHECK_URL = None). The default dashboard includes an RSS widget pointed at api.netbox.oss.netboxlabs.com/v1/newsfeed/.
+  Source reading, not a network capture.

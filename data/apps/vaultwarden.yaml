@@ -4,10 +4,22 @@ category: Passwords
 repo: https://github.com/dani-garcia/vaultwarden
 images:
 - vaultwarden/server
-verified: '2026-11-14'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Adani-garcia%2Fvaultwarden+telemetry&type=code
-- https://github.com/search?q=repo%3Adani-garcia%2Fvaultwarden+posthog&type=code
-notes: No telemetry or analytics code found (GitHub code search for "telemetry" and "posthog" returns no hits). Optional features
-  such as Have I Been Pwned checks and icon fetching contact third parties only when used.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GETs of api.github.com releases/latest for dani-garcia/vaultwarden and dani-garcia/bw_web_builds (server
+    IP and User-Agent only)
+  frequency: when an admin opens the /admin diagnostics page
+  optout:
+    ui:
+    - No switch found; the calls happen only on the admin diagnostics page (the admin page itself is off unless ADMIN_TOKEN
+      is set)
+  sources:
+  - https://github.com/dani-garcia/vaultwarden/blob/HEAD/src/api/admin.rs
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry or analytics code
+  found. Optional features such as Have I Been Pwned checks, icon downloads and push relay contact third parties only when
+  used/configured. Source reading, not a network capture.

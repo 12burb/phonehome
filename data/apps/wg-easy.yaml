@@ -4,10 +4,22 @@ category: Networking
 repo: https://github.com/wg-easy/wg-easy
 images:
 - ghcr.io/wg-easy/wg-easy
-verified: '2026-11-20'
-calls: []
-sources:
-- https://raw.githubusercontent.com/wg-easy/wg-easy/master/README.md
-- https://github.com/search?q=repo%3Awg-easy%2Fwg-easy+telemetry&type=code
-- https://github.com/search?q=repo%3Awg-easy%2Fwg-easy+posthog&type=code
-notes: No telemetry found.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/wg-easy/wg-easy/releases/latest (server IP only) to show the update
+    notice and changelog
+  frequency: when the web UI requests release information; result cached server-side
+  optout:
+    env:
+    - DISABLE_VERSION_CHECK=true
+  sources:
+  - https://github.com/wg-easy/wg-easy/blob/HEAD/src/server/utils/release.ts
+  - https://github.com/wg-easy/wg-easy/blob/HEAD/src/server/utils/config.ts
+  - https://github.com/wg-easy/wg-easy/blob/HEAD/src/server/features/system.ts
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Source reading,
+  not a network capture.
