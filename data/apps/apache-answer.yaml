@@ -1,0 +1,22 @@
+id: apache-answer
+name: Apache Answer
+category: Community
+repo: https://github.com/apache/answer
+images:
+- apache/answer
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - answer.apache.org
+  sends: GET answer.apache.org/data/latest.json?from_version=<version> with User-Agent 'Answer/<version>' when the admin dashboard
+    is rendered; no other instance data
+  frequency: on admin dashboard load, cached 60 minutes
+  optout:
+    ui: Admin > Settings > Security > 'Check for updates' off (site_security.check_update)
+  sources:
+  - https://raw.githubusercontent.com/apache/answer/main/internal/service/dashboard/dashboard_service.go
+  - https://raw.githubusercontent.com/apache/answer/main/internal/schema/dashboard_schema.go
+  - https://raw.githubusercontent.com/apache/answer/main/internal/migrations/v30.go
+notes: Migration v30 sets siteSecurity.CheckUpdate = true. Findings are from source reading, not a packet capture.

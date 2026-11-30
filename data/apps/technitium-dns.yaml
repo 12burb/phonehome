@@ -1,0 +1,23 @@
+id: technitium-dns
+name: Technitium DNS Server
+category: Networking
+repo: https://github.com/TechnitiumSoftware/DnsServer
+images:
+- technitium/dns-server
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - go.technitium.com
+  sends: GET https://go.technitium.com/?id=41 (or ?id=42 for the portable build) to fetch update JSON; no instance identifier
+    beyond HTTP metadata. The request is made by the server process when the admin UI calls checkForUpdate on login
+  frequency: each admin UI login/page load, server-side result cached 1 hour
+  optout:
+    ui: Admin UI menu > 'Disable Check For Update Notification' (dnsServer EnableCheckForUpdate = false; persisted in dns.config)
+  sources:
+  - https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerCore/WebServiceApi.cs
+  - https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerCore/Dns/DnsServer.cs
+  - https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerApp/Program.cs
+  - https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerCore/www/js/main.js
+notes: _enableCheckForUpdate defaults to true in DnsServer.cs. Findings are from source reading, not a packet capture.

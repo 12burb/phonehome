@@ -1,0 +1,25 @@
+id: flarum
+name: Flarum
+category: Community
+repo: https://github.com/flarum/framework
+images:
+- mondedie/flarum
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - discuss.flarum.org
+  sends: GET discuss.flarum.org/api/discussions?filter[tag]=blog (vendor announcements for the admin dashboard) with User-Agent
+    'Flarum/<version> PHP/<php version> Database/<driver>/<db version>'; server IP visible
+  frequency: weekly (Flarum 2.x), at a day/minute derived from crc32 of the forum URL, when the Flarum scheduler (`php flarum
+    schedule:run`) is active
+  optout:
+    config:
+    - 'config.php: ''flarum_announcements'' => [''disabled'' => true]'
+  sources:
+  - https://raw.githubusercontent.com/flarum/framework/2.x/framework/core/src/Announcements/AnnouncementsFetcher.php
+  - https://raw.githubusercontent.com/flarum/framework/2.x/framework/core/src/Announcements/AnnouncementsServiceProvider.php
+  - https://raw.githubusercontent.com/flarum/framework/2.x/framework/core/src/Extension/Console/WeeklySchedule.php
+notes: Introduced on the 2.x branch; Flarum 1.x core has no vendor call of this kind. The UA reveals PHP and database versions.
+  Findings are from source reading, not a packet capture.

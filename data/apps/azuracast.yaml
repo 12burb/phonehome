@@ -1,0 +1,24 @@
+id: azuracast
+name: AzuraCast
+category: Media
+repo: https://github.com/AzuraCast/AzuraCast
+images:
+- ghcr.io/azuracast/azuracast
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - central.azuracast.com
+  sends: 'POST central.azuracast.com/api/update with JSON: persistent random app_unique_identifier, is_docker, environment,
+    release_channel and the git commit hash (or stable release number); separately GET central.azuracast.com/ip to learn the
+    installation''s public IP when it is not yet cached'
+  frequency: roughly every 13 hours (UPDATE_THRESHOLD = 13 h + 150 s) via the sync task scheduler
+  optout:
+    ui: System Administration > Settings > 'Show Update Announcements' off (settings.check_for_updates = false)
+  sources:
+  - https://raw.githubusercontent.com/AzuraCast/AzuraCast/main/backend/src/Service/AzuraCastCentral.php
+  - https://raw.githubusercontent.com/AzuraCast/AzuraCast/main/backend/src/Sync/Task/CheckUpdatesTask.php
+  - https://raw.githubusercontent.com/AzuraCast/AzuraCast/main/backend/src/Entity/Settings.php
+notes: '''Listener Analytics Collection'' (settings.analytics) is local listener statistics, not vendor telemetry. Findings
+  are from source reading, not a packet capture.'

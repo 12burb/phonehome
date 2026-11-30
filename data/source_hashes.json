@@ -271,6 +271,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://raw.githubusercontent.com/AzuraCast/AzuraCast/main/backend/src/Entity/Settings.php": {
+  "fp": "8849cd285d22b989",
+  "lines": 9
+ },
+ "https://raw.githubusercontent.com/AzuraCast/AzuraCast/main/backend/src/Service/AzuraCastCentral.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/AzuraCast/AzuraCast/main/backend/src/Sync/Task/CheckUpdatesTask.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/telemetry/endpoints.py": {
   "fp": "43d4c3d7004683c5",
   "lines": 73
@@ -507,6 +519,22 @@
   "fp": "f211d20b713d686e",
   "lines": 6
  },
+ "https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerApp/Program.cs": {
+  "fp": "adc335581d906163",
+  "lines": 4
+ },
+ "https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerCore/Dns/DnsServer.cs": {
+  "fp": "f9e7ad1ea4b7d71b",
+  "lines": 55
+ },
+ "https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerCore/WebServiceApi.cs": {
+  "fp": "f47b641094dfde4f",
+  "lines": 5
+ },
+ "https://raw.githubusercontent.com/TechnitiumSoftware/DnsServer/master/DnsServerCore/www/js/main.js": {
+  "fp": "e750d3d1e51a470f",
+  "lines": 83
+ },
  "https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/server/services/update-check/update-check-service.js": {
   "fp": "ef8253bb3ecf92c9",
   "lines": 42
@@ -574,6 +602,18 @@
  "https://raw.githubusercontent.com/apache/airflow/main/airflow-core/src/airflow/config_templates/config.yml": {
   "fp": "e944df3b66a5cdf1",
   "lines": 60
+ },
+ "https://raw.githubusercontent.com/apache/answer/main/internal/migrations/v30.go": {
+  "fp": "20675d8c17a25428",
+  "lines": 3
+ },
+ "https://raw.githubusercontent.com/apache/answer/main/internal/schema/dashboard_schema.go": {
+  "fp": "7ad3acda20f765aa",
+  "lines": 1
+ },
+ "https://raw.githubusercontent.com/apache/answer/main/internal/service/dashboard/dashboard_service.go": {
+  "fp": "18c271af5f05614b",
+  "lines": 14
  },
  "https://raw.githubusercontent.com/apache/couchdb/main/rel/overlay/etc/default.ini": {
   "fp": "4b0a8c9fff243113",
@@ -846,6 +886,18 @@
  "https://raw.githubusercontent.com/firezone/firezone/main/elixir/config/runtime.exs": {
   "fp": "06b572b29c173964",
   "lines": 13
+ },
+ "https://raw.githubusercontent.com/flarum/framework/2.x/framework/core/src/Announcements/AnnouncementsFetcher.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/flarum/framework/2.x/framework/core/src/Announcements/AnnouncementsServiceProvider.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/flarum/framework/2.x/framework/core/src/Extension/Console/WeeklySchedule.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://raw.githubusercontent.com/formbricks/formbricks/main/.env.example": {
   "fp": "b03626478f801e16",
