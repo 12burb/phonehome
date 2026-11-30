@@ -1,0 +1,16 @@
+id: btcpayserver
+name: BTCPay Server
+category: Finance
+repo: https://github.com/btcpayserver/btcpayserver
+images:
+- btcpayserver/btcpayserver
+verified: '2026-11-30'
+calls: []
+notes: 'No vendor telemetry found. The daily new-version check (User-Agent ''BTCPayServer/NewVersionChecker'') runs only when
+  you pass --updateurl / BTCPAY_UPDATEURL (default: empty) and the server policy to check for new versions is enabled; the
+  binary ships no update URL, though deployment bundles may set one. Exchange-rate providers are queried for the rate sources
+  a store selects. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.'
+sources:
+- https://github.com/btcpayserver/btcpayserver/blob/HEAD/BTCPayServer/HostedServices/GithubVersionFetcher.cs
+- https://github.com/btcpayserver/btcpayserver/blob/HEAD/BTCPayServer/Configuration/DefaultConfiguration.cs

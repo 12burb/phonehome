@@ -1,0 +1,23 @@
+id: inventree
+name: InvenTree
+category: Business
+repo: https://github.com/inventree/InvenTree
+images:
+- inventree/inventree
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/inventree/inventree/releases/latest (server IP only)
+  frequency: every 7 days by default (daily task with a holdoff of INVENTREE_UPDATE_CHECK_INTERVAL days)
+  optout:
+    ui:
+    - Settings > set 'Update Check Interval' (INVENTREE_UPDATE_CHECK_INTERVAL) to 0
+  sources:
+  - https://github.com/inventree/InvenTree/blob/HEAD/src/backend/InvenTree/InvenTree/tasks.py
+  - https://github.com/inventree/InvenTree/blob/HEAD/src/backend/InvenTree/common/setting/system.py
+notes: No vendor telemetry found; currency exchange rates use the provider you select. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

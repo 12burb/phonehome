@@ -1,0 +1,40 @@
+id: evidence
+name: Evidence
+category: Analytics
+repo: https://github.com/evidence-dev/evidence
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - evidence.studio
+  sends: POST /api/cli/event with event name, a persistent machine id (~/.evd/machine-id), CLI version, OS, arch, connector
+    type, logged-in flag, project telemetry id, detected coding agent, tty flag, docker/bare runtime and a per-process instance
+    id
+  frequency: on CLI commands, plus a 'serve_heartbeat' every 24 hours while serving
+  optout:
+    env:
+    - EVIDENCE_TELEMETRY_DISABLED=1
+    - DO_NOT_TRACK=1
+    cli:
+    - evidence telemetry disable
+    config:
+    - remove telemetry.id from evidence.config.yaml to drop the project id
+  sources:
+  - https://github.com/evidence-dev/evidence/blob/HEAD/cli/cli/telemetry.ts
+- type: update_check
+  default: 'on'
+  destinations:
+  - gaamozau3jchzs3r.public.blob.vercel-storage.com
+  block: false
+  sends: GET /cli/version.json (IP only)
+  frequency: at most every 12 hours (cached in ~/.evd/version-cache.json)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/evidence-dev/evidence/blob/HEAD/cli/cli/version-check.ts
+notes: Telemetry is on by default and skipped automatically in CI. The same host serves CLI binaries, so the version-check
+  host is not blocklisted. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

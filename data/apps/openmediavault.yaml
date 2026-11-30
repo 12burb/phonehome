@@ -1,0 +1,12 @@
+id: openmediavault
+name: openmediavault
+category: Storage
+repo: https://github.com/openmediavault/openmediavault
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/openmediavault/openmediavault/blob/HEAD/deb/openmediavault/debian/control
+notes: No telemetry or usage reporting found in the OMV packages; updates come through the Debian/OMV apt repositories you
+  configure. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

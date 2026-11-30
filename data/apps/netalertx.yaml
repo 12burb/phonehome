@@ -1,0 +1,24 @@
+id: netalertx
+name: NetAlertX
+category: Networking
+repo: https://github.com/netalertx/NetAlertX
+images:
+- jokobsk/netalertx
+- ghcr.io/jokob-sk/netalertx
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server GET https://api.github.com/repos/jokob-sk/NetAlertX/releases (server IP only)
+  frequency: at start, then re-checked hourly on state updates until a newer release is seen
+  optout:
+    config:
+    - none found; block api.github.com for the container if unwanted
+  sources:
+  - https://github.com/netalertx/NetAlertX/blob/HEAD/server/helper.py
+  - https://github.com/netalertx/NetAlertX/blob/HEAD/server/app_state.py
+notes: No vendor telemetry found; notification publishers are the ones you configure. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,27 @@
+id: warpgate
+name: Warpgate
+category: Security
+repo: https://github.com/warp-tech/warpgate
+images:
+- ghcr.io/warp-tech/warpgate
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - api.openpanel.dev
+  sends: POST /track (identify + 'instance_report') with a persistent analytics instance id and the major.minor version; with
+    the fuller level also target counts per protocol and user count, each rounded up to the nearest 10
+  frequency: 30 seconds after start, then every 24 hours, only while consent is On
+  optout:
+    ui:
+    - decline the analytics consent prompt shown to admins once the instance is a week old (consent defaults to Undecided,
+      nothing is sent until accepted)
+    config:
+    - WARPGATE_ANALYTICS_ENDPOINT environment variable overrides the destination
+  sources:
+  - https://github.com/warp-tech/warpgate/blob/HEAD/warpgate-core/src/analytics.rs
+  - https://github.com/warp-tech/warpgate/blob/HEAD/warpgate-db-migrations/src/m00058_analytics.rs
+  - https://github.com/warp-tech/warpgate/blob/HEAD/warpgate-protocol-http/src/api/info.rs
+notes: 'Consent-gated: the database default is Undecided and the reporter returns early unless consent is On. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

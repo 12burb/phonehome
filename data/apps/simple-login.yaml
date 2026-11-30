@@ -1,0 +1,14 @@
+id: simple-login
+name: SimpleLogin
+category: Email
+repo: https://github.com/simple-login/app
+images:
+- simplelogin/app
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/simple-login/app/blob/HEAD/app/config.py
+- https://github.com/simple-login/app/blob/HEAD/example.env
+notes: Sentry and Plausible are active only when SENTRY_DSN / PLAUSIBLE_HOST are set (unset in example.env); no update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

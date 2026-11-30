@@ -1,0 +1,12 @@
+id: rss-bridge
+name: RSS-Bridge
+category: Feeds
+repo: https://github.com/RSS-Bridge/rss-bridge
+images:
+- rssbridge/rss-bridge
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/RSS-Bridge/rss-bridge/blob/HEAD/config.default.ini.php
+notes: No telemetry or update check found; outbound requests go to the sites of the bridges you call. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

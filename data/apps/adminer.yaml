@@ -1,0 +1,26 @@
+id: adminer
+name: Adminer
+category: Developer Tools
+repo: https://github.com/vrana/adminer
+images:
+- adminer
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.adminer.org
+  block: false
+  sends: The user's browser GETs https://www.adminer.org/version/?current=<Adminer version> (browser IP + version); a noscript
+    iframe does the same without JavaScript
+  frequency: on page load when the adminer_version cookie is absent; the result is cached in that cookie for 7 days
+  optout:
+    config:
+    - load the bundled version-noverify plugin (verifyVersion() returns false)
+  sources:
+  - https://github.com/vrana/adminer/blob/HEAD/adminer/static/functions.js
+  - https://github.com/vrana/adminer/blob/HEAD/adminer/include/design.inc.php
+  - https://github.com/vrana/adminer/blob/HEAD/adminer/include/adminer.inc.php
+  - https://github.com/vrana/adminer/blob/HEAD/plugins/version-noverify.php
+notes: The optional version-github plugin switches the check to api.github.com instead. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

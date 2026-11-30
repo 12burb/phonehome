@@ -1,0 +1,12 @@
+id: tiddlywiki
+name: TiddlyWiki
+category: Notes
+repo: https://github.com/TiddlyWiki/TiddlyWiki5
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/TiddlyWiki/TiddlyWiki5/blob/HEAD/plugins/tiddlywiki/googleanalytics/googleanalytics.js
+notes: No telemetry or update check in the core; Google Analytics exists only as an optional plugin that needs your own measurement
+  ID. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
+  a network capture.

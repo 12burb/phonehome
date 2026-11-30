@@ -1,0 +1,13 @@
+id: ezbookkeeping
+name: ezBookkeeping
+category: Finance
+repo: https://github.com/mayswind/ezbookkeeping
+images:
+- mayswind/ezbookkeeping
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mayswind/ezbookkeeping/blob/HEAD/conf/ezbookkeeping.ini
+notes: No telemetry or update check found. Exchange rates are fetched from the configured data_source (default euro_central_bank)
+  and map tiles from the configured map_provider (default openstreetmap). Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -207,6 +207,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/CodeWithCJ/SparkyFitness/blob/HEAD/SparkyFitnessFrontend/src/api/general.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/CodeWithCJ/SparkyFitness/blob/HEAD/SparkyFitnessFrontend/src/components/GitHubStarCounter.tsx": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/CodeWithCJ/SparkyFitness/blob/HEAD/SparkyFitnessFrontend/src/layouts/MainLayout.tsx": {
+  "fp": "d8a4815bc479e86f",
+  "lines": 6
+ },
  "https://github.com/CorentinTh/it-tools/blob/main/Dockerfile": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -387,9 +399,9 @@
   "fp": "4396996f49a715f3",
   "lines": 7
  },
- "https://github.com/LearningCircuit/local-deep-research/blob/HEAD/.github/labels.yml": {
-  "fp": "c85f062e361a552a",
-  "lines": 5
+ "https://github.com/LearningCircuit/local-deep-research/blob/HEAD/src/local_deep_research/security/egress/README.md": {
+  "fp": "8cd6380c4e7f7913",
+  "lines": 6
  },
  "https://github.com/LinkStackOrg/LinkStack/blob/HEAD/.env": {
   "fp": "e43e29f6cf8357c1",
@@ -563,6 +575,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/RSS-Bridge/rss-bridge/blob/HEAD/config.default.ini.php": {
+  "fp": "cee09d3217afaf72",
+  "lines": 10
+ },
  "https://github.com/ShinobiCCTV/Shinobi/blob/HEAD/camera.js": {
   "fp": "f9ee28047fde37a0",
   "lines": 10
@@ -666,6 +682,10 @@
  "https://github.com/Threadfin/Threadfin/blob/HEAD/src/update.go": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/TiddlyWiki/TiddlyWiki5/blob/HEAD/plugins/tiddlywiki/googleanalytics/googleanalytics.js": {
+  "fp": "1261338ff645a75a",
+  "lines": 7
  },
  "https://github.com/TriliumNext/Trilium/blob/HEAD/apps/client/src/widgets/buttons/global_menu.tsx": {
   "fp": "56e43789411a669c",
@@ -922,6 +942,14 @@
  "https://github.com/bonukai/MediaTracker/blob/HEAD/server/src/index.ts": {
   "fp": "cf50c77d94af6f01",
   "lines": 1
+ },
+ "https://github.com/btcpayserver/btcpayserver/blob/HEAD/BTCPayServer/Configuration/DefaultConfiguration.cs": {
+  "fp": "b2aaa21b0f49ef2a",
+  "lines": 5
+ },
+ "https://github.com/btcpayserver/btcpayserver/blob/HEAD/BTCPayServer/HostedServices/GithubVersionFetcher.cs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/bunkerity/bunkerweb/blob/HEAD/src/common/core/jobs/jobs/update-check.py": {
   "fp": "05ca36d7b18990fa",
@@ -1251,6 +1279,14 @@
   "fp": "e465aa34fc176b52",
   "lines": 8
  },
+ "https://github.com/evidence-dev/evidence/blob/HEAD/cli/cli/telemetry.ts": {
+  "fp": "e695247c4275145d",
+  "lines": 26
+ },
+ "https://github.com/evidence-dev/evidence/blob/HEAD/cli/cli/version-check.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/fastenhealth/fasten-onprem/blob/HEAD/backend/cmd/fasten/fasten.go": {
   "fp": "ea24b47ffe68640c",
   "lines": 8
@@ -1403,6 +1439,14 @@
   "fp": "c6ea41f7de5ba9c8",
   "lines": 10
  },
+ "https://github.com/heyform/heyform/blob/HEAD/packages/server/src/controller/changelog.controller.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/heyform/heyform/blob/HEAD/packages/server/src/service/changelog.service.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/homarr-labs/homarr/blob/dev/packages/analytics/src/client.ts": {
   "fp": "f96f08e18da52aab",
   "lines": 1
@@ -1427,6 +1471,22 @@
   "fp": "c0ab4e23a138aa89",
   "lines": 1
  },
+ "https://github.com/humhub/humhub/blob/HEAD/protected/humhub/config/common.php": {
+  "fp": "d213a610ef957585",
+  "lines": 1
+ },
+ "https://github.com/humhub/humhub/blob/HEAD/protected/humhub/modules/admin/Events.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/humhub/humhub/blob/HEAD/protected/humhub/modules/admin/libs/HumHubAPI.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/humhub/humhub/blob/HEAD/protected/humhub/modules/marketplace/components/HumHubApiClient.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/igniterealtime/Openfire/blob/main/xmppserver/src/main/java/org/jivesoftware/openfire/update/UpdateManager.java": {
   "fp": "ffb5f56582df487a",
   "lines": 4
@@ -1446,6 +1506,14 @@
  "https://github.com/infiniflow/ragflow/blob/HEAD/cmd/ragflow_server.go": {
   "fp": "8cbc8f3d98c9af0b",
   "lines": 2
+ },
+ "https://github.com/inventree/InvenTree/blob/HEAD/src/backend/InvenTree/InvenTree/tasks.py": {
+  "fp": "151abad8733a739d",
+  "lines": 6
+ },
+ "https://github.com/inventree/InvenTree/blob/HEAD/src/backend/InvenTree/common/setting/system.py": {
+  "fp": "25b29dd46cd9a583",
+  "lines": 4
  },
  "https://github.com/jason5ng32/MyIP/blob/HEAD/.env.example": {
   "fp": "f26862053a72e40e",
@@ -1505,6 +1573,10 @@
  },
  "https://github.com/jupyterhub/jupyterhub/blob/main/docs/source/reference/event-logging.md": {
   "fp": "c24f719483d1a074",
+  "lines": 2
+ },
+ "https://github.com/kanbn/kan/blob/HEAD/packages/shared/src/analytics.ts": {
+  "fp": "cbe2209217d29dce",
   "lines": 2
  },
  "https://github.com/karakeep-app/karakeep/blob/HEAD/apps/web/components/admin/BasicStats.tsx": {
@@ -1679,6 +1751,10 @@
   "fp": "bc45473b63ab8498",
   "lines": 16
  },
+ "https://github.com/mayswind/ezbookkeeping/blob/HEAD/conf/ezbookkeeping.ini": {
+  "fp": "45ecc88db4cfe5d4",
+  "lines": 21
+ },
  "https://github.com/mealie-recipes/mealie/blob/HEAD/mealie/core/release_checker.py": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -1698,6 +1774,10 @@
  "https://github.com/meeb/tubesync/blob/HEAD/tubesync/healthcheck.py": {
   "fp": "2bad3eeaf33caffe",
   "lines": 1
+ },
+ "https://github.com/meetecho/janus-gateway/blob/HEAD/src/janus.c": {
+  "fp": "c9ee8c2040d98a6a",
+  "lines": 69
  },
  "https://github.com/milvus-io/milvus/blob/HEAD/configs/milvus.yaml": {
   "fp": "7710a45766107907",
@@ -1779,6 +1859,14 @@
   "fp": "e1aea7e0649d8a05",
   "lines": 9
  },
+ "https://github.com/netalertx/NetAlertX/blob/HEAD/server/app_state.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/netalertx/NetAlertX/blob/HEAD/server/helper.py": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/netbox-community/netbox/blob/HEAD/netbox/core/jobs.py": {
   "fp": "837acec7d1fdd904",
   "lines": 6
@@ -1842,6 +1930,10 @@
  "https://github.com/opencloud-eu/web/blob/HEAD/packages/web-runtime/src/container/bootstrap.ts": {
   "fp": "331b36598d46b238",
   "lines": 8
+ },
+ "https://github.com/openmediavault/openmediavault/blob/HEAD/deb/openmediavault/debian/control": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/openreplay/openreplay/blob/main/api/chalicelib/core/telemetry.py": {
   "fp": "f28d70b4b00d9981",
@@ -2155,6 +2247,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/seriousm4x/UpSnap/blob/HEAD/backend/main.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/shopware/shopware/blob/trunk/src/Core/Framework/Resources/config/packages/shopware.yaml": {
   "fp": "d20f9aec51d8caea",
   "lines": 16
@@ -2194,6 +2290,14 @@
  "https://github.com/simonw/datasette/blob/HEAD/datasette/telemetry.py": {
   "fp": "f0049e3221713dd6",
   "lines": 19
+ },
+ "https://github.com/simple-login/app/blob/HEAD/app/config.py": {
+  "fp": "873f498694d8a406",
+  "lines": 20
+ },
+ "https://github.com/simple-login/app/blob/HEAD/example.env": {
+  "fp": "f6fd61d830625ef9",
+  "lines": 14
  },
  "https://github.com/sissbruecker/linkding/blob/HEAD/bookmarks/views/settings.py": {
   "fp": "e3b0c44298fc1c14",
@@ -2270,6 +2374,10 @@
  "https://github.com/super-productivity/super-productivity/blob/HEAD/src/app/core/update-check/update-check.service.ts": {
   "fp": "d669ebe7b297786b",
   "lines": 7
+ },
+ "https://github.com/svenstaro/miniserve/blob/HEAD/src/main.rs": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/sysadminsmedia/homebox/blob/main/backend/app/api/main.go": {
   "fp": "7b4489198a969f89",
@@ -2519,6 +2627,22 @@
   "fp": "67eb1dfa183480bb",
   "lines": 21
  },
+ "https://github.com/vrana/adminer/blob/HEAD/adminer/include/adminer.inc.php": {
+  "fp": "f6ad0353df9e2a78",
+  "lines": 2
+ },
+ "https://github.com/vrana/adminer/blob/HEAD/adminer/include/design.inc.php": {
+  "fp": "e4552e79dd19d1c5",
+  "lines": 1
+ },
+ "https://github.com/vrana/adminer/blob/HEAD/adminer/static/functions.js": {
+  "fp": "3dab95ff87e56d54",
+  "lines": 12
+ },
+ "https://github.com/vrana/adminer/blob/HEAD/plugins/version-noverify.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/wagtail/wagtail/blob/HEAD/client/src/controllers/UpgradeController.ts": {
   "fp": "d78e0da7309463e1",
   "lines": 1
@@ -2542,6 +2666,18 @@
  "https://github.com/wallabag/wallabag/blob/HEAD/src/Twig/UpdateExtension.php": {
   "fp": "15b67df3ae8d4d38",
   "lines": 1
+ },
+ "https://github.com/warp-tech/warpgate/blob/HEAD/warpgate-core/src/analytics.rs": {
+  "fp": "dbbe67dec9a47ba8",
+  "lines": 25
+ },
+ "https://github.com/warp-tech/warpgate/blob/HEAD/warpgate-db-migrations/src/m00058_analytics.rs": {
+  "fp": "5eca6a6f7d01208e",
+  "lines": 8
+ },
+ "https://github.com/warp-tech/warpgate/blob/HEAD/warpgate-protocol-http/src/api/info.rs": {
+  "fp": "3024e398a849f9c7",
+  "lines": 7
  },
  "https://github.com/we-promise/sure/blob/HEAD/.env.example": {
   "fp": "8dc522024e5e8cbb",

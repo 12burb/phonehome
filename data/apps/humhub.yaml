@@ -1,0 +1,25 @@
+id: humhub
+name: HumHub
+category: Social
+repo: https://github.com/humhub/humhub
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.humhub.com
+  block: false
+  sends: GET v1/modules/getLatestVersion with the HumHub version and the persistent installationId
+  frequency: daily cron job (CheckForNewVersion); result cached for 2 days
+  optout:
+    config:
+    - set params humhub.apiEnabled => false in protected/config/common.php (also disables the marketplace)
+  sources:
+  - https://github.com/humhub/humhub/blob/HEAD/protected/humhub/modules/admin/libs/HumHubAPI.php
+  - https://github.com/humhub/humhub/blob/HEAD/protected/humhub/modules/marketplace/components/HumHubApiClient.php
+  - https://github.com/humhub/humhub/blob/HEAD/protected/humhub/modules/admin/Events.php
+  - https://github.com/humhub/humhub/blob/HEAD/protected/humhub/config/common.php
+notes: Every marketplace API request carries the same version + installationId pair. Not blocklisted because the host also
+  serves the module marketplace. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.
