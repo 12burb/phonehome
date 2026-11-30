@@ -1,0 +1,13 @@
+id: cross-seed
+name: cross-seed
+category: Downloads
+repo: https://github.com/cross-seed/cross-seed
+images:
+- ghcr.io/cross-seed/cross-seed
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cross-seed/cross-seed/blob/HEAD/api-types/src/index.ts
+- https://github.com/cross-seed/cross-seed/blob/HEAD/package.json
+notes: No telemetry, analytics or update check found; it talks only to your torrent client and configured indexers. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,13 @@
+id: recyclarr
+name: Recyclarr
+category: Media
+repo: https://github.com/recyclarr/recyclarr
+images:
+- ghcr.io/recyclarr/recyclarr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/recyclarr/recyclarr/blob/HEAD/src/Recyclarr.Server/Hosting/ServerHost.cs
+notes: No vendor telemetry; 'ServerTelemetry' is operator-configured OTLP export. It fetches the TRaSH guides from GitHub
+  as its core function. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

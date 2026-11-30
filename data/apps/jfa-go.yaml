@@ -1,0 +1,27 @@
+id: jfa-go
+name: jfa-go
+category: Media
+repo: https://github.com/hrfee/jfa-go
+images:
+- hrfee/jfa-go
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - builds.hrfee.pw
+  block: false
+  sends: GET https://api.github.com/repos/hrfee/jfa-go/releases/latest (or builds.hrfee.pw for unstable builds) to offer an
+    in-app update
+  frequency: periodically while the 'updates' section is enabled
+  optout:
+    ui:
+    - Settings > Updates > disable
+  sources:
+  - https://github.com/hrfee/jfa-go/blob/HEAD/main.go
+  - https://github.com/hrfee/jfa-go/blob/HEAD/updater.go
+  - https://github.com/hrfee/jfa-go/blob/HEAD/config/config-base.yaml
+notes: The shipped config template (config/config-base.yaml) sets updates.enabled to true; main.go falls back to disabled
+  only if the key is missing. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

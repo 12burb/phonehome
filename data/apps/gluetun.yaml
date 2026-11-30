@@ -1,0 +1,26 @@
+id: gluetun
+name: Gluetun
+category: Networking
+repo: https://github.com/qdm12/gluetun
+images:
+- qmcgaw/gluetun
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GETs to https://api.github.com/repos/passteque/gluetun/releases and /commits (through the VPN tunnel once it is up)
+    to log whether a newer version exists
+  frequency: once, when the VPN tunnel comes up
+  optout:
+    env:
+    - VERSION_INFORMATION=off
+  sources:
+  - https://github.com/qdm12/gluetun/blob/HEAD/internal/version/version.go
+  - https://github.com/qdm12/gluetun/blob/HEAD/internal/configuration/settings/version.go
+  - https://github.com/qdm12/gluetun/blob/HEAD/internal/vpn/tunnelup.go
+notes: VPN provider server lists are refreshed from the providers' APIs only if UPDATER_PERIOD is set. Public-IP lookups (PUBLICIP_*)
+  are a separate, documented feature. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

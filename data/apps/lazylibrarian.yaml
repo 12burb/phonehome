@@ -1,0 +1,24 @@
+id: lazylibrarian
+name: LazyLibrarian
+category: Media
+repo: https://github.com/lazylibrarian/LazyLibrarian
+images:
+- lscr.io/linuxserver/lazylibrarian
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/<GIT_USER>/<GIT_REPO>/commits/<branch> and compare endpoints (server IP only)
+  frequency: at start-up and every 24 hours (VERSIONCHECK_INTERVAL, default 24)
+  optout:
+    config:
+    - VERSIONCHECK_INTERVAL = 0 in config.ini
+  sources:
+  - https://github.com/lazylibrarian/LazyLibrarian/blob/HEAD/LazyLibrarian.py
+  - https://github.com/lazylibrarian/LazyLibrarian/blob/HEAD/lazylibrarian/versioncheck.py
+  - https://github.com/lazylibrarian/LazyLibrarian/blob/HEAD/lazylibrarian/__init__.py
+notes: No telemetry found; metadata lookups go to the book providers you configure. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
