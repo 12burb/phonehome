@@ -1931,6 +1931,18 @@
   "fp": "a23c292ceabb468f",
   "lines": 1
  },
+ "https://github.com/standardnotes/server/blob/HEAD/packages/api-gateway/src/Bootstrap/Service.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/standardnotes/server/blob/HEAD/packages/auth/src/Bootstrap/Service.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/standardnotes/server/blob/HEAD/packages/syncing-server/src/Bootstrap/Service.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
  "https://github.com/stumpapp/stump/blob/main/apps/server/src/routers/api/v2/mod.rs": {
   "fp": "2e3f8835db437660",
   "lines": 3

@@ -94,3 +94,4 @@
 - new9 batch: Ryot (vendor Umami baked into the image, DISABLE_TELEMETRY), Koillection admin-page GitHub check; clean: Petio, MediaTracker, Yamtrack.
 - new10 batch: Headphones, pyLoad (plugin update feed), TubeSync (yt-dlp HEAD from healthcheck), slskd, SickChill (PyPI), Suwayomi (web UI auto-update); clean: Flood, Kiwix Serve, Komf, Kapowarr, openbooks, MeTube, Pinchflat, Podgrab, ytdl-sub. Lidarr is covered by the sonarr entry.
 - new11 batch: Docker Wyze Bridge (manual GitHub check); clean: flatnotes. Joplin Server and Standard Notes Server were already in the registry. Skipped: anytype-heart (client middleware, telemetry toggled by the desktop app, not a server), Notesnook (clone had no tracked files).
+- Removed duplicate standard-notes-server (same repo as standardnotes-server). Duplicate-repo check: python one-liner grouping data/apps by repo URL; run it before each batch.
