@@ -1,0 +1,14 @@
+id: copyparty
+name: copyparty
+category: File sharing
+repo: https://github.com/9001/copyparty
+images:
+- copyparty/ac
+- copyparty/im
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3A9001%2Fcopyparty+analytics&type=code
+- https://github.com/search?q=repo%3A9001%2Fcopyparty+telemetry&type=code
+notes: No telemetry, analytics or update pings found; the only 'telemetry' hit is a docs page about codecs. Code-search evidence,
+  not a network capture.

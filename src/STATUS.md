@@ -51,3 +51,4 @@
 - 368 apps: NZBGet (update check off by default), Stash (About-page GitHub check only); Owncast updated with directory ping; Whisparr folded into the *arr entry.
 - qBittorrent (Win/mac-only update check), Transmission, Deluge, Tube Archivist added.
 - PairDrop (Google STUN default), Pelican, RomM, autobrr added.
+- Pingvin Share, copyparty, Music Assistant added as clean.
