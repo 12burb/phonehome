@@ -503,9 +503,37 @@
   "fp": "005505145889370e",
   "lines": 7
  },
+ "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/app/common/src/main/java/stirling/software/common/configuration/AppConfig.java": {
+  "fp": "6014c5df10529104",
+  "lines": 6
+ },
+ "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/app/common/src/main/java/stirling/software/common/service/PostHogService.java": {
+  "fp": "775d4ca257a56c8e",
+  "lines": 15
+ },
+ "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/app/core/src/main/java/stirling/software/SPDF/service/MetricsAggregatorService.java": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/app/core/src/main/resources/application.properties": {
+  "fp": "d133560dbfe5bc5b",
+  "lines": 3
+ },
  "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/app/core/src/main/resources/settings.yml.template": {
   "fp": "e74b96be9593fef1",
   "lines": 44
+ },
+ "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/frontend/src/editor/core/hooks/usePosthogTracking.ts": {
+  "fp": "18afd68214d91fa9",
+  "lines": 10
+ },
+ "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/frontend/src/editor/core/utils/scarfTracking.ts": {
+  "fp": "32215abc093febd5",
+  "lines": 11
+ },
+ "https://raw.githubusercontent.com/Stirling-Tools/Stirling-Tools.github.io/main/docs/Server/Analytics-and-Telemetry.md": {
+  "fp": "f6c1cf9db3aee388",
+  "lines": 16
  },
  "https://raw.githubusercontent.com/TabbyML/tabby/main/crates/tabby-common/src/usage.rs": {
   "fp": "50cc6c1c9f9204c8",
