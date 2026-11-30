@@ -1,0 +1,13 @@
+id: easyappointments
+name: Easy!Appointments
+category: Scheduling
+repo: https://github.com/alextselegidis/easyappointments
+images:
+- alextselegidis/easyappointments
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Aalextselegidis%2Feasyappointments+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Aalextselegidis%2Feasyappointments+telemetry&type=code
+notes: No telemetry, analytics or update check found. Google Calendar / CalDAV / LDAP sync contact only the accounts you connect.
+  Code-search evidence, not a network capture.

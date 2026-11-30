@@ -74,3 +74,4 @@
 - Speedtest Tracker dashboard GitHub check (hourly cache); Organizr clean (admin-triggered marketplace/sponsor/SMTP fetches only).
 - OneDev browser-side onedev.io update icon (daily cache, 'Disable Auto Update Check'); clean IT-Tools (Plausible build-gated off), CommaFeed, PrivateBin, Opengist, Docspell, Bar Assistant, yarr.
 - Pocket ID daily heartbeat to analytics.pocket-id.org (ANALYTICS_DISABLED) + GitHub version check (VERSION_CHECK_DISABLED); Nautobot post_upgrade installation metrics to nautobot.cloud (runs on every Docker start); clean Tinyauth, Kanidm, WireGuard-UI, Saleor core.
+- solidtime twice-daily telemetry + version ping to app.solidtime.io (instance URL + entity counts; SCHEDULING_TASK_SELF_HOSTING_* envs); clean Cacti, InvoiceShelf, Crater, TeamPass, Psono server, Easy!Appointments, LAM, Standard Notes server. Unresolved: ntopng (old telemetry.ntop.org code is in attic/; current update/telemetry path not found in a 1900-file ntop.org match set).

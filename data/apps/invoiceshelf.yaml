@@ -1,0 +1,13 @@
+id: invoiceshelf
+name: InvoiceShelf
+category: Finance
+repo: https://github.com/InvoiceShelf/InvoiceShelf
+images:
+- invoiceshelf/invoiceshelf
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3AInvoiceShelf%2FInvoiceShelf+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3AInvoiceShelf%2FInvoiceShelf+telemetry&type=code
+notes: No telemetry, analytics or update check found (the Crater-era craterapp.com calls are gone). Exchange-rate and payment
+  providers are contacted only when you configure them. Code-search evidence, not a network capture.

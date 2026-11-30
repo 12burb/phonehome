@@ -1,0 +1,13 @@
+id: psono
+name: Psono server
+category: Passwords
+repo: https://github.com/psono/psono-server
+images:
+- psono/psono-server
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Apsono%2Fpsono-server+telemetry+OR+analytics+OR+psono.com&type=code
+- https://github.com/search?q=repo%3Apsono%2Fpsono-server+api.github.com&type=code
+notes: No telemetry, analytics or update check found in the server. The Psono web client is a separate component and may contact
+  psono.com for its own updates. Code-search evidence, not a network capture.

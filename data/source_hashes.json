@@ -531,6 +531,26 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/solidtime-io/solidtime/blob/main/app/Console/Commands/SelfHost/SelfHostCheckForUpdateCommand.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/solidtime-io/solidtime/blob/main/app/Console/Commands/SelfHost/SelfHostTelemetryCommand.php": {
+  "fp": "2512b19a214a5de5",
+  "lines": 2
+ },
+ "https://github.com/solidtime-io/solidtime/blob/main/app/Console/Kernel.php": {
+  "fp": "7b6e14eec827c595",
+  "lines": 3
+ },
+ "https://github.com/solidtime-io/solidtime/blob/main/app/Service/ApiService.php": {
+  "fp": "cbe6cf96c8c44903",
+  "lines": 4
+ },
+ "https://github.com/solidtime-io/solidtime/blob/main/config/scheduling.php": {
+  "fp": "a23c292ceabb468f",
+  "lines": 1
+ },
  "https://github.com/stumpapp/stump/blob/main/apps/server/src/routers/api/v2/mod.rs": {
   "fp": "2e3f8835db437660",
   "lines": 3

@@ -1,0 +1,13 @@
+id: crater
+name: Crater
+category: Finance
+repo: https://github.com/crater-invoice/crater
+images:
+- craterapp/crater
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/search?q=repo%3Acrater-invoice%2Fcrater+craterapp.com+OR+telemetry+OR+analytics&type=code
+- https://github.com/search?q=repo%3Acrater-invoice%2Fcrater+api.github.com&type=code
+notes: No telemetry, analytics or update check found in the current repository; the project is unmaintained (see InvoiceShelf).
+  Exchange-rate and payment providers are contacted only when configured. Code-search evidence, not a network capture.
