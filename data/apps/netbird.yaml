@@ -26,15 +26,16 @@ calls:
   - https://raw.githubusercontent.com/netbirdio/netbird/main/management/internals/server/server.go
   - https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/management.go
 - type: external_asset
-  default: 'on'
+  default: 'off'
   destinations:
   - pkgs.netbird.io
   sends: Downloads/updates the MaxMind GeoLite2 database used for peer geolocation from https://pkgs.netbird.io/geolocation-dbs/GeoLite2-City/download?suffix=tar.gz;
     no instance identifier beyond HTTP metadata
-  frequency: at startup when the local database is missing or outdated
+  frequency: only when started with --disable-geolite-update=false and the local GeoLite2 database is missing or outdated
+    (the flag defaults to true, so no download by default)
   optout:
     cli:
-    - netbird-mgmt management --disable-geolite-update
+    - leave --disable-geolite-update at its default (true)
   block: false
   sources:
   - https://raw.githubusercontent.com/netbirdio/netbird/main/management/cmd/root.go
