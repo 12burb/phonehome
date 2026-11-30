@@ -7,7 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Apostalserver%2Fpostal+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Apostalserver%2Fpostal+telemetry&type=code
+- https://github.com/search?q=repo%3Apostalserver%2Fpostal+analytics&type=code
 - https://github.com/search?q=repo%3Apostalserver%2Fpostal+api.github.com&type=code
 notes: No telemetry, analytics or update check found. Outbound SMTP, DNS and webhook deliveries go only where your mail and
-  configuration direct them. Code-search evidence, not a network capture.
+  configuration direct them. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow
+  clone (src/localgrep.py).

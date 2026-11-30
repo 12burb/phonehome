@@ -7,7 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Amopidy%2Fmopidy+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Amopidy%2Fmopidy+telemetry&type=code
+- https://github.com/search?q=repo%3Amopidy%2Fmopidy+analytics&type=code
 - https://github.com/search?q=repo%3Amopidy%2Fmopidy+api.github.com&type=code
 notes: No telemetry, analytics or update check found in Mopidy core. Backends/extensions you install (Spotify, SoundCloud,
-  scrobblers, etc.) contact their own services. Code-search evidence, not a network capture.
+  scrobblers, etc.) contact their own services. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by
+  a local grep of a shallow clone (src/localgrep.py).

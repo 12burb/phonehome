@@ -7,8 +7,13 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Astandardnotes%2Fserver+telemetry+OR+analytics&type=code
-- https://github.com/search?q=repo%3Astandardnotes%2Fserver+mixpanel+OR+segment+OR+posthog+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Astandardnotes%2Fserver+telemetry&type=code
+- https://github.com/search?q=repo%3Astandardnotes%2Fserver+analytics&type=code
+- https://github.com/search?q=repo%3Astandardnotes%2Fserver+mixpanel&type=code
+- https://github.com/search?q=repo%3Astandardnotes%2Fserver+segment&type=code
+- https://github.com/search?q=repo%3Astandardnotes%2Fserver+posthog&type=code
+- https://github.com/search?q=repo%3Astandardnotes%2Fserver+api.github.com&type=code
 notes: No vendor telemetry or update check found. The repository's 'analytics' package is an internal statistics service that
   stores data in your own database/Redis; it does not send to Standard Notes Inc. Email and payment hooks contact only what
-  you configure. Code-search evidence, not a network capture.
+  you configure. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone
+  (src/localgrep.py).

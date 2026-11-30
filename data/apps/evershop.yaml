@@ -7,7 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aevershopcommerce%2Fevershop+telemetry+OR+analytics+OR+api.github.com&type=code
 - https://github.com/search?q=repo%3Aevershopcommerce%2Fevershop+telemetry&type=code
+- https://github.com/search?q=repo%3Aevershopcommerce%2Fevershop+analytics&type=code
+- https://github.com/search?q=repo%3Aevershopcommerce%2Fevershop+api.github.com&type=code
 notes: No telemetry, analytics or update check found (the only match is a Stripe CLI opt-out in e2e tests). Payment gateways
-  are contacted only when configured. Code-search evidence, not a network capture.
+  are contacted only when configured. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep
+  of a shallow clone (src/localgrep.py).

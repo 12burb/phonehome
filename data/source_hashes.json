@@ -119,6 +119,10 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://docs.saleor.io/setup/usage-telemetry": {
+  "fp": "a61f5504542517f6",
+  "lines": 12
+ },
  "https://docs.strapi.io/cms/configurations/environment": {
   "fp": "6900e6efa5eca1a7",
   "lines": 4
@@ -176,8 +180,8 @@
   "lines": 41
  },
  "https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/apps.py": {
-  "fp": "66d6101e9a354394",
-  "lines": 9
+  "fp": "97b5b5f1d4138464",
+  "lines": 10
  },
  "https://github.com/Flagsmith/flagsmith/blob/main/api/telemetry/models.py": {
   "fp": "0a2df724d9bfceb6",
@@ -224,6 +228,26 @@
   "lines": 0
  },
  "https://github.com/IceWhaleTech/CasaOS/blob/main/service/casa.go": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/app/Platform/Announcements/Application/AnnouncementFeed.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/app/Platform/Operations/Update/CallsReleaseServer.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/app/Platform/Operations/Update/Updater.php": {
+  "fp": "bdd250c45cbce906",
+  "lines": 2
+ },
+ "https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/config/invoiceshelf.php": {
+  "fp": "cc00f92495c5a8a9",
+  "lines": 8
+ },
+ "https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/routes/console.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
@@ -435,9 +459,41 @@
   "fp": "94b5ea14e874af64",
   "lines": 2
  },
+ "https://github.com/caprover/caprover/blob/HEAD/src/routes/user/oneclick/OneClickAppRouter.ts": {
+  "fp": "55816ac664a476fb",
+  "lines": 7
+ },
+ "https://github.com/caprover/caprover/blob/HEAD/src/user/FeatureFlags.ts": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/caprover/caprover/blob/HEAD/src/user/events/emitter/AnalyticsLogger.ts": {
+  "fp": "f1c84e805ab1ee9e",
+  "lines": 4
+ },
+ "https://github.com/caprover/caprover/blob/HEAD/src/user/pro/ProManager.ts": {
+  "fp": "912216fb7fe2ad91",
+  "lines": 5
+ },
+ "https://github.com/caprover/caprover/blob/HEAD/src/utils/CaptainConstants.ts": {
+  "fp": "7395e8cc99e2867e",
+  "lines": 4
+ },
+ "https://github.com/caprover/caprover/blob/HEAD/src/utils/EnvVars.ts": {
+  "fp": "46cbb43d0a50190c",
+  "lines": 2
+ },
  "https://github.com/causefx/Organizr/blob/v2-master/api/classes/organizr.class.php": {
   "fp": "b471e3b719def75f",
   "lines": 24
+ },
+ "https://github.com/causefx/Organizr/blob/v2-master/api/config/default.php": {
+  "fp": "a20cd2781e80ca2c",
+  "lines": 48
+ },
+ "https://github.com/causefx/Organizr/blob/v2-master/js/functions.js": {
+  "fp": "9f83d4eaeab02d18",
+  "lines": 56
  },
  "https://github.com/clusterzx/paperless-ai/blob/main/src/server/routes/system.ts": {
   "fp": "2a8b064eda5ac3ab",
@@ -446,6 +502,22 @@
  "https://github.com/clusterzx/paperless-ai/blob/main/src/web/pages/Dashboard.tsx": {
   "fp": "deaea6cd8a57c0f1",
   "lines": 11
+ },
+ "https://github.com/crater-invoice/crater/blob/HEAD/app/Http/Controllers/V1/Admin/Update/CheckVersionController.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/crater-invoice/crater/blob/HEAD/app/Space/SiteApi.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/crater-invoice/crater/blob/HEAD/app/Space/Updater.php": {
+  "fp": "796efd7a4780d7e4",
+  "lines": 2
+ },
+ "https://github.com/crater-invoice/crater/blob/HEAD/config/crater.php": {
+  "fp": "a57fcd650a0baa93",
+  "lines": 7
  },
  "https://github.com/docker-mailserver/docker-mailserver/blob/master/docs/content/config/environment.md": {
   "fp": "f592c84a5baab023",
@@ -487,6 +559,14 @@
   "fp": "c5230de7f5be144c",
   "lines": 73
  },
+ "https://github.com/eikek/docspell/blob/HEAD/modules/joex/src/main/resources/reference.conf": {
+  "fp": "6ff67fae3a6e7d73",
+  "lines": 9
+ },
+ "https://github.com/eikek/docspell/blob/HEAD/modules/joex/src/main/scala/docspell/joex/updatecheck/UpdateCheck.scala": {
+  "fp": "c9d5786a6f509881",
+  "lines": 9
+ },
  "https://github.com/homarr-labs/homarr/blob/dev/packages/analytics/src/client.ts": {
   "fp": "f96f08e18da52aab",
   "lines": 1
@@ -502,6 +582,14 @@
  "https://github.com/jupyterhub/jupyterhub/blob/main/docs/source/reference/event-logging.md": {
   "fp": "c24f719483d1a074",
   "lines": 2
+ },
+ "https://github.com/karlomikus/bar-assistant/blob/develop/app/Http/Controllers/ServerController.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/karlomikus/bar-assistant/blob/develop/app/Services/VersionCheckService.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
  },
  "https://github.com/mailcow/mailcow-dockerized/blob/master/data/web/inc/ajax/update_check.php": {
   "fp": "26efbb199f0990a8",
@@ -535,9 +623,41 @@
   "fp": "e1aea7e0649d8a05",
   "lines": 9
  },
+ "https://github.com/ngoduykhanh/wireguard-ui/blob/HEAD/templates/about.html": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/nilsteampassnet/TeamPass/blob/HEAD/app/sources/main.functions.php": {
+  "fp": "933b3c81b0d3b6e0",
+  "lines": 57
+ },
+ "https://github.com/nilsteampassnet/TeamPass/blob/HEAD/app/sources/main.queries.php": {
+  "fp": "35435c9077fdf3d5",
+  "lines": 27
+ },
+ "https://github.com/nilsteampassnet/TeamPass/blob/HEAD/public/install/install-steps/run.step5.php": {
+  "fp": "120e74502ea4a0ae",
+  "lines": 18
+ },
  "https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py": {
   "fp": "30cc9e574a6ff17d",
   "lines": 6
+ },
+ "https://github.com/opencloud-eu/opencloud/blob/HEAD/services/frontend/pkg/config/config.go": {
+  "fp": "ab711e58bdb0edf8",
+  "lines": 9
+ },
+ "https://github.com/opencloud-eu/opencloud/blob/HEAD/services/frontend/pkg/config/defaults/defaultconfig.go": {
+  "fp": "5762e5ab60555d7c",
+  "lines": 1
+ },
+ "https://github.com/opencloud-eu/opencloud/blob/HEAD/services/proxy/pkg/config/csp.yaml": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/opencloud-eu/web/blob/HEAD/packages/web-runtime/src/container/bootstrap.ts": {
+  "fp": "331b36598d46b238",
+  "lines": 8
  },
  "https://github.com/openreplay/openreplay/blob/main/api/chalicelib/core/telemetry.py": {
   "fp": "f28d70b4b00d9981",
@@ -599,6 +719,18 @@
   "fp": "e3b0c44298fc1c14",
   "lines": 0
  },
+ "https://github.com/saleor/saleor/blob/main/saleor/asgi/__init__.py": {
+  "fp": "1b9f51dd07f8d9e0",
+  "lines": 7
+ },
+ "https://github.com/saleor/saleor/blob/main/saleor/asgi/usage_telemetry.py": {
+  "fp": "d9ac80b4061e4ac3",
+  "lines": 44
+ },
+ "https://github.com/saleor/saleor/blob/main/saleor/settings.py": {
+  "fp": "6792bab219f66e84",
+  "lines": 39
+ },
  "https://github.com/shopware/shopware/blob/trunk/src/Core/Framework/Resources/config/packages/shopware.yaml": {
   "fp": "d20f9aec51d8caea",
   "lines": 16
@@ -618,6 +750,18 @@
  "https://github.com/shopware/shopware/blob/trunk/src/Core/System/UsageData/Services/EntityDispatchService.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/silverbulletmd/silverbullet/blob/main/Dockerfile": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Server/Configuration.md": {
+  "fp": "003b3c9692b9dcef",
+  "lines": 6
+ },
+ "https://github.com/silverbulletmd/silverbullet/blob/main/server/src/update_check.rs": {
+  "fp": "96ad3cd5070d6cc5",
+  "lines": 15
  },
  "https://github.com/solidtime-io/solidtime/blob/main/app/Console/Commands/SelfHost/SelfHostCheckForUpdateCommand.php": {
   "fp": "e3b0c44298fc1c14",
@@ -750,6 +894,22 @@
  "https://github.com/umami-software/umami/blob/master/src/store/version.ts": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
+ },
+ "https://github.com/vendure-ecommerce/vendure/blob/HEAD/packages/core/src/telemetry/collectors/installation-id.collector.ts": {
+  "fp": "2fa38a32f19fbd21",
+  "lines": 3
+ },
+ "https://github.com/vendure-ecommerce/vendure/blob/HEAD/packages/core/src/telemetry/helpers/is-telemetry-disabled.helper.ts": {
+  "fp": "1c59f7f0f18beaeb",
+  "lines": 4
+ },
+ "https://github.com/vendure-ecommerce/vendure/blob/HEAD/packages/core/src/telemetry/telemetry.service.ts": {
+  "fp": "6b1d4f6e96edd1da",
+  "lines": 30
+ },
+ "https://github.com/vendure-ecommerce/vendure/blob/HEAD/packages/core/src/telemetry/telemetry.types.ts": {
+  "fp": "67eb1dfa183480bb",
+  "lines": 21
  },
  "https://github.com/zoriya/Kyoo/blob/master/.env.example": {
   "fp": "a4fba0367fdae44b",
@@ -3332,7 +3492,7 @@
   "lines": 17
  },
  "https://www.ory.com/docs/ecosystem/sqa": {
-  "fp": "971a5e48852e90e9",
+  "fp": "4454f61b56c656a4",
   "lines": 19
  },
  "https://www.windmill.dev/docs/advanced/instance_settings": {

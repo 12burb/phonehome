@@ -8,8 +8,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Alanguagetool-org%2Flanguagetool+telemetry+OR+analytics+OR+api.github.com&type=code
 - https://github.com/search?q=repo%3Alanguagetool-org%2Flanguagetool+telemetry&type=code
+- https://github.com/search?q=repo%3Alanguagetool-org%2Flanguagetool+analytics&type=code
+- https://github.com/search?q=repo%3Alanguagetool-org%2Flanguagetool+api.github.com&type=code
 notes: No vendor telemetry, analytics or update check found; the TelemetryProvider is OpenTelemetry tracing that exports only
   to a collector you configure. Premium rules call languagetoolplus.com only with a configured API key. Code-search evidence,
-  not a network capture.
+  not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).

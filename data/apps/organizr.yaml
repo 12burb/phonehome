@@ -5,12 +5,25 @@ repo: https://github.com/causefx/Organizr
 images:
 - organizr/organizr
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/causefx/Organizr/blob/v2-master/api/classes/organizr.class.php
-- https://github.com/search?q=repo%3Acausefx%2FOrganizr+telemetry+OR+analytics&type=code
-- https://github.com/search?q=repo%3Acausefx%2FOrganizr+api.github.com&type=code
-notes: 'No telemetry, analytics or scheduled update check found. Outbound calls happen only on admin actions: the plugin/theme
-  marketplace fetches JSON and files from raw.githubusercontent.com/api.github.com, the sponsors page scrapes github.com/sponsors/causefx,
-  and ''Organizr SMTP'' settings are fetched from api.organizr.app when an admin requests them. Homepage widgets talk to the
-  services you configure. Code-search evidence, not a network capture.'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  - api.github.com
+  sends: 'Browser-side GETs from a logged-in admin''s browser: raw.githubusercontent.com/causefx/Organizr/<branch>/js/version.json,
+    and on Docker installs api.github.com/repos/causefx/Organizr/commits/<branch>; the server also refreshes the plugin marketplace
+    list from raw.githubusercontent.com'
+  frequency: each time an admin loads Organizr
+  optout:
+    ui:
+    - Settings > System Settings > Main > 'Check For Update' off (checkForUpdate)
+  sources:
+  - https://github.com/causefx/Organizr/blob/v2-master/js/functions.js
+  - https://github.com/causefx/Organizr/blob/v2-master/api/config/default.php
+  - https://github.com/causefx/Organizr/blob/v2-master/api/classes/organizr.class.php
+  block: false
+notes: 'Corrects an earlier ''clean'' entry that relied on a GitHub code-search query which returned no hits. No telemetry
+  or analytics found by a local grep. Other outbound calls happen only on admin actions: the plugin/theme marketplace (raw.githubusercontent.com/api.github.com),
+  the sponsors page (github.com/sponsors/causefx) and ''Organizr SMTP'' settings from api.organizr.app. Homepage widgets talk
+  to the services you configure. Source reading, not a network capture.'

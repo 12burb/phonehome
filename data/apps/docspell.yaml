@@ -6,9 +6,21 @@ images:
 - docspell/restserver
 - docspell/joex
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Aeikek%2Fdocspell+api.github.com+OR+telemetry+OR+analytics&type=code
-- https://github.com/search?q=repo%3Aeikek%2Fdocspell+telemetry&type=code
-notes: No telemetry, analytics or update check found. Optional integrations (SMTP, OIDC, fulltext/Solr, addons) are operator-configured.
-  Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  sends: GET https://api.github.com/repos/eikek/docspell/releases/latest from the joex component; a mail is sent to configured
+    recipients when a newer release exists
+  frequency: weekly (Sun 00:00 UTC) only when enabled
+  optout:
+    config:
+    - docspell.joex.update-check.enabled = false (the default)
+  sources:
+  - https://github.com/eikek/docspell/blob/HEAD/modules/joex/src/main/resources/reference.conf
+  - https://github.com/eikek/docspell/blob/HEAD/modules/joex/src/main/scala/docspell/joex/updatecheck/UpdateCheck.scala
+  block: false
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. The update-check
+  task is disabled by default. No vendor telemetry or analytics found by a local grep of the repository. Source reading, not
+  a network capture.

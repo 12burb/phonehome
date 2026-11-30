@@ -5,9 +5,25 @@ repo: https://github.com/InvoiceShelf/InvoiceShelf
 images:
 - invoiceshelf/invoiceshelf
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3AInvoiceShelf%2FInvoiceShelf+telemetry+OR+analytics+OR+api.github.com&type=code
-- https://github.com/search?q=repo%3AInvoiceShelf%2FInvoiceShelf+telemetry&type=code
-notes: No telemetry, analytics or update check found (the Crater-era craterapp.com calls are gone). Exchange-rate and payment
-  providers are contacted only when you configure them. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - invoiceshelf.com
+  block: false
+  sends: Hourly GET {base_url}/api/announcements?version=<installed version> to fetch project announcements shown in the app;
+    admin-triggered update checks GET /releases/update-check/<version>?channel=stable with a Referer of your instance URL
+    and an 'invoiceshelf' version header
+  frequency: announcements hourly (scheduler); update check when an admin opens Settings > Update or runs the update command
+  optout:
+    env:
+    - INVOICESHELF_ANNOUNCEMENTS_FEED=false (announcements); INVOICESHELF_BASE_URL=<your own mirror> redirects both
+  sources:
+  - https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/config/invoiceshelf.php
+  - https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/routes/console.php
+  - https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/app/Platform/Announcements/Application/AnnouncementFeed.php
+  - https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/app/Platform/Operations/Update/CallsReleaseServer.php
+  - https://github.com/InvoiceShelf/InvoiceShelf/blob/3.x/app/Platform/Operations/Update/Updater.php
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. invoiceshelf.com
+  is also the project website and marketplace, so it is not blocklisted. No vendor analytics found by a local grep; exchange-rate
+  and payment providers are contacted only when configured. Source reading, not a network capture.

@@ -7,7 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aowntracks%2Frecorder+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Aowntracks%2Frecorder+telemetry&type=code
 - https://github.com/search?q=repo%3Aowntracks%2Frecorder+analytics&type=code
+- https://github.com/search?q=repo%3Aowntracks%2Frecorder+api.github.com&type=code
 notes: No telemetry, analytics or update check found. Reverse geocoding uses the OpenCage key you configure (off without one);
   map tiles load in your browser from the tile server configured for the frontend. Code-search evidence, not a network capture.
+  Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).

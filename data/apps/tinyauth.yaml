@@ -7,7 +7,12 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+analytics+OR+telemetry+OR+DISABLE_ANALYTICS&type=code
-- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+api.github.com+OR+tinyauth.app+OR+plausible&type=code
+- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+analytics&type=code
+- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+telemetry&type=code
+- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+DISABLE_ANALYTICS&type=code
+- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+api.github.com&type=code
+- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+tinyauth.app&type=code
+- https://github.com/search?q=repo%3Asteveiliop56%2Ftinyauth+plausible&type=code
 notes: No telemetry, analytics or update check found. OAuth logins contact only the providers you configure (Google, GitHub,
-  generic OIDC). Code-search evidence, not a network capture.
+  generic OIDC). Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone
+  (src/localgrep.py).

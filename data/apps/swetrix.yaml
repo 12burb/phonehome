@@ -8,6 +8,10 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aswetrix%2Fswetrix+telemetry+OR+analytics.swetrix&type=code
-- https://github.com/search?q=repo%3Aswetrix%2Fswetrix+api.github.com+OR+telemetry&type=code
-notes: No vendor telemetry or update check found in the self-hosted API/frontend. Code-search evidence, not a network capture.
+- https://github.com/search?q=repo%3Aswetrix%2Fswetrix+telemetry&type=code
+- https://github.com/search?q=repo%3Aswetrix%2Fswetrix+analytics.swetrix&type=code
+- https://github.com/search?q=repo%3Aswetrix%2Fswetrix+api.github.com&type=code
+notes: No vendor telemetry or update check found in the self-hosted (community) API/frontend by a local grep of the repository.
+  Registration can query api.pwnedpasswords.com with the first 5 SHA-1 characters of the new password when the client requests
+  the leaked-password check; Google APIs are used only for the optional Search Console / GA4 import. Source reading, not a
+  network capture.

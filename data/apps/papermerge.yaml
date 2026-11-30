@@ -7,6 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Apapermerge%2Fpapermerge-core+telemetry+OR+analytics+OR+api.github.com&type=code
+- https://github.com/search?q=repo%3Apapermerge%2Fpapermerge-core+telemetry&type=code
+- https://github.com/search?q=repo%3Apapermerge%2Fpapermerge-core+analytics&type=code
 - https://github.com/search?q=repo%3Apapermerge%2Fpapermerge-core+api.github.com&type=code
-notes: No telemetry, analytics or update check found. Code-search evidence, not a network capture.
+notes: No telemetry, analytics or update check found. Code-search evidence, not a network capture. Re-verified on 2026-11-30
+  by a local grep of a shallow clone (src/localgrep.py).

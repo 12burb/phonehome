@@ -7,7 +7,13 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+telemetry+OR+api.github.com+OR+analytics.shynet&type=code
-- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+posthog+OR+sentry.io+OR+mixpanel+OR+plausible&type=code
+- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+telemetry&type=code
+- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+api.github.com&type=code
+- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+analytics.shynet&type=code
+- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+posthog&type=code
+- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+sentry.io&type=code
+- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+mixpanel&type=code
+- https://github.com/search?q=repo%3Amilesmcc%2Fshynet+plausible&type=code
 notes: No vendor telemetry or update check found. The optional MaxMind GeoIP database is downloaded only if you configure
-  a licence key. Code-search evidence, not a network capture.
+  a licence key. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone
+  (src/localgrep.py).

@@ -7,6 +7,11 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Aelecterious%2FAckee+telemetry+OR+api.github.com&type=code
-- https://github.com/search?q=repo%3Aelecterious%2FAckee+posthog+OR+sentry.io+OR+mixpanel+OR+plausible&type=code
-notes: No vendor telemetry or update check found. Code-search evidence, not a network capture.
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+telemetry&type=code
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+api.github.com&type=code
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+posthog&type=code
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+sentry.io&type=code
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+mixpanel&type=code
+- https://github.com/search?q=repo%3Aelecterious%2FAckee+plausible&type=code
+notes: No vendor telemetry or update check found. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by
+  a local grep of a shallow clone (src/localgrep.py).

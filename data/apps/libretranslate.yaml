@@ -7,7 +7,9 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3ALibreTranslate%2FLibreTranslate+telemetry+OR+analytics+OR+api.github.com&type=code
 - https://github.com/search?q=repo%3ALibreTranslate%2FLibreTranslate+telemetry&type=code
+- https://github.com/search?q=repo%3ALibreTranslate%2FLibreTranslate+analytics&type=code
+- https://github.com/search?q=repo%3ALibreTranslate%2FLibreTranslate+api.github.com&type=code
 notes: No telemetry, analytics or update check found. Language models are downloaded from the Argos Open Tech package index
   at first start/update (--update-models), which is the only outbound traffic. Code-search evidence, not a network capture.
+  Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).

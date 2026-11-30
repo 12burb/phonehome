@@ -6,11 +6,23 @@ images:
 - opencloudeu/opencloud
 - opencloudeu/opencloud-rolling
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Aopencloud-eu%2Fopencloud+analytics&type=code
-- https://github.com/search?q=repo%3Aopencloud-eu%2Fopencloud+api.github.com&type=code
-- https://github.com/search?q=repo%3Aopencloud-eu%2Fopencloud+update.opencloud.eu+OR+check_for_updates+OR+CHECK_FOR_UPDATES&type=code
-notes: Fork of ownCloud Infinite Scale. No vendor telemetry, analytics or runtime update check found; 'telemetry' hits are
-  operator-configured OpenTelemetry tracing. The bare-metal install script queries api.github.com for the latest release when
-  you run it. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - update.opencloud.eu
+  sends: Browser-side GET https://update.opencloud.eu/server.json with server=<SHA-256 hash of your server URL>, edition and
+    product version (plus the browser's IP and User-Agent)
+  frequency: when the web client starts in a browser, if the server advertises the check-for-updates capability
+  optout:
+    env:
+    - FRONTEND_CHECK_FOR_UPDATES=false
+  sources:
+  - https://github.com/opencloud-eu/opencloud/blob/HEAD/services/frontend/pkg/config/config.go
+  - https://github.com/opencloud-eu/opencloud/blob/HEAD/services/frontend/pkg/config/defaults/defaultconfig.go
+  - https://github.com/opencloud-eu/web/blob/HEAD/packages/web-runtime/src/container/bootstrap.ts
+  - https://github.com/opencloud-eu/opencloud/blob/HEAD/services/proxy/pkg/config/csp.yaml
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. Fork of ownCloud
+  Infinite Scale. The request is made by the user's browser, not the server, so a server-side firewall rule does not stop
+  it. 'telemetry' hits are operator-configured OpenTelemetry tracing. The bare-metal install script queries api.github.com
+  when you run it. Source reading, not a network capture.

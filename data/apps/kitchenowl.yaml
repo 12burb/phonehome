@@ -8,6 +8,9 @@ verified: '2026-11-30'
 calls: []
 sources:
 - https://github.com/search?q=repo%3ATomBursch%2Fkitchenowl+telemetry&type=code
-- https://github.com/search?q=repo%3ATomBursch%2Fkitchenowl+api.github.com+OR+analytics+OR+sentry&type=code
+- https://github.com/search?q=repo%3ATomBursch%2Fkitchenowl+api.github.com&type=code
+- https://github.com/search?q=repo%3ATomBursch%2Fkitchenowl+analytics&type=code
+- https://github.com/search?q=repo%3ATomBursch%2Fkitchenowl+sentry&type=code
 notes: No telemetry, analytics or update check found in the backend. Recipe scraping fetches only the URLs you paste; OIDC
-  login contacts the issuer you configure. Code-search evidence, not a network capture.
+  login contacts the issuer you configure. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local
+  grep of a shallow clone (src/localgrep.py).

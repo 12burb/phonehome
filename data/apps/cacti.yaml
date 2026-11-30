@@ -6,7 +6,8 @@ images: []
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3ACacti%2Fcacti+api.github.com+OR+telemetry+OR+analytics&type=code
+- https://github.com/search?q=repo%3ACacti%2Fcacti+api.github.com&type=code
 - https://github.com/search?q=repo%3ACacti%2Fcacti+telemetry&type=code
+- https://github.com/search?q=repo%3ACacti%2Fcacti+analytics&type=code
 notes: No telemetry, analytics or update check found. Cacti polls only the devices you configure (SNMP/scripts). Code-search
-  evidence, not a network capture.
+  evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).

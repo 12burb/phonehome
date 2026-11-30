@@ -9,6 +9,10 @@ verified: '2026-11-30'
 calls: []
 sources:
 - https://github.com/search?q=repo%3Aseanmorley15%2FAdventureLog+telemetry&type=code
-- https://github.com/search?q=repo%3Aseanmorley15%2FAdventureLog+api.github.com+OR+umami+OR+plausible+OR+sentry&type=code
+- https://github.com/search?q=repo%3Aseanmorley15%2FAdventureLog+api.github.com&type=code
+- https://github.com/search?q=repo%3Aseanmorley15%2FAdventureLog+umami&type=code
+- https://github.com/search?q=repo%3Aseanmorley15%2FAdventureLog+plausible&type=code
+- https://github.com/search?q=repo%3Aseanmorley15%2FAdventureLog+sentry&type=code
 notes: No telemetry, analytics or update check found. Map tiles, geocoding and the Wikipedia/Overpass/Immich integrations
-  contact the providers you configure or enable. Code-search evidence, not a network capture.
+  contact the providers you configure or enable. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by
+  a local grep of a shallow clone (src/localgrep.py).

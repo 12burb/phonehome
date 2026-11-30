@@ -7,7 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3Acaronc%2Fapprise-api+telemetry+OR+analytics+OR+api.github.com&type=code
 - https://github.com/search?q=repo%3Acaronc%2Fapprise-api+telemetry&type=code
+- https://github.com/search?q=repo%3Acaronc%2Fapprise-api+analytics&type=code
+- https://github.com/search?q=repo%3Acaronc%2Fapprise-api+api.github.com&type=code
 notes: No telemetry or update check found; it sends only to the notification services in the URLs you configure. Code-search
-  evidence, not a network capture.
+  evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).

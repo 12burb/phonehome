@@ -5,9 +5,23 @@ repo: https://github.com/silverbulletmd/silverbullet
 images:
 - ghcr.io/silverbulletmd/silverbullet
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Asilverbulletmd%2Fsilverbullet+telemetry+OR+analytics+OR+api.github.com&type=code
-- https://github.com/search?q=repo%3Asilverbulletmd%2Fsilverbullet+api.github.com&type=code
-notes: No telemetry, analytics or update check found. The only GitHub API references are in the optional Github library/auth
-  helpers you invoke from your own scripts. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - silverbullet.md
+  block: false
+  sends: GET /api/server/update-check with query v=<version>, os, arch, kind (docker/binary) and User-Agent SilverBullet-Server/<version>,
+    plus the server IP; the answer (newer version, security advisories) is shown in the dashboard
+  frequency: first check 1-5 minutes after start, then every 22-26 hours (random jitter)
+  optout:
+    env:
+    - SB_UPDATE_CHECK=0
+  sources:
+  - https://github.com/silverbulletmd/silverbullet/blob/main/server/src/update_check.rs
+  - https://github.com/silverbulletmd/silverbullet/blob/main/docs/Administration/Server/Configuration.md
+  - https://github.com/silverbulletmd/silverbullet/blob/main/Dockerfile
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. SB_UPDATE_CHECK_URL
+  can point the check elsewhere. silverbullet.md is also the project website, so it is not blocklisted. No other telemetry
+  found by a local grep of the repository; GitHub API references are in optional library/auth helpers. Source reading, not
+  a network capture.

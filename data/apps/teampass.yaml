@@ -5,10 +5,23 @@ repo: https://github.com/nilsteampassnet/TeamPass
 images:
 - teampass/teampass
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Anilsteampassnet%2FTeamPass+api.github.com+OR+telemetry+OR+analytics&type=code
-- https://github.com/search?q=repo%3Anilsteampassnet%2FTeamPass+telemetry&type=code
-notes: No telemetry, analytics or update check found; the only 'telemetry' matches are in the vendored Composer library (used
-  for CLI dependency installs, not by TeamPass at runtime). LDAP, SMTP and Duo contact only servers you configure. Code-search
-  evidence, not a network capture.
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - teampass.pw
+  sends: 'Only if an admin enables ''Send usage statistics'': a row inserted directly into the author''s MySQL database at
+    teampass.pw:3306 (credentials embedded in source) with the server IP address, timestamp and the selected statistics items
+    (user/item/folder counts, admin/manager counts, languages, countries derived from user IPs, MySQL/PHP versions, enabled
+    features)'
+  frequency: when enabled, during user sessions, gated by the stored send_stats_time (the UI describes it as monthly)
+  optout:
+    ui:
+    - Leave Administration > Statistics > 'Send usage statistics' off (default send_stats=0)
+  sources:
+  - https://github.com/nilsteampassnet/TeamPass/blob/HEAD/app/sources/main.queries.php
+  - https://github.com/nilsteampassnet/TeamPass/blob/HEAD/app/sources/main.functions.php
+  - https://github.com/nilsteampassnet/TeamPass/blob/HEAD/public/install/install-steps/run.step5.php
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. The admin 'check
+  for update' helper queries api.github.com when used. No default-on telemetry found by a local grep. Source reading, not
+  a network capture.

@@ -5,9 +5,21 @@ repo: https://github.com/karlomikus/bar-assistant
 images:
 - barassistant/server
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Akarlomikus%2Fbar-assistant+api.github.com+OR+telemetry+OR+analytics&type=code
-- https://github.com/search?q=repo%3Akarlomikus%2Fbar-assistant+telemetry&type=code
-notes: No telemetry, analytics or update check found. Ingredient/cocktail imports and image scraping contact only the URLs
-  you submit; Meilisearch is a self-hosted dependency. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  sends: Server-side GET https://api.github.com/repos/karlomikus/bar-assistant/releases/latest (no instance data beyond the
+    server IP and default HTTP client User-Agent)
+  frequency: when a client calls GET /api/server/version; result cached 1 hour (15 minutes after a failure)
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/karlomikus/bar-assistant/blob/develop/app/Services/VersionCheckService.php
+  - https://github.com/karlomikus/bar-assistant/blob/develop/app/Http/Controllers/ServerController.php
+  block: false
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. No switch for the
+  version check was found. No other telemetry or analytics found by a local grep; Sentry is configured only if you set a DSN.
+  Ingredient/cocktail imports and image scraping contact only the URLs you submit. Source reading, not a network capture.

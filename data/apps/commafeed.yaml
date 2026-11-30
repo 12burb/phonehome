@@ -7,7 +7,8 @@ images:
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/search?q=repo%3AAthou%2Fcommafeed+api.github.com+OR+telemetry+OR+analytics&type=code
+- https://github.com/search?q=repo%3AAthou%2Fcommafeed+api.github.com&type=code
 - https://github.com/search?q=repo%3AAthou%2Fcommafeed+telemetry&type=code
+- https://github.com/search?q=repo%3AAthou%2Fcommafeed+analytics&type=code
 notes: No telemetry, analytics or update check found. The server fetches only the feeds you subscribe to and favicons for
-  those feeds. Code-search evidence, not a network capture.
+  those feeds. Code-search evidence, not a network capture. Re-verified on 2026-11-30 by a local grep of a shallow clone (src/localgrep.py).

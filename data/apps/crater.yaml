@@ -5,9 +5,23 @@ repo: https://github.com/crater-invoice/crater
 images:
 - craterapp/crater
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Acrater-invoice%2Fcrater+craterapp.com+OR+telemetry+OR+analytics&type=code
-- https://github.com/search?q=repo%3Acrater-invoice%2Fcrater+api.github.com&type=code
-notes: No telemetry, analytics or update check found in the current repository; the project is unmaintained (see InvoiceShelf).
-  Exchange-rate and payment providers are contacted only when configured. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - craterapp.com
+  block: false
+  sends: GET /downloads/check/latest/<installed version>?type=update (TLS verification disabled in the client) when an admin
+    clicks 'Check for updates' or runs the update command
+  frequency: manual, admin-triggered only
+  optout:
+    ui:
+    - Do not use Settings > Update App
+  sources:
+  - https://github.com/crater-invoice/crater/blob/HEAD/app/Space/Updater.php
+  - https://github.com/crater-invoice/crater/blob/HEAD/app/Space/SiteApi.php
+  - https://github.com/crater-invoice/crater/blob/HEAD/config/crater.php
+  - https://github.com/crater-invoice/crater/blob/HEAD/app/Http/Controllers/V1/Admin/Update/CheckVersionController.php
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. The project is
+  unmaintained (see InvoiceShelf). No scheduled update check, telemetry or analytics found by a local grep. Exchange-rate
+  and payment providers are contacted only when configured. Source reading, not a network capture.

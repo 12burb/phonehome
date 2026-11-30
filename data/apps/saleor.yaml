@@ -5,10 +5,22 @@ repo: https://github.com/saleor/saleor
 images:
 - ghcr.io/saleor/saleor
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Asaleor%2Fsaleor+telemetry+OR+analytics&type=code
-- https://github.com/search?q=repo%3Asaleor%2Fsaleor+api.github.com&type=code
-notes: No vendor telemetry, analytics or update check found in the core API. OpenTelemetry and Sentry export only to endpoints/DSNs
-  you configure; payment and shipping apps contact their own providers. The Saleor Cloud dashboard/apps are separate. Code-search
-  evidence, not a network capture.
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - usage-telemetry.saleor.io
+  sends: 'JSON POST with a persistent instance_id, Saleor and Python versions, is_debug/is_local, and usage counts: products,
+    attributes (by type/entity/input type), pages/models, channels, currencies, installed Saleor apps and app_count'
+  frequency: at ASGI start-up, at most once per day (SEND_USAGE_TELEMETRY_AFTER_TIMEDELTA, default '1 day')
+  optout:
+    env:
+    - SEND_USAGE_TELEMETRY=False
+  sources:
+  - https://github.com/saleor/saleor/blob/main/saleor/asgi/usage_telemetry.py
+  - https://github.com/saleor/saleor/blob/main/saleor/asgi/__init__.py
+  - https://github.com/saleor/saleor/blob/main/saleor/settings.py
+  - https://docs.saleor.io/setup/usage-telemetry
+notes: Corrects an earlier 'clean' entry that relied on a GitHub code-search query which returned no hits. OpenTelemetry and
+  Sentry export only to endpoints/DSNs you configure; payment and shipping apps contact their own providers. Source reading,
+  not a network capture.
