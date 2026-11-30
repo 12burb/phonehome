@@ -13,7 +13,7 @@ calls:
   sends: 'When log.telemetry is enabled, every HTTP request is batched and POSTed to downloads.filestash.app/event as JSON:
     host, method, request path, status, scheme, client User-Agent, client IP, referer, response time, Filestash version, storage
     backend, share id, license, session id, request id'
-  frequency: periodic batch flush (ticker in telemetry.go)
+  frequency: batched and flushed every 10 seconds while enabled (goroutine in middleware/index.go)
   optout:
     ui: Admin console > Settings > log > telemetry (boolean, default false)
     config:
@@ -21,6 +21,7 @@ calls:
   sources:
   - https://raw.githubusercontent.com/mickael-kerjean/filestash/master/server/pkg/middleware/telemetry.go
   - https://raw.githubusercontent.com/mickael-kerjean/filestash/master/server/pkg/config/config.go
+  - https://raw.githubusercontent.com/mickael-kerjean/filestash/master/server/pkg/middleware/index.go
 notes: 'Off by default (config.go FormElement telemetry Default: false). If enabled it ships per-request access-log data including
   client IPs, despite the setting''s ''won''t share anything with any third party'' wording. Findings are from source reading,
   not a packet capture.'
