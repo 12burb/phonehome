@@ -171,6 +171,50 @@
   "fp": "4396996f49a715f3",
   "lines": 7
  },
+ "https://github.com/LycheeOrg/Lychee/blob/master/app/Actions/InstallUpdate/CheckUpdateAvailability.php": {
+  "fp": "a530b0e228017b5c",
+  "lines": 2
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/app/Metadata/Json/AdvisoriesRequest.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/app/Metadata/Json/CompareRequest.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/app/Metadata/Json/ExternalRequestFunctions.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/app/Metadata/Json/UpdateRequest.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/app/Services/SecurityAdvisoriesService.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/config/features.php": {
+  "fp": "99f2a1d5c465b534",
+  "lines": 19
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/config/urls.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/database/migrations/2019_09_28_171753_config_fix.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/database/migrations/2019_10_11_093442_config_check_update_every.php": {
+  "fp": "e3b0c44298fc1c14",
+  "lines": 0
+ },
+ "https://github.com/LycheeOrg/Lychee/blob/master/docs/specs/4-architecture/features/032-security-advisories/spec.md": {
+  "fp": "c884767df30bbf5a",
+  "lines": 6
+ },
  "https://github.com/Piwigo/Piwigo/blob/master/admin/include/updates.class.php": {
   "fp": "e3b0c44298fc1c14",
   "lines": 0
@@ -2904,8 +2948,8 @@
   "lines": 25
  },
  "https://trigger.dev/docs/self-hosting/docker": {
-  "fp": "04c8fb2919be6add",
-  "lines": 11
+  "fp": "7d690b7f2e1c3a26",
+  "lines": 8
  },
  "https://weaviate.io/developers/weaviate/config-refs/env-vars": {
   "fp": "8c5c816d2b347a61",
