@@ -1,0 +1,12 @@
+id: yamtrack
+name: Yamtrack
+category: Media
+repo: https://github.com/FuzzyGrim/Yamtrack
+images:
+- ghcr.io/fuzzygrim/yamtrack
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/FuzzyGrim/Yamtrack/blob/HEAD/src/config/settings.py
+notes: No telemetry, analytics or update check found; metadata comes from the providers you configure. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

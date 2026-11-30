@@ -91,3 +91,4 @@
 - new6 batch: Pritunl (hourly notification + public-IP calls to app*.pritunl.com), Keila (daily GitHub check), Davis (opt-in check); clean: chisel, frp, GoatCounter, maddy, MailHog, Mailtrain, Nebula, Offen, rathole, sish, ztncui.
 - new7 batch: OpenCTI (6-hourly OTLP usage metrics to telemetry.filigran.io, on), UVdesk (installer posts admin name/email/domain), umbrelOS (device id in update check), MISP (GitHub checks on admin pages), Webmin (scheduled check off by default); clean: gvmd, Suricata, Zeek, Oxidized, YunoHost.
 - new8 batch: Maintainerr (weekly telemetry on for new installs), Gluetun (GitHub version check via tunnel), LazyLibrarian, jfa-go; clean: cross-seed, Doplarr, Recyclarr, Requestrr, Unpackerr. Skipped nzbhydra2 (default branch has no code).
+- new9 batch: Ryot (vendor Umami baked into the image, DISABLE_TELEMETRY), Koillection admin-page GitHub check; clean: Petio, MediaTracker, Yamtrack.

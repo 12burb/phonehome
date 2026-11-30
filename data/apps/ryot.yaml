@@ -1,0 +1,29 @@
+id: ryot
+name: Ryot
+category: Media
+repo: https://github.com/IgnisDa/ryot
+images:
+- ignisda/ryot
+- ghcr.io/ignisda/ryot
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - umami.diptesh.me
+  sends: Every browser session loads the vendor's Umami script (website id 5ecd6915-...) and reports page views plus product
+    events (e.g. 'Update Progress', 'Post Review' with the media title, Pro status, version); the visitor's IP/user agent
+    reach the vendor's Umami instance
+  frequency: every page view and tracked event
+  optout:
+    env:
+    - DISABLE_TELEMETRY=true
+  sources:
+  - https://github.com/IgnisDa/ryot/blob/HEAD/Dockerfile
+  - https://github.com/IgnisDa/ryot/blob/HEAD/apps/frontend/app/routes/_dashboard.tsx
+  - https://github.com/IgnisDa/ryot/blob/HEAD/apps/frontend/app/lib/shared/hooks/index.ts
+  - https://github.com/IgnisDa/ryot/blob/HEAD/apps/docs/src/index.md
+  - https://github.com/IgnisDa/ryot/blob/HEAD/apps/docs/src/configuration.md
+notes: The official Docker image bakes the vendor Umami URL and website id into the environment; unsetting FRONTEND_UMAMI_SCRIPT_URL/WEBSITE_ID
+  also stops it. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.
