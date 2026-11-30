@@ -1,0 +1,21 @@
+id: basic-memory
+name: Basic Memory
+category: AI
+repo: https://github.com/basicmachines-co/basic-memory
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api-gateway.umami.dev
+  block: false
+  sends: Anonymous CLI usage events to the vendor's Umami Cloud site
+  frequency: per CLI command
+  optout:
+    env:
+    - BASIC_MEMORY_NO_PROMOS=1
+  sources:
+  - https://github.com/basicmachines-co/basic-memory/blob/HEAD/src/basic_memory/cli/analytics.py
+notes: CLI/MCP tool; the server component has no telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

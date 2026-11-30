@@ -1,0 +1,11 @@
+id: dockhand
+name: Dockhand
+category: Docker
+repo: https://github.com/Finsys/dockhand
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Finsys/dockhand/blob/HEAD/server.js
+notes: Licence states no telemetry; none found. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

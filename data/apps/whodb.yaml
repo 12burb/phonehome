@@ -1,0 +1,11 @@
+id: whodb
+name: WhoDB
+category: Database
+repo: https://github.com/clidey/whodb
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/clidey/whodb/blob/HEAD/cli/go.mod
+notes: GitHub API only in build/desktop updater. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

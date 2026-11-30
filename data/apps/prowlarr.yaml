@@ -1,0 +1,37 @@
+id: prowlarr
+name: Prowlarr
+category: Media
+repo: https://github.com/Prowlarr/Prowlarr
+images:
+- linuxserver/prowlarr
+- ghcr.io/hotio/prowlarr
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - sentry.servarr.com
+  sends: Exceptions and error logs with the built-in Sentry DSN, filtered when Analytics is off
+  frequency: on error
+  optout:
+    ui:
+    - Settings > General > Analytics > Send Anonymous Usage Data off
+    config:
+    - <AnalyticsEnabled>False</AnalyticsEnabled> in config.xml
+  sources:
+  - https://github.com/Prowlarr/Prowlarr/blob/HEAD/src/NzbDrone.Common/Instrumentation/NzbDroneLogger.cs
+  - https://github.com/Prowlarr/Prowlarr/blob/HEAD/src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs
+  - https://github.com/Prowlarr/Prowlarr/blob/HEAD/src/NzbDrone.Core/Configuration/ConfigFileProvider.cs
+- type: update_check
+  default: 'on'
+  destinations:
+  - prowlarr.servarr.com
+  sends: Update and indexer-definition requests to the vendor services API (version, OS, branch)
+  frequency: every 6 hours and on demand
+  optout:
+    config:
+    - none for the services API
+  sources:
+  - https://github.com/Prowlarr/Prowlarr/blob/HEAD/src/NzbDrone.Common/Cloud/ProwlarrCloudRequestBuilder.cs
+notes: AnalyticsEnabled defaults to true (ConfigFileProvider.cs); same pattern as Radarr/Lidarr. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

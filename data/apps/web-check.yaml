@@ -1,0 +1,13 @@
+id: web-check
+name: Web-Check
+category: Networking
+repo: https://github.com/lissy93/web-check
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/lissy93/web-check/blob/HEAD/src/layouts/MetaTags.astro
+- https://github.com/lissy93/web-check/blob/HEAD/.env.sample
+notes: Plausible hit counter (no-track.as93.net) loads only when ENABLE_ANALYTICS is set. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

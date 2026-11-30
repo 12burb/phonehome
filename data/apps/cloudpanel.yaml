@@ -1,0 +1,11 @@
+id: cloudpanel
+name: CloudPanel
+category: Server Panel
+repo: https://github.com/cloudpanel-io/cloudpanel-ce
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cloudpanel-io/cloudpanel-ce/blob/HEAD/README.md
+notes: Repo contains only the installer; core is closed. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

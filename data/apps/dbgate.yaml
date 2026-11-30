@@ -1,0 +1,25 @@
+id: dbgate
+name: DbGate
+category: Database
+repo: https://github.com/dbgate/dbgate
+images:
+- dbgate/dbgate
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - analytics.dbgate.cloud
+  sends: Usage analytics events after the consent modal is accepted (or USAGE_ANALYTICS=true)
+  frequency: per event after consent
+  optout:
+    env:
+    - USAGE_ANALYTICS=false
+    ui:
+    - Decline the usage-analytics consent modal
+  sources:
+  - https://github.com/dbgate/dbgate/blob/HEAD/packages/api/src/controllers/usageAnalytics.js
+  - https://github.com/dbgate/dbgate/blob/HEAD/packages/api/src/utility/usageAnalyticsPolicy.js
+  - https://github.com/dbgate/dbgate/blob/HEAD/packages/web/src/App.svelte
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

@@ -1,0 +1,22 @@
+id: ontime
+name: Ontime
+category: Events
+repo: https://github.com/cpvalente/ontime
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser-side GET of the latest release from the GitHub API (user's IP)
+  frequency: each app load
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/cpvalente/ontime/blob/HEAD/apps/client/src/common/api/external.ts
+  - https://github.com/cpvalente/ontime/blob/HEAD/apps/client/src/externals.ts
+notes: Sentry is configured only when a DSN is built in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

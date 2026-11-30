@@ -1,0 +1,11 @@
+id: lodestone
+name: Lodestone
+category: Gaming
+repo: https://github.com/Lodestone-Team/lodestone
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Lodestone-Team/lodestone/blob/HEAD/Cargo.toml
+notes: Modpack/Minecraft version lookups are the feature. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

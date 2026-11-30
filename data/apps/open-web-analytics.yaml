@@ -1,0 +1,11 @@
+id: open-web-analytics
+name: Open Web Analytics
+category: Analytics
+repo: https://github.com/Open-Web-Analytics/Open-Web-Analytics
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/HEAD/index.php
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: pulse
+name: Pulse
+category: Monitoring
+repo: https://github.com/rcourtman/Pulse
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rcourtman/Pulse/blob/HEAD/go.mod
+notes: license.pulserelay.pro is contacted only for Pulse Pro licences; GitHub release checks are admin-triggered. No telemetry
+  or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

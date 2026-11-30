@@ -1,0 +1,24 @@
+id: arcane
+name: Arcane
+category: Docker
+repo: https://github.com/getarcaneapp/arcane
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET the latest Arcane release from the GitHub API (server IP only)
+  frequency: periodic
+  optout:
+    ui:
+    - Settings > Update Check off
+    env:
+    - ARCANE_UPDATE_CHECK_ENABLED=false
+  sources:
+  - https://github.com/getarcaneapp/arcane/blob/HEAD/backend/internal/version/service.go
+  - https://github.com/getarcaneapp/arcane/blob/HEAD/backend/internal/settings/model.go
+notes: Internal 'telemetry' module is OpenTelemetry instrumentation. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

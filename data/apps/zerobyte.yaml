@@ -1,0 +1,22 @@
+id: zerobyte
+name: Zerobyte
+category: Backup
+repo: https://github.com/nicotsx/zerobyte
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET releases from the GitHub API (server IP only)
+  frequency: when the UI loads (cached 1h)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/nicotsx/zerobyte/blob/HEAD/app/server/modules/system/system.service.ts
+  - https://github.com/nicotsx/zerobyte/blob/HEAD/app/client/hooks/use-updates.ts
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

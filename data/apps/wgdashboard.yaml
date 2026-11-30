@@ -1,0 +1,21 @@
+id: wgdashboard
+name: WGDashboard
+category: VPN
+repo: https://github.com/WGDashboard/WGDashboard
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API when the dashboard asks (server IP only)
+  frequency: on dashboard load
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/WGDashboard/WGDashboard/blob/HEAD/src/dashboard.py
+notes: api.ipify.org is used for public-IP detection. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

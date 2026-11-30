@@ -1,0 +1,20 @@
+id: defguard
+name: Defguard
+category: VPN
+repo: https://github.com/DefGuard/defguard
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pkgs.defguard.net
+  sends: POST {product, client_version, operating_system} to the vendor update service
+  frequency: periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/DefGuard/defguard/blob/HEAD/crates/defguard_core/src/updates.rs
+notes: Licence renewal calls pkgs.defguard.net only for enterprise licences. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

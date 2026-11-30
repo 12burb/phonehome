@@ -1,0 +1,11 @@
+id: fireshare
+name: Fireshare
+category: Video
+repo: https://github.com/fireshare-app/fireshare
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/fireshare-app/fireshare/blob/HEAD/Dockerfile
+notes: ANALYTICS_TRACKING_SCRIPT is empty by default. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

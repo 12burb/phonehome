@@ -1,0 +1,11 @@
+id: neodb
+name: NeoDB
+category: Social
+repo: https://github.com/neodb-social/neodb
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/neodb-social/neodb/blob/HEAD/pyproject.toml
+notes: Sentry only with DSN. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

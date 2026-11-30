@@ -1,0 +1,20 @@
+id: ebook2audiobook
+name: ebook2audiobook
+category: Media
+repo: https://github.com/DrewThomasson/ebook2audiobook
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - rocmfix-data.onrender.com
+  sends: GPU/ROCm compatibility report (GPU, driver, ROCm version, benchmark) from the rocmfix helper after an opt-in prompt
+  frequency: per run when opted in
+  optout:
+    ui:
+    - Answer no at the rocmfix telemetry prompt
+  sources:
+  - https://github.com/DrewThomasson/ebook2audiobook/blob/HEAD/components/rocmfix.py
+notes: Only the AMD rocmfix helper has telemetry; the main app has none. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

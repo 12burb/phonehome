@@ -1,0 +1,21 @@
+id: endurain
+name: Endurain
+category: Fitness
+repo: https://github.com/endurain-project/endurain
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser-side GET of the latest release from the GitHub API (user's IP)
+  frequency: each app load
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/endurain-project/endurain/blob/HEAD/frontend/src/features/core/services/updateCheck.ts
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'
