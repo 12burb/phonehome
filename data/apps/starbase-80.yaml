@@ -1,0 +1,12 @@
+id: starbase-80
+name: Starbase 80
+category: Dashboard
+repo: https://github.com/notclickable-jordan/starbase-80
+images:
+- jordanroher/starbase-80
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/notclickable-jordan/starbase-80/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

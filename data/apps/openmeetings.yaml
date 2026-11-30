@@ -1,0 +1,11 @@
+id: openmeetings
+name: Apache OpenMeetings
+category: Communication
+repo: https://github.com/apache/openmeetings
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/apache/openmeetings/blob/HEAD/openmeetings-db/src/main/java/org/apache/openmeetings/db/dao/basic/ConfigurationDao.java
+notes: Google Analytics only when an admin sets the GA code. No telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

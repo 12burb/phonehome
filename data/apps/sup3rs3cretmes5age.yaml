@@ -1,0 +1,11 @@
+id: sup3rs3cretmes5age
+name: Sup3rS3cretMes5age
+category: Security
+repo: https://github.com/algolia/sup3rS3cretMes5age
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/algolia/sup3rS3cretMes5age/blob/HEAD/go.mod
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

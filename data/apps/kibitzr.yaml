@@ -1,0 +1,13 @@
+id: kibitzr
+name: Kibitzr
+category: Automation
+repo: https://github.com/kibitzr/kibitzr
+images:
+- kibitzr/kibitzr
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kibitzr/kibitzr/blob/HEAD/kibitzr/app.py
+- https://github.com/kibitzr/kibitzr/blob/HEAD/setup.py
+notes: GitHub release URLs appear only in documentation examples. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

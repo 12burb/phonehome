@@ -1,0 +1,13 @@
+id: hopp
+name: Hopp
+category: Communication
+repo: https://github.com/gethopp/hopp
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gethopp/hopp/blob/HEAD/backend/Dockerfile
+- https://github.com/gethopp/hopp/blob/HEAD/tauri/src/constants.ts
+notes: 'Backend: no telemetry or update check found. The desktop (Tauri) client contains PostHog and a GitHub release check.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.'

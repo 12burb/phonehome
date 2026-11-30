@@ -1,0 +1,11 @@
+id: reader
+name: reader (lemon24)
+category: RSS
+repo: https://github.com/lemon24/reader
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/lemon24/reader/blob/HEAD/pyproject.toml
+notes: Feed fetching is the app's purpose. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
