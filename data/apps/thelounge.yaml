@@ -5,9 +5,22 @@ repo: https://github.com/thelounge/thelounge
 images:
 - thelounge/thelounge
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Athelounge%2Fthelounge+telemetry&type=code
-- https://github.com/search?q=repo%3Athelounge%2Fthelounge+analytics&type=code
-notes: No telemetry, analytics or update pings found. Link previews fetch the URLs pasted in chat (prefetch setting) and connect
-  to the IRC networks you add. Code-search evidence, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Server-side GET https://api.github.com/repos/thelounge/thelounge/releases with a User-Agent naming The Lounge (server
+    IP only)
+  frequency: at server start, then every 24 hours plus up to ~3 hours of jitter until an update is found; also when a client
+    opens the changelog (cached 15 minutes)
+  optout:
+    ui:
+    - No switch found
+  sources:
+  - https://github.com/thelounge/thelounge/blob/HEAD/server/plugins/changelog.ts
+  - https://github.com/thelounge/thelounge/blob/HEAD/server/server.ts
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. Opening the changelog also checks
+  installed packages for newer versions. No telemetry or analytics found. Link previews fetch the URLs pasted in chat (prefetch
+  setting). Source reading, not a network capture.

@@ -4,9 +4,21 @@ category: Read-it-later
 repo: https://github.com/wallabag/wallabag
 images:
 - wallabag/wallabag
-verified: '2026-11-20'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Awallabag%2Fwallabag+telemetry&type=code
-- https://github.com/search?q=repo%3Awallabag%2Fwallabag+analytics&type=code
-notes: No telemetry code found.
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - wallabag.org
+  block: false
+  sends: Server-side GET https://wallabag.org/releases.json (server IP only)
+  frequency: when a super admin loads a page; cached 24 hours (1 hour after a failure)
+  optout:
+    env:
+    - WALLABAG_UPDATE_CHECK=0
+  sources:
+  - https://github.com/wallabag/wallabag/blob/HEAD/src/Helper/UpdateChecker.php
+  - https://github.com/wallabag/wallabag/blob/HEAD/src/Twig/UpdateExtension.php
+  - https://github.com/wallabag/wallabag/blob/HEAD/.env
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Article
+  fetching contacts the sites you save. Source reading, not a network capture.

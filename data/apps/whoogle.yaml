@@ -5,9 +5,20 @@ repo: https://github.com/benbusby/whoogle-search
 images:
 - benbusby/whoogle-search
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/search?q=repo%3Abenbusby%2Fwhoogle-search+analytics&type=code
-- https://github.com/search?q=repo%3Abenbusby%2Fwhoogle-search+telemetry&type=code
-notes: No telemetry or analytics found; the instance proxies your searches to Google, which is its purpose. Code-search evidence,
-  not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Server-side GET https://github.com/benbusby/whoogle-search/releases (HTML page, server IP only)
+  frequency: on the first request after start and then at most once every 24 hours
+  optout:
+    env:
+    - WHOOGLE_UPDATE_CHECK=0
+  sources:
+  - https://github.com/benbusby/whoogle-search/blob/HEAD/app/routes.py
+  - https://github.com/benbusby/whoogle-search/blob/HEAD/app/__init__.py
+  - https://github.com/benbusby/whoogle-search/blob/HEAD/app/utils/misc.py
+notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry or analytics found;
+  the instance proxies your searches to Google, which is its purpose. Source reading, not a network capture.
