@@ -1,0 +1,11 @@
+id: better-chatbot
+name: better-chatbot
+category: Self-hosted
+repo: https://github.com/keinsaasforever/better-chatbot
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/keinsaasforever/better-chatbot/blob/HEAD/package.json
+notes: Analytics are operator-keyed. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

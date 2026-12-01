@@ -1,0 +1,21 @@
+id: ems-esp32
+name: EMS-ESP32
+category: IoT
+repo: https://github.com/emsesp/EMS-ESP32
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET release metadata (IP only)
+  frequency: when the Version settings page is opened
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/emsesp/EMS-ESP32/blob/HEAD/interface/src/app/settings/Version.tsx
+notes: Firmware web UI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

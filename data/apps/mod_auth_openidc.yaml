@@ -1,0 +1,11 @@
+id: mod_auth_openidc
+name: mod_auth_openidc
+category: Self-hosted
+repo: https://github.com/OpenIDC/mod_auth_openidc
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/OpenIDC/mod_auth_openidc/blob/HEAD/configure.ac
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

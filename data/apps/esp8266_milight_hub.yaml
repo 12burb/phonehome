@@ -1,0 +1,11 @@
+id: esp8266_milight_hub
+name: esp8266_milight_hub
+category: Self-hosted
+repo: https://github.com/sidoh/esp8266_milight_hub
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sidoh/esp8266_milight_hub/blob/HEAD/src/main.cpp
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: podaura
+name: PodAura
+category: Self-hosted
+repo: https://github.com/SkyD666/PodAura
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/SkyD666/PodAura/blob/HEAD/platform/jvm/src/main/kotlin/com/skyd/podaura/app/main.kt
+notes: Manual update check from the About screen only. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

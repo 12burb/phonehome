@@ -1,0 +1,11 @@
+id: gate
+name: gate
+category: Self-hosted
+repo: https://github.com/minekube/gate
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/minekube/gate/blob/HEAD/go.mod
+notes: Build-time community stats script only. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
