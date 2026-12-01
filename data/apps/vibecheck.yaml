@@ -1,0 +1,21 @@
+id: vibecheck
+name: vibecheck
+category: Development
+repo: https://github.com/rshdhere/vibecheck
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: only when `vibecheck upgrade` is used
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/rshdhere/vibecheck/blob/HEAD/cmd/upgrade.go
+notes: CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

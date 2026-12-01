@@ -1,0 +1,11 @@
+id: through2-concurrent
+name: through2-concurrent
+category: Self-hosted
+repo: https://github.com/almost/through2-concurrent
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/almost/through2-concurrent/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

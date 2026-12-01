@@ -1,0 +1,21 @@
+id: rockboxd
+name: rockboxd
+category: Media
+repo: https://github.com/tsirysndr/rockboxd
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/tsirysndr/rockboxd/blob/HEAD/webui/rockbox/electron/main/update.ts
+notes: Rockbox daemon web UI (electron-updater, autoDownload off). Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

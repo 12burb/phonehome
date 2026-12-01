@@ -1,0 +1,21 @@
+id: ichm
+name: ichm
+category: Utilities
+repo: https://github.com/NSGod/ichm
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.robinlu.com
+  block: true
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/NSGod/ichm/blob/HEAD/Info.plist
+notes: CHM reader (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

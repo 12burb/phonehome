@@ -1,0 +1,11 @@
+id: before-dawn
+name: before-dawn
+category: Self-hosted
+repo: https://github.com/muffinista/before-dawn
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/muffinista/before-dawn/blob/HEAD/docs/Gemfile
+notes: Downloads screensaver packages from GitHub (app purpose). No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: poirot
+name: Poirot
+category: AI
+repo: https://github.com/LeonardoCardoso/Poirot
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/LeonardoCardoso/Poirot/blob/HEAD/Poirot/Sources/Services/UpdateChecker.swift
+notes: macOS app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.
