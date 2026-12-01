@@ -1,0 +1,11 @@
+id: nyc-trash-map
+name: NYC-Trash-Map
+category: Self-hosted
+repo: https://github.com/johnngone/nyc-trash-map
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/johnngone/nyc-trash-map/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

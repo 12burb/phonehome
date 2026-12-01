@@ -1,0 +1,21 @@
+id: 3d-print-pricing-beta
+name: 3D-Print-Pricing-(beta)
+category: Utilities
+repo: https://github.com/Flux76HQ/3dprint_pricing
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  sends: Follows github.com/<repo>/releases/latest to learn the newest tag (IP only)
+  frequency: every 6 h (cached)
+  optout:
+    env:
+    - PRINTPRICING_UPDATE_CHECK=false
+  sources:
+  - https://github.com/Flux76HQ/3dprint_pricing/blob/HEAD/backend/app/updates.py
+  - https://github.com/Flux76HQ/3dprint_pricing/blob/HEAD/backend/app/__init__.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

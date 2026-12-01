@@ -1,0 +1,11 @@
+id: govee2mqtt
+name: Govee2MQTT
+category: Self-hosted
+repo: https://github.com/wez/govee2mqtt
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/wez/govee2mqtt/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: analysarr
+name: Analysarr
+category: Self-hosted
+repo: https://github.com/SEC844/Analysarr
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/SEC844/Analysarr/blob/HEAD/backend/app/main.py
+notes: Has an update_check_enabled setting; no external destination located. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

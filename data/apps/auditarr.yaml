@@ -1,0 +1,11 @@
+id: auditarr
+name: Auditarr
+category: Self-hosted
+repo: https://github.com/chrizantoz/auditarr
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/chrizantoz/auditarr/blob/HEAD/uibot/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

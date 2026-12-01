@@ -1,0 +1,11 @@
+id: dockfeed
+name: DockFeed
+category: Self-hosted
+repo: https://github.com/P6g9YHK6/DockFeed
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/P6g9YHK6/DockFeed/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: nas-storage-analyzer-beta
+name: NAS-Storage-Analyzer-(beta)
+category: Utilities
+repo: https://github.com/helmerzNL/NAS-Storage-Analyzer
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  sends: Follows github.com/<repo>/releases/latest to learn the newest tag (IP only)
+  frequency: every 6 h
+  optout:
+    env:
+    - NASSA_UPDATE_CHECK=false
+  sources:
+  - https://github.com/helmerzNL/NAS-Storage-Analyzer/blob/HEAD/internal/updates/updates.go
+  - https://github.com/helmerzNL/NAS-Storage-Analyzer/blob/HEAD/cmd/nasa/deploy.go
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

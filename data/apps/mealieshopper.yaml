@@ -1,0 +1,21 @@
+id: mealieshopper
+name: MealieShopper
+category: Productivity
+repo: https://github.com/helmerzNL/MealieShopper
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  sends: Follows github.com/<repo>/releases/latest to learn the newest tag (IP only)
+  frequency: every 6 h
+  optout:
+    env:
+    - MEALIESHOPPER_UPDATE_CHECK=false
+  sources:
+  - https://github.com/helmerzNL/MealieShopper/blob/HEAD/mealieshopper/updates.py
+  - https://github.com/helmerzNL/MealieShopper/blob/HEAD/docker-entrypoint.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

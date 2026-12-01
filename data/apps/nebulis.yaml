@@ -1,0 +1,32 @@
+id: nebulis
+name: Nebulis
+category: Media
+repo: https://github.com/nebulis-app/nebulis
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - downloads.nebulis.app
+  sends: Fetches the signed catalog-pack index from the vendor's download server (IP only)
+  frequency: at start and daily
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/nebulis-app/nebulis/blob/HEAD/server/lib/catalogPack/updater.ts
+  - https://github.com/nebulis-app/nebulis/blob/HEAD/server/index.ts
+- type: update_check
+  default: 'off'
+  destinations:
+  - downloads.nebulis.app
+  sends: App update manifest for the desktop build
+  frequency: every 6 h when auto-update is enabled
+  optout:
+    ui:
+    - Settings > auto update (off by default, desktop only)
+  sources:
+  - https://github.com/nebulis-app/nebulis/blob/HEAD/server/lib/appUpdate/updater.ts
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

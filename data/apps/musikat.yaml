@@ -1,0 +1,11 @@
+id: musikat
+name: Musikat
+category: Self-hosted
+repo: https://github.com/soggy8/musikat
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/soggy8/musikat/blob/HEAD/backend/app.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: flixpatrol-top-10-on-trakt
+name: Flixpatrol-Top-10-on-Trakt
+category: Self-hosted
+repo: https://github.com/Navino16/flixpatrol-top10-on-trakt
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Navino16/flixpatrol-top10-on-trakt/blob/HEAD/src/app.ts
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,34 @@
+id: kubek
+name: Kubek
+category: Gaming
+repo: https://github.com/Rxflex/kubek-minecraft-dashboard
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4504016161144832.ingest.us.sentry.io
+  sends: Node exceptions plus 100% of performance traces and profiles to the vendor's Sentry project (hard-coded DSN)
+  frequency: per error/request
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Rxflex/kubek-minecraft-dashboard/blob/HEAD/app.js
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: on request from the web UI
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Rxflex/kubek-minecraft-dashboard/blob/HEAD/modules/predefined.js
+  - https://github.com/Rxflex/kubek-minecraft-dashboard/blob/HEAD/modules/updater.js
+  - https://github.com/Rxflex/kubek-minecraft-dashboard/blob/HEAD/routers/updates.js
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

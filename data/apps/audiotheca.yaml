@@ -1,0 +1,11 @@
+id: audiotheca
+name: Audiotheca
+category: Self-hosted
+repo: https://github.com/cephyrixzyth/Audiotheca
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cephyrixzyth/Audiotheca/blob/HEAD/main.py
+notes: Ships an anti-phone-home blocklist. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,20 @@
+id: iptv-gateway
+name: IPTV-Gateway
+category: Media
+repo: https://github.com/IPTVGateway/IPTVGateway
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  sends: Downloads version.json from the GitHub release assets (IP only)
+  frequency: daily
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/IPTVGateway/IPTVGateway/blob/HEAD/backend/src/core/app/IPTV.App.UpdateCheck.pas
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.
