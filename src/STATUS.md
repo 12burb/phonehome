@@ -213,3 +213,6 @@ Atomic Agent (PostHog, env kill switch), lap (Aptabase), ddev (GitHub update che
 
 ## New71 (awesome-list batch 6, 200 -> 7818)
 Step CI and dyrector.io (PostHog with vendor keys), Sparkle feeds (Fluor, HapticKey, Keyboard Cowboy, Petrichor), update checks (AppPorts, anyquery, Cockatrice, Concord, Gittyup, mkchromecast, SquirrelDisk, spotatui, rustyfiles, Protege plugin registry, AdGuardian); manual update commands (autorestic, deja-vu, eme). Libraries from the list skipped.
+
+## New72 (awesome-list batch 7, 200 -> 7911)
+Atticus (PostHog default key), next-devtools-mcp (telemetry.nextjs.org), GA tags in evo.ninja and RustPBX console; Sparkle feeds (GitX, OpenClip, Sonora, ClipMenu), Tauri updaters (game-save-manager, Mimi, asyar, AQBot), GitHub/vendor checks (Chapar, KuroCat, cocoa-way, ArrowDL, gmail-desktop, nugget, Hacker Menu, Scene Builder); chipmunk update check off by default.

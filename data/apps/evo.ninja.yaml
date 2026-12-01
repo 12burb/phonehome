@@ -1,0 +1,21 @@
+id: evo.ninja
+name: evo.ninja
+category: AI
+repo: https://github.com/polywrap/evo.ninja
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.googletagmanager.com
+  sends: Google Analytics tag with a vendor id in the browser app
+  frequency: per page view
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/polywrap/evo.ninja/blob/HEAD/apps/browser/public/index.html
+  block: false
+notes: Browser agent UI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

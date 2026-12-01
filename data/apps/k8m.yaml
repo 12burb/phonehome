@@ -1,0 +1,11 @@
+id: k8m
+name: k8m
+category: Self-hosted
+repo: https://github.com/weibaohui/k8m
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/weibaohui/k8m/blob/HEAD/go.mod
+notes: Bundled Helm/Istio metadata only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

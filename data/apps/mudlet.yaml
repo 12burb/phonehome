@@ -1,0 +1,11 @@
+id: mudlet
+name: Mudlet
+category: Self-hosted
+repo: https://github.com/Mudlet/Mudlet
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Mudlet/Mudlet/blob/HEAD/src/main.cpp
+notes: Package downloads on demand. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: cog
+name: cog
+category: Self-hosted
+repo: https://github.com/losnoco/cog
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/losnoco/cog/blob/HEAD/Frameworks/GME/gme/CMakeLists.txt
+notes: Manual menu check only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

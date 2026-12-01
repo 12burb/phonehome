@@ -1,0 +1,21 @@
+id: gitx
+name: gitx
+category: Development
+repo: https://github.com/gitx/gitx
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - gitx.github.io
+  block: true
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/gitx/gitx/blob/HEAD/Resources/Info.plist
+notes: Git GUI (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

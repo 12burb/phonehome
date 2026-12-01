@@ -1,0 +1,11 @@
+id: simple-thermostat
+name: simple-thermostat
+category: Self-hosted
+repo: https://github.com/nervetattoo/simple-thermostat
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/nervetattoo/simple-thermostat/blob/HEAD/src/main.ts
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

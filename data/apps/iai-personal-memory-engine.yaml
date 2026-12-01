@@ -1,0 +1,11 @@
+id: iai-personal-memory-engine
+name: iai-personal-memory-engine
+category: Self-hosted
+repo: https://github.com/CodeAbra/iai-personal-memory-engine
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/CodeAbra/iai-personal-memory-engine/blob/HEAD/setup.py
+notes: Tests only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: rustpbx
+name: rustpbx
+category: Communication
+repo: https://github.com/restsend/rustpbx
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.googletagmanager.com
+  sends: Google Analytics tag with a default vendor id in the console layout
+  frequency: per page view
+  optout:
+    config:
+    - set ga in the console config to override
+  sources:
+  - https://github.com/restsend/rustpbx/blob/HEAD/templates/console/layout.html
+  block: false
+notes: SIP PBX console. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

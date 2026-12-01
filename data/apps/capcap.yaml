@@ -1,0 +1,11 @@
+id: capcap
+name: capcap
+category: Self-hosted
+repo: https://github.com/realskyrin/capcap
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/realskyrin/capcap/blob/HEAD/Package.swift
+notes: Menu strings only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: longbridge-terminal
+name: longbridge-terminal
+category: Self-hosted
+repo: https://github.com/longbridge/longbridge-terminal
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/longbridge/longbridge-terminal/blob/HEAD/Cargo.toml
+notes: Update helper present; trigger not resolved. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

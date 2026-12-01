@@ -1,0 +1,21 @@
+id: hacker-menu
+name: hacker-menu
+category: Internet
+repo: https://github.com/owenthereal/hacker-menu
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - hackermenu.io
+  block: false
+  sends: Update feed request with the app version
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/owenthereal/hacker-menu/blob/HEAD/src/server/auto_update_manager.js
+notes: Hacker News menu bar app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.
