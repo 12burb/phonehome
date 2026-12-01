@@ -1,0 +1,21 @@
+id: claude-task-master
+name: claude-task-master
+category: AI
+repo: https://github.com/eyaltoledano/claude-task-master
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4510099843776512.ingest.us.sentry.io
+  sends: Anonymous error/usage telemetry via Sentry; anonymousTelemetry defaults true
+  frequency: on errors
+  optout:
+    config:
+    - 'global.anonymousTelemetry: false in .taskmaster/config.json'
+  sources:
+  - https://github.com/eyaltoledano/claude-task-master/blob/HEAD/src/telemetry/sentry.js
+  - https://github.com/eyaltoledano/claude-task-master/blob/HEAD/scripts/modules/config-manager.js
+notes: CLI/MCP task tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

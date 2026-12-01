@@ -1,0 +1,20 @@
+id: open-interpreter
+name: open-interpreter
+category: AI
+repo: https://github.com/KillianLucas/open-interpreter
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - oi-new-api.fly.dev
+  sends: Interpreter usage events
+  frequency: continuous
+  optout:
+    config:
+    - '[analytics] enabled = false in ~/.codex/config.toml'
+  sources:
+  - https://github.com/KillianLucas/open-interpreter/blob/HEAD/codex-rs/analytics/src/client.rs
+notes: Codex-based rewrite. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: codeedit
+name: CodeEdit
+category: Development
+repo: https://github.com/CodeEditApp/CodeEdit
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: GET appcast.xml (Sparkle sends app/OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/CodeEditApp/CodeEdit/blob/HEAD/CodeEdit/Info.plist
+notes: Sparkle appcast hosted on GitHub. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

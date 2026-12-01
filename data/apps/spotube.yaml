@@ -1,0 +1,22 @@
+id: spotube
+name: spotube
+category: Media
+repo: https://github.com/krtirtho/spotube
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Settings > Updates > Auto check for updates
+  sources:
+  - https://github.com/krtirtho/spotube/blob/HEAD/composeApp/src/commonMain/kotlin/org/spotube/spotube/modules/settings/sections/UpdatesSection.kt
+  - https://github.com/krtirtho/spotube/blob/HEAD/composeApp/src/commonMain/kotlin/org/spotube/spotube/core/network/github/GitHubClient.kt
+notes: Music client. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

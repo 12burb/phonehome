@@ -1,0 +1,20 @@
+id: cryptomator
+name: cryptomator
+category: Security
+repo: https://github.com/cryptomator/cryptomator
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.cryptomator.org
+  sends: Version check (IP only)
+  frequency: at start when enabled
+  optout:
+    ui:
+    - Preferences > Updates
+  sources:
+  - https://github.com/cryptomator/cryptomator/blob/HEAD/src/main/java/org/cryptomator/common/settings/Settings.java
+notes: Update check is off by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: gdevelop
+name: GDevelop
+category: Development
+repo: https://github.com/4ian/GDevelop
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - app.posthog.com
+  sends: PostHog events with a vendor key in production builds
+  frequency: continuous
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/4ian/GDevelop/blob/HEAD/newIDE/app/src/Utils/Analytics/EventSender.js
+  block: false
+notes: Game engine IDE; autocapture disabled, custom events sent. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

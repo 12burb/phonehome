@@ -1,0 +1,21 @@
+id: etcher
+name: etcher
+category: Utilities
+repo: https://github.com/balena-io/etcher
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - sentry.io
+  sends: Error reports via Sentry; errorReporting setting defaults true
+  frequency: on errors
+  optout:
+    ui:
+    - Settings > Anonymous error reporting
+  sources:
+  - https://github.com/balena-io/etcher/blob/HEAD/lib/gui/app/models/settings.ts
+  block: false
+notes: balenaEtcher. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

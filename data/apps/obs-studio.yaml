@@ -1,0 +1,21 @@
+id: obs-studio
+name: obs-studio
+category: Media
+repo: https://github.com/obsproject/obs-studio
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - obsproject.com
+  sends: Update manifest fetch with current version (IP only otherwise)
+  frequency: at start
+  optout:
+    ui:
+    - Settings > General > Automatically check for updates on startup
+  sources:
+  - https://github.com/obsproject/obs-studio/blob/HEAD/frontend/utility/AutoUpdateThread.cpp
+  block: false
+notes: Windows/macOS builds. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: yaak
+name: yaak
+category: Development
+repo: https://github.com/mountain-loop/yaak
+images: []
+verified: '2026-11-30'
+calls: []
+notes: Tauri updater present but no update endpoint located in source; vendor links
+  only.
+sources:
+- https://github.com/mountain-loop/yaak/blob/HEAD/src-tauri/tauri.conf.json

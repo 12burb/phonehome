@@ -1,0 +1,11 @@
+id: continue
+name: continue
+category: AI
+repo: https://github.com/continuedev/continue
+images: []
+verified: '2026-11-30'
+calls: []
+notes: allowAnonymousTelemetry defaults true, but no telemetry client or vendor endpoint
+  was located in source.
+sources:
+- https://github.com/continuedev/continue/blob/HEAD/core/config/load.ts

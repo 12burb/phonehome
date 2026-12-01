@@ -1,0 +1,22 @@
+id: terminus
+name: terminus
+category: Development
+repo: https://github.com/Eugeny/terminus
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - sentry.io
+  sends: Error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    ui:
+    - Settings > Application > Enable analytics
+  sources:
+  - https://github.com/Eugeny/terminus/blob/HEAD/app/lib/sentry.ts
+  - https://github.com/Eugeny/terminus/blob/HEAD/tabby-core/src/services/homeBase.service.ts
+  block: false
+notes: Tabby terminal (repo named terminus). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

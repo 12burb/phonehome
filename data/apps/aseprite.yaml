@@ -1,0 +1,11 @@
+id: aseprite
+name: aseprite
+category: Self-hosted
+repo: https://github.com/aseprite/aseprite
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aseprite/aseprite/blob/HEAD/CMakeLists.txt
+notes: Sentry only with ENABLE_SENTRY build option (off). No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

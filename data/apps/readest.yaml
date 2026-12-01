@@ -1,0 +1,21 @@
+id: readest
+name: readest
+category: Media
+repo: https://github.com/readest/readest
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog analytics with a base64-encoded vendor key shipped in .env
+  frequency: continuous
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/readest/readest/blob/HEAD/apps/readest-app/.env
+  block: false
+notes: Ebook reader; opt-out not found in source. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
