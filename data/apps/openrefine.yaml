@@ -1,0 +1,21 @@
+id: openrefine
+name: OpenRefine
+category: Data
+repo: https://github.com/OpenRefine/OpenRefine
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - openrefine.org
+  sends: GET versions.json (IP only)
+  frequency: when the start page loads
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/OpenRefine/OpenRefine/blob/HEAD/main/webapp/modules/core/scripts/index.js
+  block: false
+notes: Browser-side version check. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

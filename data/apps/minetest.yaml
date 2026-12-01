@@ -1,0 +1,21 @@
+id: minetest
+name: minetest
+category: Gaming
+repo: https://github.com/minetest/minetest
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.luanti.org
+  block: false
+  sends: GET release_info.json (IP only)
+  frequency: at start
+  optout:
+    config:
+    - update_information_url = (empty) in minetest.conf
+  sources:
+  - https://github.com/minetest/minetest/blob/HEAD/builtin/settingtypes.txt
+notes: Luanti; also announces to servers.luanti.org only when server announce is enabled. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

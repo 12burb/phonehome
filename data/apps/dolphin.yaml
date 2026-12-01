@@ -1,0 +1,21 @@
+id: dolphin
+name: dolphin
+category: Gaming
+repo: https://github.com/dolphin-emu/dolphin
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - analytics.dolphin-emu.org
+  sends: Hardware/OS and usage statistics once the user accepts the analytics prompt
+  frequency: per session
+  optout:
+    ui:
+    - Config > General > Usage statistics reporting
+  sources:
+  - https://github.com/dolphin-emu/dolphin/blob/HEAD/Source/Core/Core/Config/MainSettings.cpp
+notes: Analytics Enabled defaults false; the user is asked on first run. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

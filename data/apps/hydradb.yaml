@@ -1,0 +1,20 @@
+id: hydradb
+name: hydradb
+category: Database
+repo: https://github.com/hydra-db/hydradb
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.hydradb.com
+  sends: Postgres extension usage telemetry; GUC enabled defaults true
+  frequency: periodic
+  optout:
+    config:
+    - hydradb.usage.enabled = off (GUC)
+  sources:
+  - https://github.com/hydra-db/hydradb/blob/HEAD/crates/pg-hydradb/src/usage.rs
+notes: Postgres analytics extension. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

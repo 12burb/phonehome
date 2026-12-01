@@ -1,0 +1,11 @@
+id: nightwatch
+name: nightwatch
+category: Self-hosted
+repo: https://github.com/nightwatchjs/nightwatch
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/nightwatchjs/nightwatch/blob/HEAD/index.js
+notes: GA tracking id present; usage analytics setting defaults false. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

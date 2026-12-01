@@ -1,0 +1,23 @@
+id: grype
+name: grype
+category: Security
+repo: https://github.com/anchore/grype
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - toolbox-data.anchore.io
+  sends: Application update check (version string)
+  frequency: per run
+  optout:
+    config:
+    - 'check-for-app-update: false'
+    env:
+    - GRYPE_CHECK_FOR_APP_UPDATE=false
+  sources:
+  - https://github.com/anchore/grype/blob/HEAD/cmd/grype/cli/commands/update.go
+  - https://github.com/anchore/grype/blob/HEAD/cmd/grype/cli/options/grype.go
+notes: Vulnerability scanner; CheckForAppUpdate defaults true. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

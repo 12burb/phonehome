@@ -1,0 +1,20 @@
+id: zeal
+name: zeal
+category: Development
+repo: https://github.com/zealdocs/zeal
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.zealdocs.org
+  sends: Release check (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Preferences > Check for updates
+  sources:
+  - https://github.com/zealdocs/zeal/blob/HEAD/src/libs/core/application.cpp
+notes: Docs browser. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

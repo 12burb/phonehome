@@ -1,0 +1,11 @@
+id: musescore
+name: MuseScore
+category: Self-hosted
+repo: https://github.com/musescore/MuseScore
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/musescore/MuseScore/blob/HEAD/CMakeLists.txt
+notes: Update checks run at start; endpoint not located in this checkout. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
