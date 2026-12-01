@@ -1,0 +1,11 @@
+id: ddosify
+name: ddosify
+category: Self-hosted
+repo: https://github.com/ddosify/ddosify
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ddosify/ddosify/blob/HEAD/ddosify_engine/go.mod
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

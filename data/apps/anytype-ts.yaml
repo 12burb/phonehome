@@ -1,0 +1,22 @@
+id: anytype-ts
+name: anytype-ts
+category: Productivity
+repo: https://github.com/anyproto/anytype-ts
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.amplitude.com
+  sends: Amplitude analytics events
+  frequency: continuous
+  optout:
+    ui:
+    - Settings > Personalization > Analytics (if present)
+  sources:
+  - https://github.com/anyproto/anytype-ts/blob/HEAD/electron/ts/lib/aiConnect/adapters/hermes.ts
+  - https://github.com/anyproto/anytype-ts/blob/HEAD/electron/ts/lib/aiConnect/guard.test.ts
+  block: false
+notes: Anytype desktop client; Amplitude referenced in analytics code and allowed in CORS. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

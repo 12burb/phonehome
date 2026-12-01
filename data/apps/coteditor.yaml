@@ -1,0 +1,11 @@
+id: coteditor
+name: CotEditor
+category: Self-hosted
+repo: https://github.com/coteditor/CotEditor
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/coteditor/CotEditor/blob/HEAD/Packages/MacUI/Package.swift
+notes: Sparkle updater; feed URL not in the repo plist. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

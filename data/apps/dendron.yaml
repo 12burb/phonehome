@@ -1,0 +1,32 @@
+id: dendron
+name: dendron
+category: Productivity
+repo: https://github.com/dendronhq/dendron
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o949501.ingest.sentry.io
+  sends: Error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - dendron.telemetry.disable (VS Code setting)
+  sources:
+  - https://github.com/dendronhq/dendron/blob/HEAD/packages/common-server/src/errorReporting.ts
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.segment.io
+  block: false
+  sends: Segment usage events (web telemetry client)
+  frequency: continuous
+  optout:
+    config:
+    - dendron.telemetry.disable (VS Code setting)
+  sources:
+  - https://github.com/dendronhq/dendron/blob/HEAD/packages/plugin-core/src/telemetry/web/WebTelemetryClient.ts
+notes: Archived VS Code note-taking extension. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

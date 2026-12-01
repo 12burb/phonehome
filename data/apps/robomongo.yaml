@@ -1,0 +1,23 @@
+id: robomongo
+name: robomongo
+category: Database
+repo: https://github.com/Studio3T/robomongo
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.3t.io
+  block: false
+  sends: Version check (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Options > Check for updates
+    config:
+    - 'checkForUpdates: false in robomongo.json'
+  sources:
+  - https://github.com/Studio3T/robomongo/blob/HEAD/src/robomongo/core/engine/ScriptEngine.cpp
+notes: Robo 3T. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

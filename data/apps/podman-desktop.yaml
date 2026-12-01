@@ -1,0 +1,22 @@
+id: podman-desktop
+name: podman-desktop
+category: DevOps
+repo: https://github.com/containers/podman-desktop
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - api.segment.io
+  block: false
+  sends: Segment usage events after the first-run telemetry prompt
+  frequency: continuous
+  optout:
+    ui:
+    - Settings > Preferences > Telemetry
+  sources:
+  - https://github.com/containers/podman-desktop/blob/HEAD/packages/main/src/plugin/telemetry/telemetry.spec.ts
+  - https://github.com/containers/podman-desktop/blob/HEAD/packages/main/src/plugin/telemetry/telemetry.ts
+notes: First-run dialog asks about telemetry. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
