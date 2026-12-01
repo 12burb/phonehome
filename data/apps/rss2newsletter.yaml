@@ -1,0 +1,11 @@
+id: rss2newsletter
+name: rss2newsletter
+category: Self-hosted
+repo: https://github.com/ElliotKillick/rss2newsletter
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ElliotKillick/rss2newsletter/blob/HEAD/setup.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -16,8 +16,8 @@ calls:
     ui:
     - Settings > analytics toggle
   sources:
-  - https://github.com/https://github.com/Oxygem/Kanmail/blob/HEAD/internal/services/app.go
-  - https://github.com/https://github.com/Oxygem/Kanmail/blob/HEAD/frontend/src/util/analytics.ts
+  - https://github.com/Oxygem/Kanmail/blob/HEAD/internal/services/app.go
+  - https://github.com/Oxygem/Kanmail/blob/HEAD/frontend/src/util/analytics.ts
 sources:
 - https://github.com/Oxygem/Kanmail/blob/HEAD/go.mod
 notes: Desktop mail client.

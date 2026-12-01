@@ -3,7 +3,7 @@ name: FilePress
 category: Self-hosted
 repo: https://github.com/zyx0814/FilePress
 images: []
-verified: '2026-11-30'
+verified: '2026-12-01'
 calls: []
 sources:
 - https://github.com/zyx0814/FilePress/blob/HEAD/index.php

@@ -1,0 +1,22 @@
+id: sharex
+name: ShareX
+category: Media
+repo: https://github.com/ShareX/ShareX
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Application settings > Automatically check for updates
+  sources:
+  - https://github.com/ShareX/ShareX/blob/HEAD/ShareX/ApplicationConfig.cs
+  - https://github.com/ShareX/ShareX/blob/HEAD/ShareX.HelpersLib/UpdateChecker/GitHubUpdateChecker.cs
+notes: Desktop app; AutoCheckUpdate defaults true. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

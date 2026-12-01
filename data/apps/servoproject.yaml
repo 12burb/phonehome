@@ -1,0 +1,21 @@
+id: servoproject
+name: ServoProject
+category: Hardware
+repo: https://github.com/adamb314/ServoProject
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: GET latest release page (IP only)
+  frequency: when the Arduino manager runs
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/adamb314/ServoProject/blob/HEAD/Python/ServoProjectModules/ArduinoManager.py
+notes: Desktop tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

@@ -1,0 +1,11 @@
+id: sparkserver
+name: SparkServer
+category: Self-hosted
+repo: https://github.com/Manistein/SparkServer
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Manistein/SparkServer/blob/HEAD/spark-server/server/Test/TestDependency/skynet/Makefile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

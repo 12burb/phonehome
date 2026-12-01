@@ -1,0 +1,11 @@
+id: octolapse
+name: Octolapse
+category: Self-hosted
+repo: https://github.com/FormerLurker/Octolapse
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/FormerLurker/Octolapse/blob/HEAD/setup.py
+notes: Downloads profiles from the vendor GitHub repo only when requested. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

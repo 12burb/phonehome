@@ -1,0 +1,11 @@
+id: flashmq
+name: FlashMQ
+category: Self-hosted
+repo: https://github.com/halfgaar/FlashMQ
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/halfgaar/FlashMQ/blob/HEAD/main.cpp
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

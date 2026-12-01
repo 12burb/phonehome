@@ -1,0 +1,32 @@
+id: allay
+name: Allay
+category: Gaming
+repo: https://github.com/AllayMC/Allay
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - bstats.org
+  sends: Server metrics (player count, OS, Java version, server UUID) to bStats
+  frequency: every 30 min
+  optout:
+    config:
+    - 'enabled: false in plugins/bStats/config.yml'
+  sources:
+  - https://github.com/AllayMC/Allay/blob/HEAD/server/src/main/java/org/allaymc/server/AllayMetrics.java
+  block: true
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4508567898685440.ingest.us.sentry.io
+  sends: Log4j error events via a vendor Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - remove the Sentry appender from log4j2.xml
+  sources:
+  - https://github.com/AllayMC/Allay/blob/HEAD/server/src/main/resources/log4j2.xml
+notes: Minecraft Bedrock server; also ships a Sentry appender. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

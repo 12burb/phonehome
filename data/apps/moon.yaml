@@ -4,8 +4,20 @@ category: Self-hosted
 repo: https://github.com/moonrepo/moon
 images: []
 verified: '2026-11-30'
-calls: []
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - launch.moonrepo.app
+  sends: Version check (current version, IP) when telemetry is enabled in the workspace
+    config (default true)
+  frequency: per pipeline command
+  optout:
+    config:
+    - 'telemetry: false in .moon/workspace.yml'
+  sources:
+  - https://github.com/moonrepo/moon/blob/HEAD/crates/app/src/session.rs
+  - https://github.com/moonrepo/moon/blob/HEAD/crates/config/src/workspace_config.rs
 sources:
 - https://github.com/moonrepo/moon/blob/HEAD/Cargo.toml
-notes: Telemetry switch present (https://launch.moonrepo.app/moon/check_version). No telemetry or update check found. Verified
-  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+notes: Build tool; check_version endpoint at launch.moonrepo.app.

@@ -186,3 +186,9 @@ Default-on: Infrahub (telemetry.opsmill.cloud, INFRAHUB_TELEMETRY_OPTOUT), Agent
 
 ## New61 (new GitHub topics, 88 -> 6814)
 Default-on: Graylog (telemetry.graylog.cloud, telemetry_enabled true), werf CLI (telemetry.werf.io, WERF_TELEMETRY=0), SigLens/Miru/reel-sync GA tags, habitus and telsavideo Sentry DSNs. Update checks: enola (12h), TagStudio, Parson, Ubilling. ~75 clean.
+
+## New62 (OCR/PDF/paste/survey/SIEM topics, 90 -> 6977)
+Update checks: ShareX (AutoCheckUpdate true), Retain PDF (6h), STranslate, manga-translator-ui, NormCap, AmpliPi updater; voxtype/wirken manual update commands. Moon corrected: launch.moonrepo.app version check gated by workspace telemetry=true. Fixed doubled github.com prefixes in Kanmail/moon sources. Recheck 9 run.
+
+## New63 (search/MQTT/game-server topics, 86 -> 6977)
+Default-on bStats server metrics in Allay (plus a Sentry appender with vendor DSN), Akarin, CatServer, Limbo, Tenet, PowerNukkitX; GA tag in free-minecraft-hosts; ServoProject GitHub release check. Skipped duplicates (HiveMQ CE, AzerothCore, Obico).

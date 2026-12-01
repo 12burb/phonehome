@@ -1,0 +1,11 @@
+id: rathena
+name: rathena
+category: Self-hosted
+repo: https://github.com/rathena/rathena
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rathena/rathena/blob/HEAD/configure.ac
+notes: Vendored json.hpp hit only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

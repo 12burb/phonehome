@@ -1,0 +1,11 @@
+id: goshs
+name: goshs
+category: Self-hosted
+repo: https://github.com/goshs-labs/goshs
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/goshs-labs/goshs/blob/HEAD/go.mod
+notes: Update command is manual. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

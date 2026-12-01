@@ -1,0 +1,11 @@
+id: the-tale
+name: the-tale
+category: Self-hosted
+repo: https://github.com/the-tale/the-tale
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/the-tale/the-tale/blob/HEAD/src/tt_informer/index.php
+notes: GA only with an operator-set GA_CODE. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

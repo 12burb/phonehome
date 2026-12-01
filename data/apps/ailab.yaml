@@ -1,0 +1,11 @@
+id: ailab
+name: ailab
+category: Self-hosted
+repo: https://github.com/microsoft/ailab
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/microsoft/ailab/blob/HEAD/JFKFiles/frontend/package.json
+notes: Sample projects only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.
