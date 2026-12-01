@@ -1,0 +1,11 @@
+id: 1panel-appstore
+name: 1panel-appstore
+category: Self-hosted
+repo: https://github.com/arch3rPro/1Panel-Appstore
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/arch3rPro/1Panel-Appstore/blob/HEAD/apps/playwright/1.65.1-noble/config/server.js
+notes: Catalog of third-party app templates. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

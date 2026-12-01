@@ -1,0 +1,11 @@
+id: altersend
+name: altersend
+category: Self-hosted
+repo: https://github.com/denislupookov/altersend
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/denislupookov/altersend/blob/HEAD/package.json
+notes: Mobile app update check only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

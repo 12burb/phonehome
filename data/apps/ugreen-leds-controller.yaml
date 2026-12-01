@@ -1,0 +1,11 @@
+id: ugreen-leds-controller
+name: ugreen_leds_controller
+category: Self-hosted
+repo: https://github.com/miskcoo/ugreen_leds_controller
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/miskcoo/ugreen_leds_controller/blob/HEAD/cli/Makefile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

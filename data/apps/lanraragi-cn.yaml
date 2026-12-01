@@ -1,0 +1,21 @@
+id: lanraragi-cn
+name: lanraragi_cn
+category: Books
+repo: https://github.com/uparrows/LANraragi_cn
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser fetches the latest release from the GitHub API (user IP)
+  frequency: per index page load (browser-side)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/uparrows/LANraragi_cn/blob/HEAD/public/js/index.js
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

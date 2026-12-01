@@ -1,0 +1,22 @@
+id: ani-rss
+name: ani-rss
+category: Media
+repo: https://github.com/wushuo894/ani-rss
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP only); auto-update downloads the release when enabled
+  frequency: scheduled cron task
+  optout:
+    ui:
+    - Settings > disable auto update / update check
+  sources:
+  - https://github.com/wushuo894/ani-rss/blob/HEAD/ani-rss-application/src/main/java/ani/rss/service/GithubService.java
+  - https://github.com/wushuo894/ani-rss/blob/HEAD/ani-rss-application/src/main/java/ani/rss/config/CronConfig.java
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

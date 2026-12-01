@@ -1,0 +1,21 @@
+id: xybrid
+name: xybrid
+category: AI
+repo: https://github.com/xybrid-ai/xybrid
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - registry.xybrid.dev
+  sends: X-Xybrid-Client header with client/version details on every model registry request
+  frequency: per registry request
+  optout:
+    env:
+    - XYBRID_TELEMETRY_OPTOUT=1
+  sources:
+  - https://github.com/xybrid-ai/xybrid/blob/HEAD/crates/xybrid-sdk/src/registry_client.rs
+  - https://github.com/xybrid-ai/xybrid/blob/HEAD/crates/xybrid-cli/src/commands/telemetry.rs
+notes: Registry requests themselves are the product's model downloads; the telemetry is the client header. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

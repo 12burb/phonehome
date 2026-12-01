@@ -1,0 +1,35 @@
+id: nexus-media
+name: nexus-media
+category: Media
+repo: https://github.com/linyuan0213/nexus-media
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP only)
+  frequency: on demand from the web UI
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/linyuan0213/nexus-media/blob/HEAD/src/app/services/web/utils.py
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.github.com
+  - github.com
+  block: false
+  sends: Downloads the sites-data release from GitHub
+  frequency: periodic (site config updater)
+  optout:
+    config:
+    - sites data URL in config.yaml
+  sources:
+  - https://github.com/linyuan0213/nexus-media/blob/HEAD/src/app/core/constants.py
+  - https://github.com/linyuan0213/nexus-media/blob/HEAD/src/app/services/site_config_updater.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

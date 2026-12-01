@@ -1,0 +1,11 @@
+id: 30daymakeos
+name: 30daymakeos
+category: Self-hosted
+repo: https://github.com/yourtion/30dayMakeOS
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/yourtion/30dayMakeOS/blob/HEAD/02_day/Makefile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

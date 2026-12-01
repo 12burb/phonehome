@@ -1,0 +1,11 @@
+id: deepseek-harness-fnos
+name: deepseek-harness-fnos
+category: Self-hosted
+repo: https://github.com/techysy/deepseek-harness-fnos
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/techysy/deepseek-harness-fnos/blob/HEAD/app/server/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,22 @@
+id: nym-vpn-client
+name: nym-vpn-client
+category: VPN
+repo: https://github.com/nymtech/nym-vpn-client
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'off'
+  destinations:
+  - o967446.ingest.us.sentry.io
+  sends: Sentry error reports from the mobile/desktop clients with vendor DSNs
+  frequency: on errors when enabled
+  optout:
+    ui:
+    - leave Error reporting off (default)
+  sources:
+  - https://github.com/nymtech/nym-vpn-client/blob/HEAD/nym-vpn-apple/Services/Sources/Services/AppSettings/AppSettings.swift
+  - https://github.com/nymtech/nym-vpn-client/blob/HEAD/nym-vpn-apple/Services/Sources/Services/SentryManager/SentryManager.swift
+  - https://github.com/nymtech/nym-vpn-client/blob/HEAD/nym-vpn-android/app/src/main/java/net/nymtech/nymvpn/NymVpn.kt
+notes: Error reporting is opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

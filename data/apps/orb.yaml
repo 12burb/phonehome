@@ -6,6 +6,5 @@ images: []
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/orb-community/orb/blob/HEAD/orb/package.json
-notes: Usage telemetry endpoint is operator-configured. No telemetry or update check found. Verified 2026-11-30 by a local
-  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+- https://github.com/orb-community/orb/blob/HEAD/go.mod
+notes: Usage telemetry endpoint is operator-configured. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
