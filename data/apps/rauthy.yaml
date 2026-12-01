@@ -1,0 +1,12 @@
+id: rauthy
+name: Rauthy
+category: Self-hosted
+repo: https://github.com/sebadob/rauthy
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sebadob/rauthy/blob/HEAD/Cargo.toml
+notes: disable_app_version_check exists but no external version endpoint was found in this clone. No telemetry or update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

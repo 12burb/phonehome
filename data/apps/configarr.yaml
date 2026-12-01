@@ -1,0 +1,22 @@
+id: configarr
+name: Configarr
+category: Media
+repo: https://github.com/raydak-labs/configarr
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - eu.i.posthog.com
+  block: false
+  sends: PostHog events with the vendor key when TELEMETRY_ENABLED=true or telemetry.enabled in config
+  frequency: per run when enabled
+  optout:
+    env:
+    - TELEMETRY_ENABLED=false
+  sources:
+  - https://github.com/raydak-labs/configarr/blob/HEAD/src/telemetry.ts
+  - https://github.com/raydak-labs/configarr/blob/HEAD/.env.template
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

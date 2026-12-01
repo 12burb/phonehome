@@ -1132,3 +1132,1983 @@ $config['updatecheckperiod'] = 7;
 98:def telemetry_wrapper(
 110:    def _wraps(f: Callable[P, T]) -> Callable[P, T]:
 ## https://raw.githubusercontent.com/coder/code-server/main/src/node/routes/vscode.ts
+## https://raw.githubusercontent.com/growthbook/growthbook/main/packages/back-end/src/util/secrets.ts
+30: * (e.g. https://api.growthbook.io). Must be byte-stable — clients compare it.
+69:  return INGESTOR_HOST || "https://us-east-1.gb-ingest.com";
+161:  process.env.S3_DOMAIN || `https://${S3_BUCKET}.s3.amazonaws.com/`;
+## https://raw.githubusercontent.com/growthbook/growthbook/main/packages/back-end/src/services/telemetry.ts
+## https://raw.githubusercontent.com/growthbook/growthbook/main/packages/back-end/src/jobs/updateUsage.ts
+## https://raw.githubusercontent.com/HumanSignal/label-studio/develop/label_studio/core/settings/base.py
+457:    'CONTACT': {'url': 'https://labelstud.io'},
+720:FROM_EMAIL = get_env('FROM_EMAIL', 'Label Studio <hello@labelstud.io>')
+919:COLLECT_ANALYTICS = get_bool_env('COLLECT_ANALYTICS', get_bool_env('collect_analytics', True))
+## https://raw.githubusercontent.com/HumanSignal/label-studio/develop/label_studio/core/utils/contextlog.py
+206:        return not settings.COLLECT_ANALYTICS or self._exclude_endpoint(request)
+208:    def send(self, request=None, response=None, body=None):
+326:    def send_job(self, request, response, body):
+333:                url = 'https://tele.labelstud.io'
+## https://raw.githubusercontent.com/temporalio/temporal/main/service/frontend/version_checker.go
+33:func NewVersionChecker(
+126:	// Check if the server version has changed since last version check.
+## https://raw.githubusercontent.com/temporalio/api-go/master/version/v1/message.pb.go
+14:	v1 "go.temporal.io/api/enums/v1"
+236:	"\x1aio.temporal.api.version.v1B\fMessageProtoP\x01Z%go.temporal.io/api/version/v1;version\xaa\x02\x19Temporalio.Api.Version.V1\xea\x02\x1cTemporalio::Api::Version::V1b\x06proto3"
+## https://raw.githubusercontent.com/coder/code-server/main/src/node/app.ts
+## https://raw.githubusercontent.com/coder/code-server/main/src/node/cli.ts
+37:  "disable-telemetry"?: boolean
+51:  "disable-update-check"?: boolean
+173:  "disable-telemetry": { type: "boolean", description: "Disable telemetry." },
+174:  "disable-update-check": {
+## [200] https://raw.githubusercontent.com/hashicorp/consul/main/agent/config/builder.go
+1097:		DisableUpdateCheck:                     boolVal(c.DisableUpdateCheck),
+## [200] https://raw.githubusercontent.com/hashicorp/nomad/main/command/agent/config.go
+135:	// DisableUpdateCheck is used to disable the periodic update
+137:	DisableUpdateCheck *bool `hcl:"disable_update_check"`
+1913:		DisableUpdateCheck: new(false),
+## [404] https://raw.githubusercontent.com/hashicorp/vault/main/command/server.go
+## [200] https://raw.githubusercontent.com/Radarr/Radarr/develop/src/NzbDrone.Core/Configuration/ConfigFileProvider.cs
+41:        bool AnalyticsEnabled { get; }
+58:        bool UpdateAutomatically { get; }
+255:        public bool AnalyticsEnabled => _logOptions.AnalyticsEnabled ?? GetValueBoolean("AnalyticsEnabled", true, persist: false);
+## [200] https://raw.githubusercontent.com/Radarr/Radarr/develop/src/NzbDrone.Core/Analytics/AnalyticsService.cs
+12:        bool IsEnabled { get; }
+13:        bool InstallIsActive { get; }
+27:        public bool IsEnabled => (_configFileProvider.AnalyticsEnabled && RuntimeInfo.IsProduction) || RuntimeInfo.IsDevelopment;
+## [200] https://raw.githubusercontent.com/Prowlarr/Prowlarr/develop/src/NzbDrone.Core/Configuration/ConfigFileProvider.cs
+40:        bool AnalyticsEnabled { get; }
+244:        public bool AnalyticsEnabled => _logOptions.AnalyticsEnabled ?? GetValueBoolean("AnalyticsEnabled", true, persist: false);
+## [200] https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Core/Configuration/ConfigFileProvider.cs
+40:        bool AnalyticsEnabled { get; }
+241:        public bool AnalyticsEnabled => _logOptions.AnalyticsEnabled ?? GetValueBoolean("AnalyticsEnabled", true, persist: false);
+## [200] https://raw.githubusercontent.com/Radarr/Radarr/develop/src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs
+22:        // busy/locked are benign https://forums.sonarr.tv/t/owin-sqlite-error-5-database-is-locked/5423/11
+109:        public SentryTarget(string dsn, IAppFolderInfo appFolderInfo)
+113:                                      o.Dsn = dsn;
+## [200] https://raw.githubusercontent.com/morpheus65535/bazarr/master/bazarr/app/config.py
+399:    # analytics section
+400:    Validator('analytics.enabled', must_exist=True, default=True, is_type_of=bool),
+## [200] https://raw.githubusercontent.com/morpheus65535/bazarr/master/bazarr/utilities/analytics.py
+28:        self.tracker = GtagMP(api_secret="qHRaseheRsic6-h2I_rIAA", measurement_id="G-3820T18GE3", client_id="temp")
+## [200] https://raw.githubusercontent.com/apache/superset/master/superset/config.py
+3138:# Superset uses Scarf (https://about.scarf.sh/) to collect anonymous, aggregated
+3139:# telemetry via a pixel rendered in the UI. Set the SCARF_ANALYTICS environment
+3143:SCARF_ANALYTICS = utils.cast_to_boolean(os.environ.get("SCARF_ANALYTICS", True))
+## [200] https://raw.githubusercontent.com/apache/superset/master/docker/.env
+## [200] https://raw.githubusercontent.com/streamlit/streamlit/develop/lib/streamlit/config.py
+1521:    "browser.gatherUsageStats",
+## [200] https://raw.githubusercontent.com/ClickHouse/ClickHouse/master/programs/server/config.xml
+608:                <endpoint>http://path/to/endpoint</endpoint>
+957:         Can be overridden per endpoint in the <protocols> section with the same tag.
+1128:        <!-- A single bucket on an S3-like endpoint can be allowed with the s3_bucket xml tag, as host/bucket or host:port/bucket.
+1129:            Use it when the endpoint is shared by many parties, e.g. a path-style AWS endpoint such as s3.us-west-2.amazonaws.com,
+1251:    <!-- Serve endpoint for Prometheus monitoring. -->
+## [200] https://raw.githubusercontent.com/containrrr/watchtower/main/README.md
+## [200] https://raw.githubusercontent.com/grocy/grocy/master/config-dist.php
+219:DefaultUserSetting('recipes_show_ingredient_checkbox', false); // When enabled, a little checkbox will be shown next to each ingredient to mark it as done
+## [404] https://raw.githubusercontent.com/frappe/frappe/develop/frappe/utils/telemetry.py
+## [200] https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/operator-manual/argocd-cmd-params-cm.yaml
+32:  # Open-Telemetry collector address: (e.g. "otel-collector:4317")
+34:  # Open-Telemetry collector insecure: (e.g. "true")
+36:  # Open-Telemetry collector headers: (e.g. "key1=value1,key2=value2")
+## [200] https://raw.githubusercontent.com/nats-io/nats-server/main/README.md
+## [200] https://raw.githubusercontent.com/prometheus/prometheus/main/README.md
+## [200] https://raw.githubusercontent.com/elastic/elasticsearch/main/README.asciidoc
+## [200] https://raw.githubusercontent.com/Sonarr/Sonarr/v5-develop/src/NzbDrone.Core/Configuration/ConfigFileProvider.cs
+40:        bool AnalyticsEnabled { get; }
+266:        public bool AnalyticsEnabled => _logOptions.AnalyticsEnabled ?? GetValueBoolean("AnalyticsEnabled", true, persist: false);
+## [200] https://raw.githubusercontent.com/Radarr/Radarr/develop/src/NzbDrone.Common/Cloud/RadarrCloudRequestBuilder.cs
+16:            Services = new HttpRequestBuilder("https://radarr.servarr.com/v1/")
+19:            TMDB = new HttpRequestBuilder("https://api.themoviedb.org/{api}/{route}/{id}{secondaryRoute}")
+23:            RadarrMetadata = new HttpRequestBuilder("https://api.radarr.video/v1/{route}")
+## [200] https://raw.githubusercontent.com/Prowlarr/Prowlarr/develop/src/NzbDrone.Common/Cloud/ProwlarrCloudRequestBuilder.cs
+15:            Services = new HttpRequestBuilder("https://prowlarr.servarr.com/v1/")
+18:            Releases = new HttpRequestBuilder("https://releases.servarr.com/v1/")
+## [200] https://raw.githubusercontent.com/Lidarr/Lidarr/develop/src/NzbDrone.Common/Cloud/LidarrCloudRequestBuilder.cs
+16:            Services = new HttpRequestBuilder("https://lidarr.servarr.com/v1/")
+19:            Search = new HttpRequestBuilder("https://api.lidarr.audio/api/v0.4/{route}")
+## [200] https://raw.githubusercontent.com/Radarr/Radarr/develop/src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs
+106:        public bool FilterEvents { get; set; }
+107:        public bool SentryEnabled { get; set; }
+153:            FilterEvents = true;
+154:            SentryEnabled = true;
+## [200] https://raw.githubusercontent.com/Radarr/Radarr/develop/src/NzbDrone.Core/Update/UpdatePackageProvider.cs
+39:                                         .AddQueryParam("version", currentVersion)
+40:                                         .AddQueryParam("os", OsInfo.Os.ToString().ToLowerInvariant())
+41:                                         .AddQueryParam("arch", RuntimeInformation.OSArchitecture)
+42:                                         .AddQueryParam("runtime", "netcore")
+43:                                         .AddQueryParam("runtimeVer", _platformInfo.Version)
+44:                                         .AddQueryParam("dbType", _mainDatabase.DatabaseType)
+## [200] https://raw.githubusercontent.com/morpheus65535/bazarr/master/bazarr/utilities/analytics.py
+4:import os
+11:from radarr.info import get_radarr_info
+12:from sonarr.info import get_sonarr_info
+16:    def __init__(self):
+17:        self.bazarr_version = os.environ["BAZARR_VERSION"].lstrip('v')
+18:        self.os_version = platform.python_version()
+19:        self.sonarr_version = get_sonarr_info.version()
+20:        self.radarr_version = get_radarr_info.version()
+21:        self.python_version = platform.platform()
+27:    def start_tracker(self):
+## [200] https://raw.githubusercontent.com/apache/superset/master/superset-frontend/src/features/home/RightMenu.tsx
+157:    SCARF_ANALYTICS,
+939:        // segments in the Scarf pixel URL.
+942:        enabled={SCARF_ANALYTICS !== false}
+## [404] https://raw.githubusercontent.com/apache/superset/master/superset-frontend/src/components/TelemetryPixel/index.tsx
+## [200] https://raw.githubusercontent.com/streamlit/streamlit/develop/lib/streamlit/config.py
+419:    default_val=True,
+668:    default_val=True,
+740:    default_val=True,
+## streamlit ctx
+
+_create_option(
+    "browser.gatherUsageStats",
+    description="""
+        Whether to send usage statistics to Streamlit.
+    """,
+    default_val=True,
+    type_=bool,
+)
+
+
+@_create_option("browser.serverPort", type_=int)
+def _browser_server_port() -> int:
+    """Port where users should point their browsers in order to connect to the
+    app.
+
+    This is used to:
+## [200] https://raw.githubusercontent.com/hashicorp/nomad/main/command/agent/command.go
+26:	checkpoint "github.com/hashicorp/go-checkpoint"
+701:		updateParams := &checkpoint.CheckParams{
+710:		checkpoint.CheckInterval(updateParams, 24*time.Hour, c.checkpointResults)
+## [404] https://raw.githubusercontent.com/hashicorp/go-checkpoint/main/check.go
+## [200] https://raw.githubusercontent.com/hashicorp/consul/main/agent/config/runtime.go
+643:	// DisableUpdateCheck is used to turn off the automatic update and
+647:	DisableUpdateCheck bool
+## [404] https://raw.githubusercontent.com/apache/superset/master/superset-frontend/src/components/TelemetryPixel/TelemetryPixel.tsx
+## [200] https://raw.githubusercontent.com/apache/superset/master/superset-frontend/packages/superset-ui-core/src/components/TelemetryPixel/index.tsx
+30: * Renders a telemetry pixel component to capture anonymous, aggregated telemetry via Scarf.
+33: * - At build time, by setting the SCARF_ANALYTICS environment variable to `false`
+36: *   `SCARF_ANALYTICS` backend config exposed via the bootstrap payload. This is
+56:  // Use Scarf's native static pixel directly rather than the gateway redirect
+## [404] https://raw.githubusercontent.com/streamlit/streamlit/develop/frontend/lib/src/components/core/StreamlitDialog/SettingsDialog.tsx
+## [404] https://raw.githubusercontent.com/streamlit/streamlit/develop/frontend/app/src/components/MetricsManager/MetricsManager.ts
+## [404] https://raw.githubusercontent.com/streamlit/streamlit/develop/frontend/app/src/app/MetricsManager.ts
+## [404] https://raw.githubusercontent.com/hashicorp/vault/main/command/server.go
+## [404] https://raw.githubusercontent.com/hashicorp/vault/main/command/base.go
+## [404] https://raw.githubusercontent.com/frappe/frappe/develop/frappe/telemetry.py
+## [200] https://raw.githubusercontent.com/frappe/frappe/develop/frappe/utils/telemetry/__init__.py
+24:		bootinfo.enable_telemetry = True
+## [200] https://raw.githubusercontent.com/ClickHouse/ClickHouse/master/programs/server/config.xml
+2081:    <send_crash_reports>
+2089:    </send_crash_reports>
+## superset pixel
+8:  // (apachesuperset.gateway.scarf.sh), which some browsers/extensions flag as a
+11:    `https://static.scarf.sh/a.png?x-pxid=${PIXEL_ID}` +
+19:      src={pixelPath}
+## frappe ctx
+5:from .pulse.client import boot_config as pulse_boot_config
+10:def add_bootinfo(bootinfo):
+15:		bootinfo.enable_telemetry = True
+17:		bootinfo.telemetry = pulse_boot_config()
+20:def capture(event, app, **kwargs):
+25:def capture_doc(doc, action):
+## clickhouse crash
+                <response_content>config://http_server_default_response</response_content>
+            </handler>
+        </rule>
+    </http_handlers>
+    -->
+
+    <send_crash_reports>
+        <!-- Setting <enabled> to true allows sending crash reports to -->
+        <!-- the ClickHouse core developers team. -->
+        <!-- Doing so at least in pre-production environments is highly appreciated -->
+        <!-- The reports are anonymized -->
+        <enabled>true</enabled>
+        <send_logical_errors>true</send_logical_errors>
+        <endpoint>https://crash.clickhouse.com/</endpoint>
+    </send_crash_reports>
+
+## frappe ctx
+from frappe.utils import getdate
+from frappe.utils.caching import site_cache
+
+# pulse provider
+from .pulse.client import boot_config as pulse_boot_config
+from .pulse.client import capture as pulse_capture
+from .pulse.client import is_enabled as is_pulse_enabled
+
+
+def add_bootinfo(bootinfo):
+## [200] https://raw.githubusercontent.com/frappe/frappe/develop/frappe/utils/telemetry/pulse/client.py
+7:from .utils import anonymize_user, pulse_host, utc_iso
+14:	if not frappe.conf.get("pulse_api_key"):
+33:	The key is a public, write-only ingest key — shipping it to the browser is by
+34:	design. `team` is the Frappe Cloud team from the site's `fc_team` config (null
+## [404] https://raw.githubusercontent.com/docusealco/docuseal/master/.env.example
+## [200] https://raw.githubusercontent.com/docusealco/docuseal/master/config/environments/production.rb
+## [200] https://raw.githubusercontent.com/hcengineering/platform/develop/README.md
+36:![Alt](https://repobeats.axiom.co/api/embed/c42c99e21691fa60ea61b5cdf11c2e0647621534.svg 'Repobeats analytics image')
+## [200] https://raw.githubusercontent.com/Leantime/leantime/master/config/sample.env
+55:LEAN_ALLOW_TELEMETRY = true                        # Send a daily anonymous usage summary (counts, versions) to telemetry.leantime.io. false = never send, and hides th
+138:# optional - Can be updated later in user settings for each user
+## [200] https://raw.githubusercontent.com/redmine/redmine/master/config/configuration.yml.example
+## [200] https://raw.githubusercontent.com/taigaio/taiga-back/main/settings/config.py.prod.example
+120:## TELEMETRY
+123:ENABLE_TELEMETRY = True
+184:## STATS
+## [200] https://raw.githubusercontent.com/taigaio/taiga-back/main/settings/common.py
+352:    "taiga.stats",
+569:# Stats module settings
+570:STATS_ENABLED = False
+571:STATS_CACHE_TIMEOUT = 60 * 60  # In second
+## [200] https://raw.githubusercontent.com/zammad/zammad/develop/config/application.rb
+## [200] https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/config_sql.py
+154:    config_updatechannel = Column(Integer, default=constants.UPDATE_STABLE)
+313:        """Possibly updates a field of this object.
+450:            session.query(_Settings).update(
+## [200] https://raw.githubusercontent.com/Readarr/Readarr/develop/src/NzbDrone.Common/Cloud/ReadarrCloudRequestBuilder.cs
+16:            Services = new HttpRequestBuilder("https://readarr.servarr.com/v1/")
+19:            Metadata = new HttpRequestBuilder("https://api.bookinfo.club/v1/{route}")
+## [200] https://raw.githubusercontent.com/sct/overseerr/develop/README.md
+## [200] https://raw.githubusercontent.com/containrrr/watchtower/main/pkg/api/metrics/metrics.go
+## [200] https://raw.githubusercontent.com/redis/redis/unstable/redis.conf
+## [200] https://raw.githubusercontent.com/postgres/postgres/master/README.md
+## [200] https://raw.githubusercontent.com/MariaDB/server/main/README.md
+## [200] https://raw.githubusercontent.com/MariaDB/server/main/plugin/feedback/feedback.cc
+26:ulong debug_startup_interval, debug_first_interval, debug_interval;
+180:  {C_STRING_WITH_LEN("default_storage_engine")},
+257:  if (startup_interval != debug_startup_interval ||
+258:      first_interval != debug_first_interval ||
+## [200] https://raw.githubusercontent.com/MariaDB/server/main/plugin/feedback/feedback.h
+34:extern ulong send_timeout, send_retry_wait;
+39:  The class for storing urls to send report data to.
+44:class Url {
+## [200] https://raw.githubusercontent.com/taigaio/taiga-back/main/taiga/telemetry/services.py
+13:from django.db.models import Count
+38:def get_or_create_instance_info():
+42:            instance_id=uuid.uuid4().hex
+48:def generate_platform_data():
+49:    total_uss = UserStory.objects.count()
+54:    pd['tt_projects'] = Project.objects.count()
+59:        ).count()
+64:        ).count()
+## [404] https://raw.githubusercontent.com/taigaio/taiga-back/main/taiga/telemetry/management/commands/send_telemetry.py
+## [200] https://raw.githubusercontent.com/taigaio/taiga-back/main/settings/common.py
+672:# TELEMETRY
+674:ENABLE_TELEMETRY = True
+676:DATA_PLANE_URL = "https://telemetry.taiga.io/"
+## [200] https://raw.githubusercontent.com/MariaDB/server/main/plugin/feedback/feedback.cc
+30:static char *url, *http_proxy;
+288:          if (urls[slot]->set_proxy(http_proxy,
+289:                                    http_proxy ? strlen(http_proxy) : 0))
+## [200] https://raw.githubusercontent.com/MariaDB/server/main/plugin/feedback/feedback.cc
+30:static char *url, *http_proxy;
+57:Url **urls;             ///< list of urls to send the report to
+269:  if (*url)
+## frappe bootinfo
+def add_bootinfo(bootinfo):
+	bootinfo.telemetry_site_age = site_age()
+	bootinfo.telemetry_provider = []
+
+	if is_pulse_enabled():
+		bootinfo.enable_telemetry = True
+		bootinfo.telemetry_provider.append("pulse")
+		bootinfo.telemetry = pulse_boot_config()
+## [200] https://raw.githubusercontent.com/frappe/frappe/develop/frappe/utils/telemetry/pulse/utils.py
+7:DEFAULT_PULSE_HOST = "https://pulse.m.frappe.cloud"
+10:def pulse_host() -> str:
+14:	return ensure_http(frappe.conf.get("pulse_host") or DEFAULT_PULSE_HOST).rstrip("/")
+101:	return url if url.startswith(("http://", "https://")) else "https://" + url
+## [200] https://raw.githubusercontent.com/janeczku/calibre-web/master/cps/updater.py
+38:_REPOSITORY_API_URL = 'https://api.github.com/repos/janeczku/calibre-web'
+424:    def _nightly_available_updates(self, request_method):
+527:    def _stable_available_updates(self, request_method):
+531:            # repository_url = 'https://api.github.com/repos/flatpak/flatpak/releases'  # test URL
+## [200] https://raw.githubusercontent.com/Leantime/leantime/master/app/Domain/Reports/Services/Reports.php
+245:     * Builds the anonymous telemetry payload (instance-wide usage counts + company GUID).
+247:     * Not @api: system-level data source for sendAnonymousTelemetry() only. Exposing it over
+251:    public function getAnonymousTelemetry(
+261:        // Get anonymous company guid
+262:        $companyId = $this->settings->getCompanyId();
+264:        self::dispatch_event('beforeTelemetrySend', ['companyId' => $companyId]);
+## taiga services
+1:def get_or_create_instance_info():
+2:    instance = InstanceTelemetry.objects.first()
+3:    if not instance:
+4:        instance = InstanceTelemetry.objects.create(
+5:            instance_id=uuid.uuid4().hex
+8:    return instance
+11:def generate_platform_data():
+17:    pd['tt_projects'] = Project.objects.count()
+20:    pd['tt_projects_private'] = Project.objects.filter(
+25:    pd['tt_projects_public'] = Project.objects.filter(
+30:    pd['tt_projects_only_scrum'] = Project.objects.filter(
+35:    pd['tt_projects_kanban_scrum'] = Project.objects.filter(
+40:    pd['tt_projects_no_kanban_no_scrum'] = Project.objects.filter(
+45:    pd['tt_projects_only_kanban'] = Project.objects.filter(
+50:    pd['tt_projects_swimlanes_active_kanban'] = Project.objects.annotate(
+57:    pd['tt_projects_issues'] = Project.objects.filter(
+62:    pd['tt_projects_epics'] = Project.objects.filter(
+67:    pd['tt_projects_wiki'] = Project.objects.filter(
+72:    pd['tt_projects_tags'] = Project.objects.filter(
+## taiga tree
+taiga/telemetry/__init__.py taiga/telemetry/apps.py taiga/telemetry/migrations taiga/telemetry/models.py taiga/telemetry/services.py taiga/telemetry/tasks.py 
+{"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/contents#get-repository-content","status":"404"}
+## taiga docker env
+28:  # Telemetry settings
+29:  ENABLE_TELEMETRY: "${ENABLE_TELEMETRY}"
+## frappe pulse client
+def is_enabled() -> bool:
+	# Not cached: the underlying reads are conf lookups (in-memory) and System Settings
+	# (already request- and redis-cached by frappe), so a local cache here buys nothing
+	# but staleness — notably at setup wizard completion, where the opt-out lands.
+	if not frappe.conf.get("pulse_api_key"):
+		return False
+
+	if frappe.conf.get("pulse_force_enabled"):
+		return True
+
+	return bool(not frappe.conf.get("developer_mode", 0) and frappe.get_system_settings("enable_telemetry"))
+
+
+@frappe.whitelist(allow_guest=True, methods=["GET", "POST"], rate_limit=None)  # nosemgrep: guest-whitelisted-method  # fmt: skip
+def boot_config() -> dict:
+	"""Direct-mode config for the browser client.
+
+	Desk reads this from bootinfo, but frappe-ui SPAs don't have desk's
+	`window.frappe.boot`, so it's also whitelisted: the telemetry plugin fetches it
+	directly and app owners don't each write their own endpoint. Self-gates —
+	returns ``{"enabled": False}`` when telemetry is off, so a disabled site hands
+	out nothing.
+
+## leantime payload
+14:        self::dispatch_event('beforeTelemetrySend', ['companyId' => $companyId]);
+28:            'date' => '',
+29:            'companyId' => $companyId,
+30:            'env' => 'oss',
+31:            'version' => $this->appSettings->appVersion,
+32:            'language' => $currentLanguage,
+33:            'numUsers' => $userRepository->getNumberOfUsers(),
+35:            'lastUserLogin' => substr((string) $userRepository->getLastLogin(), 0, 10),
+36:            'activeUsers7d' => $userRepository->countActiveUsersSince(CarbonImmutable::now('UTC')->subDays(7)),
+37:            'activeUsers30d' => $userRepository->countActiveUsersSince(CarbonImmutable::now('UTC')->subDays(30)),
+39:            'numProjects' => $this->projectRepository->getNumberOfProjects(null, 'project'),
+40:            'numProjectsGreen' => $projectStatusCount['green'] ?? 0,
+41:            'numProjectsYellow' => $projectStatusCount['yellow'] ?? 0,
+42:            'numProjectsRed' => $projectStatusCount['red'] ?? 0,
+43:            'numProjectsNone' => $projectStatusCount['none'] ?? 0,
+45:            'numStrategies' => $this->projectRepository->getNumberOfProjects(null, 'strategy'),
+46:            'numPrograms' => $this->projectRepository->getNumberOfProjects(null, 'program'),
+47:            'numClients' => $clientRepository->getNumberOfClients(),
+48:            'numComments' => $commentsRepository->countComments(),
+49:            'numMilestones' => $this->ticketRepository->getNumberOfMilestones(),
+50:            'numTickets' => $this->ticketRepository->getNumberOfAllTickets(),
+52:            'numBoards' => $ideaRepository->getNumberOfBoards(),
+54:            'numIdeaItems' => $ideaRepository->getNumberOfIdeas(),
+55:            'numHoursBooked' => $timesheetRepo->getHoursBooked(),
+57:            'numResearchBoards' => $blueprintsRepo->getNumberOfBoards(null, 'leancanvas'),
+58:            'numResearchItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'leancanvas'),
+60:            'numRetroBoards' => $blueprintsRepo->getNumberOfBoards(null, 'retroscanvas'),
+61:            'numRetroItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'retroscanvas'),
+63:            'numGoalBoards' => $blueprintsRepo->getNumberOfBoards(null, 'goalcanvas'),
+64:            'numGoalItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'goalcanvas'),
+66:            'numValueCanvasBoards' => $blueprintsRepo->getNumberOfBoards(null, 'valuecanvas'),
+67:            'numValueCanvasItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'valuecanvas'),
+69:            'numMinEmpathyBoards' => $blueprintsRepo->getNumberOfBoards(null, 'minempathycanvas'),
+70:            'numMinEmpathyItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'minempathycanvas'),
+72:            'numOBMBoards' => $blueprintsRepo->getNumberOfBoards(null, 'obmcanvas'),
+73:            'numOBMItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'obmcanvas'),
+75:            'numSWOTBoards' => $blueprintsRepo->getNumberOfBoards(null, 'swotcanvas'),
+76:            'numSWOTItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'swotcanvas'),
+78:            'numSBBoards' => $blueprintsRepo->getNumberOfBoards(null, 'sbcanvas'),
+79:            'numSBItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'sbcanvas'),
+81:            'numRISKSBoards' => $blueprintsRepo->getNumberOfBoards(null, 'riskscanvas'),
+82:            'numRISKSItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'riskscanvas'),
+84:            'numEABoards' => $blueprintsRepo->getNumberOfBoards(null, 'eacanvas'),
+85:            'numEAItems' => $blueprintsRepo->getNumberOfCanvasItems(null, 'eacanvas'),
+87:            'numINSIGHTSBoards' => $blueprintsRepo->getNumberOfBoards(null, 'insightscanvas'),
+## mariadb feedback
+354:#define DEFAULT_PROTO "https://"
+356:#define DEFAULT_PROTO "http://"
+360:       PLUGIN_VAR_READONLY | PLUGIN_VAR_NOCMDOPT,
+363:       PLUGIN_VAR_READONLY | PLUGIN_VAR_RQCMDARG,
+366:static MYSQL_SYSVAR_STR(url, url, PLUGIN_VAR_READONLY | PLUGIN_VAR_RQCMDARG,
+368:       DEFAULT_PROTO "feedback.mariadb.org/rest/v1/post");
+369:static MYSQL_SYSVAR_ULONG(send_timeout, send_timeout, PLUGIN_VAR_RQCMDARG,
+372:static MYSQL_SYSVAR_ULONG(send_retry_wait, send_retry_wait, PLUGIN_VAR_RQCMDARG,
+20:MYSQL_ADD_PLUGIN(FEEDBACK ${FEEDBACK_SOURCES}
+22:  ${MAYBE_STATIC_ONLY} RECOMPILE_FOR_EMBEDDED DEFAULT)
+## calibre-web updater
+68:        if self.config.config_updatechannel == constants.UPDATE_STABLE:
+72:    def get_available_updates(self, request_method):
+73:        if self.config.config_updatechannel == constants.UPDATE_STABLE:
+81:            headers = {'Accept': 'application/vnd.github.v3+json'}
+82:            r = requests.get(self._get_request_path(), stream=True, headers=headers, timeout=(10, 600))
+358:                        headers = {'Accept': 'application/vnd.github.v3+json'}
+359:                        r = requests.get(parent_commit['url'], headers=headers, timeout=10)
+384:            headers = {'Accept': 'application/vnd.github.v3+json'}
+48:from . import db, calibre_db, ub, web_server, config, updater_thread, gdriveutils, \
+211:    version = updater_thread.get_current_version_info()
+1559:@admi.route("/get_update_status", methods=['GET'])
+1562:def get_update_status():
+1565:        return updater_thread.get_available_updates(request.method)
+## taiga tasks
+9:import rudder_analytics
+18:def send_telemetry():
+19:    rudder_analytics.write_key = settings.RUDDER_WRITE_KEY
+20:    rudder_analytics.data_plane_url = settings.DATA_PLANE_URL
+34:    rudder_analytics.track(
+## taiga celery schedule
+## taiga-docker .env
+33-ATTACHMENTS_MAX_AGE=360  # token expiration date (in seconds)
+34-
+35:# Taiga's Telemetry - Variable to enable or disable the anonymous telemetry
+36:ENABLE_TELEMETRY=True
+## taiga pd rest
+5:    pd['tt_projects_custom_fields'] = Project.objects.annotate(
+15:    pd['tt_users'] = User.objects.exclude(
+20:    pd['tt_users_active'] = User.objects.filter(
+35:    pd['tt_avg_epics_project'] = epics['avg_epics_project']
+36:    pd['tt_median_epics_project']  = epics['median_epics_project']
+47:    pd['tt_avg_uss_project'] = userstories['avg_uss_project']
+48:    pd['tt_median_userstories_project'] = userstories['median_userstories_project']
+59:    pd['tt_avg_tasks_project'] = tasks['avg_tasks_project']
+60:    pd['tt_median_tasks_project'] = tasks['median_tasks_project']
+72:    pd['tt_avg_wiki_pages_project'] = wiki_pages['avg_wiki_pages_project']
+73:    pd['tt_median_wiki_pages_project'] = wiki_pages['median_wiki_pages_project']
+84:    pd['tt_avg_issues_project'] = issues['avg_issues_project']
+85:    pd['tt_median_issues_project'] = issues['median_issues_project']
+## mariadb docs
+200 https://mariadb.com/docs/server/reference/plugins/other-plugins/feedback-plugin
+                For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending .md to page URLs.((a,b,c,d,e,f,g,h)=>{let i=document.documentElement,j=["light","dar
++---------------+Installing the PluginIn some releases, the plugin&#x27;s shared library is distributed with MariaDB by default, but the plugin is not actually installed by MariaDB. There are two methods that can be used
+feedback=ON$RC("B:6","S:6")CopySELECT * FROM information_schema.feedback;$RC("B:7","S:7")Copy+----------------------------------------+---------------------+
++----------------------------------------+---------------------+$RC("B:8","S:8")Copy$ mariadb -e &#x27;select * from information_schema.feedback&#x27; &gt; report.txt$RC("B:9","S:9")Copy$ curl -F data=@report.txt https:/
+## leantime send
+34: * system-level daily-ingestion and telemetry tasks.
+141:     * Runs the daily report ingestion for the session's current project.
+149:    public function dailyIngestion(): void
+157:        if (Cache::has('dailyReports-'.$projectId) === false || Cache::get('dailyReports-'.$projectId) < dtHelper()->dbNow()->endOfDay()) {
+159:            // Check if the dailyingestion cycle was executed already. There should be one entry for backlog and one entry for current sprint (unl
+181:                    Cache::put('dailyReports-'.$projectId, dtHelper()->dbNow()->endOfDay(), 14400); // 4hours
+222:     * The repository dates its rows "yesterday" because the daily snapshot stores them under the
+368:     * Sends the daily anonymous telemetry ping (throttled to once a day, opt-out respected).
+393:            return $this->postTelemetry($telemetry)->then(function () use ($today) {
+406:     * Two switches, both must allow it: the LEAN_ALLOW_TELEMETRY config flag and the admin's
+## [200] https://raw.githubusercontent.com/growthbook/growthbook/main/packages/front-end/services/track.ts
+3:- We collect usage telemetry to help us improve GrowthBook. This includes a hashed
+13:  DISABLE_TELEMETRY=true in your env.
+16:import { jitsuClient, JitsuClient } from "@jitsu/sdk-js";
+36:  isTelemetryEnabled,
+55:let _jitsu: JitsuClient;
+56:export function getJitsuClient(): JitsuClient | null {
+## [200] https://raw.githubusercontent.com/temporalio/temporal/main/service/frontend/version_checker.go
+21:const VersionCheckInterval = 24 * time.Hour
+49:	if vc.config.EnableServerVersionCheck() {
+63:	if vc.config.EnableServerVersionCheck() {
+73:	timer := time.NewTicker(VersionCheckInterval)
+75:	vc.performVersionCheck(ctx)
+81:			vc.performVersionCheck(ctx)
+86:func (vc *VersionChecker) performVersionCheck(
+133:		metadata.VersionInfo.LastUpdateTime.AsTime().Before(time.Now().Add(-time.Hour))
+## [404] https://raw.githubusercontent.com/temporalio/version/main/check/checker.go
+## [200] https://raw.githubusercontent.com/streamlit/streamlit/develop/frontend/app/src/MetricsManager.ts
+35:export const DEFAULT_METRICS_CONFIG = "https://data.streamlit.io/metrics.json"
+95:/** True when `value` starts with `https://` (does not parse the URL). */
+97:  return value.startsWith("https://")
+## [404] https://raw.githubusercontent.com/streamlit/streamlit/develop/frontend/lib/src/MetricsManager.ts
+## [404] https://raw.githubusercontent.com/hashicorp/vault/main/command/server/config.go
+## [200] https://raw.githubusercontent.com/portainer/portainer/develop/api/cli/cli.go
+39:		NoAnalytics:               kingpin.Flag("no-analytics", "Disable Analytics in app (deprecated)").Bool(),
+197:	if *flags.NoAnalytics {
+198:		log.Warn().Msg("the --no-analytics flag has been kept to allow migration of instances running a previous version of Portainer with this flag enabled, to version 2.0
+## [404] https://raw.githubusercontent.com/portainer/portainer/develop/app/portainer/services/analytics.js
+## [404] https://raw.githubusercontent.com/portainer/portainer/develop/app/analytics-setup.js
+## [200] https://raw.githubusercontent.com/portainer/portainer/develop/api/datastore/init.go
+## [200] https://raw.githubusercontent.com/minio/minio/master/cmd/callhome.go
+34:var callhomeLeaderLockTimeout = newDynamicTimeout(30*time.Second, 10*time.Second)
+36:// initCallhome will start the callhome task in the background.
+37:func initCallhome(ctx context.Context, objAPI ObjectLayer) {
+38:	if !globalCallhomeConfig.Enabled() {
+44:		// Leader node (that successfully acquires the lock inside runCallhome)
+## [200] https://raw.githubusercontent.com/minio/minio/master/internal/config/callhome/callhome.go
+30:	Enable    = "enable"
+31:	Frequency = "frequency"
+34:// DefaultKVS - default KV config for subnet settings
+35:var DefaultKVS = config.KVS{
+37:		Key:   Enable,
+38:		Value: "off",
+41:		Key:   Frequency,
+42:		Value: "24h",
+## [200] https://raw.githubusercontent.com/minio/minio/master/cmd/update.go
+49:	envMinisignPubKey = "MINIO_UPDATE_MINISIGN_PUBKEY"
+126:// https://github.com/moby/moby/blob/master/daemon/initlayer/setup_unix.go
+127:// https://github.com/containers/podman/blob/master/libpod/runtime.go
+167:	// https://github.com/kubernetes/kubernetes/blob/master/pkg/kubelet/kubelet_pods.go#L541
+186:// More info: https://kubernetes.io/docs/tasks/inject-data-application/downward-api-volume-expose-pod-information/#store-pod-fields
+## [200] https://raw.githubusercontent.com/woodpecker-ci/woodpecker/main/cmd/server/flags.go
+109:		Sources: cli.EnvVars("WOODPECKER_ASYNC_REPOSITORY_UPDATE"),
+110:		Name:    "async-repository-update",
+428:		Name:    "skip-version-check",
+## [200] https://raw.githubusercontent.com/woodpecker-ci/woodpecker/main/version/version.go
+## [200] https://raw.githubusercontent.com/gravitational/teleport/master/lib/config/fileconf.go
+## [200] https://raw.githubusercontent.com/rancher/rancher/main/pkg/telemetry/telemetry.go
+## [200] https://raw.githubusercontent.com/rancher/rancher/main/pkg/settings/setting.go
+123:	ServerVersion                       = NewSetting("server-version", "dev")
+124:	ServerVersionType                   = NewSetting("server-version-type", getVersionType())
+523:	return !strings.Contains(ServerVersion.Get(), "head") && releasePattern.MatchString(ServerVersion.Get())
+742:		ServerVersion,
+## [200] https://raw.githubusercontent.com/growthbook/growthbook/main/packages/front-end/services/track.ts
+3:- We collect usage telemetry to help us improve GrowthBook. This includes a hashed
+4:  org/user identifier, IP address, and user agent.
+5:- This file hashes both the org and user id on self-hosted; cloud additionally sends
+6:  raw user_id and org for priority support.
+8:  IP and user agent.
+31:import { getCurrentUser } from "./UserContext";
+61:      key: "js.y6nea.yo6e8isxplieotd6zxyeu5",
+63:      tracking_host: "https://t.growthbook.io",
+66:      randomize_url: true,
+89:  // Mask the hostname and sanitize URLs to avoid leaking private info
+94:/** Sanitized page URL for telemetry (pathname only, masked host). */
+95:export function getTrackingPageUrl(): string {
+100:// Identifies an entity in a product event, hashed as the back end hashes its
+103:  return md5(entityTrackingKey(getCurrentUser()?.org ?? "", entityId));
+## [200] https://raw.githubusercontent.com/temporalio/temporal/main/service/frontend/version_checker.go
+3:import (
+9:	enumspb "go.temporal.io/api/enums/v1"
+10:	"go.temporal.io/api/serviceerror"
+11:	versionpb "go.temporal.io/api/version/v1"
+12:	"go.temporal.io/server/common/headers"
+13:	"go.temporal.io/server/common/metrics"
+14:	"go.temporal.io/server/common/persistence"
+15:	"go.temporal.io/server/common/primitives/timestamp"
+16:	"go.temporal.io/server/common/rpc/interceptor"
+17:	"go.temporal.io/server/common/versioninfo"
+18:	"google.golang.org/protobuf/types/known/timestamppb"
+126:	// Check if the server version has changed since last version check.
+138:		Product:   headers.ClientNameServer,
+139:		Version:   headers.ServerVersion,
+140:		Arch:      runtime.GOARCH,
+141:		OS:        runtime.GOOS,
+## [404] https://raw.githubusercontent.com/temporalio/version/main/check/check.go
+## [200] https://raw.githubusercontent.com/streamlit/streamlit/develop/frontend/app/src/MetricsManager.ts
+4: * Licensed under the Apache License, Version 2.0 (the "License");
+37:/** localStorage key for cached metrics destinations (url list + fetch time). */
+41: * Cache key that older Streamlit versions use for a single URL and never expire.
+42: * This version never reads it and deletes it whenever it updates the cache.
+55:  urls: string[]
+60: * Parse remote metrics config JSON into HTTPS destination URLs.
+62: * Uses `urls` when it contains at least one HTTPS URL; otherwise uses the
+63: * legacy `url` string. Keep in sync with `_parse_metrics_destinations` in
+71:  const record = data as { url?: unknown; urls?: unknown }
+74:  if (Array.isArray(record.urls)) {
+75:    for (const entry of record.urls) {
+88:  if (typeof record.url === "string" && hasHttpsScheme(record.url)) {
+89:    return [record.url]
+95:/** True when `value` starts with `https://` (does not parse the URL). */
+## [200] https://raw.githubusercontent.com/minio/minio/master/cmd/callhome.go
+82:	performCallhome(ctx)
+103:			performCallhome(ctx)
+111:func performCallhome(ctx context.Context) {
+122:	healthInfoCh := make(chan madmin.HealthInfo)
+129:	healthInfo := madmin.HealthInfo{
+131:		Version:   madmin.HealthInfoVersion,
+## [200] https://raw.githubusercontent.com/minio/minio/master/internal/config/subnet/config.go
+33:	baseURL    = "https://subnet.min.io"
+34:	baseURLDev = "http://localhost:9000"
+68:	BaseURL string
+95:	os.Setenv("CONSOLE_SUBNET_URL", c.BaseURL)
+## [200] https://raw.githubusercontent.com/minio/minio/master/internal/config/callhome/callhome.go
+25:	"github.com/minio/pkg/v3/env"
+89:// LookupConfig - lookup config and override with valid environment settings if any.
+95:	cfg.Enable = env.Get(config.EnvMinIOCallhomeEnable,
+97:	cfg.Frequency, err = time.ParseDuration(env.Get(config.EnvMinIOCallhomeFrequency,
+## [200] https://raw.githubusercontent.com/woodpecker-ci/woodpecker/main/cmd/server/flags.go
+428:		Name:    "skip-version-check",
+## woodpecker search
+
+## repo:woodpecker-ci/woodpecker version.json 5
+ - woodpecker-ci/woodpecker cli/update/types.go
+    > AssetURL string } const ( woodpeckerVersionURL = "https://woodpecker-ci.org/version.json" githubBinaryURL = "https://github.com/woodpecker-ci/woodpecker/releases/download/v%s/woodpecker-cli_%s_%s.tar.gz" )
+ - woodpecker-ci/woodpecker web/src/compositions/useVersion.ts
+    > async function fetchVersion(): Promise<VersionInfo | undefined> { try { const resp = await fetch('https://woodpecker-ci.org/version.json'); const json = (await resp.json()) as VersionInfo; return json; } catch (err
+ - woodpecker-ci/woodpecker CHANGELOG.md
+    > - fix(deps): update golang (packages) [[#3185](https://github.com/woodpecker-ci/woodpecker/pull/3185)] - declare different when statements once and reuse them [[#3176](https://github.com/woodpecker-ci/woodpecker/pu
+## woodpecker flag ctx
+		Sources: cli.EnvVars("WOODPECKER_DISABLE_VERSION_CHECK"),
+		Usage:   "Disable version check in admin web ui.",
+		Name:    "skip-version-check",
+	},
+	&cli.UintFlag{
+		Sources: cli.EnvVars("WOODPECKER_MAX_PIPELINE_LOG_LINE_COUNT"),
+		Usage:   "Maximum number of lines to show in a pipeline log, defaults to 5000.",
+		Name:    "max-pipeline-log-line-count",
+## temporal version lib
+
+## repo:temporalio/version https:// 0
+## temporal server search
+
+## repo:temporalio/temporal "version.temporal.io" 0
+## repo:portainer/portainer matomo
+## repo:portainer/portainer EnableTelemetry
+## repo:gravitational/teleport usage_reporting
+ - gravitational/teleport lib/usagereporter/web/userevent.go
+    > featureRecommendationEvent = "tp.ui.feature.recommendation" uiPageViewEvent = "tp.ui.page_view" uiUsageReportingAlertCtaClickEvent = "tp.ui.usage_reporting.alert_cta_click" uiInteractionEvent = "tp.ui.interaction" )
+ - gravitational/teleport proto/prehog/v1alpha/teleport.proto
+    > UIAccessListCustomEvent ui_access_list_custom_event = 118; UIPageViewEvent ui_page_view = 119; UIUsageReportingAlertCtaClickEvent ui_usage_reporting_alert_cta_click = 120; SessionSummarySearchEvent session_summary_search_eve
+ - gravitational/teleport proto/teleport/lib/teleterm/v1/tshd_events_service.proto
+    > // Response for GetUsageReportingSettings. message GetUsageReportingSettingsResponse { UsageReportingSettings usage_reporting_settings = 1; } // UsageReportingSettings contains information about usage reporting as understood
+## repo:gravitational/teleport reporting.teleportinfra.sh
+## repo:rancher/rancher telemetry-opt
+## repo:temporalio/temporal versionChecker URL
+ - temporalio/temporal service/frontend/nexus_handler.go
+    > if err := c.clientVersionChecker.ClientSupported(ctx); err != nil { c.metricsHandler = c.metricsHandler.WithTags(metrics.OutcomeTag("unsupported_client"))
+    > links = append(links, &nexuspb.Link{ Url: nexusLink.URL.String(), Type: nexusLink.Type,
+ - temporalio/temporal service/frontend/nexus_completion_http_handler.go
+    > "net/http/httptrace" "net/url" "runtime/debug"
+    > LinkValidator: linkValidator, clientVersionChecker: headers.NewDefaultVersionChecker(), preProcessErrorsCounter: metricsHandler.Counter(metrics.NexusCompletionRequestPreProcessErrors.Name()),
+ - temporalio/temporal service/frontend/fx.go
+## [200] https://raw.githubusercontent.com/portainer/portainer/develop/api/portainer.go
+96:		NoAnalytics               *bool
+## [200] https://raw.githubusercontent.com/portainer/portainer/develop/app/react/portainer/settings/SettingsView/ApplicationSettingsPanel/ApplicationSettingsPanel.tsx
+## [200] https://raw.githubusercontent.com/portainer/portainer/develop/app/index.html
+## [404] https://raw.githubusercontent.com/portainer/portainer/develop/app/portainer/services/analytics.ts
+## [404] https://raw.githubusercontent.com/temporalio/temporal/main/common/versioninfo/client.go
+## temporal versioninfo dir
+common/versioninfo/caller.go common/versioninfo/caller_test.go common/versioninfo/request.go common/versioninfo/response.go 
+## [200] https://raw.githubusercontent.com/rancher/rancher/main/pkg/settings/setting.go
+59:		"cattle-telemetry-system",
+## [404] https://raw.githubusercontent.com/gravitational/teleport/master/lib/service/usagereporter.go
+## [200] https://raw.githubusercontent.com/gravitational/teleport/master/lib/usagereporter/teleport/usagereporter.go
+6: * it under the terms of the GNU Affero General Public License as published by
+7: * the Free Software Foundation, either version 3 of the License, or
+13: * GNU Affero General Public License for more details.
+15: * You should have received a copy of the GNU Affero General Public License
+16: * along with this program.  If not, see <http://www.gnu.org/licenses/>.
+160:		// Self-signed test licenses may not have a proper issuer and won't be
+## [200] https://raw.githubusercontent.com/jenkinsci/jenkins/master/core/src/main/java/hudson/model/UsageStatistics.java
+130:        return Jenkins.get().isUsageStatisticsCollected() && !DISABLED && !FIPS140.useCompliantAlgorithms();
+153:        o.put("stat", 1);
+154:        o.put("install", j.getLegacyInstanceId());
+155:        o.put("servletContainer", j.getServletContext().getServerInfo());
+156:        o.put("version", Jenkins.VERSION);
+162:                n.put("master", true);
+163:                n.put("jvm-vendor", System.getProperty("java.vm.vendor"));
+164:                n.put("jvm-name", System.getProperty("java.vm.name"));
+165:                n.put("jvm-version", System.getProperty("java.version"));
+167:            n.put("executors", c.getNumExecutors());
+169:            n.put("os", descriptor.get(c));
+172:        o.put("nodes", nodes);
+## [200] https://raw.githubusercontent.com/cockroachdb/cockroach/master/pkg/server/diagnostics/diagnostics.go
+36:const defaultUpdatesURL = `https://register.cockroachdb.com/api/clusters/updates`
+42:const defaultReportingURL = `https://register.cockroachdb.com/api/clusters/report`
+47:		envutil.EnvOrDefaultString("COCKROACH_UPDATE_CHECK_URL", defaultUpdatesURL),
+53:		envutil.EnvOrDefaultString("COCKROACH_USAGE_REPORT_URL", defaultReportingURL),
+## [404] https://raw.githubusercontent.com/cockroachdb/cockroach/master/pkg/server/diagnosticspb/diagnostics.go
+## [404] https://raw.githubusercontent.com/cockroachdb/cockroach/master/pkg/settings/cluster/settings.go
+## [200] https://raw.githubusercontent.com/qdrant/qdrant/master/config/config.yaml
+524:# Read more: https://qdrant.tech/documentation/guides/telemetry
+525:telemetry_disabled: false
+## [200] https://raw.githubusercontent.com/qdrant/qdrant/master/src/common/telemetry_reporting.rs
+5:use common::types::{DetailsLevel, TelemetryDetail};
+7:use segment::common::anonymize::Anonymize;
+14:const DETAIL: TelemetryDetail = TelemetryDetail {
+15:    level: DetailsLevel::Level2,
+19:const REPORTING_INTERVAL: Duration = Duration::from_secs(60 * 60); // One hour
+39:            "https://staging-telemetry.qdrant.io".to_string()
+## [200] https://raw.githubusercontent.com/weaviate/weaviate/main/usecases/telemetry/telemetry.go
+17:	"encoding/base64"
+35:	"github.com/weaviate/weaviate/entities/verbosity"
+50:type nodesStatusGetter interface {
+55:type Telemeter struct {
+56:	machineID          strfmt.UUID
+62:	failedToStart      atomic.Bool
+70:	// nodeID is CLUSTER_HOSTNAME (the raft node name): a stable per-node identity.
+78:type Config struct {
+79:	// ConsumerURL is base64-encoded. If empty, DefaultTelemetryConsumerURL is used.
+85:	// NodeID is CLUSTER_HOSTNAME (the raft node name): a stable per-node identity.
+108:		// machineID is a fresh UUID per process, distinct from nodeID.
+109:		machineID:            strfmt.UUID(uuid.NewString()),
+147:	payload, err := tel.push(ctx, PayloadType.Init)
+149:		tel.failedToStart.Store(true)
+## [200] https://raw.githubusercontent.com/weaviate/weaviate/main/usecases/config/environment.go
+1370:	config.DisableTelemetry = false
+1371:	if entcfg.Enabled(os.Getenv("DISABLE_TELEMETRY")) {
+1372:		config.DisableTelemetry = true
+1375:	// Telemetry URL override (useful for local development with telemetry dashboard)
+## [200] https://raw.githubusercontent.com/louislam/uptime-kuma/master/server/check-version.js
+2:const axios = require("axios");
+11:const UPDATE_CHECKER_LATEST_VERSION_URL = "https://uptime.kuma.pet/version";
+17:        if ((await setting("checkUpdate")) === false) {
+24:            const res = await axios.get(UPDATE_CHECKER_LATEST_VERSION_URL);
+31:            let checkBeta = await setting("checkBeta");
+33:            if (checkBeta && res.data.beta) {
+49:    interval = setInterval(check, UPDATE_CHECKER_INTERVAL_MS);
+57:exports.enableCheckUpdate = async (value) => {
+## [404] https://raw.githubusercontent.com/umami-software/umami/master/src/components/common/UpdateNotice.tsx
+## [200] https://raw.githubusercontent.com/umami-software/umami/master/scripts/telemetry.js
+1:import os from 'node:os';
+2:import path from 'node:path';
+3:import isCI from 'is-ci';
+9:const url = 'https://api.umami.is/v1/telemetry';
+12:  const { default: isDocker } = await import('is-docker');
+13:  const { default: fetch } = await import('node-fetch');
+17:    payload: {
+18:      version: pkg.version,
+19:      node: process.version,
+20:      platform: os.platform(),
+## [200] https://raw.githubusercontent.com/umami-software/umami/master/src/lib/constants.ts
+23:export const UPDATES_URL = 'https://api.umami.is/v1/updates';
+24:export const TELEMETRY_PIXEL = 'https://i.umami.is/a.png';
+## [200] https://raw.githubusercontent.com/traefik/traefik/master/pkg/collector/collector.go
+12:	"github.com/mitchellh/hashstructure"
+16:	"github.com/traefik/traefik/v3/pkg/version"
+20:const collectorURL = "https://collect.traefik.io/yYaUej3P42cziRVzv6T5w2aYy9po2Mrn"
+24:	Version       string `json:"version"`
+25:	Codename      string `json:"codename"`
+27:	Configuration string `json:"configuration"`
+28:	Hash          string `json:"hash"`
+32:func Collect(staticConfiguration *static.Configuration) error {
+## [200] https://raw.githubusercontent.com/traefik/traefik/master/pkg/config/static/static_config.go
+141:	CheckNewVersion        bool   `description:"Periodically check if a new version has been released." json:"checkNewVersion,omitempty" toml:"checkNewVersion,omitempty"
+142:	SendAnonymousUsage     bool   `description:"Periodically send anonymous usage statistics. If the option is not specified, it will be disabled by default." json:"send
+## [200] https://raw.githubusercontent.com/traefik/traefik/master/pkg/version/version.go
+62:// CheckNewVersion checks if a new version is available.
+63:func CheckNewVersion() {
+68:	updateURL := "https://update.traefik.io/"
+## temporal caller
+11:	"net/url"
+90:func (c Caller) getUrl(r *VersionCheckRequest) *url.URL {
+91:	var u url.URL
+5:	Name    string `json:"sdkName"`
+6:	Version string `json:"sdkVersion"`
+11:	Product   string `json:"product"`
+12:	Version   string `json:"version"`
+13:	Arch      string `json:"arch"`
+14:	OS        string `json:"os"`
+15:	DB        string `json:"db"`
+16:	ClusterID string `json:"cluster"`
+18:	Timestamp int64     `json:"timestamp,string"`
+19:	SDKInfo   []SDKInfo `json:"sdkInfo"`
+## repo:portainer/portainer EnableTelemetry
+## repo:portainer/portainer EnableTelemetry 0
+## repo:portainer/portainer _paq
+## repo:portainer/portainer _paq 0
+## repo:rancher/rancher cattle-telemetry-system
+## repo:rancher/rancher cattle-telemetry-system 2
+ - rancher/rancher pkg/telemetry/consts/consts.go
+    > package consts const ( TelemetrySecretNamespace = "cattle-telemetry-system" ProjectFieldKey = "field.cattle.io/projectId" // Works for both label and annotation; with varying but related values )
+ - rancher/rancher pkg/settings/setting.go
+    > "calico-apiserver", "cattle-elemental-system", "cattle-scc-system", "cattle-telemetry-system", "cattle-local-user-passwords", "cattle-tokens", "cattle-oidc-codes",
+## repo:sourcegraph/sourcegraph-public-snapshot pings.sourcegraph.com
+## repo:sourcegraph/sourcegraph-public-snapshot pings.sourcegraph.com 0
+## repo:gravitann/netmaker telemetry
+## repo:gravitann/netmaker telemetry 0
+## repo:gravitl/netmaker TELEMETRY
+## repo:gravitl/netmaker TELEMETRY 18
+ - gravitl/netmaker logic/settings.go
+    > } // Telemetry - checks if telemetry data should be sent func Telemetry(ctx context.Context) string { return GetServerSettings(ctx).Telemetry }
+ - gravitl/netmaker servercfg/serverconf.go
+    > } // Telemetry - checks if telemetry data should be sent func Telemetry() string { telemetry := "on" if os.Getenv("TELEMETRY") == "off" { telemetry = "off"
+ - gravitl/netmaker logic/telemetry.go
+    > // sendTelemetry - gathers telemetry data and sends to posthog func sendTelemetry() error {
+## repo:sct/overseerr telemetry
+## repo:sct/overseerr telemetry 0
+## repo:Ombi-app/Ombi telemetry
+## repo:Ombi-app/Ombi telemetry 0
+## repo:zammad/zammad telemetry
+## repo:zammad/zammad telemetry 0
+## repo:docusealco/docuseal telemetry
+## repo:docusealco/docuseal telemetry 1
+ - docusealco/docuseal app/javascript/rollbar.js
+    > /Clipboard write is not allowed/i ], transform (payload) { payload.body.telemetry = [] if (payload.request.query_string) { payload.request.query_string = ''
+## repo:harness/harness telemetry
+## repo:harness/harness telemetry 17
+ - harness/harness web/src/utils/types.ts
+    > } export interface UsefulOrNotProps { telemetry: TelemeteryProps allowFeedback?: boolean allowCreateTicket?: boolean onVote?: (vote: Vote) => void
+ - harness/harness go.tool.mod
+    > golang.org/x/mod v0.41.0 // indirect golang.org/x/sync v0.23.0 // indirect golang.org/x/sys v0.48.0 // indirect golang.org/x/telemetry v0.0.0-20260908163034-4bcc4b2ee518 // indirect golang.org/x/term v0.2
+ - harness/harness go.tool.sum
+    > golang.org/x/sys v0.47.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw= golang.org/x/sys v0.48.0 h1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo= golang.org/x/sys v0.48.0/go.mod h1:hNLxWAXmnKAxqDtd
+## repo:jupyterhub/jupyterhub telemetry
+## repo:jupyterhub/jupyterhub telemetry 1
+ - jupyterhub/jupyterhub docs/source/reference/event-logging.md
+    > # Event logging and telemetry JupyterHub can be configured to record structured events from a running server using Jupyter's [Events System]. The types of events that JupyterHub emits are defined by [JSON
+    > :::{versionchanged} 5.0 JupyterHub 5.0 changes from the deprecated jupyter-telemetry to jupyter-events.
+## repo:laurent22/joplin telemetry
+## repo:laurent22/joplin telemetry 1
+ - laurent22/joplin packages/app-mobile/ios/Podfile.lock
+    > - React-Fabric/scheduler (= 0.86.3) - React-Fabric/telemetry (= 0.86.3) - React-Fabric/uimanager (= 0.86.3)
+    > - ReactNativeDependencies - React-Fabric/telemetry (0.86.3): - hermes-engine
+## repo:opensearch-project/OpenSearch-Dashboards telemetry.enabled
+## repo:opensearch-project/OpenSearch-Dashboards telemetry.enabled 3
+ - opensearch-project/OpenSearch-Dashboards src/dev/build/tasks/os_packages/docker_generator/resources/bin/opensearch-dashboards-docker
+    > csp.warnLegacyBrowsers data.search.usageTelemetry.enabled opensearch.customHeaders
+    > telemetry.allowChangingOptInStatus telemetry.enabled telemetry.optIn
+ - opensearch-project/OpenSearch-Dashboards config/opensearch_dashboards.yml
+    > # Set the value of this setting to false to suppress search usage telemetry # for reducing the load of OpenSearch cluster. # data.search.usageTelemetry.enabled: false # Set the value of this setting to fa
+ - opensearch-project/OpenSearch-Dashboards src/plugins/data/server/search/collectors/usage.test.ts
+## repo:rabbitmq/rabbitmq-server telemetry
+## repo:rabbitmq/rabbitmq-server telemetry 4
+ - rabbitmq/rabbitmq-server release-notes/README-3.0.0.txt
+    > MQTT plugin ----------- 25025 new plugin: implement Message Queue Telemetry Transport version 3.1 Web-STOMP plugin
+ - rabbitmq/rabbitmq-server deps/rabbitmq_prometheus/src/rabbit_prometheus_handler.erl
+    > -include_lib("rabbitmq_web_dispatch/include/rabbitmq_web_dispatch_records.hrl"). -define(SCRAPE_DURATION, telemetry_scrape_duration_seconds). -define(SCRAPE_SIZE, telemetry_scrape_size_bytes). -define(AUT
+ - rabbitmq/rabbitmq-server deps/rabbitmq_prometheus/metrics.md
+    > - [Erlang via RabbitMQ](#erlang-via-rabbitmq) - [Disk IO](#disk-io) - [Raft](#raft) - [Telemetry](#telemetry) - [Erlang](#erlang) - [Mnesia](#mnesia) - [VM](#vm)
+## repo:jaegertracing/jaeger "google-analytics"
+## repo:jaegertracing/jaeger "google-analytics" 0
+## repo:argoproj/argo-cd "google-analytics"
+## repo:argoproj/argo-cd "google-analytics" 0
+## repo:backstage/backstage "telemetry" disable
+## repo:backstage/backstage "telemetry" disable 22
+ - backstage/backstage docs/tutorials/setup-opentelemetry.md
+    > CMD ["node", "--require", "./instrumentation.js", "packages/backend", "--config", "app-config.yaml"] ``` If you need to disable/configure some OpenTelemetry feature there are lots of [environment variable
+ - backstage/backstage docs/ai/mcp-actions.md
+    > You can disable this if you need the short names for backward compatibility:
+    > See the [OpenTelemetry tutorial](../tutorials/setup-opentelemetry.md) to learn how to make these spans available.
+ - backstage/backstage docs/releases/v1.51.0.md
+## repo:hcengineering/platform telemetry posthog
+## repo:hcengineering/platform telemetry posthog 1
+ - hcengineering/platform dev/docker-compose.yaml
+    > # - POSTHOG_HOST=${POSTHOG_HOST} # - POSTHOG_API_KEY=${POSTHOG_API_KEY} # - MAX_PAYLOAD_SIZE=10mb
+    > volumes: - telemetry:/badger environment:
+## temporal getUrl
+1:	return Caller{"https", "version-info.temporal.io"}
+5:	err := validateRequest(r)
+6:	if err != nil {
+9:	u := c.getUrl(r)
+10:	tr := &http.Transport{
+12:		MaxIdleConnsPerHost: -1,
+14:	if c.Scheme == "https" {
+15:		tr.TLSClientConfig = &tls.Config{}
+17:	client := &http.Client{Transport: tr}
+18:	reqBody, err := json.Marshal(r)
+19:	if err != nil {
+26:	u.Scheme = c.Scheme
+27:	u.Host = c.Host
+28:	u.Path = "check"
+## netmaker telemetry
+17:	"github.com/posthog/posthog-go"
+23:// posthog_pub_key - Key for sending data to PostHog
+24:const posthog_pub_key = "phc_1vEXhPOA1P7HP5jP2dVU9xDTUqXHAelmtravyZ1vvES"
+26:// posthog_endpoint - Endpoint of PostHog server
+27:const posthog_endpoint = "https://app.posthog.com"
+29:// sendTelemetry - gathers telemetry data and sends to posthog
+30:func sendTelemetry() error {
+64:	client, err := posthog.NewWithConfig(posthog_pub_key, posthog.Config{Endpoint: posthog_endpoint})
+70:	slog.Info("sending telemetry data to posthog", "data", d)
+72:	// send to posthog
+73:	return client.Enqueue(posthog.Capture{
+76:		Properties: posthog.NewProperties().
+77:			Set("nodes", d.Nodes).
+78:			Set("hosts", d.Hosts).
+79:			Set("servers", d.Servers).
+80:			Set("non-server nodes", d.Count.NonServer).
+81:			Set("extclients", d.ExtClients).
+82:			Set("users", d.Users).
+83:			Set("networks", d.Networks).
+84:			Set("linux", d.Count.Linux).
+85:			Set("darwin", d.Count.MacOS).
+86:			Set("windows", d.Count.Windows).
+87:			Set("freebsd", d.Count.FreeBSD).
+88:			Set("docker", d.Count.Docker).
+89:			Set("k8s", d.Count.K8S).
+90:			Set("version", d.Version).
+91:			Set("is_ee", d.IsPro). // TODO change is_ee to is_pro for consistency, but probably needs changes in posthog
+92:			Set("is_free_tier", false).
+93:			Set("is_pro_trial", d.IsProTrial).
+94:			Set("pro_trial_end_date", d.ProTrialEndDate.In(time.UTC).Format("2006-01-02")).
+## netmaker serverconf
+363:func Telemetry() string {
+364-	telemetry := "on"
+365-	if os.Getenv("TELEMETRY") == "off" {
+366-		telemetry = "off"
+367-	}
+## rancher telemetry pkg
+pkg/telemetry/consts pkg/telemetry/controllers.go pkg/telemetry/controllers pkg/telemetry/exporter.go pkg/telemetry/exporter_test.go pkg/telemetry/initcond pkg/telemetry/scc.go pkg/telemetry/scc_test.go pkg/telemetry/schemas pkg/telemetry/telemetry.go pkg/telemetry/telemetry_test.go 
+## netmaker interval
+95:	// Only run timer checkpoint (telemetry) on master pod
+## rancher telemetry
+# telemetry.go
+94:func (n *nodeTelemetryImpl) Role() NodeRole {
+108:func (n *nodeTelemetryImpl) CpuCores() (int, error) {
+116:func (n *nodeTelemetryImpl) MemoryCapacityBytes() (int, error) {
+124:func (n *nodeTelemetryImpl) nodeInfo() v1.NodeSystemInfo {
+128:func (n *nodeTelemetryImpl) OS() string {
+132:func (n *nodeTelemetryImpl) CpuArchitecture() string {
+136:func (n *nodeTelemetryImpl) ContainerRuntime() string {
+140:func (n *nodeTelemetryImpl) KernelVersion() string {
+159:func (r *rancherTelemetryImpl) IsNVIDIAPresent() bool {
+165:func (r *rancherTelemetryImpl) ManagedClusterCount() int {
+# exporter.go
+40:func NewTelemetryExporterManager(telG TelemetryGatherer, pollInterval time.Duration) TelemetryExporterManager {
+44:		pollInterval: pollInterval,
+70:	pollInterval time.Duration
+77:func (s *simpleManager) Register(name string, exp TelemetryExporter, retry time.Duration) {
+93:func (s *simpleManager) Has(name string) bool {
+100:func (s *simpleManager) Status(name string) ExporterStatus {
+115:func (s *simpleManager) Delete(name string) {
+130:func (s *simpleManager) startIfNotStarted(ctx context.Context) error {
+167:func (s *simpleManager) runAll(ctx context.Context) {
+169:	poller := time.NewTicker(s.pollInterval)
+# scc.go
+23:	Version                     string          `json:"version" jsonschema:"pattern=^\\d+\\.\\d+\\.\\d+$,description=Product Version normalized for SC
+25:	FeatureFlags                []string        `json:"feature_flags,omitempty" jsonschema:"description=Feature flags enabled on RMS https://rancherma
+28:	NVIDIARegistrySecretPresent bool            `json:"nvidia_registry_secret_present,omitempty" jsonschema:"description=Check if any NVIDIA registrat
+44:	Cpu      int    `json:"cpu" jsonschema:"minimum=0,description=https://kubernetes.io/docs/tasks/configure-pod-container/assign-cpu-resource/#cpu-un
+51:func (SccSystem) JSONSchemaExtend(schema *jsonschema.Schema) {
+69:func (SccCluster) JSONSchemaExtend(schema *jsonschema.Schema) {
+78:func bytesToMiBRounded(bytes int) int {
+87:func GenerateSCCPayload(telG RancherManagerTelemetry) (*SccPayload, error) {
+189:func GenerateSccSchema() (*jsonschema.Schema, error) {
+## repo:rancher/rancher scc.suse.com
+## repo:rancher/rancher scc.suse.com 0
+## repo:gravitl/netmaker sendTelemetry
+## repo:gravitl/netmaker sendTelemetry 2
+ - gravitl/netmaker logic/telemetry.go
+    > const posthog_endpoint = "https://app.posthog.com" // sendTelemetry - gathers telemetry data and sends to posthog func sendTelemetry() error { ctx := db.WithContext(context.TODO()) err := (&schema.Organization{}).GetDefault(
+ - gravitl/netmaker logic/timer.go
+    > // timeHooks - functions to run once a day, functions must take no parameters var timeHooks = []interface{}{ loggerDump, sendTelemetry, } func loggerDump() error {
+## rancher controllers
+pkg/telemetry/controllers/controllers.go pkg/telemetry/controllers/secretrequest 
+## [200] https://raw.githubusercontent.com/emqx/emqx/master/apps/emqx_telemetry/src/emqx_telemetry.erl
+32:    get_node_uuid/0,
+33:    get_node_uuid/1,
+34:    get_cluster_uuid/0,
+35:    get_cluster_uuid/1,
+42:    do_ensure_uuids/0
+64:-define(TELEMETRY_URL, "https://telemetry.emqx.io/api/telemetry").
+65:-define(REPORT_INTERVAL, 604800).
+69:    uuid :: binary()
+73:    node_uuid :: undefined | binary(),
+74:    cluster_uuid :: undefined | binary(),
+76:    report_interval :: non_neg_integer(),
+83:%% The count of 100-nanosecond intervals between the UUID epoch
+## [200] https://raw.githubusercontent.com/emqx/emqx/master/apps/emqx_telemetry/src/emqx_telemetry_schema.erl
+25:    %% the 'enable' field has no default value because it is resovled
+27:    [{enable, ?HOCON(boolean(), #{required => false, desc => ?DESC("enable")})}].
+## [200] https://raw.githubusercontent.com/grafana/k6/master/internal/cmd/report.go
+199:const defaultUsageReportURL = "https://stats.grafana.org/k6-usage-report"
+## [200] https://raw.githubusercontent.com/grafana/k6/master/internal/usage/usage.go
+## [200] https://raw.githubusercontent.com/grafana/k6/master/internal/cmd/root.go
+## [200] https://raw.githubusercontent.com/manticoresoftware/manticoresearch/master/src/searchd.cpp
+164:static bool				g_bTelemetry = env_bool ( "MANTICORE_TELEMETRY" ).value_or ( true );
+14668:	g_bTelemetry = ( hSearchd.GetInt ( "telemetry", g_bTelemetry ? 1 : 0 )!=0 );
+15935:		BuddyStart ( g_sBuddyPath, PluginGetDir(), dListenerDescs, g_bTelemetry, MaxChildrenThreads(), g_sConfigFile, RealPath ( GetDataDirInt() ) );
+## [200] https://raw.githubusercontent.com/manticoresoftware/manticoresearch/master/manual/english/Telemetry.md
+1:# Telemetry
+3:At Manticore, we gather various anonymized metrics to enhance the quality of our products, including Manticore Search. By analyzing this data, we can not only improve t
+5:We take your privacy seriously, and you can rest assured that all metrics are completely anonymous and no sensitive information is transmitted. However, if you still wi
+6:* Setting the environment variable `TELEMETRY=0`
+7:* Or setting `telemetry = 0` in the section `searchd` of your configuration file
+9:Here is a list of all the metrics we collect:
+11:The ⏱️ symbol indicates that the metric is collected periodically, as opposed to other metrics which are collected based on specific events.
+29:The Manticore backup tool sends anonymized metrics to the Manticore metrics server by default in order to help improve the product. If you don't want to send telemetry
+## [404] https://raw.githubusercontent.com/arangodb/arangodb/devel/arangod/RestServer/TelemetricsFeature.cpp
+## [200] https://raw.githubusercontent.com/dragonflydb/dragonfly/main/src/server/version_monitor.cc
+26:namespace dfly {
+226:  if (getenv("DFLY_DEV_ENV")) {
+227:    LOG(WARNING) << "Running in dev environment (DFLY_DEV_ENV is set) - version monitoring is "
+248:      {"Dfly-Threads", absl::StrCat(proactor_pool->size())},
+249:      {"Dfly-Kernel", absl::StrCat(kernel_version / 100, ".", kernel_version % 100)},
+## [404] https://raw.githubusercontent.com/surrealdb/surrealdb/main/crates/server/src/cli/version_client.rs
+## [404] https://raw.githubusercontent.com/surrealdb/surrealdb/main/crates/server/src/cli/start.rs
+## [200] https://raw.githubusercontent.com/duplicati/duplicati/master/Duplicati/Library/UsageReporter/Reporter.cs
+2:// https://duplicati.com, hello@duplicati.com
+27:namespace Duplicati.Library.UsageReporter
+57:            if (_eventChannel != null && type >= MaxReportLevel)
+70:            if (_eventChannel != null && type >= MaxReportLevel)
+82:            if (_eventChannel != null && type >= MaxReportLevel)
+179:        internal const string DISABLED_ENVNAME_TEMPLATE = "USAGEREPORTER_{0}_LEVEL";
+184:        private static ReportType? Cached_MaxReportLevel;
+199:                return IsDisabledByEnvironment ? "Disabled" : MaxReportLevel.ToString();
+## [200] https://raw.githubusercontent.com/duplicati/duplicati/master/Duplicati/Library/UsageReporter/ReportSetUploader.cs
+2:// https://duplicati.com, hello@duplicati.com
+48:        private const string UPLOAD_URL = "https://usage-reporter.duplicati.com/api/v1/report";
+## [200] https://raw.githubusercontent.com/glpi-project/glpi/main/src/Telemetry.php
+12: * @licence   https://www.gnu.org/licenses/gpl-3.0.html
+23: * (at your option) any later version.
+31: * along with this program.  If not, see <https://www.gnu.org/licenses/>.
+45:use function Safe\curl_setopt;
+65:    public static function getTelemetryInfos(bool $hide_sensitive_data = false)
+90:            'uuid'               => $hide_sensitive_data ? '********' : self::getInstanceUuid(),
+105:                'ldap_enabled'          => AuthLDAP::useAuthLdap(),
+106:                'mailcollector_enabled' => (MailCollector::countActiveCollectors() > 0),
+## [200] https://raw.githubusercontent.com/automatisch/automatisch/main/packages/backend/src/config/app.js
+87:  telemetryEnabled: process.env.TELEMETRY_ENABLED === 'false' ? false : true,
+## [200] https://raw.githubusercontent.com/automatisch/automatisch/main/packages/backend/src/helpers/telemetry/index.js
+1:import Analytics from '@rudderstack/rudder-sdk-node';
+2:import organizationId from '@/helpers/telemetry/organization-id.js';
+3:import instanceId from '@/helpers/telemetry/instance-id.js';
+10:const AUTOMATISCH_DATA_PLANE_URL = 'https://telemetry.automatisch.io/v1/batch';
+11:const MATION_DATA_PLANE_URL = 'https://telemetry.mation.work/v1/batch';
+18:    this.client = new Analytics(WRITE_KEY, DATA_PLANE_URL);
+19:    this.organizationId = organizationId();
+20:    this.instanceId = instanceId();
+27:  track(name, properties) {
+36:    properties = {
+## [200] https://raw.githubusercontent.com/zincsearch/zincsearch/main/pkg/config/config.go
+50:	SentryEnable              bool          `toml:"zinc_sentry"`
+51:	SentryDSN                 string        `toml:"zinc_sentry_dsn"`
+56:	TelemetryEnable           bool          `toml:"zinc_telemetry"`
+## [200] https://raw.githubusercontent.com/zincsearch/zincsearch/main/pkg/core/telemetry.go
+26:	"github.com/segmentio/analytics-go/v3"
+37:// Telemetry instance
+41:	instanceID   string
+43:	baseInfo     map[string]interface{}
+44:	baseInfoOnce sync.Once
+50:	t.initBaseInfo()
+59:func (t *telemetry) createInstanceID() string {
+60:	instanceID := ider.Generate()
+## [404] https://raw.githubusercontent.com/neo4j/neo4j/release/2026.01/community/configuration/src/main/java/org/neo4j/configuration/GraphDatabaseSettings.java
+## [404] https://raw.githubusercontent.com/librenms/librenms/master/app/Console/Commands/SubmitStats.php
+## [404] https://raw.githubusercontent.com/librenms/librenms/master/misc/config_definitions.json
+## [404] https://raw.githubusercontent.com/element-hq/element-web/develop/config.sample.json
+## [200] https://raw.githubusercontent.com/owncloud/ocis/master/services/frontend/pkg/config/config.go
+## [200] https://raw.githubusercontent.com/owncloud/ocis/master/services/web/pkg/config/defaults/defaultconfig.go
+35:				AllowedOrigins: []string{"https://localhost:9200"},
+89:			ThemeServer: "https://localhost:9200",
+92:				Server: "https://localhost:9200",
+96:					Authority:    "https://localhost:9200",
+159:				cfg.HTTP.CORS.AllowedOrigins[0] == "https://localhost:9200") {
+## [200] https://raw.githubusercontent.com/opensearch-project/OpenSearch-Dashboards/main/config/opensearch_dashboards.yml
+275:# map.showRegionDeniedWarning: true
+277:# Set the value of this setting to false to suppress search usage telemetry
+279:# data.search.usageTelemetry.enabled: false
+## [200] https://raw.githubusercontent.com/typesense/typesense/main/src/main/typesense_server.cpp
+## [200] https://raw.githubusercontent.com/linuxserver/docker-duplicati/master/README.md
+## [200] https://raw.githubusercontent.com/emqx/emqx/master/apps/emqx_telemetry/src/emqx_telemetry.erl
+102:    gen_server:start_link({local, ?MODULE}, ?MODULE, [Opts], []).
+131:get_telemetry() ->
+134:get_telemetry(Timeout) ->
+144:    {ok, "ignored", {continue, init}}.
+150:            {type, set},
+151:            {storage, disc_copies},
+152:            {rlog_shard, ?TELEMETRY_SHARD},
+153:            {record_name, telemetry},
+154:            {attributes, record_info(fields, telemetry)}
+164:    {noreply, State0#state{node_uuid = NodeUUID, cluster_uuid = ClusterUUID}}.
+167:    {reply, {ok, UUID}, State};
+169:    {reply, {ok, UUID}, State};
+172:    {reply, {ok, Telemetry}, State};
+175:    {reply, ignored, State}.
+181:    {noreply, ensure_report_timer(FirstReportTimeoutMS, State)};
+184:    {noreply, State#state{timer = undefined}};
+187:    {noreply, State}.
+189:handle_info({timeout, TRef, time_to_report_telemetry_data}, State0 = #state{timer = TRef}) ->
+191:    {noreply, ensure_report_timer(State)};
+192:handle_info({timeout, _TRef, time_to_report_telemetry_data}, State = #state{timer = undefined}) ->
+193:    {noreply, State};
+196:    {noreply, State}.
+202:    {ok, State}.
+221:        {unix, darwin} ->
+225:                {os_name, Name},
+226:                {os_version, Version}
+228:        {unix, _} ->
+230:                {error, _} ->
+232:                        {os_name, "Unknown"},
+233:                        {os_version, "Unknown"}
+235:                {ok, FileContent} ->
+238:                        {os_name, get_value("NAME", OSInfo)},
+253:            case re:run(Ver, "[a-zA-Z ]+ \\[Version ([0-9]+[\.])+[0-9]+\\]", [{capture, none}]) of
+256:                    {match, [Version]} =
+257:                        re:run(NVer, "([0-9]+[\.])+[0-9]+", [{capture, first, list}]),
+260:                        {os_name, Name},
+261:                        {os_version, Version}
+265:                        {os_name, "Unknown"},
+266:                        {os_version, "Unknown"}
+282:                {badrpc, _Reason} ->
+## [200] https://raw.githubusercontent.com/emqx/emqx/master/apps/emqx_telemetry/src/emqx_telemetry_config.erl
+5:-module(emqx_telemetry_config).
+10:    is_enabled/0,
+11:    set_default_status/1
+24:    is_official_version/1,
+25:    is_official_version/0
+29:set_default_status(IsEnable) ->
+30:    _ = application:set_env(emqx_telemetry, default_status, IsEnable),
+31:    case is_enabled() of
+33:            emqx_telemetry:start_reporting();
+35:            emqx_telemetry:stop_reporting()
+39:%% @doc Check if telemetry is enabled.
+40:is_enabled() ->
+## [200] https://raw.githubusercontent.com/grafana/k6/master/internal/cmd/report.go
+34:func newExtensionEntry(e *ext.Extension) extensionEntry {
+44:func envLookup(env map[string]string) func(string) (string, bool) {
+53:func addEnvironmentInfo(m map[string]any, lookupEnv func(string) (string, bool)) {
+67:func createReport(
+93:func createSubcommandReport(ctx context.Context, gs *state.GlobalState, extension *ext.Extension) map[string]any {
+104:// catalog. The catalog func runs only when extensions were recorded, so a run
+108:func resolveExtensions(m map[string]any, catalog func() map[string]struct{}) {
+122:func filterExtensions(used []any, public map[string]struct{}) []extensionEntry {
+146:func reportUsage(ctx context.Context, gs *state.GlobalState, create func(ctx context.Context) map[string]any) {
+166:func installationID(gs *state.GlobalState) (string, error) {
+201:func postUsageReport(ctx context.Context, lookupEnv func(string) (string, bool), m map[string]any) error {
+234:func isCI(lookupEnv func(key string) (val string, ok bool)) bool {
+## [200] https://raw.githubusercontent.com/grafana/k6/master/internal/cmd/runtime_options.go
+## [200] https://raw.githubusercontent.com/grafana/k6/master/internal/cmd/run.go
+## [200] https://raw.githubusercontent.com/manticoresoftware/manticoresearch/master/manual/english/Telemetry.md
+Here is a list of all the metrics we collect:
+
+The ⏱️ symbol indicates that the metric is collected periodically, as opposed to other metrics which are collected based on specific events.
+
+| Metric | Description |
+|-|-|
+| `invocation` | Sent when Manticore Buddy is launched |
+| `plugin_*` | Indicates that the plugin with a given name was executed, `plugin_backup` for backup execution, for example |
+| `command_*` | ⏱️ All metrics with this prefix are sent from the `show status` query of the Manticore daemon   |
+| `uptime` | ⏱️ The uptime of the Manticore Search daemon |
+| `workers_total` | ⏱️ The number of workers used by Manticore |
+| `cluster_count` | ⏱️ How many clusters this node handles |
+| `cluster_size` | ⏱️ How many nodes in all clusters |
+| `table_*_count` | ⏱️ The number of tables created for each type: plain, percolate, rt, or distributed |
+| `*_field_*_count` | ⏱️ The count for each field type for tables with rt and percolate types |
+| `columnar` | ⏱️ Indicates that the Columnar library was used |
+| `columnar_field_count` | ⏱️ The number of fields that use the Columnar library |
+
+## Backup metrics
+
+The Manticore backup tool sends anonymized metrics to the Manticore metrics server by default in order to help improve the product. If you don't want to send telemetry, you can disable it by running t
+
+The following is a list of all collected metrics:
+
+## [200] https://raw.githubusercontent.com/dragonflydb/dragonfly/main/src/server/version_monitor.cc
+242:  // Low-cardinality platform info goes into the User-Agent comment. The field order is part of
+248:      {"Dfly-Threads", absl::StrCat(proactor_pool->size())},
+249:      {"Dfly-Kernel", absl::StrCat(kernel_version / 100, ".", kernel_version % 100)},
+250:      {"Dfly-Env", string(DeploymentLabel(platform.deployment))},
+267:  headers.emplace_back("Dfly-Uptime", absl::StrCat(uptime.count()));
+268:  headers.emplace_back("Dfly-Max-Mem",
+271:  headers.emplace_back("Dfly-Role", ServerState::tlocal()->is_master ? "master" : "replica");
+276:  const auto loop_sleep_time = std::chrono::hours(24);  // every 24 hours
+280:  const std::string host_name = "version.dragonflydb.io";
+298:      VLOG(1) << "version check User-Agent: " << version_header;
+312:    if (monitor_ver_done_.WaitFor(loop_sleep_time)) {
+## [200] https://raw.githubusercontent.com/duplicati/duplicati/master/Duplicati/Library/UsageReporter/Reporter.cs
+5:        internal const string DISABLED_ENVNAME_TEMPLATE = "USAGEREPORTER_{0}_LEVEL";
+13:        /// A value indicating if the usage reporter library is forced disabled
+15:        private static bool Forced_Disabled = false;
+39:                    var str = Environment.GetEnvironmentVariable(string.Format(DISABLED_ENVNAME_TEMPLATE, Duplicati.Library.AutoUpdater.AutoUpdateS
+42:                        Cached_MaxReportLevel = ReportType.Information;
+54:        /// <value><c>true</c> if is disabled; otherwise, <c>false</c>.</value>
+## [200] https://raw.githubusercontent.com/duplicati/duplicati/master/Duplicati/Library/UsageReporter/ReportSet.cs
+115:        [JsonProperty("uid")]
+116:        public string ReporterID { get; set; }
+117:        [JsonProperty("ostype")]
+118:        public string OSType { get; set; }
+119:        [JsonProperty("osversion")]
+120:        public string OSVersion { get; set; }
+121:        [JsonProperty("clrversion")]
+122:        public string CLRVersion { get; set; }
+123:        [JsonProperty("pkgid")]
+124:        public string PackageTypeId { get; set; }
+125:        [JsonProperty("appname")]
+126:        public string AppName { get; set; }
+127:        [JsonProperty("appversion")]
+128:        public string AppVersion { get; set; }
+129:        [JsonProperty("setid")]
+130:        public string SetID { get; set; }
+131:        [JsonProperty("assembly")]
+132:        public string Assembly { get; set; }
+133:        [JsonProperty("items")]
+134:        public List<ReportItem> Items { get; set; }
+## [200] https://raw.githubusercontent.com/glpi-project/glpi/main/src/Telemetry.php
+55:    public static function getTypeName($nb = 0)
+65:    public static function getTelemetryInfos(bool $hide_sensitive_data = false)
+68:            'glpi'   => self::grabGlpiInfos($hide_sensitive_data),
+69:            'system' => [
+70:                'db'           => self::grabDbInfos($hide_sensitive_data),
+71:                'web_server'   => self::grabWebserverInfos($hide_sensitive_data),
+72:                'php'          => self::grabPhpInfos($hide_sensitive_data),
+73:                'os'           => self::grabOsInfos($hide_sensitive_data),
+85:    public static function grabGlpiInfos(bool $hide_sensitive_data = false)
+90:            'uuid'               => $hide_sensitive_data ? '********' : self::getInstanceUuid(),
+91:            'version'            => $hide_sensitive_data ? 'x.y.z' : GLPI_VERSION,
+92:            'plugins'            => [],
+93:            'default_language'   => $CFG_GLPI['language'],
+94:            'install_mode'       => GLPI_INSTALL_MODE,
+95:            'usage'              => [
+96:                'avg_entities'          => self::getAverage(Entity::class),
+97:                'avg_computers'         => self::getAverage(Computer::class),
+98:                'avg_networkequipments' => self::getAverage(NetworkEquipment::class),
+99:                'avg_tickets'           => self::getAverage(Ticket::class),
+100:                'avg_problems'          => self::getAverage(Problem::class),
+101:                'avg_changes'           => self::getAverage(Change::class),
+102:                'avg_projects'          => self::getAverage(Project::class),
+103:                'avg_users'             => self::getAverage(User::class),
+104:                'avg_groups'            => self::getAverage(Group::class),
+105:                'ldap_enabled'          => AuthLDAP::useAuthLdap(),
+106:                'mailcollector_enabled' => (MailCollector::countActiveCollectors() > 0),
+107:                'notifications_modes'   => [],
+114:                'key'       => $plugin['directory'],
+115:                'version'   => $hide_sensitive_data ? 'x.y.z' : $plugin['version'],
+135:    public static function grabDbInfos(bool $hide_sensitive_data = false)
+149:            'WHERE'  => ['table_schema' => $DB->dbdefault],
+153:            'engine'    => $dbinfos['Server Software'],
+154:            'version'   => $hide_sensitive_data ? 'x.y.z' : $dbinfos['Server Version'],
+155:            'size'      => $size_res['dbsize'],
+156:            'log_size'  => '',
+157:            'sql_mode'  => $dbinfos['Server SQL Mode'],
+170:    public static function grabWebserverInfos(bool $hide_sensitive_data = false)
+175:            'engine'  => '',
+176:            'version' => '',
+220:    public static function grabPhpInfos(bool $hide_sensitive_data = false)
+## [200] https://raw.githubusercontent.com/automatisch/automatisch/main/packages/backend/src/helpers/telemetry/index.js
+7:  : AUTOMATISCH_DATA_PLANE_URL;
+11:    this.client = new Analytics(WRITE_KEY, DATA_PLANE_URL);
+20:  track(name, properties) {
+21:    if (!appConfig.telemetryEnabled) {
+31:      appEnv: appConfig.appEnv,
+32:      instanceId: this.instanceId,
+35:    this.client.track({
+36:      userId: this.organizationId,
+37:      event: name,
+43:    this.track('stepCreated', {
+44:      stepId: step.id,
+45:      flowId: step.flowId,
+46:      createdAt: step.createdAt,
+47:      updatedAt: step.updatedAt,
+52:    this.track('stepUpdated', {
+53:      stepId: step.id,
+54:      flowId: step.flowId,
+55:      key: step.key,
+56:      appKey: step.appKey,
+57:      type: step.type,
+58:      position: step.position,
+59:      status: step.status,
+60:      createdAt: step.createdAt,
+61:      updatedAt: step.updatedAt,
+66:    this.track('flowCreated', {
+67:      flowId: flow.id,
+68:      name: flow.name,
+69:      active: flow.active,
+70:      createdAt: flow.createdAt,
+71:      updatedAt: flow.updatedAt,
+76:    this.track('flowUpdated', {
+77:      flowId: flow.id,
+78:      name: flow.name,
+79:      active: flow.active,
+80:      createdAt: flow.createdAt,
+81:      updatedAt: flow.updatedAt,
+86:    this.track('executionCreated', {
+87:      executionId: execution.id,
+88:      flowId: execution.flowId,
+89:      testRun: execution.testRun,
+## [200] https://raw.githubusercontent.com/zincsearch/zincsearch/main/pkg/config/config.go
+50:	SentryEnable              bool          `toml:"zinc_sentry"`
+51:	SentryDSN                 string        `toml:"zinc_sentry_dsn"`
+56:	TelemetryEnable           bool          `toml:"zinc_telemetry"`
+## [200] https://raw.githubusercontent.com/zincsearch/zincsearch/main/pkg/core/telemetry.go
+52:	if config.Global.TelemetryEnable {
+92:			"os":           runtime.GOOS,
+93:			"arch":         runtime.GOARCH,
+94:			"zinc_version": meta.Version,
+95:			"time_zone":    zone,
+96:			"cpu_count":    cpuCount,
+97:			"total_memory": m.Total / 1024 / 1024,
+103:	if !config.Global.TelemetryEnable {
+107:	traits := analytics.NewTraits().
+122:	if !config.Global.TelemetryEnable {
+126:	props := analytics.NewProperties()
+169:	data["index_count"] = ZINC_INDEX_LIST.Len()
+170:	data["total_index_size_mb"] = t.TotalIndexSize()
+171:	data["memory_used_percent"] = m.UsedPercent
+175:func (t *telemetry) Cron() {
+176:	if !config.Global.TelemetryEnable {
+## emqx is_enabled
+%% @doc Check if telemetry is enabled.
+is_enabled() ->
+    case emqx_conf:get([telemetry, enable], no_value) of
+        Bool when is_boolean(Bool) ->
+            %% Configured from config file to enable/disable telemetry
+            Bool;
+        no_value ->
+            case ?MODULE:is_official_version() of
+                true ->
+                    %% Control by license
+                    application:get_env(emqx_telemetry, default_status, false);
+                false ->
+                    %% For non-official version, telemetry is disabled
+                    false
+            end
+    end.
+
+on_server_start() ->
+    emqx_conf:add_handler([telemetry], ?MODULE).
+
+on_server_stop() ->
+    emqx_conf:remove_handler([telemetry]).
+
+-spec set_telemetry_status(boolean()) -> ok | {error, term()}.
+set_telemetry_status(Status) ->
+    case cfg_update([telemetry], set_telemetry_status, Status) of
+        {ok, _} -> ok;
+        {error, _} = Error -> Error
+    end.
+
+pre_config_update(_, {set_telemetry_status, Status}, RawConf) ->
+    {ok, RawConf#{<<"enable">> => Status}};
+pre_config_update(_, NewConf, _OldConf) ->
+    {ok, NewConf}.
+
+post_config_update(
+    _,
+## emqx payload
+150:            {type, set},
+151:            {storage, disc_copies},
+153:            {record_name, telemetry},
+154:            {attributes, record_info(fields, telemetry)}
+181:    {noreply, ensure_report_timer(FirstReportTimeoutMS, State)};
+187:    {noreply, State}.
+191:    {noreply, ensure_report_timer(State)};
+193:    {noreply, State};
+196:    {noreply, State}.
+202:    {ok, State}.
+221:        {unix, darwin} ->
+225:                {os_name, Name},
+226:                {os_version, Version}
+228:        {unix, _} ->
+230:                {error, _} ->
+235:                {ok, FileContent} ->
+238:                        {os_name, get_value("NAME", OSInfo)},
+260:                        {os_name, Name},
+261:                        {os_version, Version}
+282:                {badrpc, _Reason} ->
+284:                {ok, UUID} ->
+335:        {emqx_version, bin(emqx_app:get_release())},
+337:        {os_name, bin(get_value(os_name, OSInfo))},
+338:        {os_version, bin(get_value(os_version, OSInfo))},
+339:        {otp_version, bin(otp_version())},
+340:        {up_time, uptime()},
+341:        {uuid, NodeUUID},
+342:        {cluster_uuid, ClusterUUID},
+343:        {nodes_uuid, nodes_uuid()},
+344:        {active_plugins, active_plugins()},
+## dragonfly flag
+## duplicati level
+        /// </summary>
+        /// <value>The type of the max report.</value>
+        private static ReportType MaxReportLevel
+        {
+            get
+            {
+                if (Cached_MaxReportLevel == null)
+                {
+                    var str = Environment.GetEnvironmentVariable(string.Format(DISABLED_ENVNAME_TEMPLATE, Duplicati.Library.AutoUpdater.AutoUpdateSett
+                    ReportType tmp;
+                    if (string.IsNullOrWhiteSpace(str) || !Enum.TryParse(str, true, out tmp))
+                        Cached_MaxReportLevel = ReportType.Information;
+                    else
+                        Cached_MaxReportLevel = tmp;
+                }
+
+                return Cached_MaxReportLevel.Value;
+            }
+        }
+
+        /// <summary>
+        /// Gets a value indicating if the user has opted out of usage reporting
+        /// </summary>
+        /// <value><c>true</c> if is disabled; otherwise, <c>false</c>.</value>
+        private static bool IsDisabled
+        {
+            get
+            {
+                if (Forced_Disabled)
+                    return true;
+
+                return IsDisabledByEnvironment;
+            }
+        }
+
+        /// <summary>
+## glpi
+44:use function Safe\curl_init;
+184:        $ch = curl_init();
+185:        curl_setopt($ch, CURLOPT_URL, $CFG_GLPI['url_base']);
+307:    public static function cronTelemetry($task): ?int
+314:                GLPI_TELEMETRY_URI . '/telemetry',
+442:    public static function isEnabled()
+492:                    <a href='" . htmlescape(GLPI_TELEMETRY_URI . "/reference?showmodal&uuid=" . self::getRegistrationUuid()) . "'
+## zinc cfg
+50:	SentryEnable              bool          `toml:"zinc_sentry"`
+51:	SentryDSN                 string        `toml:"zinc_sentry_dsn"`
+56:	TelemetryEnable           bool          `toml:"zinc_telemetry"`
+24:	"github.com/robfig/cron/v3"
+89:		zone, _ := time.Now().Local().Zone()
+92:			"os":           runtime.GOOS,
+93:			"arch":         runtime.GOARCH,
+180:	c := cron.New()
+## repo:grafana/k6 K6_NO_USAGE_REPORT
+## repo:grafana/k6 K6_NO_USAGE_REPORT 13
+ - grafana/k6 internal/cmd/config.go
+    > Out []string `json:"out" envconfig:"K6_OUT"` Linger null.Bool `json:"linger" envconfig:"K6_LINGER"` NoUsageReport null.Bool `json:"noUsageReport" envconfig:"K6_NO_USAGE_REPORT"` WebDashboard null.Bool `json:"webDashboard" en
+ - grafana/k6 internal/cmd/tests/cmd_optout_config_file_test.go
+    > // on every reporting path: alone it must suppress the usage report, // K6_NO_USAGE_REPORT=false must win over it and re-enable reporting, and an // unreadable config file must fail closed by skipping the report.
+    > config string // config file content; empty means {"noUsageReport": true} envOptOut string // K6_NO_USAGE_REPORT; empty leaves it unset wantReports int32
+## repo:manticoresoftware/manticoresearch-buddy telemetry.manticoresearch.com
+## repo:manticoresoftware/manticoresearch-buddy telemetry.manticoresearch.com 2
+ - manticoresoftware/manticoresearch-buddy test/Buddy/functional/MetricThreadTest.php
+    > public function testMetricThreadPrintDebugMessages(): void { sleep(11); system('echo "127.0.0.1 telemetry.manticoresearch.com" >> /etc/hosts'); echo static::SEARCHD_LOG_PATH; $labels = (string)system('grep labels: ' . static
+ - manticoresoftware/manticoresearch-buddy test/Buddy/src/Lib/TelemetryHeadersTest.php
+    > self::assertTrue($result, 'TelemetryMetric::send() must return true when transport succeeds'); self::assertStringContainsString( 'telemetry.manticoresearch.com', TelemetrySpyHttpsWrapper::$lastUrl, 'send() should target the 
+## repo:manticoresoftware/telemetry manticoresearch.com
+## repo:manticoresoftware/telemetry manticoresearch.com 0
+## k6 createReport
+2:	m["k6_version"] = build.Version
+3:	m["goos"] = runtime.GOOS
+4:	m["goarch"] = runtime.GOARCH
+5:	m["is_ci"] = isCI(lookupEnv)
+7:		m["build_origin"] = build.BuildOrigin
+23:	m["duration"] = execState.GetCurrentTestRunDuration().String()
+24:	m["vus_max"] = uint64(execState.GetInitializedVUsCount()) //nolint:gosec
+25:	m["iterations"] = execState.GetFullIterationCount()
+30:	m["executors"] = executors
+44:	m["extensions"] = []any{extension}
+36:		"no-usage-report",
+125:		NoUsageReport: getNullBool(flags, "no-usage-report"),
+## duplicati disabled
+244-        /// <value><c>true</c> if is disabled; otherwise, <c>false</c>.</value>
+250-                if (Environment.GetEnvironmentVariable("DO_NOT_TRACK")?.Trim() == "1")
+257-                    str = "none";
+40:        private const string APP_NAME = "AutoUpdateAppName.txt";
+65:        private const string OEM_APP_NAME = "oem-app-name.txt";
+187:            return Environment.GetEnvironmentVariable(string.Format(UPDATEURL_ENVNAME_TEMPLATE, AppName));
+## glpi
+     * @return bool
+     */
+    public static function isEnabled()
+    {
+        global $DB;
+        $iterator = $DB->request([
+            'SELECT' => ['state'],
+            'FROM'   => 'glpi_crontasks',
+            'WHERE'  => [
+                'name'   => 'telemetry',
+                'state' => 1,
+            ],
+
+## repo:glpi-project/glpi GLPI_TELEMETRY_URI
+## repo:glpi-project/glpi GLPI_TELEMETRY_URI 5
+ - glpi-project/glpi phpstan.neon.dist
+    > - GLPI_SKIP_UPDATES - GLPI_STRICT_ENV - GLPI_SYSTEM_CRON - GLPI_TELEMETRY_URI - GLPI_TEXT_MAXSIZE - GLPI_THEMES_DIR - GLPI_TMP_DIR
+ - glpi-project/glpi src/Telemetry.php
+    > $response = $http_client->post( GLPI_TELEMETRY_URI . '/telemetry', [
+    > " <a href='" . htmlescape(GLPI_TELEMETRY_URI . "/reference?showmodal&uuid=" . self::getRegistrationUuid()) . "' class='btn btn-sm btn-info' target='_blank'>
+ - glpi-project/glpi stubs/glpi_constants.php
+    > define('GLPI_SKIP_UPDATES', $random_val([false, true])); define('GLPI_STRICT_ENV', $random_val([false, true])); define('GLPI_SYSTEM_CRON', $random_val([false, true])); define('GLPI_TELEMETRY_URI', 'https://telemetry.glpi-project.org')
+## repo:dragonflydb/dragonfly version_check
+## repo:dragonflydb/dragonfly version_check 6
+ - dragonflydb/dragonfly tools/packaging/debian/dragonfly.conf
+    > --pidfile=/var/run/dragonfly/dragonfly.pid --log_dir=/var/log/dragonfly --dir=/var/lib/dragonfly --max_log_size=20 --version_check=true
+ - dragonflydb/dragonfly src/server/dfly_main.cc
+    > ABSL_FLAG(bool, version_check, true, "If true, checks once a day for new Dragonfly releases. The check also reports anonymous "
+    > // check if it's a production release tag. if (GetFlag(FLAGS_version_check) && kGitTag[0] == 'v' && strchr(kGitTag, '-') == nullptr) { version_monitor.Run(pool);
+ - dragonflydb/dragonfly tests/dragonfly/instance.py
+    > def create(self, existing_port=None, path=None, version=100, **kwargs) -> DflyInstance: args = {**self.args, **kwargs} args.setdefault("dbfilename", "") args.setdefault("noversion_check", None) # MacOs does not set it automatically, s
+## repo:zincsearch/zincsearch ZINC_TELEMETRY
+## repo:zincsearch/zincsearch ZINC_TELEMETRY 2
+ - zincsearch/zincsearch pkg/config/config.go
+    > ProfilerServer string `toml:"zinc_profiler_server"` ProfilerAPIKey string `toml:"zinc_profiler_api_key"` ProfilerFriendlyProfileID string `toml:"zinc_profiler_friendly_profile_id"` TelemetryEnable bool `toml:"zinc_telemetry"` Promethe
+ - zincsearch/zincsearch pkg/config/default.toml
+    > # zinc_profiler = false # zinc_profiler_server = "" # zinc_profiler_api_key = "" # zinc_telemetry = true # zinc_prometheus_enable = false zinc_enable_text_keyword_mapping = false
+## repo:emqx/emqx set_default_status
+## repo:emqx/emqx set_default_status 4
+ - emqx/emqx apps/emqx_telemetry/src/emqx_telemetry_config.erl
+    > is_enabled/0, set_default_status/1 ]).
+    > %% @doc License control. set_default_status(IsEnable) -> _ = application:set_env(emqx_telemetry, default_status, IsEnable),
+ - emqx/emqx apps/emqx_license/src/emqx_license_checker.erl
+    > CType =:= ?EDUCATION_NONPROFIT_CUSTOMER orelse CType =:= ?EVALUATION_CUSTOMER orelse CType =:= ?DEVELOPER_CUSTOMER, emqx_telemetry_config:set_default_status(EnableByDefault). warn_community(License) -> emqx_license_parser:license_type
+ - emqx/emqx apps/emqx_telemetry/test/emqx_telemetry_api_SUITE.erl
+    > t_status_official(_) -> emqx_telemetry_config:set_default_status(true), check_status(true).
+## repo:shlinkio/shlink telemetry
+## repo:shlinkio/shlink telemetry 0
+## repo:DIYgod/RSSHub telemetry
+## repo:DIYgod/RSSHub telemetry 8
+ - DIYgod/RSSHub lib/utils/otel/trace.ts
+    > import { trace } from '@opentelemetry/api'; import { OTLPTraceExporter } from '@opentelemetry/exporter-trace-otlp-http'; import { resourceFromAttributes } from '@opentelemetry/resources'; import { BatchSpanProcessor, TracerP
+ - DIYgod/RSSHub lib/utils/otel/metric.ts
+    > import type { Attributes } from '@opentelemetry/api'; import { PrometheusExporter, PrometheusSerializer } from '@opentelemetry/exporter-prometheus'; import { resourceFromAttributes } from '@opentelemetry/resources'; import {
+ - DIYgod/RSSHub lib/utils/otel/index.worker.ts
+## repo:moghtech/komodo telemetry
+## repo:moghtech/komodo telemetry 10
+ - moghtech/komodo config/periphery.config.toml
+    > ## Set the opentelemetry service name attached to the telemetry Periphery will send. ## Env: PERIPHERY_LOGGING_OPENTELEMETRY_SERVICE_NAME
+    > ## Set the opentelemetry scope name. ## This will be attached to the telemetry Komodo will send. ## Env: PERIPHERY_LOGGING_OPENTELEMETRY_SCOPE_NAME
+ - moghtech/komodo config/core.config.toml
+    > ## Set the opentelemetry service name. ## This will be attached to the telemetry Komodo will send. ## Env: KOMODO_LOGGING_OPENTELEMETRY_SERVICE_NAME
+## repo:arangodb/arangodb telemetrics-api
+## repo:arangodb/arangodb telemetrics-api 2
+ - arangodb/arangodb arangod/GeneralServer/GeneralServerOptionsProvider.cpp
+    > // entirely. opts->addObsoleteOption("--server.telemetrics-api", "Whether to enable the telemetrics API.", true);
+    > opts->addObsoleteOption( "--server.telemetrics-api-max-requests", "The maximum number of requests from arangosh that the "
+ - arangodb/arangodb tests/api/apitests/monitoring.mjs
+    > // "jwt" (default): isSuperuser only // "admin": canUseAdmin(AdminMonitoringInternal) // "public": AUTHEN // Additional check: if --server.telemetrics-api=false (disabled), // every caller (including SU) receives 403. // Han
+## repo:surrealdb/surrealdb version.surrealdb.com
+## repo:surrealdb/surrealdb version.surrealdb.com 0
+## repo:librenms/librenms stats.librenms.org
+## repo:librenms/librenms stats.librenms.org 13
+ - librenms/librenms doc/General/Callback-Stats-and-Privacy.md
+    > You cannot see your raw data. We combine all the data and show the result on a dynamic site. See the [statistics site](https://stats.librenms.org). ### I want my data removed.
+ - librenms/librenms doc/General/Changelogs/2018.md
+    > * Version librenms.js to break cache ([#8696](https://github.com/librenms/librenms/pull/8696)) - [murrant](https://github.com/murrant) * Don't require mysql 5.5 or newer. ([#8695](https://github.com/librenms/librenms/pull/86
+ - librenms/librenms lang/es/settings.php
+## repo:Piwigo/Piwigo piwigo.org/ws.php
+## repo:Piwigo/Piwigo piwigo.org/ws.php 0
+## repo:drakkan/sftpgo telemetry
+## repo:drakkan/sftpgo telemetry 15
+ - drakkan/sftpgo internal/telemetry/telemetry.go
+    > // You should have received a copy of the GNU Affero General Public License // along with this program. If not, see <https://www.gnu.org/licenses/>. // Package telemetry provides telemetry information for SFTPGo, such as: //
+ - drakkan/sftpgo internal/telemetry/router.go
+    > package telemetry
+    > if !validateCredentials(r) { w.Header().Set(common.HTTPAuthenticationHeader, "Basic realm=\"SFTPGo telemetry\"") http.Error(w, http.StatusText(http.StatusUnauthorized), http.StatusUnauthorized)
+## repo:binwiederhier/ntfy telemetry
+## repo:binwiederhier/ntfy telemetry 4
+ - binwiederhier/ntfy payments/payments.go
+    > // PriceRecurringInterval is an alias for stripe.PriceRecurringInterval type PriceRecurringInterval stripe.PriceRecurringInterval // Setup sets the Stripe secret key and disables telemetry func Setup(stripeSecretKey string) 
+ - binwiederhier/ntfy docs/privacy.md
+    > If you subscribe to a paid plan, payments are processed by Stripe. Your payment information is handled directly by Stripe and is subject to Stripe's [privacy policy](https://stripe.com/privacy). Note: We have explicitly disa
+ - binwiederhier/ntfy go.mod
+## repo:searxng/searxng telemetry
+## repo:searxng/searxng telemetry 2
+ - searxng/searxng searx/engines/luxxle.py
+    > def _obtain_telemetry_data(query: str) -> dict[str, str]: """This data is required for sending search queries.
+    > def request(query: str, params: "OnlineParams") -> None: telemetry_data = _obtain_telemetry_data(query)
+ - searxng/searxng utils/lib_govm.sh
+    > mkdir -p "$(dirname "$GOENV")" export GOENV "${GOVM_EXE}" telemetry off "${GOVM_EXE}" env -w \ GOBIN="$GOBIN" \ GOTOOLCHAIN="$GOTOOLCHAIN" \
+## repo:wallabag/wallabag telemetry
+## repo:wallabag/wallabag telemetry 0
+## repo:monicahq/monica telemetry
+## repo:monicahq/monica telemetry 0
+## repo:sissbruecker/linkding telemetry
+## repo:sissbruecker/linkding telemetry 1
+ - sissbruecker/linkding docs/package-lock.json
+    > } } }, "node_modules/@astrojs/telemetry": { "version": "3.3.3", "resolved": "https://registry.npmjs.org/@astrojs/telemetry/-/telemetry-3.3.3.tgz", "integrity": "sha512-C1TLn5sPJr0x4vk56piHWKbnqlEB8BKyte5Y45V02U+D7BGO5eMqZDH5
+## repo:YOURLS/YOURLS api.yourls.org
+## repo:YOURLS/YOURLS api.yourls.org 3
+ - YOURLS/YOURLS CHANGELOG.md
+    > --- - added: support for PDO and MySQLi - added: social bookmarklets - share on Twitter, Facebook or Tumblr in a click - added: check api.yourls.org if a new version of YOURLS is available - added: proxy support - install YO
+ - YOURLS/YOURLS includes/functions-http.php
+    > /** * Check api.yourls.org if there's a newer version of YOURLS *
+    > * http://blog.yourls.org/2014/01/on-yourls-1-7-and-api-yourls-org/ * Results of requests sent to api.yourls.org are stored in option 'core_version_checks' and is an object * with the following properties:
+## repo:apache/couchdb telemetry
+## repo:apache/couchdb telemetry 0
+## repo:neo4j/neo4j usage_report
+## repo:neo4j/neo4j usage_report 6
+ - neo4j/neo4j community/kernel/src/main/java/org/neo4j/kernel/impl/api/index/IndexingService.java
+    > awaitOnlineAfterRecovery(proxy); }); final var usageReportFrequency = config.get(GraphDatabaseInternalSettings.index_usage_report_frequency); usageReportJob = jobScheduler.scheduleRecurring( Group.STORAGE_MAINTENANCE, this::
+ - neo4j/neo4j community/configuration/src/main/java/org/neo4j/configuration/GraphDatabaseSettings.java
+    > @Description("Anonymous Usage Data reporting.") public static final Setting<Boolean> udc_enabled = newBuilder("dbms.usage_report.enabled", BOOL, true).build(); @Description( "The size of individual files when creating a spli
+ - neo4j/neo4j packaging/standalone/standalone-community/src/main/distribution/text/community/conf/neo4j.conf
+## repo:typesense/typesense telemetry
+## repo:typesense/typesense telemetry 1
+ - typesense/typesense bazel/onnxruntime.BUILD
+    > 'onnxruntime_USE_WINML':'OFF', 'onnxruntime_BUILD_MS_EXPERIMENTAL_OPS':'OFF', 'onnxruntime_USE_TELEMETRY':'OFF', 'onnxruntime_ENABLE_LTO':'OFF', 'onnxruntime_USE_ACL':'OFF', 'onnxruntime_USE_ACL_1902':'OFF',
+    > 'onnxruntime_USE_WINML':'OFF', 'onnxruntime_BUILD_MS_EXPERIMENTAL_OPS':'OFF', 'onnxruntime_USE_TELEMETRY':'OFF', 'onnxruntime_ENABLE_LTO':'OFF', 'onnxruntime_USE_ACL':'OFF', 'onnxruntime_USE_ACL_1902':'OFF',
+## repo:mongodb/mongo cloud.mongodb.com/freemonitoring
+## repo:mongodb/mongo cloud.mongodb.com/freemonitoring 0
+## repo:haiwen/seahub telemetry
+## repo:haiwen/seahub telemetry 0
+## repo:owncloud/ocis update.owncloud
+## repo:owncloud/ocis update.owncloud 0
+## repo:lldap/lldap telemetry
+## repo:lldap/lldap telemetry 0
+## repo:iv-org/invidious telemetry
+## repo:iv-org/invidious telemetry 0
+## [200] https://raw.githubusercontent.com/librenms/librenms/master/doc/General/Callback-Stats-and-Privacy.md
+5:This document explains what LibreNMS sends when it reports anonymous
+8:The code that collects and sends the data is part of the standard
+13:By default, an install does not send any data. You must opt in.
+18:## What is submitted
+22:  the device count, the device type, the device OS, the port types, the
+23:  port speeds, the port count, and the BGP peer count. The code gives
+25:- Pairs of sysDescr and sysObjectID come from your devices. LibreNMS
+27:- LibreNMS records the version numbers of php, mysql, net-snmp, and
+29:- LibreNMS generates a random UUID on your own install.
+30:- LibreNMS sends nothing else.
+34:## What we do with the data
+43:## How do I enable stats submission?
+45:To enable the callback system, open the About LibreNMS page in your
+48:To opt out and remove your data, click the `Clear remote stats` button.
+## [200] https://raw.githubusercontent.com/librenms/librenms/master/LibreNMS/Util/Stats.php
+10: * the Free Software Foundation, either version 3 of the License, or
+11: * (at your option) any later version.
+30:use App\Models\Callback;
+41:    public static function submit(): void
+48:                ->post(\App\Facades\LibrenmsConfig::get('callback_post'), [
+54:    public function dump(): array
+59:    public function isEnabled(): bool
+64:    public function clearStats(): void
+## [404] https://raw.githubusercontent.com/librenms/librenms/master/app/Console/Commands/DeviceCallback.php
+## [200] https://raw.githubusercontent.com/YOURLS/YOURLS/master/includes/functions-http.php
+1:<?php
+33:function yourls_http_get( $url, $headers = array(), $data = array(), $options = array() ) {
+48:function yourls_http_get_body( $url, $headers = array(), $data = array(), $options = array() ) {
+66:function yourls_http_post( $url, $headers = array(), $data = array(), $options = array() ) {
+83:function yourls_http_post_body( $url, $headers = array(), $data = array(), $options = array() ) {
+94:function yourls_http_get_proxy() {
+113:function yourls_http_get_proxy_bypass_host() {
+122: * For a list of all available options, see function request() in /includes/Requests/Requests.php
+127:function yourls_http_default_options() {
+152:function yourls_send_through_proxy( $url ) {
+217:function yourls_resolve_host(string $host): array {
+258: * traffic ends up. PHP considers all of these public on its own.
+266:function yourls_ip_is_local(string $ip): bool {
+277:         * PHP only started rejecting these with FILTER_FLAG_NO_RES_RANGE in 8.3: on 8.1 and 8.2,
+331:    // FILTER_FLAG_NO_RES_RANGE covers 0/8, 127/8, 169.254/16 (cloud metadata), 240/4, ::, ::1 and fe80::/10
+350:function yourls_host_is_local(string $host): bool {
+## [404] https://raw.githubusercontent.com/neo4j/neo4j/5.26/community/configuration/src/main/java/org/neo4j/configuration/GraphDatabaseSettings.java
+## [404] https://raw.githubusercontent.com/neo4j/neo4j/5.26/packaging/standalone/standalone-community/src/main/distribution/text/community/conf/neo4j.conf
+## repo:neo4j/neo4j udc.neo4j.com
+## repo:neo4j/neo4j udc.neo4j.com 1
+ - neo4j/neo4j community/udc/src/main/java/org/neo4j/udc/UserDataCollector.java
+    > import org.neo4j.time.SystemNanoClock; public class UserDataCollector extends LifecycleAdapter { private static final URI UDC_URI = URI.create("https://udc.neo4j.com/server"); private static final ObjectMapper OBJECT_MAPPER 
+## repo:neo4j/neo4j UsageDataCollector report
+## repo:neo4j/neo4j UsageDataCollector report 0
+## yourls fn
+521:function yourls_check_core_version() {
+524-
+525-    $checks = yourls_get_option( 'core_version_checks' );
+527-    // Invalidate check data when YOURLS version changes
+528-    if ( is_object( $checks ) && YOURLS_VERSION != $checks->version_checked ) {
+537-        $checks->version_checked = YOURLS_VERSION;
+547-        'md5'                => md5( YOURLS_SITE . YOURLS_ABSPATH ),
+550-        'failed_attempts'    => $checks->failed_attempts,
+551-        'yourls_site'        => defined( 'YOURLS_SITE' ) ? yourls_get_yourls_site() : 'unknown',
+552-        'yourls_version'     => defined( 'YOURLS_VERSION' ) ? YOURLS_VERSION : 'unknown',
+553-        'php_version'        => PHP_VERSION,
+554-        'mysql_version'      => yourls_get_db('read-check_core_version')->mysql_version(),
+555-        'locale'             => yourls_get_locale(),
+558-        'db_driver'          => defined( 'YOURLS_DB_DRIVER' ) ? YOURLS_DB_DRIVER : 'unset',
+559-        'db_ext_pdo'         => extension_loaded( 'PDO' )     ? 1 : 0,
+560-        'db_ext_mysql'       => extension_loaded( 'mysql' )   ? 1 : 0,
+703-    $pre = yourls_apply_filter( 'shunt_maybe_check_core_version', yourls_shunt_default() );
+705-        return $pre;
+709-        return false;
+713-        return false;
+720-     - and it was less than 24h ago (or less than 2h ago if it wasn't successful)
+724-    if( !empty( $checks->last_result )
+## neo4j
+branch 2026.10
+27:import static org.neo4j.configuration.GraphDatabaseSettings.udc_enabled;
+78:    private static final URI UDC_URI = URI.create("https://udc.neo4j.com/server");
+122:        data.put("edition", dbmsInfo.edition.toString().toLowerCase(Locale.ROOT));
+123:        data.put("numberOfProcessors", valueOf(Runtime.getRuntime().availableProcessors()));
+124:        data.put("totalMemory", valueOf(OsBeanUtil.getTotalMemory()));
+125:        data.put("totalHeap", valueOf(Runtime.getRuntime().maxMemory()));
+126:        data.put("version", Version.getNeo4jVersion());
+127:        data.put("packaging", getPackagingInformation(config, fs));
+136:        data.put("counter", valueOf(++counter));
+140:        data.put("uuid", StoreIdDecodeUtils.decodeId(storeIdProvider.getExternalStoreId()));
+162:                            .uri(UDC_URI)
+168:                        log.debug(UDC_URI + " responded with " + response.statusCode());
+173:            log.debug("Unable to send data to " + UDC_URI, e);
+183:        if (!config.get(udc_enabled)) {
+214:            result.put("loadCsv", String.valueOf(usageStats.getSyntaxUsageCount(LOAD_CSV)));
+216:                    "loadCsvCallInTransactions", String.valueOf(usageStats.getSyntaxUsageCount(LOAD_CSV_CALL_IN_TX)));
+278:        result.put("nodes", String.valueOf(nodes));
+279:        result.put("relationships", String.valueOf(relationships));
+280:        result.put("labels", String.valueOf(labels));
+281:        result.put("indexes", String.valueOf(indexes));
+282:        result.put("constraints", String.valueOf(constraints));
+283:        result.put("storeSize", String.valueOf(dataSize));
+284:        result.put("databaseCount", String.valueOf(databaseCount));
+285:        result.put("queriesPerMinute", String.valueOf(txPerMin));
+## ci
+ci in_progress 
+ci in_progress 
+## repo:hashicorp/vault checkpoint-api.hashicorp.com
+## repo:hashicorp/vault checkpoint-api.hashicorp.com 0
+## repo:hashicorp/vault CHECKPOINT_DISABLE
+## repo:hashicorp/vault CHECKPOINT_DISABLE 0
+## repo:arangodb/arangodb telemetrics.arangodb.com
+## repo:arangodb/arangodb telemetrics.arangodb.com 0
+## repo:surrealdb/surrealdb SURREAL_NO_VERSION_CHECK
+## repo:surrealdb/surrealdb SURREAL_NO_VERSION_CHECK 0
+## repo:surrealdb/surrealdb version.surrealdb
+## repo:surrealdb/surrealdb version.surrealdb 0
+## repo:zincsearch/zincsearch analytics.NewWithConfig
+## repo:zincsearch/zincsearch analytics.NewWithConfig 1
+ - zincsearch/zincsearch pkg/meta/telemetry.go
+    > Endpoint: "", // "https://e1.zinclabs.dev", Verbose: false, Logger: analytics.StdLogger(log.New(io.Discard, "marker ", log.LstdFlags)), // discard any logs } SEGMENT_CLIENT, _ = analytics.NewWithConfig(""
+## repo:Piwigo/Piwigo piwigo.org update check ws
+## repo:Piwigo/Piwigo piwigo.org update check ws 69
+ - Piwigo/Piwigo admin/include/updates.class.php
+    > { $versions_to_check[] = $pem_version['id']; }
+    > $page['infos'][] = $upgrade_to; $page['updated_version'] = $upgrade_to; $step = -1;
+ - Piwigo/Piwigo include/config_default.inc.php
+## repo:element-hq/element-web posthog config.sample
+## repo:element-hq/element-web posthog config.sample 1
+ - element-hq/element-web docs/config.md
+    > You can configure the app by copying `config.sample.json` to `config.json` or `config.$domain.json` and customising it. Element will attempt to load first `config.$domain.json` and if it fails `config.jso
+    > To configure [Posthog](https://posthog.com/), add the following under `posthog` in your config:
+## repo:portainer/portainer "enableTelemetry"
+## repo:portainer/portainer "enableTelemetry" 0
+## repo:portainer/portainer matomo.portainer.io
+## repo:portainer/portainer matomo.portainer.io 0
+## repo:gravitational/teleport usagereporter anonymization_key
+## repo:gravitational/teleport usagereporter anonymization_key 0
+## repo:rancher/rancher telemetry scc registration enabled
+## repo:rancher/rancher telemetry scc registration enabled 3
+ - rancher/rancher pkg/telemetry/scc.go
+    > const ( SccSecretName = "rancher-scc-telemetry"
+    > // SccPayload represents the canonical golang implementation of `schemas/scc-RMSSubscription.json` type SccPayload struct {
+ - rancher/rancher pkg/telemetry/schemas/scc-RMSSubscription.json
+## zinc meta/telemetry
+28:func init() {
+32:		Endpoint:  "", // "https://e1.zinclabs.dev",
+37:	SEGMENT_CLIENT, _ = analytics.NewWithConfig("", cf)
+## piwigo config_default
+192://    'http://piwigo.org' => 'PWG website',
+193://    'http://piwigo.org/forum' => 'PWG forum',
+200://    'http://piwigo.org' => array('label' => 'PWG website', 'new_window' => false, 'eval_visible' => 'return true;'),
+201://    'http://piwigo.org/forum' => array('label' => 'For ADMIN', 'new_window' => true, 'eval_visible' => 'return is_admin();'),
+202://    'http://piwigo.org/ext' => array('label' => 'For Guest', 'new_window' => true, 'eval_visible' => 'return is_a_guest();'),
+203://    'http://piwigo.org/downloads' =>
+225://    'http://piwigo.org' => 'PWG website',
+228://    'http://piwigo.org' => array('label' => 'PWG website', 'new_window' => false, 'visible' => 'return true;'),
+287:// check_upgrade_feed: check if there are database upgrade required. Set to
+293:$conf['check_upgrade_feed'] = true;
+328:// how often should we check for new versions of Piwigo on piwigo.org? In
+331:$conf['update_notify_check_period'] = 24*60*60;
+## element config dir
+[404] config.sample.json
+[200] apps/web/config.sample.json
+4:            "base_url": "https://matrix-client.matrix.org",
+5:            "server_name": "matrix.org"
+8:            "base_url": "https://vector.im"
+17:    "integrations_ui_url": "https://scalar.vector.im/",
+18:    "integrations_rest_url": "https://scalar.vector.im/api",
+20:        "https://scalar.vector.im/_matrix/integrations/v1",
+21:        "https://scalar.vector.im/api",
+22:        "https://scalar-staging.vector.im/_matrix/integrations/v1",
+23:        "https://scalar-staging.vector.im/api"
+32:        "servers": ["matrix.org"]
+35:        "https://matrix.org": false,
+36:        "https://matrix-client.matrix.org": false
+41:    "jitsi": {
+42:        "preferred_domain": "meet.element.io"
+[404] element.io/app/config.json
+## rancher controllers
+14:	"github.com/rancher/rancher/pkg/telemetry/controllers/secretrequest"
+55:	secretrequest.Register(
+57:		wContext.Telemetry.SecretRequest(),
+58:		wContext.Telemetry.SecretRequest().Cache(),
+61:		wContext.Core.Secret(),
+## repo:portainer/portainer analytics matomo
+## repo:portainer/portainer analytics matomo 0
+## repo:surrealdb/surrealdb check for updates latest version http
+## repo:surrealdb/surrealdb check for updates latest version http 12
+ - surrealdb/surrealdb SECURITY.md
+    > SurrealDB libraries will not be published again by SurrealDB when an advisory already exists for the original dependency as security tooling (e.g. `cargo audit`, or `cargo deny check` or Dependabot) will already be
+    > Urgent security patches will be released for the latest SurrealDB minor release (e.g. `2.999.0`) using a patch release (e.g. `2.999.1`). We commit not to break API backward compatibility in patch releases to ensure
+ - surrealdb/surrealdb doc/BENCHMARKING.md
+    > ```bash # Get latest commit from crud-bench main branch git ls-remote https://github.com/surrealdb/crud-bench.git HEAD
+## repo:hashicorp/vault go-checkpoint
+## repo:hashicorp/vault go-checkpoint 0
+## piwigo cfg
+// to display all user comments without pagination. Default available values
+// are array(5,10,20,50,'all') but you can set any other numeric value.
+$conf['comments_page_nb_comments'] = 10;
+
+// how often should we check for new versions of Piwigo on piwigo.org? In
+// seconds. The check is made only if there are visits on Piwigo.
+// 0 to disable.
+$conf['update_notify_check_period'] = 24*60*60;
+
+// how often should be remind of new versions available? For example a first
+## repo:Piwigo/Piwigo update_notify_check_period
+## repo:Piwigo/Piwigo update_notify_check_period 2
+ - Piwigo/Piwigo include/page_tail.php
+    > //--------------------------------------------------------- update notification if ($conf['update_notify_check_period'] > 0) {
+    > { if (strtotime($conf['update_notify_last_check']) < strtotime($conf['update_notify_check_period'].' seconds ago')) {
+ - Piwigo/Piwigo include/config_default.inc.php
+    > // how often should we check for new versions of Piwigo on piwigo.org? In // seconds. The check is made only if there are visits on Piwigo. // 0 to disable. $conf['update_notify_check_period'] = 24*60*60; // how often should be remind of new versions ava
+## repo:Piwigo/Piwigo all_versions.php
+## repo:Piwigo/Piwigo all_versions.php 1
+ - Piwigo/Piwigo admin/include/updates.class.php
+    > if (preg_match('/(\d+\.\d+)\.(\d+)/', PHPWG_VERSION, $matches) and @fetchRemote(PHPWG_URL.'/download/all_versions.php?rand='.md5(uniqid(rand(), true)), $result)) {
+    > $url = PHPWG_URL.'/download/all_versions.php'; $url.= '?rand='.md5(uniqid(rand(), true)); // Avoid server cache
+## repo:kutt-it/kutt telemetry => ## repo:kutt-it/kutt telemetry 0 
+## repo:go-shiori/shiori telemetry => ## repo:go-shiori/shiori telemetry 1  - go-shiori/shiori go.mod     > github.com/vincent-petithory/dataurl v1.0.0 // indirect github.com/yusufpapurcu/wmi v1.2.4 // indirect go.etcd.io/bbolt v1.4.3 // indirect go.opentelemetry.io/auto/ 
+## repo:CyferShepard/Jellystat telemetry => ## repo:CyferShepard/Jellystat telemetry 0 
+## repo:librespeed/speedtest telemetry => ## repo:librespeed/speedtest telemetry 29  - librespeed/speedtest results/telemetry.php     > <?php require 'telemetry_settings.php'; require_once 'telemetry_db.php'; require_once '../backend/getIP_util.php'; $ip = getClientIp(); 
+## repo:huginn/huginn telemetry => ## repo:huginn/huginn telemetry 0 
+## repo:openhab/openhab-core telemetry => ## repo:openhab/openhab-core telemetry 0 
+## repo:photoview/photoview telemetry => ## repo:photoview/photoview telemetry 0 
+## repo:pydio/cells telemetry => ## repo:pydio/cells telemetry 385  - pydio/cells common/telemetry/telemetry.go     > * The latest code can be found at <https://pydio.com>. */ // Package telemetry groups all observability tools for application monitoring: logging, tracing, metrics  
+## repo:eclipse-mosquitto/mosquitto telemetry => ## repo:eclipse-mosquitto/mosquitto telemetry 3  - eclipse-mosquitto/mosquitto doc/joss-paper/paper.bib     > author = {Antonić, A. and Marjanović, M. and Skočir, P. and Žarko, I. P.}, month = jul, year = {2015}, keywords = {cloud-based publish-subscribe middleware, clo 
+## repo:nats-io/nats-server phone home => ## repo:nats-io/nats-server phone home 0 
+## repo:prometheus/prometheus "usage statistics" => ## repo:prometheus/prometheus "usage statistics" 0 
+## repo:google/cadvisor telemetry => ## repo:google/cadvisor telemetry 3  - google/cadvisor docs/roadmap.md     > Also unless SIG instrumentation will take it as their scope, we will deprecate the cAdvisor endpoint and not accept requests like this: [Configurable cAdvisor Metri 
+## repo:deuxfleurs-org/garage telemetry => ## repo:deuxfleurs-org/garage telemetry 52  - deuxfleurs-org/garage script/telemetry/README.md     > # Garage telemetry test stack A small local stack to look at Garage metrics and traces: 
+## repo:apache/solr "phone home" => ## repo:apache/solr "phone home" 0 
+## repo:phpipam/phpipam check_latest_phpipam_version => ## repo:phpipam/phpipam check_latest_phpipam_version 3  - phpipam/phpipam functions/classes/class.Tools.php     > * @param bool $print_error (default: false) * @return string|bool */ public function check_latest_phpipam_version($print_error = false) { // fetch settings $this->g 
+## repo:openfaas/faas telemetry => ## repo:openfaas/faas telemetry 3  - openfaas/faas pro/EULA.md     > 6.2. Supplier may audit Your use of the Software (e.g., through use of software tools) to assess whether Your use of the Software is in accordance with this Agreeme 
+## repo:redlib-org/redlib telemetry => ## repo:redlib-org/redlib telemetry 0 
+## repo:TeamPiped/Piped telemetry => ## repo:TeamPiped/Piped telemetry 0 
+## repo:caronc/apprise telemetry => ## repo:caronc/apprise telemetry 1  - caronc/apprise apprise/plugins/betterstack.py     > # betterstack://{token}/{email}/{team}/{team2} # # Logs (adds an entry to a log source): # 1. Visit https://telemetry.betterstack.com/ and create (or open) a # log  
+## repo:Kozea/Radicale telemetry => ## repo:Kozea/Radicale telemetry 0 
+## repo:sabre-io/Baikal telemetry => ## repo:sabre-io/Baikal telemetry 0 
+## repo:grafana/pyroscope usage-stats => ## repo:grafana/pyroscope usage-stats 7  - grafana/pyroscope docs/sources/configure-server/anonymous-usage-statistics-reporting.md     > The anonymous usage statistics reporting is **enabled by default**. You can opt-out setting the CLI flag `-usage-stats.enabled=false` or its respective YAML configu 
+## repo:grafana/mimir usage-stats.enabled => ## repo:grafana/mimir usage-stats.enabled 7  - grafana/mimir docs/sources/mimir/release-notes/v2.9.md     > - The CLI flag `-query-scheduler.max-used-instances`. - The CLI flags `-(alertmanager|blocks|ruler)-storage.storage-prefix`. - The CLI flag `-compactor.first-level- 
+## repo:thanos-io/thanos telemetry phone => ## repo:thanos-io/thanos telemetry phone 0 
+## [200] pyroscope
+13:The anonymous usage statistics reporting is **enabled by default**.
+14:You can opt-out setting the CLI flag `-usage-stats.enabled=false` or its respective YAML configuration option.
+18:When usage statistics reporting is enabled, information is collected by a server that Grafana Labs runs. Statistics are collected at `https://stats.grafana.org`.
+24:- Information about the **Pyroscope cluster and version**:
+29:- Information about the **environment** where Pyroscope is running:
+34:- Information about the Pyroscope **configuration**:
+38:- Information about the Pyroscope **cluster scale**:
+54:In case you want to opt-out from anonymous usage statistics reporting, set the CLI flag `-usage-stats.enabled=false` or change the following YAML configuration:
+## [200] mimir
+15:The anonymous usage statistics reporting is **enabled by default**.
+16:You can opt-out setting the CLI flag `-usage-stats.enabled=false` or its respective YAML configuration option.
+20:When usage statistics reporting is enabled, information is collected by a server that Grafana Labs runs. Statistics are collected at `https://stats.grafana.org`.
+26:- Information about the **Mimir cluster and version**:
+32:- Information about the **environment** where Mimir is running:
+37:- Information about the Mimir **configuration**:
+43:- Information about the Mimir **cluster scale**:
+68:In case you want to opt-out from anonymous usage statistics reporting, set the CLI flag `-usage-stats.enabled=false` or change the following YAML configuration:
+grafana.yaml loki.yaml temporal.yaml 
+## [200] phpipam
+1763:    public function check_latest_phpipam_version($print_error = false)
+1765-        // fetch settings
+1766-        $this->get_settings();
+1767-        // check for release
+1769-        $curl = $this->curl_fetch_url('https://github.com/phpipam/phpipam/releases.atom');
+1770-        // check
+1771-        if ($curl['result'] === false) {
+1773-                $this->Result->show('danger', _('Cannot fetch https://github.com/phpipam/phpipam/releases.atom : ').$curl['error_msg'], false);
+1780-        $xml = simplexml_load_string((string) $curl['result']);
+1788-            // check for latest release
+## pyroscope/mimir src
+[200] grafana/pyroscope/main/pkg/usagestats/reporter.go
+36:	reportInterval      = 4 * time.Hour
+49:	f.BoolVar(&cfg.Enabled, "usage-stats.enabled", true, "Enable anonymous usage statistics collection. For more details about usa
+[200] grafana/mimir/main/pkg/usagestats/reporter.go
+33:	DefaultReportSendInterval = 4 * time.Hour
+38:	defaultStatsServerURL = "https://stats.grafana.org/mimir-usage-report"
+58:	f.BoolVar(&cfg.Enabled, "usage-stats.enabled", true, "Enable anonymous usage reporting.")
+[200] grafana/pyroscope/main/pkg/usagestats/stats.go
+25:	usageStatsURL = "https://stats.grafana.org/phlare-usage-report"
+35:	ClusterID               string    `json:"clusterID"`
+36:	CreatedAt               time.Time `json:"createdAt"`
+37:	Interval                time.Time `json:"interval"`
+38:	IntervalPeriod          float64   `json:"intervalPeriod"`
+39:	Target                  string    `json:"target"`
+40:	build.PrometheusVersion `json:"version"`
+41:	Os                      string                 `json:"os"`
+42:	Arch                    string                 `json:"arch"`
+43:	Edition                 string                 `json:"edition"`
+44:	Metrics                 map[string]interface{} `json:"metrics"`
+[200] grafana/mimir/main/pkg/usagestats/report.go
+19:	ClusterID string `json:"clusterID"`
+22:	CreatedAt time.Time `json:"createdAt"`
+25:	Interval time.Time `json:"interval"`
+28:	IntervalPeriod float64 `json:"intervalPeriod"`
+31:	Target string `json:"target"`
+34:	Version prom.PrometheusVersion `json:"version"`
+37:	Os string `json:"os"`
+40:	Arch string `json:"arch"`
+43:	Edition string `json:"edition"`
+46:	Mode string `json:"mode"`
+49:	Metrics map[string]interface{} `json:"metrics"`
+[200] grafana/tempo/main/pkg/usagestats/reporter.go
+2:// https://github.com/grafana/loki/tree/caf7dde32be8b085549273fc6c238e3b6b656a3a/pkg/usagestats
+36:	reportInterval      = 4 * time.Hour
+[200] grafana/tempo/main/pkg/usagestats/stats.go
+26:	usageStatsURL = "https://stats.grafana.org/tempo-usage-report"
+34:	ClusterID              string    `json:"clusterID"`
+35:	CreatedAt              time.Time `json:"createdAt"`
+36:	Interval               time.Time `json:"interval"`
+37:	IntervalPeriod         float64   `json:"intervalPeriod"`
+38:	Target                 string    `json:"target"`
+39:	prom.PrometheusVersion `json:"version"`
+40:	Os                     string                 `json:"os"`
+41:	Arch                   string                 `json:"arch"`
+42:	Edition                string                 `json:"edition"`
+43:	Metrics                map[string]interface{} `json:"metrics"`
+[200] grafana/tempo/main/pkg/usagestats/config.go
+18:	f.BoolVar(&cfg.Enabled, util.PrefixConfig(prefix, "enabled"), true, "Enable anonymous usage reporting.")
+## loki entry
+10:  destinations:
+11:  - stats.grafana.org
+15:    config: "analytics:\n  reporting_enabled: false"
+16:    cli: -reporting.enabled=false
+19:notes: Grafana Tempo and Mimir use the same analytics block.
+## tempo prefix
+28:	"github.com/grafana/tempo/v3/pkg/usagestats"
+68:	UsageReport            usagestats.Config              `yaml:"usage_report,omitempty"`
+156:	c.UsageReport.RegisterFlagsAndApplyDefaults(util.PrefixConfig(prefix, "reporting"), f)
+[200] docs
+27:Reporting is controlled by the `usage_report` configuration option and can be disabled.
+## phpipam
+14:     *  @version check methods
+19:     * Check for latest version on gitHub
+24:    public function check_latest_phpipam_version($print_error = false)
+26:        // fetch settings
+ - phpipam/phpipam functions/classes/class.Tools.php
+    > * @param bool $print_error (default: false) * @return string|bool */ public function check_latest_phpipam_version($print_error = false) { // fetch settings $this->get_settings();
+ - phpipam/phpipam public/app/sections/menu/menu-tools-admin.php
+    > // check for new version periodically, 1x/week if ($User->is_admin(false) && (strtotime(date('Y-m-d H:i:s')) - strtotime((string) $User->settings->vcheckDate)) > 604800) { // check for new versi
+ - phpipam/phpipam public/app/admin/version-check/index.php
+    > print '<h4>phpIPAM version check</h4><hr>'; // get latest version */ $version = $Tools->check_latest_phpipam_version(true); $version_delta = is_string($version) ? $Tools->cmp_version_strings(VER
+## teleport usagereporter ctx
+37:	prehogv1a "github.com/gravitational/teleport/gen/proto/go/prehog/v1alpha"
+38:	prehogv1ac "github.com/gravitational/teleport/gen/proto/go/prehog/v1alpha/prehogv1alphaconnect"
+66:	// to avoid spamming the prehog instance.
+99:	usageReporter *usagereporter.UsageReporter[prehogv1a.SubmitEventRequest]
+100:	// anonymizer is the anonymizer used for filtered audit events.
+101:	anonymizer utils.Anonymizer
+112:		req := e.Anonymize(t.anonymizer)
+114:		req.ClusterName = t.anonymizer.AnonymizeString(t.clusterName.GetClusterName())
+124:type SubmitFunc = usagereporter.SubmitFunc[prehogv1a.SubmitEventRequest]
+126:func NewStreamingUsageReporter(logger *slog.Logger, clusterName types.ClusterName, anonymizer utils.Anonymizer, submitter SubmitFunc) (*StreamingUsageReport
+127:	if anonymizer == nil {
+128:		return nil, trace.BadParameter("missing anonymizer")
+## arangodb
+
+## repo:arangodb/arangodb --server.telemetrics-api default
+## repo:arangodb/arangodb --server.telemetrics-api default None
+  MSG ERROR_TYPE_QUERY_PARSING_FATAL unable to parse query!
+## repo:typesense/typesense analytics phone home version check
+## repo:typesense/typesense analytics phone home version check 1
+ - typesense/typesense README.md
+    > - Here's one where we introduce Typesense and show a walk-through: https://youtu.be/F4mB0x_B1AE?t=144 - Check out Typesense's recent mention during Google I/O Developer Keynote: https://youtu.be
+    > - **Raft-based Clustering:** Setup a distributed cluster that is highly available. - **Seamless Version Upgrades:** As new versions of Typesense come out, upgrading is as simple as swapping out 
+## repo:surrealdb/surrealdb "latest version" check
+## repo:surrealdb/surrealdb "latest version" check 5
+ - surrealdb/surrealdb surrealdb/datastore/src/version/mod.rs
+    > pub fn v2() -> Self { Self(2) } /// Check if we are running the latest version pub fn is_latest(self) -> bool { self.0 == Self::LATEST }
+ - surrealdb/surrealdb surrealdb/kvs-surrealkv/src/lib.rs
+    > self.ensure_versioned(version)?; // Check to see if transaction is closed if self.closed() {
+## repo:portainer/portainer trackEvent analytics
+## repo:portainer/portainer trackEvent analytics 0
+## repo:owncloud/ocis telemetry
+## repo:owncloud/ocis telemetry 89
+ - owncloud/ocis .bingo/govulncheck.sum
+    > golang.org/x/sys v0.29.0 h1:TPYlXGxvx1MGTn2GiZDhnjPA9wZzZeGKHHmKhHYvgaU= golang.org/x/sys v0.29.0/go.mod h1:/VUhepiaJMQUp4+oa/7Zr1D23ma6VTLIYjOOTFZPUcA= golang.org/x/telemetry v0.0.0-20240522233
+ - owncloud/ocis ocis-pkg/tracing/tracing.go
+    > // GetServiceTraceProvider returns a configured open-telemetry trace provider. func GetServiceTraceProvider(c ConfigConverter, serviceName string) (trace.TracerProvider, error) {
+## repo:portainer/portainer "EnableTelemetry"
+## repo:portainer/portainer "EnableTelemetry" 0
+## repo:portainer/portainer telemetry
+## repo:portainer/portainer telemetry 1
+ - portainer/portainer go.mod
+    > github.com/xlab/treeprint v1.2.0 // indirect github.com/zclconf/go-cty v1.17.0 // indirect go.etcd.io/etcd/raft/v3 v3.5.6 // indirect go.opentelemetry.io/auto/sdk v1.2.1 // indirect go.opentelem
+## repo:gravitational/teleport "usage reporting" self-hosted enabled
+## repo:gravitational/teleport "usage reporting" self-hosted enabled 2
+ - gravitational/teleport proto/prehog/v1alpha/teleport.proto
+    > // UIDiscoverDatabaseConfigureMTLSEvent is emitted when a user is finished with the step that configures mutual TLS for a self-hosted database. message UIDiscoverDatabaseConfigureMTLSEvent {
+    > // AccessGraphGitlabScanEvent is emitted when the Access Graph // Gitlab scan is enabled. message AccessGraphGitlabScanEvent {
+ - gravitational/teleport api/proto/teleport/usageevents/v1/usageevents.proto
+    > // UIDiscoverDatabaseConfigureMTLSEvent is emitted when a user is finished with the step that configures mutual TLS for a self-hosted database. message UIDiscoverDatabaseConfigureMTLSEvent {
+## repo:gravitational/teleport prehog.teleport
+## repo:gravitational/teleport prehog.teleport 0
+## repo:rancher/rancher SccSecretName telemetry enabled
+## repo:rancher/rancher SccSecretName telemetry enabled 1
+ - rancher/rancher pkg/telemetry/scc.go
+    > var semVerCoreRe = regexp.MustCompile(`^v?(\d+)\.(\d+)\.(\d+)`) const ( SccSecretName = "rancher-scc-telemetry" archUnknown = "unknown" rancherProductIdentifier = "rancher-prime"

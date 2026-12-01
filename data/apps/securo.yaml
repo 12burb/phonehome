@@ -1,0 +1,11 @@
+id: securo
+name: Securo
+category: Self-hosted
+repo: https://github.com/securo-finance/securo
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/securo-finance/securo/blob/HEAD/backend/app/main.py
+notes: Update checks are user-triggered. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

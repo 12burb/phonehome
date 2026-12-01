@@ -1,0 +1,11 @@
+id: cobalt
+name: Cobalt
+category: Self-hosted
+repo: https://github.com/imputnet/cobalt
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/imputnet/cobalt/blob/HEAD/package.json
+notes: Plausible only when PLAUSIBLE_HOST is set. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

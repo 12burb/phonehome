@@ -1,0 +1,22 @@
+id: excalidash
+name: ExcaliDash
+category: Whiteboard
+repo: https://github.com/ZimengXiong/ExcaliDash
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: on demand / periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/ZimengXiong/ExcaliDash/blob/HEAD/backend/src/routes/system/update.ts
+  - https://github.com/ZimengXiong/ExcaliDash/blob/HEAD/backend/src/config/derived.ts
+notes: 'Opt-out: UPDATE_CHECK_OUTBOUND=false. No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.'

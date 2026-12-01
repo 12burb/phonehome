@@ -1,0 +1,11 @@
+id: timeful
+name: Timeful
+category: Self-hosted
+repo: https://github.com/schej-it/timeful
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/schej-it/timeful/blob/HEAD/server/go.mod
+notes: PostHog only with VUE_APP_POSTHOG_API_KEY. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

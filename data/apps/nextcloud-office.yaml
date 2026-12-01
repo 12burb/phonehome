@@ -1,0 +1,20 @@
+id: nextcloud-office
+name: Nextcloud Office
+category: Office
+repo: https://github.com/nextcloud/richdocuments
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - rating.collaboraonline.com
+  sends: Admin setup check asks Collabora's UpdateCheck endpoint whether the connected CODE/COOL server is current
+  frequency: admin overview page
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/nextcloud/richdocuments/blob/HEAD/lib/SetupCheck/CollaboraUpdate.php
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

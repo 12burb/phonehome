@@ -1,0 +1,20 @@
+id: bulwark
+name: Bulwark
+category: Email
+repo: https://github.com/bulwarkmail/webmail
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations: []
+  sends: Anonymous heartbeats (version, platform) only after an admin turns usage stats on and sets a collector URL
+  frequency: when enabled
+  optout:
+    env:
+    - BULWARK_TELEMETRY=off
+  sources:
+  - https://github.com/bulwarkmail/webmail/blob/HEAD/lib/admin/outgoing-hosts-registry.ts
+  - https://github.com/bulwarkmail/webmail/blob/HEAD/app/api/admin/telemetry/route.ts
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

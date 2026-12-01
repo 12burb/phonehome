@@ -1,0 +1,23 @@
+id: hyvor-relay
+name: Hyvor Relay
+category: Email
+repo: https://github.com/hyvor/relay
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - hyvor.com
+  block: false
+  sends: Instance UUID, version, worker and domain counts via the hyvor/internal telemetry provider (collector host lives
+    in the vendored library)
+  frequency: periodic
+  optout:
+    env:
+    - TELEMETRY=false
+  sources:
+  - https://github.com/hyvor/relay/blob/HEAD/backend/src/Service/SelfHosted/RelayTelemetryProvider.php
+  - https://github.com/hyvor/relay/blob/HEAD/backend/.env
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

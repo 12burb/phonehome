@@ -1,0 +1,11 @@
+id: materialious
+name: Materialious
+category: Self-hosted
+repo: https://github.com/Materialious/Materialious
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Materialious/Materialious/blob/HEAD/materialious/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

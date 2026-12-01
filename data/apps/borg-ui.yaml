@@ -1,0 +1,21 @@
+id: borg-ui
+name: Borg UI
+category: Backup
+repo: https://github.com/karanhudia/borg-ui
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - updates.borgui.com
+  sends: Browser fetches announcements.json and plan-content.json from the vendor
+  frequency: on UI load
+  optout:
+    config:
+    - override the announcements/plan-content URLs
+  sources:
+  - https://github.com/karanhudia/borg-ui/blob/HEAD/frontend/src/services/announcements.ts
+  - https://github.com/karanhudia/borg-ui/blob/HEAD/frontend/src/services/planContent.ts
+notes: license.borgui.com is contacted only for paid activation. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

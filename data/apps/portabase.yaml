@@ -1,0 +1,11 @@
+id: portabase
+name: Portabase
+category: Self-hosted
+repo: https://github.com/Portabase/portabase
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Portabase/portabase/blob/HEAD/package.json
+notes: TELEMETRY is commented out; Next.js telemetry disabled in the image. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

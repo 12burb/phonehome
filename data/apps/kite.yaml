@@ -1,0 +1,22 @@
+id: kite
+name: Kite
+category: Kubernetes
+repo: https://github.com/kite-org/kite
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - telemetry.kitehq.dev
+  sends: installationId, Kite version, Kubernetes versions and plugin list once a day when analytics are enabled
+  frequency: daily when enabled
+  optout:
+    env:
+    - ENABLE_ANALYTICS=false
+  sources:
+  - https://github.com/kite-org/kite/blob/HEAD/pkg/telemetry/telemetry.go
+  - https://github.com/kite-org/kite/blob/HEAD/pkg/common/common.go
+  - https://github.com/kite-org/kite/blob/HEAD/pkg/model/general_setting.go
+notes: Umami appears on the docs site only. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

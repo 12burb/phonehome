@@ -1,0 +1,11 @@
+id: flow-like
+name: Flow-Like
+category: Self-hosted
+repo: https://github.com/Rheosoph/flow-like
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Rheosoph/flow-like/blob/HEAD/Cargo.toml
+notes: api.flow-like.com is the project's own backend for the hosted service. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,20 @@
+id: netronome
+name: Netronome
+category: Networking
+repo: https://github.com/autobrr/netronome
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.autobrr.com
+  sends: GET latest release from the autobrr release proxy
+  frequency: periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/autobrr/netronome/blob/HEAD/internal/update/update.go
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

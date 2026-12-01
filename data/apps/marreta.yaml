@@ -1,0 +1,11 @@
+id: marreta
+name: Marreta
+category: Self-hosted
+repo: https://github.com/manualdousuario/marreta
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/manualdousuario/marreta/blob/HEAD/composer.json
+notes: Sentry only with DSN. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.
