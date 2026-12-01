@@ -1,0 +1,21 @@
+id: luminancehdr
+name: LuminanceHDR
+category: Media
+repo: https://github.com/LuminanceHDR/LuminanceHDR
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - qtpfsgui.sourceforge.net
+  block: true
+  sends: Updater get.php (IP, version)
+  frequency: at start
+  optout:
+    ui:
+    - Preferences > Check for updates
+  sources:
+  - https://github.com/LuminanceHDR/LuminanceHDR/blob/HEAD/src/MainWindow/UpdateChecker.cpp
+notes: HDR tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

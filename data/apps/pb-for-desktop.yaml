@@ -1,0 +1,11 @@
+id: pb-for-desktop
+name: pb-for-desktop
+category: Self-hosted
+repo: https://github.com/sidneys/pb-for-desktop
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sidneys/pb-for-desktop/blob/HEAD/package.json
+notes: Electron updater service; feed not located. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

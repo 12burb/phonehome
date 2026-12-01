@@ -1,0 +1,11 @@
+id: tracexec
+name: tracexec
+category: Self-hosted
+repo: https://github.com/kxxt/tracexec
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kxxt/tracexec/blob/HEAD/Cargo.toml
+notes: Proto only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

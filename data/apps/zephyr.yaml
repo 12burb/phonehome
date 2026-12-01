@@ -1,0 +1,12 @@
+id: zephyr
+name: Zephyr
+category: Self-hosted
+repo: https://github.com/Juwan-Hwang/Zephyr
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Juwan-Hwang/Zephyr/blob/HEAD/Cargo.toml
+notes: Updates its bundled mihomo core from GitHub; own updater endpoint not in config. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.
