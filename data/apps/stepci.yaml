@@ -1,0 +1,21 @@
+id: stepci
+name: stepci
+category: Development
+repo: https://github.com/stepci/stepci
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - app.posthog.com
+  sends: PostHog usage events with a vendor key
+  frequency: per run
+  optout:
+    env:
+    - STEPCI_DISABLE_ANALYTICS=1
+  sources:
+  - https://github.com/stepci/stepci/blob/HEAD/src/lib/analytics.ts
+  block: false
+notes: API testing CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

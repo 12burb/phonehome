@@ -1,0 +1,11 @@
+id: jbang
+name: jbang
+category: Self-hosted
+repo: https://github.com/jbangdev/jbang
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jbangdev/jbang/blob/HEAD/build.gradle
+notes: Release checker is a misc script. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -210,3 +210,6 @@ OpenShot (GA4 + Sentry, send_metrics), Flax Engine and Defold editors (GA4 MP), 
 
 ## New70 (awesome-list batch 5, 200 -> 7699)
 Atomic Agent (PostHog, env kill switch), lap (Aptabase), ddev (GitHub update check; Amplitude where found), Franz (account required), Sparkle feeds (Strawberry, Phoenix, Platypus, reminders-menubar, Yattee, Itsycal, Syncthing-macOS), update checks (Arduino IDE, PDFsam, Fritzing, Sqlectron, YakYak, Donut Browser, Atmosphere framework, DaVinci Resolve MCP, qwen-audio-agent); off-grid-mobile-ai analytics opt-in; manual upgrade commands (sem, cliamp, ockam, abtop, novelWriter).
+
+## New71 (awesome-list batch 6, 200 -> 7818)
+Step CI and dyrector.io (PostHog with vendor keys), Sparkle feeds (Fluor, HapticKey, Keyboard Cowboy, Petrichor), update checks (AppPorts, anyquery, Cockatrice, Concord, Gittyup, mkchromecast, SquirrelDisk, spotatui, rustyfiles, Protege plugin registry, AdGuardian); manual update commands (autorestic, deja-vu, eme). Libraries from the list skipped.

@@ -1,0 +1,11 @@
+id: komodoedit
+name: KomodoEdit
+category: Self-hosted
+repo: https://github.com/Komodo/KomodoEdit
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Komodo/KomodoEdit/blob/HEAD/src/udl/setup.py
+notes: Manual menu check (abandoned). No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

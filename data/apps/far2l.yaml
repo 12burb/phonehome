@@ -1,0 +1,11 @@
+id: far2l
+name: far2l
+category: Self-hosted
+repo: https://github.com/elfmz/far2l
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/elfmz/far2l/blob/HEAD/CMakeLists.txt
+notes: Syntax file only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

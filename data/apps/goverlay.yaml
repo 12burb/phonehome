@@ -1,0 +1,11 @@
+id: goverlay
+name: goverlay
+category: Self-hosted
+repo: https://github.com/benjamimgois/goverlay
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/benjamimgois/goverlay/blob/HEAD/Makefile
+notes: Fetches other projects' GitHub releases on demand. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

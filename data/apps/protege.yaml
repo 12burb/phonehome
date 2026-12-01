@@ -1,0 +1,22 @@
+id: protege
+name: protege
+category: Science
+repo: https://github.com/protegeproject/protege
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: Plugin registry and update metadata fetch (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Preferences > Plugins > Check for plugin updates at startup
+  sources:
+  - https://github.com/protegeproject/protege/blob/HEAD/protege-editor-core/src/main/java/org/protege/editor/core/update/PluginManager.java
+  - https://github.com/protegeproject/protege/blob/HEAD/protege-editor-core/src/main/java/org/protege/editor/core/ProtegeApplication.java
+notes: Ontology editor. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.
