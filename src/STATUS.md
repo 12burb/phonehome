@@ -207,3 +207,6 @@ Desktop Commander MCP (GA relay at telemetry.desktopcommander.app, on), Dendron 
 
 ## New69 (awesome-list batch 4, 200 -> 7556)
 OpenShot (GA4 + Sentry, send_metrics), Flax Engine and Defold editors (GA4 MP), mirrord monitor (PostHog), Materialize console (Segment + Sentry), Gephi (Sentry + GitHub check); Sparkle feeds (Hex Fiend, MacVim, OpenDisplay, MacPass, eqMac, OnlySwitch); GitHub/vendor update checks (BetterDiscord, Kaku, koharu, mangodisk, frpc-desktop, Kando, Planify, Jellyfin Media Player, MarkEdit, Pomotroid, Deco IDE); Picard and MusicBot off by default. Mullvad corrected to record its version check.
+
+## New70 (awesome-list batch 5, 200 -> 7699)
+Atomic Agent (PostHog, env kill switch), lap (Aptabase), ddev (GitHub update check; Amplitude where found), Franz (account required), Sparkle feeds (Strawberry, Phoenix, Platypus, reminders-menubar, Yattee, Itsycal, Syncthing-macOS), update checks (Arduino IDE, PDFsam, Fritzing, Sqlectron, YakYak, Donut Browser, Atmosphere framework, DaVinci Resolve MCP, qwen-audio-agent); off-grid-mobile-ai analytics opt-in; manual upgrade commands (sem, cliamp, ockam, abtop, novelWriter).

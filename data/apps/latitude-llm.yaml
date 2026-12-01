@@ -1,0 +1,11 @@
+id: latitude-llm
+name: latitude-llm
+category: Self-hosted
+repo: https://github.com/latitude-dev/latitude-llm
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/latitude-dev/latitude-llm/blob/HEAD/package.json
+notes: PostHog host only as commented operator env. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

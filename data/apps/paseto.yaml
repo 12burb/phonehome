@@ -1,0 +1,11 @@
+id: paseto
+name: paseto
+category: Self-hosted
+repo: https://github.com/paragonie/paseto
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/paragonie/paseto/blob/HEAD/composer.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

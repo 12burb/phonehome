@@ -1,0 +1,11 @@
+id: space-cloud
+name: space-cloud
+category: Self-hosted
+repo: https://github.com/spacecloud-io/space-cloud
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/spacecloud-io/space-cloud/blob/HEAD/runner/go.mod
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

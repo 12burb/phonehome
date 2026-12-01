@@ -1,0 +1,22 @@
+id: qwen-audio-agent
+name: qwen-audio-agent
+category: AI
+repo: https://github.com/QwenAudio/qwen-audio-agent
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater latest-mac.yml fetch (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/QwenAudio/qwen-audio-agent/blob/HEAD/desktop/electron-builder.yml
+  - https://github.com/QwenAudio/qwen-audio-agent/blob/HEAD/desktop/src/updater.mjs
+notes: Desktop app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

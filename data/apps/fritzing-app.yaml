@@ -1,0 +1,22 @@
+id: fritzing-app
+name: fritzing-app
+category: Development
+repo: https://github.com/fritzing/fritzing-app
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - fritzing.org
+  block: false
+  sends: Version check (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Edit > Preferences > Check for updates
+  sources:
+  - https://github.com/fritzing/fritzing-app/blob/HEAD/src/fapplication.cpp
+  - https://github.com/fritzing/fritzing-app/blob/HEAD/src/version/partschecker.cpp
+notes: Electronics design tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

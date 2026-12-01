@@ -1,0 +1,22 @@
+id: pdfsam
+name: pdfsam
+category: Documents
+repo: https://github.com/torakiki/pdfsam
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.pdfsam.org
+  block: false
+  sends: Current-version check with the installed version
+  frequency: at start
+  optout:
+    ui:
+    - Settings > Check for updates at startup
+  sources:
+  - https://github.com/torakiki/pdfsam/blob/HEAD/pdfsam-basic/src/main/resources/pdfsam.properties
+  - https://github.com/torakiki/pdfsam/blob/HEAD/pdfsam-gui/src/main/java/org/pdfsam/gui/components/content/preference/PreferenceBehaviorPane.java
+notes: PDF tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

@@ -1,0 +1,21 @@
+id: syncthing-macos
+name: syncthing-macos
+category: Storage
+repo: https://github.com/syncthing/syncthing-macos
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - upgrades.syncthing.net
+  block: true
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/syncthing/syncthing-macos/blob/HEAD/syncthing/Info.plist
+notes: Syncthing macOS wrapper. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

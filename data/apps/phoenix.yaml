@@ -1,0 +1,21 @@
+id: phoenix
+name: phoenix
+category: Utilities
+repo: https://github.com/kasper/phoenix
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/kasper/phoenix/blob/HEAD/Phoenix/Info.plist
+notes: macOS window manager. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

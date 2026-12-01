@@ -1,0 +1,21 @@
+id: off-grid-mobile-ai
+name: off-grid-mobile-ai
+category: AI
+repo: https://github.com/alichherawalla/off-grid-mobile-ai
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - eu.i.posthog.com
+  sends: PostHog Cloud EU analytics with a vendor key, opt-in
+  frequency: continuous
+  optout:
+    ui:
+    - Settings > Analytics
+  sources:
+  - https://github.com/alichherawalla/off-grid-mobile-ai/blob/HEAD/src/config/analytics.ts
+  block: false
+notes: Mobile app; analytics documented as opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.
