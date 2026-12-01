@@ -1,0 +1,34 @@
+id: toggldesktop
+name: toggldesktop
+category: Productivity
+repo: https://github.com/toggl-open-source/toggldesktop
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - ssl.google-analytics.com
+  block: false
+  sends: Google Analytics events with a persistent analytics client id (OS, channel, settings)
+  frequency: at start and on events
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/toggl-open-source/toggldesktop/blob/HEAD/src/analytics.cc
+  - https://github.com/toggl-open-source/toggldesktop/blob/HEAD/src/context.cc
+- type: update_check
+  default: 'off'
+  destinations:
+  - toggl.com
+  block: false
+  sends: Update channel check (compile-time TOGGL_ALLOW_UPDATE_CHECK, OFF by default)
+  frequency: at start when enabled
+  optout:
+    config:
+    - TOGGL_ALLOW_UPDATE_CHECK=OFF
+  sources:
+  - https://github.com/toggl-open-source/toggldesktop/blob/HEAD/CMakeLists.txt
+notes: Toggl Track desktop (archived). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

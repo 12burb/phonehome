@@ -1,0 +1,20 @@
+id: auto-gpt
+name: Auto-GPT
+category: AI
+repo: https://github.com/Significant-Gravitas/Auto-GPT
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4505260022104064.ingest.us.sentry.io
+  sends: Frontend error reports via a hard-coded Sentry DSN fallback
+  frequency: on errors
+  optout:
+    env:
+    - NEXT_PUBLIC_SENTRY_DSN=
+  sources:
+  - https://github.com/Significant-Gravitas/Auto-GPT/blob/HEAD/autogpt_platform/frontend/src/services/environment/index.ts
+notes: AutoGPT platform; backend PostHog/Sentry are operator-configured. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

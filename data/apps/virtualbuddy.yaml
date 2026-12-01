@@ -1,0 +1,11 @@
+id: virtualbuddy
+name: VirtualBuddy
+category: Self-hosted
+repo: https://github.com/insidegui/VirtualBuddy
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/insidegui/VirtualBuddy/blob/HEAD/Packages/MacDebugHost/Package.swift
+notes: Sparkle wired; feed set at build time. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,44 @@
+id: mattermost-server
+name: mattermost-server
+category: Communication
+repo: https://github.com/mattermost/mattermost-server
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - rudderstack.com
+  block: false
+  sends: Server diagnostics/telemetry (EnableDiagnostics defaults true; also enables the NPS plugin)
+  frequency: daily
+  optout:
+    config:
+    - 'LogSettings.EnableDiagnostics: false'
+  sources:
+  - https://github.com/mattermost/mattermost-server/blob/HEAD/server/public/model/config.go
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o94110.ingest.us.sentry.io
+  sends: Server error reports via a compiled-in Sentry DSN (when diagnostics enabled)
+  frequency: on errors
+  optout:
+    config:
+    - 'LogSettings.EnableDiagnostics: false'
+  sources:
+  - https://github.com/mattermost/mattermost-server/blob/HEAD/server/channels/app/server.go
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP only)
+  frequency: periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/mattermost/mattermost-server/blob/HEAD/server/platform/shared/releases/releases.go
+notes: Mattermost server (legacy repo name). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

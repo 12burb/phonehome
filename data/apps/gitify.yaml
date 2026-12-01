@@ -1,0 +1,21 @@
+id: gitify
+name: gitify
+category: Development
+repo: https://github.com/manosim/gitify
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/manosim/gitify/blob/HEAD/package.json
+notes: GitHub notifications app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

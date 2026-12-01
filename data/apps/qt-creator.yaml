@@ -1,0 +1,33 @@
+id: qt-creator
+name: qt-creator
+category: Development
+repo: https://github.com/qt-creator/qt-creator
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'off'
+  destinations:
+  - sentry.io
+  sends: Crash reports when enableCrashReports is on; DSN compiled in from QTC_SENTRY_DSN
+  frequency: on crashes
+  optout:
+    ui:
+    - Preferences > Environment > System > Enable crash reporting
+  sources:
+  - https://github.com/qt-creator/qt-creator/blob/HEAD/CMakeLists.txt
+  - https://github.com/qt-creator/qt-creator/blob/HEAD/src/plugins/coreplugin/systemsettings.cpp
+- type: update_check
+  default: 'on'
+  destinations:
+  - download.qt.io
+  block: false
+  sends: Qt Maintenance Tool update check (updateinfo plugin)
+  frequency: periodic
+  optout:
+    ui:
+    - Preferences > Environment > Update
+  sources:
+  - https://github.com/qt-creator/qt-creator/blob/HEAD/src/plugins/updateinfo/updateinfoplugin.cpp
+notes: Qt Creator IDE. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

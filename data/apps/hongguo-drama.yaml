@@ -1,0 +1,21 @@
+id: hongguo-drama
+name: hongguo-drama
+category: Media
+repo: https://github.com/jackotom/hongguo-drama
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/jackotom/hongguo-drama/blob/HEAD/package.json
+notes: Desktop app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

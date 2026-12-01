@@ -1,0 +1,22 @@
+id: webtorrent-desktop
+name: webtorrent-desktop
+category: Media
+repo: https://github.com/webtorrent/webtorrent-desktop
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - webtorrent.io
+  block: false
+  sends: Electron update feed (platform, version)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/webtorrent/webtorrent-desktop/blob/HEAD/src/config.js
+  - https://github.com/webtorrent/webtorrent-desktop/blob/HEAD/src/main/updater.js
+notes: Torrent client. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

@@ -1,0 +1,11 @@
+id: qbittorrent-enhanced-edition
+name: qBittorrent-Enhanced-Edition
+category: Self-hosted
+repo: https://github.com/c0re100/qBittorrent-Enhanced-Edition
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/c0re100/qBittorrent-Enhanced-Edition/blob/HEAD/CMakeLists.txt
+notes: Search plugin updates only (app purpose). No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

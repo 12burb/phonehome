@@ -1,0 +1,22 @@
+id: azuredatastudio
+name: azuredatastudio
+category: Database
+repo: https://github.com/Microsoft/azuredatastudio
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - mobile.events.data.microsoft.com
+  block: false
+  sends: Usage telemetry (1DS/Aria key in product.json; telemetryLevel defaults to usage)
+  frequency: continuous
+  optout:
+    ui:
+    - 'Settings > telemetry.telemetryLevel: off'
+  sources:
+  - https://github.com/Microsoft/azuredatastudio/blob/HEAD/product.json
+  - https://github.com/Microsoft/azuredatastudio/blob/HEAD/src/vs/platform/telemetry/common/telemetryService.ts
+notes: Azure Data Studio (archived). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

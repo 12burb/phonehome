@@ -1,0 +1,21 @@
+id: freac
+name: freac
+category: Media
+repo: https://github.com/enzo1982/freac
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - freac.org
+  block: false
+  sends: Version check at startup (CheckUpdatesAtStartup default true)
+  frequency: at start
+  optout:
+    ui:
+    - Options > Check for updates at startup
+  sources:
+  - https://github.com/enzo1982/freac/blob/HEAD/src/config.cpp
+notes: Audio converter. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

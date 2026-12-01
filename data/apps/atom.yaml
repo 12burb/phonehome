@@ -1,0 +1,21 @@
+id: atom
+name: atom
+category: Development
+repo: https://github.com/atom/atom
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - atom.io
+  block: false
+  sends: Squirrel update feed (platform, version)
+  frequency: at start
+  optout:
+    env:
+    - ATOM_UPDATE_URL_PREFIX=
+  sources:
+  - https://github.com/atom/atom/blob/HEAD/src/main-process/auto-update-manager.js
+notes: Atom editor (archived; atom.io no longer serves updates). Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,33 @@
+id: supercmd
+name: SuperCmd
+category: Productivity
+repo: https://github.com/SuperCmdLabs/SuperCmd
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - aptabase.com
+  block: false
+  sends: Aptabase app events (@aptabase/electron)
+  frequency: per event
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/SuperCmdLabs/SuperCmd/blob/HEAD/package.json
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/SuperCmdLabs/SuperCmd/blob/HEAD/package.json
+notes: Launcher desktop app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

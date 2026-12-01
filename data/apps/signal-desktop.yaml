@@ -1,0 +1,22 @@
+id: signal-desktop
+name: Signal-Desktop
+category: Communication
+repo: https://github.com/signalapp/Signal-Desktop
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates2.signal.org
+  block: true
+  sends: Update manifest fetch (platform, version)
+  frequency: periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/signalapp/Signal-Desktop/blob/HEAD/config/default.json
+  - https://github.com/signalapp/Signal-Desktop/blob/HEAD/ts/updater/common.main.ts
+notes: Signal desktop. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.
