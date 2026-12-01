@@ -1,0 +1,11 @@
+id: docking-station
+name: Docking Station
+category: Self-hosted
+repo: https://github.com/LooLzzz/docking-station
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/LooLzzz/docking-station/blob/HEAD/docking-station-app/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

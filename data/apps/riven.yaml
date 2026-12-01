@@ -1,0 +1,11 @@
+id: riven
+name: Riven
+category: Self-hosted
+repo: https://github.com/rivenmedia/riven
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rivenmedia/riven/blob/HEAD/src/main.py
+notes: analyticsEnabled is a Prowlarr API field. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

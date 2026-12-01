@@ -1,0 +1,11 @@
+id: transfer-zip
+name: Transfer.zip
+category: Self-hosted
+repo: https://github.com/robinkarlberg/transfer.zip-web
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/robinkarlberg/transfer.zip-web/blob/HEAD/next/package.json
+notes: Umami only with UMAMI_ANALYTICS_WEBSITE_ID. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

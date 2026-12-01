@@ -1,0 +1,12 @@
+id: kanba
+name: Kanba
+category: Self-hosted
+repo: https://github.com/Kanba-co/kanba
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Kanba-co/kanba/blob/HEAD/package.json
+notes: '@vercel/analytics posts to the app''s own /_vercel/insights path (only active on Vercel). No telemetry or update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

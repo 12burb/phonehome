@@ -1,0 +1,20 @@
+id: ackify
+name: Ackify
+category: Documents
+repo: https://github.com/kOlapsis/ackify
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations: []
+  sends: Telemetry is written to a local data directory only when ACKIFY_TELEMETRY is set
+  frequency: when enabled
+  optout:
+    env:
+    - ACKIFY_TELEMETRY=false
+  sources:
+  - https://github.com/kOlapsis/ackify/blob/HEAD/backend/pkg/config/config.go
+  - https://github.com/kOlapsis/ackify/blob/HEAD/.env.example
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

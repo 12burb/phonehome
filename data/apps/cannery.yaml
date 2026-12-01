@@ -1,0 +1,11 @@
+id: cannery
+name: Cannery
+category: Self-hosted
+repo: https://gitlab.com/shibaobun/cannery
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://gitlab.com/shibaobun/cannery/-/blob/HEAD/mix.exs
+notes: Phoenix :telemetry is in-process metrics. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
