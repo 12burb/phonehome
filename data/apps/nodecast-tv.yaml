@@ -1,0 +1,11 @@
+id: nodecast-tv
+name: nodecast-tv
+category: Self-hosted
+repo: https://github.com/technomancer702/nodecast-tv
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/technomancer702/nodecast-tv/blob/HEAD/package.json
+notes: Heartbeats are internal transcode leases. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

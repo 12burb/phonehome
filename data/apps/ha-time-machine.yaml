@@ -1,0 +1,11 @@
+id: ha-time-machine
+name: HA Time Machine
+category: Self-hosted
+repo: https://github.com/saihgupr/HomeAssistantTimeMachine
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/saihgupr/HomeAssistantTimeMachine/blob/HEAD/homeassistant-time-machine/app.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

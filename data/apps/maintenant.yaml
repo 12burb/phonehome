@@ -1,0 +1,12 @@
+id: maintenant
+name: Maintenant
+category: Self-hosted
+repo: https://github.com/kOlapsis/maintenant
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kOlapsis/maintenant/blob/HEAD/go.mod
+notes: MAINTENANT_DISABLE_TELEMETRY exists but no sender/destination was found in the clone; may live in a closed component.
+  No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

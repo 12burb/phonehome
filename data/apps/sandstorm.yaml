@@ -1,0 +1,21 @@
+id: sandstorm
+name: Sandstorm
+category: PaaS
+repo: https://github.com/sandstorm-io/sandstorm
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - alpha-api.sandstorm.io
+  sends: Daily usage statistics (user/grain/app counts) after the admin accepts the 'report stats' notification
+  frequency: daily when accepted
+  optout:
+    ui:
+    - Admin > Stats > Send anonymous usage statistics
+  sources:
+  - https://github.com/sandstorm-io/sandstorm/blob/HEAD/shell/imports/server/stats-server.js
+  - https://github.com/sandstorm-io/sandstorm/blob/HEAD/shell/imports/client/admin/stats-client.js
+notes: install.sh also talks to alpha-api.sandstorm.io during installation. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

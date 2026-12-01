@@ -1,0 +1,22 @@
+id: healthlog
+name: HealthLog
+category: Health
+repo: https://github.com/MBombeck/HealthLog
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only), proxied by the server
+  frequency: daily
+  optout:
+    env:
+    - UPDATE_CHECK_DISABLED=1
+  sources:
+  - https://github.com/MBombeck/HealthLog/blob/HEAD/src/app/api/version/check-updates/route.ts
+  - https://github.com/MBombeck/HealthLog/blob/HEAD/docker-compose.yml
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

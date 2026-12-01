@@ -1,0 +1,12 @@
+id: medialyze
+name: MediaLyze
+category: Self-hosted
+repo: https://github.com/frederikemmer/MediaLyze
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/frederikemmer/MediaLyze/blob/HEAD/pyproject.toml
+notes: Has an opt-in style telemetry snapshot (modes none/minimal/enabled) to www.medialyze.app; default mode not resolved
+  from source, see settings. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

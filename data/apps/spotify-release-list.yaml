@@ -1,0 +1,12 @@
+id: spotify-release-list
+name: Spotify Release List
+category: Self-hosted
+repo: https://github.com/jakubito/spotify-release-list
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jakubito/spotify-release-list/blob/HEAD/package.json
+notes: Sentry only with REACT_APP_SENTRY_DSN; update check targets the Spotify API data. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

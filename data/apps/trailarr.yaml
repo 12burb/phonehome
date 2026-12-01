@@ -1,0 +1,22 @@
+id: trailarr
+name: Trailarr
+category: Media
+repo: https://github.com/nandyalu/trailarr
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: scheduled task
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/nandyalu/trailarr/blob/HEAD/backend/services/updates/docker_check.py
+  - https://github.com/nandyalu/trailarr/blob/HEAD/backend/tasks/schedules.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: sprout-track
+name: Sprout Track
+category: Self-hosted
+repo: https://github.com/Oak-and-Sprout/sprout-track
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Oak-and-Sprout/sprout-track/blob/HEAD/package.json
+notes: Pageview beacon posts to the app's own /api/analytics/collect. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
