@@ -4,8 +4,18 @@ category: Self-hosted
 repo: https://github.com/setvisible/ArrowDL
 images: []
 verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/setvisible/ArrowDL/blob/HEAD/src/main.cpp
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET releases list (IP only)
+  frequency: once a day (CheckUpdateBeatMode default)
+  optout:
+    ui:
+    - Preferences > Advanced > Check for updates
+  sources:
+  - https://github.com/setvisible/ArrowDL/blob/HEAD/src/core/updatechecker.cpp
+  - https://github.com/setvisible/ArrowDL/blob/HEAD/src/core/settings.cpp
+notes: Download manager.

@@ -1,0 +1,11 @@
+id: sanebar
+name: SaneBar
+category: Self-hosted
+repo: https://github.com/sane-apps/SaneBar
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sane-apps/SaneBar/blob/HEAD/Gemfile
+notes: Menu action only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

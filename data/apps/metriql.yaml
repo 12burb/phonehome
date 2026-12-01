@@ -1,0 +1,20 @@
+id: metriql
+name: metriql
+category: Data
+repo: https://github.com/metriql/metriql
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o29344.ingest.sentry.io
+  sends: Error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/metriql/metriql/blob/HEAD/src/main/java/com/metriql/util/logging/LogConfig.java
+notes: Metrics layer. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

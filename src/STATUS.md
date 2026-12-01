@@ -216,3 +216,6 @@ Step CI and dyrector.io (PostHog with vendor keys), Sparkle feeds (Fluor, Haptic
 
 ## New72 (awesome-list batch 7, 200 -> 7911)
 Atticus (PostHog default key), next-devtools-mcp (telemetry.nextjs.org), GA tags in evo.ninja and RustPBX console; Sparkle feeds (GitX, OpenClip, Sonora, ClipMenu), Tauri updaters (game-save-manager, Mimi, asyar, AQBot), GitHub/vendor checks (Chapar, KuroCat, cocoa-way, ArrowDL, gmail-desktop, nugget, Hacker Menu, Scene Builder); chipmunk update check off by default.
+
+## New73 (awesome-list batch 8, 200 -> 8084)
+Sentry DSNs compiled into WebDB, metriql, fazm, Upcount; Sparkle feeds (Catch, fazm vendor host, Peninsula, strata-files, SuperCorners, Usage4Claude, Warden, ReqRes); Tauri/electron-updater GitHub feeds (Upcount, SQLKit, Pomodoro, crypto-bar, Ostara, SpaceEye, weftcut, dorothy); GitHub checks (Buffer, MirrorProxy daily, dockmate, localix, swiftGuard); ai-gateway model catalog fetch; ArrowDL corrected to its daily GitHub check.

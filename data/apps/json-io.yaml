@@ -1,0 +1,11 @@
+id: json-io
+name: json-io
+category: Self-hosted
+repo: https://github.com/jdereg/json-io
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jdereg/json-io/blob/HEAD/pom.xml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

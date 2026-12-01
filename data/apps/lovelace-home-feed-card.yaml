@@ -1,0 +1,11 @@
+id: lovelace-home-feed-card
+name: lovelace-home-feed-card
+category: Self-hosted
+repo: https://github.com/gadgetchnnel/lovelace-home-feed-card
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gadgetchnnel/lovelace-home-feed-card/blob/HEAD/src/main.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: clawdhome
+name: clawdhome
+category: Self-hosted
+repo: https://github.com/ThinkInAIXYZ/clawdhome
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ThinkInAIXYZ/clawdhome/blob/HEAD/ClawdHomeSpeech/Package.swift
+notes: Checks other projects' GitHub releases for installed tools. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

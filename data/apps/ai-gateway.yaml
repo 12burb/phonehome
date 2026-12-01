@@ -1,0 +1,21 @@
+id: ai-gateway
+name: ai-gateway
+category: AI
+repo: https://github.com/ferro-labs/ai-gateway
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - github.com
+  sends: Model catalog JSON downloaded from the vendor GitHub release
+  frequency: at start / refresh
+  optout:
+    env:
+    - FERRO_MODEL_CATALOG_URL=<local url>
+  sources:
+  - https://github.com/ferro-labs/ai-gateway/blob/HEAD/models/catalog.go
+  block: false
+notes: LLM gateway; catalog fetch is configurable. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.
