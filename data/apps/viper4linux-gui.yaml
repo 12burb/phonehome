@@ -1,0 +1,11 @@
+id: viper4linux-gui
+name: Viper4Linux-GUI
+category: Self-hosted
+repo: https://github.com/Audio4Linux/Viper4Linux-GUI
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Audio4Linux/Viper4Linux-GUI/blob/HEAD/main.cpp
+notes: Fetches presets from GitHub on demand (app purpose). No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

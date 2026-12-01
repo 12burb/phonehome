@@ -1,0 +1,11 @@
+id: fluxcode
+name: FluxCode
+category: Self-hosted
+repo: https://github.com/MuaraAI/FluxCode
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/MuaraAI/FluxCode/blob/HEAD/Cargo.toml
+notes: Downloads the uv runtime from GitHub releases on demand. No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

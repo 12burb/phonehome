@@ -1,0 +1,22 @@
+id: muxflow
+name: muxflow
+category: Development
+repo: https://github.com/gal064/muxflow
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Update manifest fetch from GitHub releases (IP only)
+  frequency: daily
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/gal064/muxflow/blob/HEAD/apps/desktop-gpui/src/update.rs
+  - https://github.com/gal064/muxflow/blob/HEAD/apps/mobile/src/features/update/updateCheck.ts
+notes: Terminal multiplexer apps. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

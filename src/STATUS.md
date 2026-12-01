@@ -240,3 +240,6 @@ Default-on: rclone-ui (PostHog key in release builds), supercmd (Aptabase), Togg
 
 ## New80 (>=300 star app-like remainder batch 2, 182 -> 8949)
 agent-deck (PostHog EU key in release builds), Sentry DSNs in saga-reader, Youtube Downloader for macOS and Aurora Editor's update service, GA in the writing editor page; Sparkle feeds (AirStats, Akku, Apple Juice, Chime, CloudyTabs, DejaLu, ImageAlpha, PodcastMenu, Stringz, mac2imgur, Loading, Blockstack, HyprMac, Tungsten Edge, flux-markdown), Tauri (Rowel/swifty, Jet Pilot updates.jet-pilot.app), electron-updater (shadowsocks-electron, Fishing Funds, OneFolder), GitHub checks (runner, muCommander, usage, itsytv, ftop, envio, ProfilesManager), ScreenCloud and Luminance HDR vendor version checks.
+
+## New81 (120-300 star app-like remainder, 109 -> 9003)
+MenuTube (GA UA + GitHub check), hardwarevisualizer (opt-in analytics.hardviz.com); Tauri feeds (OpenWren packages.openwren.app, risuko.app, Docker DB Manager, JsonStudio), Sparkle (Menubar Colors, PlayStatus on S3), GitHub checks (giga-grabber, shuffle, muxflow daily, streaker, tmplayer); manual (Core Monitor, helm).

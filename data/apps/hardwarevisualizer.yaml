@@ -1,0 +1,22 @@
+id: hardwarevisualizer
+name: HardwareVisualizer
+category: Monitoring
+repo: https://github.com/shm11C3/HardwareVisualizer
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - analytics.hardviz.com
+  block: true
+  sends: Opt-in product analytics batches
+  frequency: periodic when enabled
+  optout:
+    ui:
+    - Settings > Product Analytics
+  sources:
+  - https://github.com/shm11C3/HardwareVisualizer/blob/HEAD/hardviz/app/src/analytics/transport.rs
+  - https://github.com/shm11C3/HardwareVisualizer/blob/HEAD/hardviz/app/src/analytics/mod.rs
+notes: Hardware visualizer; Tauri updater plugin present without an endpoint in config. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

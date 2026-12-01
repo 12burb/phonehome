@@ -1,0 +1,21 @@
+id: risuko
+name: Risuko
+category: Productivity
+repo: https://github.com/YueMiyuki/Risuko
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - risuko.app
+  block: false
+  sends: Tauri updater request (target, arch, current version)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/YueMiyuki/Risuko/blob/HEAD/src-tauri/tauri.conf.json
+notes: Desktop app; vendor update endpoint. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

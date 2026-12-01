@@ -1,0 +1,11 @@
+id: qwen-scribe
+name: qwen-scribe
+category: Self-hosted
+repo: https://github.com/VladUZH/qwen-scribe
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/VladUZH/qwen-scribe/blob/HEAD/server.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
