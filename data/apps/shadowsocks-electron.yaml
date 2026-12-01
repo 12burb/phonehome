@@ -1,0 +1,21 @@
+id: shadowsocks-electron
+name: shadowsocks-electron
+category: Networking
+repo: https://github.com/nojsja/shadowsocks-electron
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/nojsja/shadowsocks-electron/blob/HEAD/main/electron.ts
+notes: Shadowsocks GUI; checkForUpdatesAndNotify in packaged builds. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.
