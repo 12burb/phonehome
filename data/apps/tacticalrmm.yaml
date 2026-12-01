@@ -1,0 +1,11 @@
+id: tacticalrmm
+name: tacticalrmm
+category: Self-hosted
+repo: https://github.com/amidaware/tacticalrmm
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/amidaware/tacticalrmm/blob/HEAD/go.mod
+notes: Agent version constant; no vendor call found. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

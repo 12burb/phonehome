@@ -1,0 +1,11 @@
+id: quokka
+name: quokka
+category: Self-hosted
+repo: https://github.com/quokkaproject/quokka
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/quokkaproject/quokka/blob/HEAD/setup.py
+notes: GA only via operator setting. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

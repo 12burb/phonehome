@@ -195,3 +195,6 @@ Default-on bStats server metrics in Allay (plus a Sentry appender with vendor DS
 
 ## New64 (DNS/security/CMDB topics, 83 -> 7057)
 Twitchat (vendor Sentry DSN in prod builds), Rekono (cloud.umami.is with vendor id), Technitium DNS Server (go.technitium.com update check), DriveBackupV2 (bStats, metrics true), Tigase (weekly update.tigase.net), SnitchDNS (GitHub contents check), tik_manager4 manual.
+
+## New65 (remaining topic candidates, 20 -> 7076)
+Anthias (GA Measurement Protocol events + vendor Sentry DSN, analytics_opt_out default False), Concerto (daily GitHub check), openNAMU (daily version.json check, auto-update setting), diskover GA tag.

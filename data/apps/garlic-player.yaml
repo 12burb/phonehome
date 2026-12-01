@@ -1,0 +1,11 @@
+id: garlic-player
+name: garlic-player
+category: Self-hosted
+repo: https://github.com/garlic-signage/garlic-player
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/garlic-signage/garlic-player/blob/HEAD/CMakeLists.txt
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
