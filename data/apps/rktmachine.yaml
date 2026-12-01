@@ -1,0 +1,11 @@
+id: rktmachine
+name: rktmachine
+category: DevOps
+repo: https://github.com/woofwoofinc/rktmachine
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/woofwoofinc/rktmachine/blob/HEAD/docs/Makefile
+notes: VM manager (macOS). Sparkle wired; feed set at build time. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

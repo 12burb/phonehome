@@ -1,0 +1,11 @@
+id: wallet2
+name: wallet2
+category: Self-hosted
+repo: https://github.com/shocknet/wallet2
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/shocknet/wallet2/blob/HEAD/package.json
+notes: Firebase config for the wallet's own backend (app purpose). No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

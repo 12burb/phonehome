@@ -243,3 +243,6 @@ agent-deck (PostHog EU key in release builds), Sentry DSNs in saga-reader, Youtu
 
 ## New81 (120-300 star app-like remainder, 109 -> 9003)
 MenuTube (GA UA + GitHub check), hardwarevisualizer (opt-in analytics.hardviz.com); Tauri feeds (OpenWren packages.openwren.app, risuko.app, Docker DB Manager, JsonStudio), Sparkle (Menubar Colors, PlayStatus on S3), GitHub checks (giga-grabber, shuffle, muxflow daily, streaker, tmplayer); manual (Core Monitor, helm).
+
+## New82 (30-60 star app-like tier, 100 -> 9080)
+Shark (Firebase Analytics on by default), sikemux (PostHog EU compiled in); Sparkle feeds (Claude Statistics, Seshka, StockDock, TinyRecorder, monny, Vespertine, SaneClip, Candela, LightTable, LanGuard, Lunavect, menew, ...), Tauri (Caprock, Mac Classic Player, FlipFile, reado), electron-updater (Clave, cyberdog, Lumovi), GitHub checks (Claude Usage Monitor, Toma, Muster, Stelix, VoxFlow, Whisk, ClipHistory, icanhazmusic, Deploylight); manual (bosun, focusd).

@@ -1,0 +1,21 @@
+id: sikemux
+name: sikemux
+category: Development
+repo: https://github.com/nodelike/sikemux
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - eu.i.posthog.com
+  block: false
+  sends: PostHog usage events (install id, account hash, steps)
+  frequency: per event
+  optout:
+    env:
+    - DO_NOT_TRACK=1
+  sources:
+  - https://github.com/nodelike/sikemux/blob/HEAD/crates/sikemux-core/src/server/usage.rs
+notes: Terminal multiplexer; PostHog EU endpoints compiled in. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: exr-converter
+name: exr-converter
+category: Self-hosted
+repo: https://github.com/derek-rein/exr-converter
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/derek-rein/exr-converter/blob/HEAD/main.py
+notes: Manual update check from the menu. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

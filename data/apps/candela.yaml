@@ -1,0 +1,21 @@
+id: candela
+name: Candela
+category: Utilities
+repo: https://github.com/Rydersel/Candela
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - candela.fyi
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/Rydersel/Candela/blob/HEAD/Candela/App/UpdaterModel.swift
+notes: macOS app; automatic checks pref. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

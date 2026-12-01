@@ -1,0 +1,21 @@
+id: arras
+name: Arras
+category: Utilities
+repo: https://github.com/yashashwi-s/Arras
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: Appcast JSON fetch (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/yashashwi-s/Arras/blob/HEAD/Sources/App/AppDelegate.swift
+notes: macOS app; custom appcast on GitHub. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
