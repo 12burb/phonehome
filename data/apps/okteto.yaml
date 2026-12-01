@@ -8,15 +8,15 @@ calls:
 - type: telemetry
   default: 'on'
   destinations:
-  - okteto.example
+  - api.mixpanel.com
   block: false
-  sends: Usage analytics events (command, machine id)
+  sends: Mixpanel usage events (command, machine id)
   frequency: per command
   optout:
     cli:
     - okteto analytics --disable
   sources:
-  - https://github.com/okteto/okteto/blob/HEAD/pkg/analytics/buildkit_connector.go
-  - https://github.com/okteto/okteto/blob/HEAD/pkg/analytics/buildkit_connector_test.go
-notes: Kubernetes dev CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
-  source reading, not a network capture.
+  - https://github.com/okteto/okteto/blob/master/pkg/analytics/buildkit_connector.go
+  - https://github.com/okteto/okteto/blob/master/pkg/analytics/config.go
+notes: Kubernetes dev CLI. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

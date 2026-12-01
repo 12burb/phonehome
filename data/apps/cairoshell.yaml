@@ -8,8 +8,8 @@ calls:
 - type: update_check
   default: 'on'
   destinations:
-  - cairoshell.com
-  block: false
+  - cairoshell.github.io
+  block: true
   sends: WinSparkle appcast fetch (version, OS)
   frequency: periodic (WinSparkle)
   optout:
@@ -17,5 +17,5 @@ calls:
     - Settings > Check for updates
   sources:
   - https://github.com/cairoshell/cairoshell/blob/HEAD/Cairo Desktop/CairoDesktop.Infrastructure/Services/WinSparkleUpdateService.cs
-notes: Desktop shell (Windows). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
-  URLs; source reading, not a network capture.
+notes: Desktop shell (Windows). Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

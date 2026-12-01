@@ -8,14 +8,14 @@ calls:
 - type: update_check
   default: 'on'
   destinations:
-  - api.github.com
+  - sourceforge.net
   block: false
-  sends: Version check (IP, version)
+  sends: Fetches the stable-release listing from SourceForge (IP only)
   frequency: periodic (autoRun)
   optout:
     ui:
     - Preferences > Environment > Check for updates automatically
   sources:
   - https://github.com/freeplane/freeplane/blob/HEAD/freeplane/src/main/java/org/freeplane/main/mindmapmode/UpdateCheckAction.java
-notes: Mind mapping. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
-  reading, not a network capture.
+notes: Mind mapping. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

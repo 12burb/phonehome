@@ -17,5 +17,6 @@ calls:
     - Settings > Auto update
   sources:
   - https://github.com/Melvin-Abraham/Google-Assistant-Unofficial-Desktop-Client/blob/HEAD/app/src/updater/updaterGeneric.js
-notes: Assistant client (unmaintained). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+  - https://github.com/Melvin-Abraham/Google-Assistant-Unofficial-Desktop-Client/blob/master/app/src/updater/updaterUtils.js
+notes: Assistant client (unmaintained). Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
