@@ -13,7 +13,7 @@ calls:
   frequency: on errors
   optout:
     env:
-    - leave NX_ENABLE_SENTRY unset
+    - NX_ENABLE_SENTRY=false
   sources:
   - https://github.com/mezonai/mezon/blob/HEAD/apps/chat/.env
   - https://github.com/mezonai/mezon/blob/HEAD/apps/chat/src/main.tsx
