@@ -1,0 +1,11 @@
+id: raven
+name: raven
+category: Self-hosted
+repo: https://github.com/EverMind-AI/Raven
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/EverMind-AI/Raven/blob/HEAD/package.json
+notes: Upgrade check is a CLI command. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

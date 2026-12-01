@@ -15,7 +15,9 @@ calls:
   optout:
     env:
     - AP_TELEMETRY_ENABLED=false (only read on first start)
-    ui: Platform Admin > Account > Configurations
+    ui:
+    - Platform Admin > Account > Configurations > product analytics (after first start)
   sources:
   - https://www.activepieces.com/docs/install/configuration/environment-variables
 verified: '2026-11-14'
+notes: Docs (2026-11) state AP_TELEMETRY_ENABLED is only the starting value; each platform's setting is created from it on first read.

@@ -1,0 +1,11 @@
+id: understand-anything
+name: understand-anything
+category: Self-hosted
+repo: https://github.com/Egonex-AI/Understand-Anything
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Egonex-AI/Understand-Anything/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: remove-ai-watermarks
+name: remove-ai-watermarks
+category: Self-hosted
+repo: https://github.com/wiltodelta/remove-ai-watermarks
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/wiltodelta/remove-ai-watermarks/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

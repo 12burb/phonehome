@@ -1,0 +1,11 @@
+id: diffusionbee-stable-diffusion-ui
+name: diffusionbee-stable-diffusion-ui
+category: Self-hosted
+repo: https://github.com/divamgupta/diffusionbee-stable-diffusion-ui
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/HEAD/electron_app/src/main.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

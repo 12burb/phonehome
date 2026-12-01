@@ -1,0 +1,11 @@
+id: opensquilla
+name: opensquilla
+category: Self-hosted
+repo: https://github.com/TokenRhythm/opensquilla
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/TokenRhythm/opensquilla/blob/HEAD/pyproject.toml
+notes: Telemetry endpoint is operator-configured. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

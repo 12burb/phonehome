@@ -1,0 +1,11 @@
+id: destructive-command-guard
+name: destructive_command_guard
+category: Self-hosted
+repo: https://github.com/Dicklesworthstone/destructive_command_guard
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Dicklesworthstone/destructive_command_guard/blob/HEAD/Cargo.toml
+notes: GitHub lookup is in install.ps1. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,23 @@
+id: airweave
+name: airweave
+category: AI
+repo: https://github.com/airweave-ai/airweave
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog events from backend and frontend with a vendor key (ANALYTICS_ENABLED defaults true; skipped in the local
+    environment)
+  frequency: per event
+  optout:
+    env:
+    - ANALYTICS_ENABLED=false
+  sources:
+  - https://github.com/airweave-ai/airweave/blob/HEAD/backend/airweave/core/config/settings.py
+  - https://github.com/airweave-ai/airweave/blob/HEAD/backend/airweave/analytics/service.py
+  - https://github.com/airweave-ai/airweave/blob/HEAD/frontend/src/lib/posthog-provider.tsx
+notes: On by default outside local. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

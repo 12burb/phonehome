@@ -1,0 +1,11 @@
+id: plano
+name: plano
+category: Self-hosted
+repo: https://github.com/katanemo/plano
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/katanemo/plano/blob/HEAD/package.json
+notes: GA is in the www apps. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: beads
+name: beads
+category: Self-hosted
+repo: https://github.com/gastownhall/beads
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gastownhall/beads/blob/HEAD/go.mod
+notes: GitHub lookup is in the doctor command. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

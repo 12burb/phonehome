@@ -1,0 +1,11 @@
+id: clip-as-service
+name: clip-as-service
+category: Self-hosted
+repo: https://github.com/jina-ai/clip-as-service
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jina-ai/clip-as-service/blob/HEAD/client/setup.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

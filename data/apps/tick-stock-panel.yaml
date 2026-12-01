@@ -1,0 +1,11 @@
+id: tick-stock-panel
+name: tick-stock-panel
+category: Self-hosted
+repo: https://github.com/shy3130/tick-stock-panel
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/shy3130/tick-stock-panel/blob/HEAD/backend/app/main.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

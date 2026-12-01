@@ -1,0 +1,21 @@
+id: nextai-translator
+name: nextai-translator
+category: AI
+repo: https://github.com/nextai-translator/nextai-translator
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o441417.ingest.sentry.io
+  - www.google-analytics.com
+  sends: Sentry error reports and GA4 events from the desktop/extension builds unless statistics collection is disabled
+  frequency: per event
+  optout:
+    ui:
+    - Settings > disable collecting statistics
+  sources:
+  - https://github.com/nextai-translator/nextai-translator/blob/HEAD/src/common/analysis.ts
+notes: Not loaded in the userscript build. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

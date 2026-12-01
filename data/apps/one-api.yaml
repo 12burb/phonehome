@@ -1,0 +1,21 @@
+id: one-api
+name: one-api
+category: AI
+repo: https://github.com/songquanpeng/one-api
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser fetches the latest release from the GitHub API (user IP)
+  frequency: when an admin opens the settings page (browser-side)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/songquanpeng/one-api/blob/HEAD/web/default/src/components/OtherSetting.js
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

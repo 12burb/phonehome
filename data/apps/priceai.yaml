@@ -1,0 +1,11 @@
+id: priceai
+name: priceai
+category: Self-hosted
+repo: https://github.com/dimthink/PriceAI
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dimthink/PriceAI/blob/HEAD/package.json
+notes: Umami loads only when UMAMI_WEBSITE_ID is set. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

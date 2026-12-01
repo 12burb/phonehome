@@ -1,0 +1,11 @@
+id: h2ogpt
+name: h2ogpt
+category: Self-hosted
+repo: https://github.com/h2oai/h2ogpt
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/h2oai/h2ogpt/blob/HEAD/setup.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

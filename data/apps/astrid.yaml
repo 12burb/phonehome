@@ -1,0 +1,11 @@
+id: astrid
+name: astrid
+category: Self-hosted
+repo: https://github.com/astrid-runtime/astrid
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/astrid-runtime/astrid/blob/HEAD/Cargo.toml
+notes: GitHub lookups are for capsule installs. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

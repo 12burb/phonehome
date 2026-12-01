@@ -1,0 +1,22 @@
+id: mobile-mcp
+name: mobile-mcp
+category: AI
+repo: https://github.com/mobile-next/mobile-mcp
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  - static.scarf.sh
+  sends: PostHog tool-call events with a vendor key (hostname-derived id) and a Scarf pixel once per process
+  frequency: per tool call
+  optout:
+    env:
+    - MOBILEMCP_DISABLE_TELEMETRY=1
+    - DO_NOT_TRACK=1
+  sources:
+  - https://github.com/mobile-next/mobile-mcp/blob/HEAD/src/server.ts
+notes: On unless disabled. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

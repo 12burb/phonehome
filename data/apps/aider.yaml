@@ -1,0 +1,22 @@
+id: aider
+name: aider
+category: AI
+repo: https://github.com/Aider-AI/aider
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - api.mixpanel.com
+  - us.i.posthog.com
+  sends: Mixpanel/PostHog usage analytics with vendor keys; a random 10% of installs are asked to opt in, others stay off
+    until enabled
+  frequency: per event once accepted
+  optout:
+    cli:
+    - --analytics-disable
+  sources:
+  - https://github.com/Aider-AI/aider/blob/HEAD/aider/analytics.py
+notes: Analytics are consent-prompted. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

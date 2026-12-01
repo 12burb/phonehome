@@ -1,0 +1,11 @@
+id: open-swe
+name: open-swe
+category: Self-hosted
+repo: https://github.com/langchain-ai/open-swe
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/langchain-ai/open-swe/blob/HEAD/package.json
+notes: Segment is sent only when SEGMENT_BROWSER_WRITE_KEY is configured. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
