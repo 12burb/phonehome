@@ -1,0 +1,22 @@
+id: sequel-ace
+name: Sequel-Ace
+category: Database
+repo: https://github.com/Sequel-Ace/Sequel-Ace
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - app-measurement.com
+  - firebaseinstallations.googleapis.com
+  block: false
+  sends: Firebase Analytics events after consent
+  frequency: continuous when consented
+  optout:
+    ui:
+    - Preferences > Analytics consent
+  sources:
+  - https://github.com/Sequel-Ace/Sequel-Ace/blob/HEAD/Source/Other/Utility/SAAnalyticsConsentPolicy+Firebase.swift
+notes: MySQL client (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

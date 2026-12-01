@@ -1,0 +1,21 @@
+id: escrcpy
+name: escrcpy
+category: Utilities
+repo: https://github.com/viarotel-org/escrcpy
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/viarotel-org/escrcpy/blob/HEAD/desktop/electron/services/updater/index.js
+notes: scrcpy GUI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

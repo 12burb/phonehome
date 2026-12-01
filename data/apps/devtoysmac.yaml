@@ -1,0 +1,21 @@
+id: devtoysmac
+name: DevToysMac
+category: Development
+repo: https://github.com/ObuchiYuki/DevToysMac
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - obuchiyuki.github.io
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/ObuchiYuki/DevToysMac/blob/HEAD/DevToys/DevToys/Info.plist
+notes: DevToys for macOS. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

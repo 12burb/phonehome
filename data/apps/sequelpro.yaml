@@ -1,0 +1,21 @@
+id: sequelpro
+name: sequelpro
+category: Database
+repo: https://github.com/sequelpro/sequelpro
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - sequelpro.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/sequelpro/sequelpro/blob/HEAD/Resources/Plists/Info.plist
+notes: MySQL client (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

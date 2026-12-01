@@ -1,0 +1,11 @@
+id: zotero
+name: zotero
+category: Self-hosted
+repo: https://github.com/zotero/zotero
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/zotero/zotero/blob/HEAD/package.json
+notes: Mozilla app updater (zotero.org); prefs not in tracked files. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

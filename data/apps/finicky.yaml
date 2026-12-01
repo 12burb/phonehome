@@ -1,0 +1,21 @@
+id: finicky
+name: finicky
+category: Utilities
+repo: https://github.com/johnste/finicky
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at start (checkForUpdates true)
+  optout:
+    config:
+    - 'checkForUpdates: false'
+  sources:
+  - https://github.com/johnste/finicky/blob/HEAD/apps/finicky/src/config/vm.go
+notes: Browser chooser (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

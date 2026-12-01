@@ -1,0 +1,22 @@
+id: sherlock
+name: sherlock
+category: Security
+repo: https://github.com/sherlock-project/sherlock
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at run
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/sherlock-project/sherlock/blob/HEAD/sherlock_project/sherlock.py
+  - https://github.com/sherlock-project/sherlock/blob/HEAD/sherlock_project/__init__.py
+notes: Username search CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

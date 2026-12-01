@@ -1,0 +1,35 @@
+id: rerun
+name: rerun
+category: Development
+repo: https://github.com/rerun-io/rerun
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.posthog.com
+  block: false
+  sends: Anonymous usage analytics (PostHog) after a first-run notice
+  frequency: per session
+  optout:
+    cli:
+    - rerun analytics disable
+    ui:
+    - Viewer settings > Analytics
+  sources:
+  - https://github.com/rerun-io/rerun/blob/HEAD/crates/utils/re_analytics/src/lib.rs
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP only)
+  frequency: at viewer start
+  optout:
+    cli:
+    - --no-update-check
+  sources:
+  - https://github.com/rerun-io/rerun/blob/HEAD/crates/top/re_viewer/src/app/mod.rs
+notes: Visualization SDK/viewer. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

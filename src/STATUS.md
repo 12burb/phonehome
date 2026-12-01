@@ -249,3 +249,6 @@ Shark (Firebase Analytics on by default), sikemux (PostHog EU compiled in); Spar
 
 ## New83 (10-30 star app-like tier, 153 -> 9213)
 NotchMuse (first-party analytics proxy), devie-ai-quota-tracker (PostHog EU); Sparkle feeds (PSIBar, SaneHosts, sigstop, Smorza, SpotAsk, Notch So Good, Songtide, CrocApp, ...), Tauri (Lumela, bitspring, OmegaStar), ~30 GitHub checks (Archivator, ClipHat, Convertino, Cursor Voice, DockLens, Filetor, flue, Garmin Local Archive, Kipimo, Konverter, LumaView, Mystral, neatly, Proton VPN menubar, OpenGestures, RunoutBar, SlideScroll, spyhop, Stage Manager, macmemorymonitor, gas, jdsp4mac, OpusBar, P-Pass, solenta); manual (cohors, razify, retrova, BatteryHog).
+
+## New84 (>=60 star looser-filter remainder batch 1, 200 -> 9289)
+SpiceDB (telemetry.authzed.com on), Turborepo (telemetry.vercel.com, TURBO_TELEMETRY_DISABLED), Rerun (PostHog analytics after notice + startup update check), recon-ng (GA per command), Angry IP Scanner (GA), Embedchain CLI (PostHog key), Manifest gateway; Sequel Ace prompts for Firebase analytics. Update checks: Wireshark (www.wireshark.org daily), Sparkle feeds (Mos, DevToys, Sequel Pro, Xcodes, Applite, VoiceInk, Mac Mouse Fix), GitHub checks (feroxbuster, Finicky, k9s, lazygit, Loop, LuLu, Pearcleaner, PureMac, sherlock, rayhunter), electron-updater (Vesktop, escrcpy, Boostnote).
