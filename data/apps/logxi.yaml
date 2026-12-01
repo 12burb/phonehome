@@ -1,0 +1,11 @@
+id: logxi
+name: logxi
+category: Self-hosted
+repo: https://github.com/mgutz/logxi
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mgutz/logxi/blob/HEAD/Gododir/main.go
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

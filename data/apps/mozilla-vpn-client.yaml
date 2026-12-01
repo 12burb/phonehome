@@ -1,0 +1,21 @@
+id: mozilla-vpn-client
+name: mozilla-vpn-client
+category: Networking
+repo: https://github.com/mozilla-mobile/mozilla-vpn-client
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - incoming.telemetry.mozilla.org
+  block: true
+  sends: Glean telemetry pings (usage, session, performance)
+  frequency: periodic
+  optout:
+    ui:
+    - Settings > Privacy > Data collection and use
+  sources:
+  - https://github.com/mozilla-mobile/mozilla-vpn-client/blob/HEAD/src/settingslist.h
+notes: Mozilla VPN client; gleanEnabled setting. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

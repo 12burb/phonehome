@@ -1,0 +1,21 @@
+id: maria
+name: Maria
+category: Utilities
+repo: https://github.com/shincurry/Maria
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - proj.windisco.com
+  block: true
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/shincurry/Maria/blob/HEAD/Maria/Info.plist
+notes: aria2 GUI (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

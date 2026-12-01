@@ -258,3 +258,6 @@ Sentry DSNs in SelfControl, Mentat (with persistent user id) and Damus; git-ai I
 
 ## New86 (>=60 star looser-filter remainder batch 3, 200 -> 9491)
 KeyStats (PostHog key shipped in settings), Shifu (telemetry.shifu.dev periodic), Security Shepherd (GA opt-in); vendor update endpoints (alook.ai, Turbo Boost Switcher api.rugarciap.com, Tropy tropy.org, Unknown Horizons, OpenSpades off by default); Sparkle (ProfileCreator, Trailer, Rockxy), electron-updater (BreakTimer, James, Space Radar, Caption, Traycer), GitHub checks (Scaleway CLI SCW_DISABLE_CHECK_VERSION, RClick, CoronaTracker, Squawker, tty7); manual (kubevpn).
+
+## New87 (>=60 star looser-filter remainder batch 4, 200 -> 9617)
+Mozilla VPN client (Glean on), vscode-ros (extension telemetry key), gopherize.me (GA in served pages); Sparkle (Brisk, Maria, Redis.app, Screenize, Swift Shift, Lyrimuse), Tauri (opentypeless, MyAgents download.myagents.io), electron-updater (Condution), GitHub checks (AppBox, Crypter, gitfetch, hcom, Web, objdiff, vestige, Kurtosis CLI); Nostros manual.

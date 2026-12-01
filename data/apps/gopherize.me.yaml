@@ -1,0 +1,21 @@
+id: gopherize.me
+name: gopherize.me
+category: Utilities
+repo: https://github.com/matryer/gopherize.me
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.google-analytics.com
+  block: false
+  sends: Google Analytics (UA-90940600-1) in served pages
+  frequency: per page view
+  optout:
+    config:
+    - remove the snippet from gae/pages
+  sources:
+  - https://github.com/matryer/gopherize.me/blob/HEAD/gae/pages/_layout.html
+notes: Gopher avatar generator (App Engine). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: swiftshift
+name: swiftshift
+category: Utilities
+repo: https://github.com/pablopunk/swiftshift
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pablopunk.github.io
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/pablopunk/swiftshift/blob/HEAD/Swift-Shift-Info.plist
+notes: Window mover (macOS); updater starts automatically. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.
