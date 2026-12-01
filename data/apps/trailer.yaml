@@ -1,0 +1,21 @@
+id: trailer
+name: trailer
+category: Development
+repo: https://github.com/ptsochantaris/trailer
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - ptsochantaris.github.io
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/ptsochantaris/trailer/blob/HEAD/Trailer/Info.plist
+notes: PR tracker (macOS); checkForUpdatesAutomatically pref. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

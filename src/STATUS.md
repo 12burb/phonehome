@@ -255,3 +255,6 @@ SpiceDB (telemetry.authzed.com on), Turborepo (telemetry.vercel.com, TURBO_TELEM
 
 ## New85 (>=60 star looser-filter remainder batch 2, 200 -> 9380)
 Sentry DSNs in SelfControl, Mentat (with persistent user id) and Damus; git-ai IntelliJ plugin and agent-teams-ai (PostHog keys); ArcherySec GA in a vendored template asset. Sparkle feeds (Cakebrew, CocoaRestClient, MongoHub daily, SpechtLite, Purge, Pika, Kaset, Input Source Pro, SelfControl), Tauri (compressO), electron-updater (Ferdium), GitHub checks (antimicrox, SkyTube, yovoice, doctl, MacClean).
+
+## New86 (>=60 star looser-filter remainder batch 3, 200 -> 9491)
+KeyStats (PostHog key shipped in settings), Shifu (telemetry.shifu.dev periodic), Security Shepherd (GA opt-in); vendor update endpoints (alook.ai, Turbo Boost Switcher api.rugarciap.com, Tropy tropy.org, Unknown Horizons, OpenSpades off by default); Sparkle (ProfileCreator, Trailer, Rockxy), electron-updater (BreakTimer, James, Space Radar, Caption, Traycer), GitHub checks (Scaleway CLI SCW_DISABLE_CHECK_VERSION, RClick, CoronaTracker, Squawker, tty7); manual (kubevpn).

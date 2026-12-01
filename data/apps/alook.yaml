@@ -1,0 +1,22 @@
+id: alook
+name: alook
+category: AI
+repo: https://github.com/alookai/alook
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - alook.ai
+  block: false
+  sends: Tauri updater request (target, arch, current version)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/alookai/alook/blob/HEAD/src/desktop/src-tauri/Cargo.toml
+  - https://github.com/alookai/alook/blob/HEAD/src/desktop/src-tauri/src/commands.rs
+notes: Desktop app; vendor update endpoint. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

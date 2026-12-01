@@ -1,0 +1,21 @@
+id: breaktimer-app
+name: breaktimer-app
+category: Productivity
+repo: https://github.com/tom-james-watson/breaktimer-app
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/tom-james-watson/breaktimer-app/blob/HEAD/app/main/index.ts
+notes: Break reminder desktop app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

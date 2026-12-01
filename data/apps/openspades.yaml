@@ -1,0 +1,22 @@
+id: openspades
+name: openspades
+category: Gaming
+repo: https://github.com/yvt/openspades
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - openspades.yvt.jp
+  block: false
+  sends: Version JSON fetch when cl_checkForUpdates is enabled
+  frequency: at start when enabled
+  optout:
+    config:
+    - cl_checkForUpdates 0
+  sources:
+  - https://github.com/yvt/openspades/blob/HEAD/Sources/Gui/PackageUpdateManager.cpp
+  - https://github.com/yvt/openspades/blob/HEAD/Resources/Scripts/Gui/StartupScreen/UpdateCheckView.as
+notes: Ace of Spades clone; update check off by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

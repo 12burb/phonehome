@@ -1,0 +1,21 @@
+id: squawker
+name: squawker
+category: Social
+repo: https://github.com/j-fbriere/squawker
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at start (should_check_for_updates pref)
+  optout:
+    ui:
+    - Settings > Check for updates
+  sources:
+  - https://github.com/j-fbriere/squawker/blob/HEAD/lib/constants.dart
+notes: Twitter client (Android). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

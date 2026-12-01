@@ -1,0 +1,21 @@
+id: securityshepherd
+name: SecurityShepherd
+category: Security
+repo: https://github.com/OWASP/SecurityShepherd
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - www.google-analytics.com
+  block: false
+  sends: Google Analytics (UA-51746570-1) when googleAnalyticsOn is enabled by the admin
+  frequency: per page view when enabled
+  optout:
+    config:
+    - googleAnalyticsOn false (default)
+  sources:
+  - https://github.com/OWASP/SecurityShepherd/blob/HEAD/src/main/java/utils/Analytics.java
+notes: Security training platform. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

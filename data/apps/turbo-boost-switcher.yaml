@@ -1,0 +1,21 @@
+id: turbo-boost-switcher
+name: Turbo-Boost-Switcher
+category: Utilities
+repo: https://github.com/rugarciap/Turbo-Boost-Switcher
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.rugarciap.com
+  block: true
+  sends: Version check (IP, version)
+  frequency: at start
+  optout:
+    ui:
+    - Preferences > Check for updates
+  sources:
+  - https://github.com/rugarciap/Turbo-Boost-Switcher/blob/HEAD/AppDelegate.m
+notes: Turbo Boost Switcher (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.
