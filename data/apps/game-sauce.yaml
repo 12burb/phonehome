@@ -1,0 +1,11 @@
+id: game-sauce
+name: game-sauce
+category: Self-hosted
+repo: https://github.com/gamesauce-dev/game-sauce
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gamesauce-dev/game-sauce/blob/HEAD/src/app.js
+notes: Admin update check is on request only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

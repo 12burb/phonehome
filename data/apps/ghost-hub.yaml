@@ -1,0 +1,11 @@
+id: ghost-hub
+name: Ghost-Hub
+category: Self-hosted
+repo: https://github.com/aon082910/ghost-hub
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aon082910/ghost-hub/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,20 @@
+id: networkmanager
+name: NetworkManager
+category: Networking
+repo: https://github.com/Sander0542/Network-Manager
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o1098923.ingest.sentry.io
+  sends: PHP exceptions to the vendor's Sentry project (DSN hard-coded in config/sentry.php)
+  frequency: on error
+  optout:
+    config:
+    - none found (override the DSN in config/sentry.php)
+  sources:
+  - https://github.com/Sander0542/Network-Manager/blob/HEAD/config/sentry.php
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

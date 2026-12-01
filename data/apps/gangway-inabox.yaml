@@ -1,0 +1,22 @@
+id: gangway-inabox
+name: gangway-inabox
+category: Networking
+repo: https://github.com/charlesabarnes/gangway
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: periodic
+  optout:
+    env:
+    - GANGWAY_UPDATE_CHECK=false
+  sources:
+  - https://github.com/charlesabarnes/gangway/blob/HEAD/server/src/updates.ts
+  - https://github.com/charlesabarnes/gangway/blob/HEAD/server/src/config.ts
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

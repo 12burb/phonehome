@@ -1,0 +1,11 @@
+id: autogpt
+name: AutoGPT
+category: Self-hosted
+repo: https://github.com/Significant-Gravitas/AutoGPT
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Significant-Gravitas/AutoGPT/blob/HEAD/classic/pyproject.toml
+notes: Analytics are Supabase/BI views inside the platform; Sentry only with a DSN. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

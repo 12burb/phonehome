@@ -1,0 +1,11 @@
+id: zilcho-subs
+name: Zilcho-Subs
+category: Self-hosted
+repo: https://github.com/Zilcho-Labs/zilcho-subs
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Zilcho-Labs/zilcho-subs/blob/HEAD/pyproject.toml
+notes: Sets HF_HUB_DISABLE_TELEMETRY and DO_NOT_TRACK. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: castleparcel
+name: CastleParcel
+category: Utilities
+repo: https://github.com/junkerderprovinz/castleparcel
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (releases list)
+  frequency: on request (1 h cache)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/junkerderprovinz/castleparcel/blob/HEAD/server-go/internal/api/release.go
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

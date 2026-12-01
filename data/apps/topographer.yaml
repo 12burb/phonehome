@@ -1,0 +1,11 @@
+id: topographer
+name: topographer
+category: Self-hosted
+repo: https://github.com/FugginOld/topographer
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/FugginOld/topographer/blob/HEAD/Dockerfile
+notes: Agents report to your own dashboard server. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

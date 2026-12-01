@@ -1,0 +1,11 @@
+id: dashboarr
+name: dashboarr
+category: Self-hosted
+repo: https://github.com/RenzoBeux/dashboarr
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/RenzoBeux/dashboarr/blob/HEAD/index.js
+notes: Store-version check lives in the native mobile app, not the server. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

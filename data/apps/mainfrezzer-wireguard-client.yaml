@@ -1,0 +1,11 @@
+id: mainfrezzer-wireguard-client
+name: mainfrezzer-wireguard-client
+category: Self-hosted
+repo: https://github.com/Mainfrezzer/wireguard-bridge
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Mainfrezzer/wireguard-bridge/blob/HEAD/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

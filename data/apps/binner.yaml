@@ -1,0 +1,11 @@
+id: binner
+name: Binner
+category: Self-hosted
+repo: https://github.com/replaysMike/Binner
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/replaysMike/Binner/blob/HEAD/Binner/Binner.Web/ClientApp/src/App.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

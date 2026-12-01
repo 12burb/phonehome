@@ -1,0 +1,11 @@
+id: mc-mod-hub
+name: MC-Mod-Hub
+category: Self-hosted
+repo: https://github.com/aon082910/mc-mod-hub
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aon082910/mc-mod-hub/blob/HEAD/package.json
+notes: GitHub API is used to fetch mods (feature). No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

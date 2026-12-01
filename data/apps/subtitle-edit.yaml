@@ -1,0 +1,11 @@
+id: subtitle-edit
+name: Subtitle-Edit
+category: Self-hosted
+repo: https://github.com/pegasbur/subtitleedit
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pegasbur/subtitleedit/blob/HEAD/container/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

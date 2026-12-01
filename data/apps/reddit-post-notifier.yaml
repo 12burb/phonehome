@@ -1,0 +1,11 @@
+id: reddit-post-notifier
+name: reddit-post-notifier
+category: Self-hosted
+repo: https://github.com/RafhaanShah/Reddit-Post-Notifier
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/RafhaanShah/Reddit-Post-Notifier/blob/HEAD/app.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

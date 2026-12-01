@@ -1,0 +1,11 @@
+id: kinopeer
+name: kinopeer
+category: Self-hosted
+repo: https://github.com/kinopeer/kinopeer
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kinopeer/kinopeer/blob/HEAD/e2e/app.ts
+notes: PWA update checks hit your own origin. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

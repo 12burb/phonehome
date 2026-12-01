@@ -1,0 +1,11 @@
+id: collexions
+name: ColleXions
+category: Self-hosted
+repo: https://github.com/jl94x4/ColleXions-WebUI
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jl94x4/ColleXions-WebUI/blob/HEAD/server.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

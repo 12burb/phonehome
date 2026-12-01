@@ -1,0 +1,11 @@
+id: readarr-redux
+name: Readarr-Redux
+category: Self-hosted
+repo: https://github.com/dervish666/readarr-redux
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dervish666/readarr-redux/blob/HEAD/package.json
+notes: Servarr fork with AnalyticsEnabled defaulting to false; Sentry only in tests. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

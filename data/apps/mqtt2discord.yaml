@@ -1,0 +1,11 @@
+id: mqtt2discord
+name: MQTT2Discord
+category: Self-hosted
+repo: https://gitlab.com/opensource-auke/mqtt2discord
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://gitlab.com/opensource-auke/mqtt2discord/-/blob/HEAD/src/main.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

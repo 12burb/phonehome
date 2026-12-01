@@ -1,0 +1,11 @@
+id: supertonic3-tts-german-wyoming
+name: supertonic3-tts-german-wyoming
+category: Self-hosted
+repo: https://github.com/marco-taylor/supertonic3-tts-german-wyoming
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/marco-taylor/supertonic3-tts-german-wyoming/blob/HEAD/Cargo.toml
+notes: ort telemetry name is local. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

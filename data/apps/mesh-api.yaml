@@ -1,0 +1,11 @@
+id: mesh-api
+name: MESH-API
+category: Self-hosted
+repo: https://github.com/mr-tbot/mesh-api
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mr-tbot/mesh-api/blob/HEAD/openclaw-release/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

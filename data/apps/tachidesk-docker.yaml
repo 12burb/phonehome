@@ -1,0 +1,11 @@
+id: tachidesk-docker
+name: Tachidesk-Docker
+category: Self-hosted
+repo: https://github.com/Suwayomi/Tachidesk-Server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Suwayomi/Tachidesk-Server/blob/HEAD/server/src/main/kotlin/suwayomi/tachidesk/Main.kt
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: video2x-webgui
+name: video2x-webgui
+category: Self-hosted
+repo: https://github.com/sognix/video2x-webgui
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sognix/video2x-webgui/blob/HEAD/app/backend/main.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

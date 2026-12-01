@@ -1,0 +1,11 @@
+id: schedules-direct-xmltv
+name: Schedules-Direct-XMLTV
+category: Self-hosted
+repo: https://github.com/heroeswearkapes/schedules-direct-xmltv
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/heroeswearkapes/schedules-direct-xmltv/blob/HEAD/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

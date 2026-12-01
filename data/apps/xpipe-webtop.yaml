@@ -1,0 +1,11 @@
+id: xpipe-webtop
+name: xpipe-webtop
+category: Self-hosted
+repo: https://github.com/xpipe-io/xpipe
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/xpipe-io/xpipe/blob/HEAD/build.gradle
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

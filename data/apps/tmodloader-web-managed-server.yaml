@@ -1,0 +1,11 @@
+id: tmodloader-web-managed-server
+name: tModLoader-Web-Managed-Server
+category: Self-hosted
+repo: https://github.com/Crosis47/tmodloader
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Crosis47/tmodloader/blob/HEAD/web/app.js
+notes: GitHub releases are fetched to install tModLoader (app purpose). No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

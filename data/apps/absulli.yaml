@@ -1,0 +1,23 @@
+id: absulli
+name: absulli
+category: Books
+repo: https://github.com/operationETH/ABSulli
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (release and nightly workflow runs)
+  frequency: every 6 hours (ABSULLI_UPDATE_CHECK_INTERVAL, min 6 h)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/operationETH/ABSulli/blob/HEAD/absulli/web/update_check.py
+  - https://github.com/operationETH/ABSulli/blob/HEAD/absulli/core/config.py
+  - https://github.com/operationETH/ABSulli/blob/HEAD/absulli/monitors/scheduler.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

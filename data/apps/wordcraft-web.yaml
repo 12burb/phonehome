@@ -1,0 +1,11 @@
+id: wordcraft-web
+name: wordcraft-web
+category: Self-hosted
+repo: https://github.com/storytold/wordcraft
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/storytold/wordcraft/blob/HEAD/Cargo.toml
+notes: Startup update check is in the desktop build only. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

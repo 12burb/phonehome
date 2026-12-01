@@ -1,0 +1,11 @@
+id: nightcrawler
+name: nightcrawler
+category: Self-hosted
+repo: https://github.com/hoody424/nightcrawler
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/hoody424/nightcrawler/blob/HEAD/pyproject.toml
+notes: Sets DISABLE_TELEMETRY=1 for subprocesses. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

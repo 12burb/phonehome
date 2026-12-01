@@ -1,0 +1,11 @@
+id: froggi
+name: Froggi
+category: Self-hosted
+repo: https://github.com/obfedder/Froggi
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/obfedder/Froggi/blob/HEAD/Cargo.toml
+notes: Has an auto-update checker; destination not located in source. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: rclone-manager
+name: rclone-manager
+category: Backup
+repo: https://github.com/Zarestia-Dev/rclone-manager
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - downloads.rclone.org
+  sends: Checks for and downloads newer rclone binaries (IP only)
+  frequency: every few hours
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Zarestia-Dev/rclone-manager/blob/HEAD/backend/core/src/rclone/binaries/updater.rs
+  - https://github.com/Zarestia-Dev/rclone-manager/blob/HEAD/backend/core/src/rclone/binaries/provision.rs
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

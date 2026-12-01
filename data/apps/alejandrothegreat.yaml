@@ -1,0 +1,11 @@
+id: alejandrothegreat
+name: alejandrothegreat
+category: Self-hosted
+repo: https://github.com/turkushan490/alejandrothegreat
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/turkushan490/alejandrothegreat/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

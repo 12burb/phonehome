@@ -1,0 +1,11 @@
+id: app-store-webhook-proxy
+name: App-Store-Webhook-Proxy
+category: Self-hosted
+repo: https://github.com/yannisalexiou/appstore-webhook-proxy
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/yannisalexiou/appstore-webhook-proxy/blob/HEAD/app.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

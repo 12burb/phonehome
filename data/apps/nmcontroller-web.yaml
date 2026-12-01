@@ -1,0 +1,11 @@
+id: nmcontroller-web
+name: nmcontroller_web
+category: Self-hosted
+repo: https://github.com/NMminer1024/NMController_web
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/NMminer1024/NMController_web/blob/HEAD/setup.py
+notes: GitHub release lookup fetches miner firmware (feature). No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

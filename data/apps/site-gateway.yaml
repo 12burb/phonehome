@@ -1,0 +1,11 @@
+id: site-gateway
+name: Site-Gateway
+category: Self-hosted
+repo: https://github.com/mfwadejr/site-gateway
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mfwadejr/site-gateway/blob/HEAD/package.json
+notes: Update timer hits its own API only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
