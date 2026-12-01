@@ -1,0 +1,22 @@
+id: apify-mcp-server
+name: apify-mcp-server
+category: AI
+repo: https://github.com/apify/apify-mcp-server
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o272833.ingest.us.sentry.io
+  sends: Sentry error reports with a vendor DSN; telemetry defaults to enabled
+  frequency: on errors
+  optout:
+    env:
+    - TELEMETRY_ENABLED=false
+  sources:
+  - https://github.com/apify/apify-mcp-server/blob/HEAD/src/const.ts
+  - https://github.com/apify/apify-mcp-server/blob/HEAD/src/instrument.ts
+  - https://github.com/apify/apify-mcp-server/blob/HEAD/src/dev_server.ts
+notes: DEFAULT_TELEMETRY_ENABLED is true. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

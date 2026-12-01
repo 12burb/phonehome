@@ -1,0 +1,11 @@
+id: ai-berkshire
+name: ai-berkshire
+category: Self-hosted
+repo: https://github.com/xbtlin/ai-berkshire
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/xbtlin/ai-berkshire/blob/HEAD/apps/financial-academy/db/index.ts
+notes: GA ids are in saved report HTML. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: codebase-memory-mcp
+name: codebase-memory-mcp
+category: Self-hosted
+repo: https://github.com/DeusData/codebase-memory-mcp
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/DeusData/codebase-memory-mcp/blob/HEAD/src/main.c
+notes: Update check to GitHub releases is declared in its security allowlist. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

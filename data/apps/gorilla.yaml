@@ -1,0 +1,11 @@
+id: gorilla
+name: gorilla
+category: Self-hosted
+repo: https://github.com/ShishirPatil/gorilla
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ShishirPatil/gorilla/blob/HEAD/goex/main.py
+notes: GA is in the agent-arena demo page. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

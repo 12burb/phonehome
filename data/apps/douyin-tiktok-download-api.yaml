@@ -1,0 +1,22 @@
+id: douyin-tiktok-download-api
+name: douyin_tiktok_download_api
+category: Media
+repo: https://github.com/Evil0ctal/Douyin_TikTok_Download_API
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser fetches the latest release from the GitHub API (user IP)
+  frequency: once per 24 h per browser (browser-side)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Evil0ctal/Douyin_TikTok_Download_API/blob/HEAD/web/src/components/UpdateNotice.tsx
+  - https://github.com/Evil0ctal/Douyin_TikTok_Download_API/blob/HEAD/web/src/pages/System.tsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: cognee
+name: cognee
+category: Self-hosted
+repo: https://github.com/topoteretes/cognee
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/topoteretes/cognee/blob/HEAD/pyproject.toml
+notes: TELEMETRY_DISABLED env exists; destination not found in source. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: openai-agents-python
+name: openai-agents-python
+category: Self-hosted
+repo: https://github.com/openai/openai-agents-python
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/openai/openai-agents-python/blob/HEAD/pyproject.toml
+notes: GitHub lookup is in a sandbox mount script. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

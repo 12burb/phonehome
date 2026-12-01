@@ -1,0 +1,21 @@
+id: goose
+name: goose
+category: AI
+repo: https://github.com/aaif-goose/goose
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog usage events with a vendor key
+  frequency: per event
+  optout:
+    env:
+    - GOOSE_TELEMETRY_OFF=1
+    config:
+    - GOOSE_TELEMETRY_ENABLED=false
+  sources:
+  - https://github.com/aaif-goose/goose/blob/HEAD/crates/goose/src/posthog.rs
+notes: Telemetry is unset until the user chooses; GOOSE_TELEMETRY_OFF=1 forces it off.

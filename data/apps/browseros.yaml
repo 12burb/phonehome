@@ -1,0 +1,22 @@
+id: browseros
+name: browseros
+category: Browser
+repo: https://github.com/browseros-ai/BrowserOS
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  - o4510545525932032.ingest.us.sentry.io
+  sends: PostHog metrics and Sentry crash reports compiled into the Chromium fork
+  frequency: per event
+  optout:
+    config:
+    - none found in the patch set
+  sources:
+  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/packages/browseros/chromium_patches/chrome/browser/browseros/metrics/browseros_metrics_service.cc
+  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/packages/browseros/chromium_patches/chrome/browser/browseros/core/browseros_constants.h
+notes: Desktop browser build. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

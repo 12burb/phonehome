@@ -1,0 +1,22 @@
+id: cherry-studio
+name: cherry-studio
+category: AI
+repo: https://github.com/CherryHQ/cherry-studio
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: prompt
+  destinations:
+  - o4509184559218688.ingest.us.sentry.io
+  sends: Sentry error reports from the desktop app with a vendor DSN, gated on the data-collection consent setting
+  frequency: on errors
+  optout:
+    ui:
+    - Settings > Privacy > data collection
+  sources:
+  - https://github.com/CherryHQ/cherry-studio/blob/HEAD/src/main/services/errorReporting/sentry.ts
+  - https://github.com/CherryHQ/cherry-studio/blob/HEAD/src/main/services/errorReporting/ErrorReportingService.ts
+  - https://github.com/CherryHQ/cherry-studio/blob/HEAD/src/main/utils/privacyConsent.ts
+notes: Desktop app; consent-gated. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

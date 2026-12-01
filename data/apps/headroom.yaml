@@ -1,0 +1,11 @@
+id: headroom
+name: headroom
+category: Self-hosted
+repo: https://github.com/headroomlabs-ai/headroom
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/headroomlabs-ai/headroom/blob/HEAD/Cargo.toml
+notes: Proxies CrewAI telemetry; not its own. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

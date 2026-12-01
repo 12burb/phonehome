@@ -1,0 +1,11 @@
+id: db-gpt
+name: db-gpt
+category: Self-hosted
+repo: https://github.com/eosphoros-ai/DB-GPT
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/eosphoros-ai/DB-GPT/blob/HEAD/pyproject.toml
+notes: GitHub lookup is in a sandbox image script. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
