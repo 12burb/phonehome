@@ -1,0 +1,21 @@
+id: messageshistorybrowser
+name: MessagesHistoryBrowser
+category: Utilities
+repo: https://github.com/glaurent/MessagesHistoryBrowser
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - telegraph-road.org
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/glaurent/MessagesHistoryBrowser/blob/HEAD/MessagesHistoryBrowser/Info.plist
+notes: Messages archive browser (macOS); vendor appcast host. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

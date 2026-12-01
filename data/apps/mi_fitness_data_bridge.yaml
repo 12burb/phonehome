@@ -1,0 +1,11 @@
+id: mi_fitness_data_bridge
+name: mi_fitness_data_bridge
+category: Self-hosted
+repo: https://github.com/shkyyy18/mi_fitness_data_bridge
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/shkyyy18/mi_fitness_data_bridge/blob/HEAD/site/app.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: mole-gui
+name: Mole-GUI
+category: Self-hosted
+repo: https://github.com/khan-umirzakoff/Mole-GUI
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/khan-umirzakoff/Mole-GUI/blob/HEAD/Package.swift
+notes: Sparkle wired but feed only when SUFeedURL is set in the bundle. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

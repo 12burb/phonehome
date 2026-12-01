@@ -228,3 +228,6 @@ faucet (PostHog key in release builds, FAUCET_TELEMETRY=0), eval-view and ceruli
 
 ## New76 (60-120 star tier batch 1, 200 -> 8502)
 glimpse (PostHog key in official builds), autodoc (consent-gated PostHog + electron-updater), domoticz-android (Firebase Analytics); vendor update endpoints (codealong, DesignOS releases.designos.dev); Sparkle feeds (Berthly, Downright, Dusty, Fader, CleanerXcode, Blurt); GitHub checks (fort, bulchimbeon, double-shot, claude-god, devrag, codemcp CKB_NO_UPDATE_CHECK, dotpals, bgg-mcp, FinderRight, dart-pdf, Drifting, appubot, gitwarren); npm check (agent-search-mcp); manual (bigtext, better-bear).
+
+## New77 (60-120 star tier batch 2, 200 -> 8642)
+huly-mcp (hard-coded PostHog key, no switch), mcp-observatory (vendor worker telemetry), mindpilot-mcp (PostHog key in committed client .env), p2pmux (first-run telemetry prompt, m.p2pmux.com), oats (opt-in Sentry + R2 updater); vendor update endpoints (helicon.sh, api.o8.run); Sparkle feeds (HeyMac, mole-widget, OpenDictation, Lilo, JoeBro, LumaRing, Marker Data, Loupe, Messages History Browser); GitHub/npm/pip checks (ical ICAL_NO_UPDATE_CHECK, linear-tui, Nimclip, MenuBarHome, ncp, mureo, mypack hourly, moonproxy frpc, grip, novadeck).

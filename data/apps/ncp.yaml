@@ -1,0 +1,21 @@
+id: ncp
+name: ncp
+category: AI
+repo: https://github.com/portel-dev/ncp
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - registry.npmjs.org
+  block: false
+  sends: GET package metadata from npm (IP, version)
+  frequency: every 24 h
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/portel-dev/ncp/blob/HEAD/src/utils/update-checker.ts
+notes: MCP orchestrator CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

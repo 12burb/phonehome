@@ -1,0 +1,11 @@
+id: mous
+name: mous
+category: Self-hosted
+repo: https://github.com/bsdelf/mous
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/bsdelf/mous/blob/HEAD/CMakeLists.txt
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

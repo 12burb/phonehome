@@ -1,0 +1,21 @@
+id: mureo
+name: mureo
+category: Marketing
+repo: https://github.com/logly/mureo
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pypi.org
+  block: false
+  sends: pip index lookup of the package version
+  frequency: periodic (MUREO_UPDATE_CHECK_INTERVAL_SECONDS)
+  optout:
+    env:
+    - MUREO_UPDATE_CHECK_INTERVAL_SECONDS=0
+  sources:
+  - https://github.com/logly/mureo/blob/HEAD/mureo/web/version_check.py
+notes: Web app; pip-based version check. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

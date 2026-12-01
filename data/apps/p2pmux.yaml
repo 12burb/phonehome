@@ -1,0 +1,35 @@
+id: p2pmux
+name: p2pmux
+category: Networking
+repo: https://github.com/pelazas/p2pmux
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - m.p2pmux.com
+  block: true
+  sends: Usage metrics after a first-run [Y/n] prompt (not asked without a terminal)
+  frequency: periodic
+  optout:
+    env:
+    - P2PMUX_TELEMETRY=0
+    cli:
+    - p2pmux telemetry off
+  sources:
+  - https://github.com/pelazas/p2pmux/blob/HEAD/src/telemetry.rs
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: GET releases/latest redirect (IP only)
+  frequency: periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/pelazas/p2pmux/blob/HEAD/src/update_check.rs
+notes: P2P multiplexer CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

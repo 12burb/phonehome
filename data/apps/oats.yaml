@@ -1,0 +1,32 @@
+id: oats
+name: oats
+category: Productivity
+repo: https://github.com/ariso-ai/oats
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - pub-dd2807d512d34e55b8a863f675ea8e6e.r2.dev
+  block: true
+  sends: Tauri updater manifest fetch (target, arch)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/ariso-ai/oats/blob/HEAD/src-tauri/tauri.conf.json
+- type: crash_report
+  default: 'off'
+  destinations:
+  - o4510868247216128.ingest.us.sentry.io
+  sends: Diagnostics via a compiled-in Sentry DSN when diagnosticsEnabled is on
+  frequency: on errors
+  optout:
+    ui:
+    - Settings > Diagnostics
+  sources:
+  - https://github.com/ariso-ai/oats/blob/HEAD/src-tauri/src/commands.rs
+notes: Desktop app; Sentry diagnostics are opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.
