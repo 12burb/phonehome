@@ -1,0 +1,21 @@
+id: jobrunr
+name: jobrunr
+category: Automation
+repo: https://github.com/jobrunr/jobrunr
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - jobrunr.io
+  sends: Anonymous dashboard usage data; allowAnonymousDataUsage defaults true
+  frequency: per dashboard load
+  optout:
+    config:
+    - JobRunrDashboardWebServerConfiguration.andAllowAnonymousDataUsage(false)
+  sources:
+  - https://github.com/jobrunr/jobrunr/blob/HEAD/core/src/main/java/org/jobrunr/dashboard/JobRunrDashboardWebServerConfiguration.java
+  block: false
+notes: Exact endpoint not located in source. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

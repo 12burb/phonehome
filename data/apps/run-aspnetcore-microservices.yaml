@@ -1,0 +1,11 @@
+id: run-aspnetcore-microservices
+name: run-aspnetcore-microservices
+category: Self-hosted
+repo: https://github.com/aspnetrun/run-aspnetcore-microservices
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aspnetrun/run-aspnetcore-microservices/blob/HEAD/src/WebApps/Shopping.Web/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

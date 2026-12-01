@@ -1,0 +1,11 @@
+id: metacubexd
+name: metacubexd
+category: Self-hosted
+repo: https://github.com/MetaCubeX/metacubexd
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/MetaCubeX/metacubexd/blob/HEAD/package.json
+notes: Desktop menu update check only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

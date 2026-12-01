@@ -1,0 +1,12 @@
+id: autoflow
+name: autoflow
+category: Self-hosted
+repo: https://github.com/pingcap/autoflow
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pingcap/autoflow/blob/HEAD/backend/main.py
+notes: GA events only when a gtag id is configured; widget demo points at a vendor host. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

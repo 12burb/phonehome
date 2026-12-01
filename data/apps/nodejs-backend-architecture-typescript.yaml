@@ -1,0 +1,11 @@
+id: nodejs-backend-architecture-typescript
+name: nodejs-backend-architecture-typescript
+category: Self-hosted
+repo: https://github.com/afteracademy/nodejs-backend-architecture-typescript
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/afteracademy/nodejs-backend-architecture-typescript/blob/HEAD/src/app.ts
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

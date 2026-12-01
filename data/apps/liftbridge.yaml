@@ -1,0 +1,21 @@
+id: liftbridge
+name: liftbridge
+category: Messaging
+repo: https://github.com/liftbridge-io/liftbridge
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.basekick.net
+  sends: Anonymous server telemetry; telemetry.enabled defaults true
+  frequency: daily
+  optout:
+    config:
+    - 'telemetry.enabled: false'
+  sources:
+  - https://github.com/liftbridge-io/liftbridge/blob/HEAD/server/config.go
+  - https://github.com/liftbridge-io/liftbridge/blob/HEAD/server/telemetry/telemetry.go
+notes: On by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

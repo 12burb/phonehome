@@ -1,0 +1,11 @@
+id: microweber
+name: microweber
+category: Self-hosted
+repo: https://github.com/microweber/microweber
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/microweber/microweber/blob/HEAD/index.php
+notes: Sentry DSN is in a vendored UI template; GA module is operator-keyed. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

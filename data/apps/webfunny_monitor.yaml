@@ -1,0 +1,11 @@
+id: webfunny_monitor
+name: webfunny_monitor
+category: Self-hosted
+repo: https://github.com/a597873885/webfunny_monitor
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/a597873885/webfunny_monitor/blob/HEAD/app.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

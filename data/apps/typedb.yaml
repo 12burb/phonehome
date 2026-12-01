@@ -1,0 +1,22 @@
+id: typedb
+name: typedb
+category: Database
+repo: https://github.com/typedb/typedb
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4506315929812992.ingest.sentry.io
+  - us.i.posthog.com
+  sends: 'Diagnostics: Sentry error reports and PostHog metrics with vendor keys compiled in'
+  frequency: on errors / periodic
+  optout:
+    cli:
+    - --diagnostics.reporting.errors=false
+    - --diagnostics.reporting.metrics=false
+  sources:
+  - https://github.com/typedb/typedb/blob/HEAD/resource/constants.rs
+notes: Opt-out flags per vendor docs. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

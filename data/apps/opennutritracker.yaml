@@ -1,0 +1,11 @@
+id: opennutritracker
+name: OpenNutriTracker
+category: Self-hosted
+repo: https://github.com/simonoppowa/OpenNutriTracker
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/simonoppowa/OpenNutriTracker/blob/HEAD/ios/Gemfile
+notes: Mobile app privacy text. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

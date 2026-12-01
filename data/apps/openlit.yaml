@@ -1,0 +1,20 @@
+id: openlit
+name: openlit
+category: Monitoring
+repo: https://github.com/openlit/openlit
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog with a vendor key in the client UI
+  frequency: per event
+  optout:
+    config:
+    - none found in source
+  sources:
+  - https://github.com/openlit/openlit/blob/HEAD/src/client/src/constants/posthog.ts
+notes: Vendor docs describe a TELEMETRY_ENABLED switch. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: deepflow
+name: deepflow
+category: Self-hosted
+repo: https://github.com/deepflowio/deepflow
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/deepflowio/deepflow/blob/HEAD/cli/go.mod
+notes: Bundled ClickHouse config has crash reports disabled. No telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

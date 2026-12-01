@@ -1,0 +1,11 @@
+id: kiosk-satellite
+name: kiosk-satellite
+category: Self-hosted
+repo: https://github.com/jxlarrea/kiosk-satellite
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jxlarrea/kiosk-satellite/blob/HEAD/app/package.json
+notes: Proguard text only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

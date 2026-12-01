@@ -1,0 +1,21 @@
+id: storj
+name: storj
+category: Storage
+repo: https://github.com/storj/storj
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - version.storj.io
+  sends: Version check (IP, process/version)
+  frequency: every 15 min
+  optout:
+    cli:
+    - --version.server-address=
+  sources:
+  - https://github.com/storj/storj/blob/HEAD/private/version/checker/client.go
+  - https://github.com/storj/storj/blob/HEAD/private/version/checker/service.go
+notes: Storage node/satellite binaries. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
