@@ -1,0 +1,20 @@
+id: saga-reader
+name: saga-reader
+category: Media
+repo: https://github.com/sopaco/saga-reader
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o83602.ingest.us.sentry.io
+  sends: Crash/error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/sopaco/saga-reader/blob/HEAD/app/src-tauri/src/monitor.rs
+notes: RSS reader desktop app; Sentry DSNs in the Tauri shell and web client. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
