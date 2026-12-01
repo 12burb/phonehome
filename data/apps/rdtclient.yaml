@@ -1,0 +1,22 @@
+id: rdtclient
+name: RDTClient
+category: Downloads
+repo: https://github.com/rogerfar/rdt-client
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: hourly
+  optout:
+    ui:
+    - Settings > Disable update notifications
+  sources:
+  - https://github.com/rogerfar/rdt-client/blob/HEAD/server/RdtClient.Service/BackgroundServices/UpdateChecker.cs
+  - https://github.com/rogerfar/rdt-client/blob/HEAD/server/RdtClient.Data/Models/Internal/DbSettings.cs
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: soapbox
+name: Soapbox
+category: Self-hosted
+repo: https://gitlab.com/soapbox-pub/soapbox-fe
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://gitlab.com/soapbox-pub/soapbox-fe/-/blob/HEAD/package.json
+notes: Sentry only with a build-time SENTRY_DSN. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

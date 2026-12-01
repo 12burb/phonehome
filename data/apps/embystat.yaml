@@ -1,0 +1,23 @@
+id: embystat
+name: Embystat
+category: Media
+repo: https://github.com/mregni/EmbyStat
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: scheduled update job
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/mregni/EmbyStat/blob/HEAD/EmbyStat.Core/Updates/Interfaces/IUpdateService.cs
+  - https://github.com/mregni/EmbyStat/blob/HEAD/EmbyStat.Clients.GitHub/Models/UpdateResult.cs
+  - https://github.com/mregni/EmbyStat/blob/HEAD/EmbyStat.Common/Constants.cs
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

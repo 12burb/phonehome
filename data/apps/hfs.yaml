@@ -1,0 +1,22 @@
+id: hfs
+name: HFS
+category: File Sharing
+repo: https://github.com/rejetto/hfs
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations: []
+  sends: HFS and plugin versions, only after the admin enables 'share usage stats' from the home-page prompt
+  frequency: when enabled
+  optout:
+    ui:
+    - Admin > Home > share usage stats off
+    config:
+    - 'share_usage_stats: false'
+  sources:
+  - https://github.com/rejetto/hfs/blob/HEAD/admin/src/HomePage.ts
+  - https://github.com/rejetto/hfs/blob/HEAD/src/admin-langs/hfs-admin-lang-en.json
+notes: Destination is not visible in the inspected source. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

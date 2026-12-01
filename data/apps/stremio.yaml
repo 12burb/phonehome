@@ -1,0 +1,12 @@
+id: stremio
+name: Stremio
+category: Self-hosted
+repo: https://github.com/Stremio/stremio-web
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Stremio/stremio-web/blob/HEAD/package.json
+notes: Client for the strem.io service by design; analytics go to the configured Stremio API. No telemetry or update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

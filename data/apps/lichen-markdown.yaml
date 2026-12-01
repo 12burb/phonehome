@@ -1,0 +1,11 @@
+id: lichen-markdown
+name: Lichen-Markdown
+category: Self-hosted
+repo: https://codeberg.org/ukrudt-net/lichen-markdown
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://codeberg.org/ukrudt-net/lichen-markdown/src/branch/main/docker/docker-nginx/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

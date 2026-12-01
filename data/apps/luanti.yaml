@@ -1,0 +1,11 @@
+id: luanti
+name: Luanti
+category: Self-hosted
+repo: https://github.com/luanti-org/luanti
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/luanti-org/luanti/blob/HEAD/src/main.cpp
+notes: The update checker is client-only; the server has none. No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

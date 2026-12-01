@@ -1,0 +1,11 @@
+id: stablediffusionwebui
+name: StableDiffusionWebUI
+category: Self-hosted
+repo: https://github.com/AUTOMATIC1111/stable-diffusion-webui
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/HEAD/package.json
+notes: GitHub update check only with the --update-check flag. No telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

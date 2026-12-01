@@ -1,0 +1,11 @@
+id: matrix-whatsapp-bridge
+name: Matrix WhatsApp bridge
+category: Self-hosted
+repo: https://github.com/mautrix/whatsapp
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mautrix/whatsapp/blob/HEAD/go.mod
+notes: mautrix bridgev2 analytics only run when an analytics token is configured. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

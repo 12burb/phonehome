@@ -1,0 +1,11 @@
+id: 20-euros
+name: 20 euros
+category: Self-hosted
+repo: https://github.com/jatekos101/20euros
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jatekos101/20euros/blob/HEAD/javascripts/main.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

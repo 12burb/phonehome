@@ -1,0 +1,22 @@
+id: glitch-soc
+name: Glitch-Soc
+category: Social
+repo: https://github.com/glitch-soc/mastodon
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.joinmastodon.org
+  sends: Running version to the Mastodon update-check API
+  frequency: every 30 minutes (scheduler)
+  optout:
+    env:
+    - UPDATE_CHECK_URL= (empty)
+  sources:
+  - https://github.com/glitch-soc/mastodon/blob/HEAD/config/mastodon.yml
+  - https://github.com/glitch-soc/mastodon/blob/HEAD/app/services/software_update_check_service.rb
+  - https://github.com/glitch-soc/mastodon/blob/HEAD/app/models/software_update.rb
+notes: Mastodon fork; inherits the upstream software-update check. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

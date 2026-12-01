@@ -1,0 +1,11 @@
+id: turtl
+name: Turtl
+category: Self-hosted
+repo: https://github.com/turtl/server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/turtl/server/blob/HEAD/server.js
+notes: analytics plugin is disabled in the shipped config. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

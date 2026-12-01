@@ -1,0 +1,11 @@
+id: forte
+name: Forte
+category: Self-hosted
+repo: https://codeberg.org/fortified/forte
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://codeberg.org/fortified/forte/src/branch/main/index.php
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

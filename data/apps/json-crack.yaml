@@ -1,0 +1,11 @@
+id: json-crack
+name: JSON Crack
+category: Self-hosted
+repo: https://github.com/AykutSarac/jsoncrack.com
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/AykutSarac/jsoncrack.com/blob/HEAD/package.json
+notes: Google Analytics only with NEXT_PUBLIC_GA_MEASUREMENT_ID. No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

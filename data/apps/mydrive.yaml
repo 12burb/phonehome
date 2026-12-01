@@ -1,0 +1,11 @@
+id: mydrive
+name: MyDrive
+category: Self-hosted
+repo: https://github.com/subnub/myDrive
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/subnub/myDrive/blob/HEAD/package.json
+notes: userUpdateCheck is an internal user-record check. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
