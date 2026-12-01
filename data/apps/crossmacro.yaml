@@ -1,0 +1,22 @@
+id: crossmacro
+name: CrossMacro
+category: Productivity
+repo: https://github.com/alper-han/CrossMacro
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Settings > CheckForUpdates
+  sources:
+  - https://github.com/alper-han/CrossMacro/blob/HEAD/src/CrossMacro.Infrastructure/Services/Updates/GitHubUpdateService.cs
+  - https://github.com/alper-han/CrossMacro/blob/HEAD/src/CrossMacro.Application/Settings/AppSettingsSnapshot.cs
+notes: Desktop app; CheckForUpdates setting. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

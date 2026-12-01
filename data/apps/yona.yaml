@@ -1,0 +1,22 @@
+id: yona
+name: yona
+category: DevOps
+repo: https://github.com/yona-projects/yona
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.googletagmanager.com
+  sends: Browser GA4 tag with a vendor measurement id; application.send.yona.usage defaults true
+  frequency: per page view
+  optout:
+    config:
+    - application.send.yona.usage=false
+  sources:
+  - https://github.com/yona-projects/yona/blob/HEAD/src/main/kotlin/dev/yona/config/YonaProperties.kt
+  - https://github.com/yona-projects/yona/blob/HEAD/src/main/kotlin/dev/yona/config/AnalyticsSettings.kt
+  block: false
+notes: Browser-side GA. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

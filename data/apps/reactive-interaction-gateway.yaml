@@ -1,0 +1,11 @@
+id: reactive-interaction-gateway
+name: reactive-interaction-gateway
+category: Self-hosted
+repo: https://github.com/Accenture/reactive-interaction-gateway
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Accenture/reactive-interaction-gateway/blob/HEAD/mix.exs
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

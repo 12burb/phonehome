@@ -1,0 +1,11 @@
+id: opendesk
+name: opendesk
+category: Self-hosted
+repo: https://github.com/useopendesk/opendesk
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/useopendesk/opendesk/blob/HEAD/go.mod
+notes: PostHog key operator-configured. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
