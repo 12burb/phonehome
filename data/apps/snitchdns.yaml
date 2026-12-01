@@ -1,0 +1,21 @@
+id: snitchdns
+name: SnitchDNS
+category: Networking
+repo: https://github.com/ctxis/SnitchDNS
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET app/version.py via the GitHub contents API (IP only)
+  frequency: when the system settings page is opened
+  optout:
+    config:
+    - update_url setting
+  sources:
+  - https://github.com/ctxis/SnitchDNS/blob/HEAD/app/lib/base/system.py
+notes: Fetches app/version.py from GitHub contents API. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

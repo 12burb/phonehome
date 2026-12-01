@@ -1,0 +1,11 @@
+id: watchdog
+name: watchdog
+category: Self-hosted
+repo: https://github.com/flipkart-incubator/watchdog
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/flipkart-incubator/watchdog/blob/HEAD/Frontend/index.php
+notes: Bundled third-party tools only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

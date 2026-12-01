@@ -1,0 +1,20 @@
+id: twitchat
+name: Twitchat
+category: Media
+repo: https://github.com/Durss/Twitchat
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4506682942095360.ingest.sentry.io
+  sends: Error reports via a vendor Sentry DSN in production builds
+  frequency: on errors
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Durss/Twitchat/blob/HEAD/src_front/main.ts
+notes: Browser app; Sentry only when IS_PROD. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

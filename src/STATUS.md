@@ -192,3 +192,6 @@ Update checks: ShareX (AutoCheckUpdate true), Retain PDF (6h), STranslate, manga
 
 ## New63 (search/MQTT/game-server topics, 86 -> 6977)
 Default-on bStats server metrics in Allay (plus a Sentry appender with vendor DSN), Akarin, CatServer, Limbo, Tenet, PowerNukkitX; GA tag in free-minecraft-hosts; ServoProject GitHub release check. Skipped duplicates (HiveMQ CE, AzerothCore, Obico).
+
+## New64 (DNS/security/CMDB topics, 83 -> 7057)
+Twitchat (vendor Sentry DSN in prod builds), Rekono (cloud.umami.is with vendor id), Technitium DNS Server (go.technitium.com update check), DriveBackupV2 (bStats, metrics true), Tigase (weekly update.tigase.net), SnitchDNS (GitHub contents check), tik_manager4 manual.

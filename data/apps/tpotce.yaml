@@ -1,0 +1,11 @@
+id: tpotce
+name: tpotce
+category: Self-hosted
+repo: https://github.com/telekom-security/tpotce
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/telekom-security/tpotce/blob/HEAD/docker/p0f/Makefile
+notes: Kibana telemetry is explicitly disabled in the image build. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

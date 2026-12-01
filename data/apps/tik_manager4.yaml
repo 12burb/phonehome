@@ -1,0 +1,22 @@
+id: tik_manager4
+name: tik_manager4
+category: Productivity
+repo: https://github.com/masqu3rad3/tik_manager4
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: only via Help > Check for Updates
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/masqu3rad3/tik_manager4/blob/HEAD/tik_manager4/objects/main.py
+  - https://github.com/masqu3rad3/tik_manager4/blob/HEAD/tik_manager4/ui/main.py
+notes: Desktop pipeline tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

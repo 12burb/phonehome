@@ -1,0 +1,20 @@
+id: tigase-server
+name: tigase-server
+category: Communication
+repo: https://github.com/tigase/tigase-server
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - update.tigase.net
+  sends: Version check (current version, IP)
+  frequency: weekly
+  optout:
+    config:
+    - updates-checker notifications disabled in config
+  sources:
+  - https://github.com/tigase/tigase-server/blob/HEAD/src/main/java/tigase/util/updater/UpdatesChecker.java
+notes: XMPP server; checker runs every 7 days. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

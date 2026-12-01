@@ -1,0 +1,21 @@
+id: rekono
+name: rekono
+category: Security
+repo: https://github.com/pablosnt/rekono
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - cloud.umami.is
+  sends: Umami cloud analytics script with a vendor website id loaded in the frontend
+  frequency: per page view
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/pablosnt/rekono/blob/HEAD/frontend/nuxt.config.ts
+  block: false
+notes: Browser-side analytics. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.
