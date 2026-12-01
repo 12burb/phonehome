@@ -1,0 +1,11 @@
+id: whatsapp-mcp
+name: whatsapp-mcp
+category: Self-hosted
+repo: https://github.com/lharries/whatsapp-mcp
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/lharries/whatsapp-mcp/blob/HEAD/whatsapp-bridge/go.mod
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

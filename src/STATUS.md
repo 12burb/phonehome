@@ -204,3 +204,6 @@ Default-on: SkyPilot usage collection (usage-v2.skypilot.co), HydraDB extension 
 
 ## New68 (awesome-list batch 3, 138 -> 7382)
 Desktop Commander MCP (GA relay at telemetry.desktopcommander.app, on), Dendron (Sentry + Segment), Sui node telemetry (GA MP), Anytype/Podman Desktop where found; Sparkle feeds (MacDown, Slate, Sloth); GitHub/vendor update checks (eul, Stacer, PsySH, skills-manager, WebTorrent Desktop, GPMDP, UAD-ng, XDM, pixi, wasm-pack, Gyroflow, Mullvad). Fixed AltTab domain, Figma MCP opt-out envs and Encore host from the previous batch.
+
+## New69 (awesome-list batch 4, 200 -> 7556)
+OpenShot (GA4 + Sentry, send_metrics), Flax Engine and Defold editors (GA4 MP), mirrord monitor (PostHog), Materialize console (Segment + Sentry), Gephi (Sentry + GitHub check); Sparkle feeds (Hex Fiend, MacVim, OpenDisplay, MacPass, eqMac, OnlySwitch); GitHub/vendor update checks (BetterDiscord, Kaku, koharu, mangodisk, frpc-desktop, Kando, Planify, Jellyfin Media Player, MarkEdit, Pomotroid, Deco IDE); Picard and MusicBot off by default. Mullvad corrected to record its version check.

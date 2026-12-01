@@ -1,0 +1,11 @@
+id: n2n
+name: n2n
+category: Self-hosted
+repo: https://github.com/ntop/n2n
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ntop/n2n/blob/HEAD/configure.ac
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

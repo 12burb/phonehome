@@ -1,0 +1,21 @@
+id: onlyswitch
+name: OnlySwitch
+category: Utilities
+repo: https://github.com/jacklandrin/OnlySwitch
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - jacklandrin.github.io
+  block: true
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Settings > Check for updates
+  sources:
+  - https://github.com/jacklandrin/OnlySwitch/blob/HEAD/Modules/Sources/AppFeature/Utilities/Updater.swift
+notes: macOS menu bar switches. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

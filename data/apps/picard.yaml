@@ -1,0 +1,20 @@
+id: picard
+name: picard
+category: Media
+repo: https://github.com/metabrainz/picard
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - picard.musicbrainz.org
+  sends: Version check (IP only)
+  frequency: at start when enabled
+  optout:
+    ui:
+    - Options > General > Check for program updates
+  sources:
+  - https://github.com/metabrainz/picard/blob/HEAD/picard/options.py
+notes: check_for_updates defaults False. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

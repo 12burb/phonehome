@@ -1,0 +1,23 @@
+id: materialize
+name: materialize
+category: Database
+repo: https://github.com/MaterializeInc/materialize
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.segment.io
+  - o561021.ingest.sentry.io
+  sends: Console analytics (Segment) and Sentry error reports with vendor keys
+  frequency: continuous
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/MaterializeInc/materialize/blob/HEAD/console/src/analytics/segment.ts
+  - https://github.com/MaterializeInc/materialize/blob/HEAD/console/src/config/AppConfig.ts
+  block: false
+notes: Console bundled with the emulator image. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
