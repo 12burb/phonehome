@@ -1,0 +1,11 @@
+id: polis
+name: polis
+category: Self-hosted
+repo: https://github.com/ory/polis
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ory/polis/blob/HEAD/package.json
+notes: POLIS_NO_ANALYTICS flag exists; no vendor destination found in source. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

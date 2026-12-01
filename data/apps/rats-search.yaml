@@ -1,0 +1,11 @@
+id: rats-search
+name: rats-search
+category: Self-hosted
+repo: https://github.com/librats/rats-search
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/librats/rats-search/blob/HEAD/src/main.cpp
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

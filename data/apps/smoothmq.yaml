@@ -1,0 +1,23 @@
+id: smoothmq
+name: smoothmq
+category: Messaging
+repo: https://github.com/poundifdef/smoothmq
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.fly.dev
+  sends: start/stop events
+  frequency: at start and stop
+  optout:
+    env:
+    - DISABLE_TELEMETRY=true
+    cli:
+    - --disable-telemetry
+  sources:
+  - https://github.com/poundifdef/smoothmq/blob/HEAD/cmd/smoothmq/server/server.go
+  - https://github.com/poundifdef/smoothmq/blob/HEAD/config/config.go
+notes: On by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

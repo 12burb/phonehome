@@ -1,0 +1,33 @@
+id: mezon
+name: mezon
+category: Chat
+repo: https://github.com/mezonai/mezon
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'off'
+  destinations:
+  - o4507983917613056.ingest.de.sentry.io
+  sends: Sentry error reports with a vendor DSN shipped in apps/chat/.env, only when NX_ENABLE_SENTRY=true
+  frequency: on errors
+  optout:
+    env:
+    - leave NX_ENABLE_SENTRY unset
+  sources:
+  - https://github.com/mezonai/mezon/blob/HEAD/apps/chat/.env
+  - https://github.com/mezonai/mezon/blob/HEAD/apps/chat/src/main.tsx
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.googletagmanager.com
+  block: false
+  sends: Google Analytics in the discover app
+  frequency: per page view
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/mezonai/mezon/blob/HEAD/apps/discover/src/app/hooks/useDiscoverAnalytics.ts
+notes: Sentry is opt-in; GA only in the discover site. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

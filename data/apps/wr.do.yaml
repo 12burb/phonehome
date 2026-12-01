@@ -1,0 +1,11 @@
+id: wr.do
+name: wr.do
+category: Self-hosted
+repo: https://github.com/oiov/wr.do
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/oiov/wr.do/blob/HEAD/package.json
+notes: Analytics are operator-configured env vars. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

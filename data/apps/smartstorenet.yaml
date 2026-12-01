@@ -1,0 +1,20 @@
+id: smartstorenet
+name: SmartStoreNET
+category: Ecommerce
+repo: https://github.com/smartstore/SmartStoreNET
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - dlm.smartstore.com
+  sends: Version and language in the query string when an admin opens the dashboard
+  frequency: per admin dashboard load (cached)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/smartstore/SmartStoreNET/blob/HEAD/src/Presentation/SmartStore.Web/Administration/Controllers/CommonController.cs
+notes: Legacy .NET shop. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

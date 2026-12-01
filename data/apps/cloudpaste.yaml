@@ -1,0 +1,11 @@
+id: cloudpaste
+name: CloudPaste
+category: Self-hosted
+repo: https://github.com/ling-drag0n/CloudPaste
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ling-drag0n/CloudPaste/blob/HEAD/backend/package.json
+notes: GitHub releases used as a storage driver, not an update check. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

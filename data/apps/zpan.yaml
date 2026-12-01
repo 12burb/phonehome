@@ -1,0 +1,20 @@
+id: zpan
+name: zpan
+category: Storage
+repo: https://github.com/saltbo/zpan
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: Instance telemetry to PostHog with a vendor project token
+  frequency: every 12 h
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/saltbo/zpan/blob/HEAD/server/usecases/site/instance-telemetry.ts
+notes: Reported every 12 hours. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

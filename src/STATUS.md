@@ -177,3 +177,6 @@ Default-on: Amplication (PostHog server-load event with host name, no switch), K
 
 ## New57 (service topics, lower tier, 194 -> 6460)
 Default-on: lakeFS (stats.lakefs.io), Liftbridge (daily telemetry.basekick.net), Spice.ai (hourly telemetry.spiceai.io), Robusta (api.robusta.dev telemetry + Helm Sentry DSN), gerev (PostHog at start, no switch), JobRunr dashboard (anonymous usage on), TypeDB (Sentry+PostHog diagnostics), RavenDB Studio GA, OpenLIT UI PostHog. Prompted: codex-lb. Opt-in: ZeroFS. Update checks: Storj (15 min), RSS Guard. ~160 clean.
+
+## New58 (service topics, 115 -> 6565)
+Default-on: Primo (PostHog server+client), zpan (12h PostHog instance telemetry), Preevy CLI (telemetry.preevy.dev), Shuup (telemetry.shuup.com after grace period), SmoothMQ (start/stop to telemetry.fly.dev), Future AGI (deployment telemetry to api.futureagi.com), Nimbalyst (PostHog), Monokle (Segment). Opt-in: Mezon Sentry. Update checks: SmartStore.NET (dlm.smartstore.com), Grida desktop, TidGi. ~95 clean.

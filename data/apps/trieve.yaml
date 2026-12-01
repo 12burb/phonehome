@@ -1,0 +1,11 @@
+id: trieve
+name: trieve
+category: Self-hosted
+repo: https://github.com/devflowinc/trieve
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/devflowinc/trieve/blob/HEAD/package.json
+notes: Sentry DSNs are empty by default; bundled ClickHouse crash reports config. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

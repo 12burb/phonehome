@@ -1,0 +1,11 @@
+id: doit
+name: doit
+category: Self-hosted
+repo: https://github.com/pydoit/doit
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pydoit/doit/blob/HEAD/pyproject.toml
+notes: GA is in docs. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.
