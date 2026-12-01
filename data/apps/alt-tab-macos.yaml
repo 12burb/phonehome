@@ -8,7 +8,7 @@ calls:
 - type: update_check
   default: 'on'
   destinations:
-  - alt-tab-macos.netlify.app
+  - alt-tab.app
   block: false
   sends: Sparkle appcast fetch (app and OS versions)
   frequency: periodic (Sparkle)
@@ -18,5 +18,6 @@ calls:
   sources:
   - https://github.com/lwouis/alt-tab-macos/blob/HEAD/src/api/Endpoints.swift
   - https://github.com/lwouis/alt-tab-macos/blob/HEAD/src/events/PreferencesEvents.swift
-notes: macOS window switcher. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
-  source reading, not a network capture.
+  - https://github.com/lwouis/alt-tab-macos/blob/HEAD/config/base.xcconfig
+notes: macOS window switcher. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

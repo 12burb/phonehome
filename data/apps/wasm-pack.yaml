@@ -1,0 +1,21 @@
+id: wasm-pack
+name: wasm-pack
+category: Development
+repo: https://github.com/wasm-bindgen/wasm-pack
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - crates.io
+  block: false
+  sends: Latest-version lookup on crates.io (IP only)
+  frequency: per command (background)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/wasm-bindgen/wasm-pack/blob/HEAD/src/main.rs
+notes: Build tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

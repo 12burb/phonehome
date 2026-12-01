@@ -201,3 +201,6 @@ Anthias (GA Measurement Protocol events + vendor Sentry DSN, analytics_opt_out d
 
 ## New67 (awesome-list batch 2, 200 -> 7368)
 Default-on: SkyPilot usage collection (usage-v2.skypilot.co), HydraDB extension telemetry, Figma Context MCP (PostHog), Encore CLI, Grype app-update check (toolbox-data.anchore.io); Dolphin analytics prompted; update checks for Bitwarden desktop, Zettlr, Shotcut, OpenRefine, Zeal, qutebrowser, Luanti, Popcorn Time, Sparkle feeds (AltTab, Amethyst, Hammerspoon), fff. Libraries/lists from the list were not recorded.
+
+## New68 (awesome-list batch 3, 138 -> 7382)
+Desktop Commander MCP (GA relay at telemetry.desktopcommander.app, on), Dendron (Sentry + Segment), Sui node telemetry (GA MP), Anytype/Podman Desktop where found; Sparkle feeds (MacDown, Slate, Sloth); GitHub/vendor update checks (eul, Stacer, PsySH, skills-manager, WebTorrent Desktop, GPMDP, UAD-ng, XDM, pixi, wasm-pack, Gyroflow, Mullvad). Fixed AltTab domain, Figma MCP opt-out envs and Encore host from the previous batch.

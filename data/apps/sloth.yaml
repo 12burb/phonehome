@@ -1,0 +1,21 @@
+id: sloth
+name: Sloth
+category: Utilities
+repo: https://github.com/sveinbjornt/Sloth
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - sveinbjorn.org
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Check for updates automatically
+  sources:
+  - https://github.com/sveinbjornt/Sloth/blob/HEAD/resources/Info.plist
+notes: macOS lsof GUI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

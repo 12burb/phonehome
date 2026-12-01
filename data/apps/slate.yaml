@@ -1,0 +1,21 @@
+id: slate
+name: slate
+category: Utilities
+repo: https://github.com/jigish/slate
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.ninjamonkeysoftware.com
+  block: true
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Check for updates automatically
+  sources:
+  - https://github.com/jigish/slate/blob/HEAD/Slate/Slate-Info.plist
+notes: macOS window manager (unmaintained). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

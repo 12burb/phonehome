@@ -12,11 +12,13 @@ calls:
   sends: PostHog usage events with a vendor key
   frequency: per tool call
   optout:
-    config:
-    - none found
+    env:
+    - FRAMELINK_TELEMETRY=false
+    - DO_NOT_TRACK=1
   sources:
   - https://github.com/GLips/Figma-Context-MCP/blob/HEAD/src/telemetry/client.ts
   - https://github.com/GLips/Figma-Context-MCP/blob/HEAD/src/telemetry/index.ts
+  - https://github.com/GLips/Figma-Context-MCP/blob/HEAD/src/config.ts
   block: false
 notes: Figma MCP server. Verified 2026-11-30 by a local grep of a shallow clone plus
   a sweep of hard-coded external URLs; source reading, not a network capture.
