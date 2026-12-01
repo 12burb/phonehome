@@ -1,0 +1,22 @@
+id: codex-account-switcher
+name: codex-account-switcher
+category: Development
+repo: https://github.com/liuzhao1225/codex-account-switcher
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - github.com
+  block: false
+  sends: Sparkle/GitHub release lookup (IP, app version)
+  frequency: periodic (Sparkle)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/liuzhao1225/codex-account-switcher/blob/HEAD/Sources/CodexAccountSwitcher/AppUpdater.swift
+notes: macOS app; Sparkle with GitHub releases feed. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

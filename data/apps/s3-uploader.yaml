@@ -1,0 +1,11 @@
+id: s3-uploader
+name: s3-uploader
+category: Self-hosted
+repo: https://github.com/RafalWilinski/s3-uploader
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/RafalWilinski/s3-uploader/blob/HEAD/main.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

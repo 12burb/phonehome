@@ -1,0 +1,21 @@
+id: hop
+name: hop
+category: Networking
+repo: https://github.com/antonyshakirov/hop
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - hop.tools
+  block: false
+  sends: GET latest.json (IP, version)
+  frequency: hourly
+  optout:
+    ui:
+    - Settings > Automatically check for updates
+  sources:
+  - https://github.com/antonyshakirov/hop/blob/HEAD/Sources/Hop/UpdateChecker.swift
+notes: macOS network filter; auto-update pref. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

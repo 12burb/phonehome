@@ -223,5 +223,5 @@ Sentry DSNs compiled into WebDB, metriql, fazm, Upcount; Sparkle feeds (Catch, f
 ## New74 (120-300 star tier batch 1, 200 -> 8198)
 docker-controller-bot (telemetry.dgongut.com, TELEMETRY=0), stik (PostHog EU), Plug and GatewayD (Sentry DSNs), HA Grafana add-on (inherits stats.grafana.org reporting + version check); Sparkle feeds (Doughnut, Edmund, MaCursor, MiddleDrag, Clipbara), Tauri/electron feeds (Blink Eye, toolport, SocAI on Alibaba OSS, Tunnet, Hatoba, Remocn, whale, yana), GitHub checks (Albatross, Equibles, MacSift, reminal, Claudoscope, md-preview); manual update commands (llmtrim, uteke, sage, mynav).
 
-## New75 (120-300 star tier batch 2, 200 -> 8198)
+## New75 (120-300 star tier batch 2, 200 -> 8337)
 faucet (PostHog key in release builds, FAUCET_TELEMETRY=0), eval-view and cerulion (PostHog US), piia-engram (telemetry.piia-engram.com, DO_NOT_TRACK), nostr.directory (vendor Plausible default), pilotprotocol (consent-gated); Sparkle feeds (cctop, MakLock, Predator, Reframed, Shotnix, Imark, Logue, AppDuo, oh-my-android), Tauri/electron feeds (Aster Mail, NexQ, friday-code, Lydie, thehumanbox, ItsyConnect via update.electronjs.org), hop (hop.tools hourly), CapyBar, defang (DEFANG_HIDE_UPDATE), ostent, opentaint, githooks, toaster; manual update commands (gravitybox, supercov, agenttrace).

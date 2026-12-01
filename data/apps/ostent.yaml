@@ -1,0 +1,21 @@
+id: ostent
+name: ostent
+category: Monitoring
+repo: https://github.com/ostrost/ostent
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: GET releases/latest redirect (IP only)
+  frequency: periodic until newer found
+  optout:
+    cli:
+    - --upgrade-checks=false
+  sources:
+  - https://github.com/ostrost/ostent/blob/HEAD/main.go
+notes: System stats web server. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

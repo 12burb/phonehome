@@ -1,0 +1,21 @@
+id: opentaint
+name: opentaint
+category: Security
+repo: https://github.com/seqra/opentaint
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Latest version lookup (IP only)
+  frequency: daily
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/seqra/opentaint/blob/HEAD/cli/cmd/root.go
+notes: CLI; async daily update hint. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

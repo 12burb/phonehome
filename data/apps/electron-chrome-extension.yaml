@@ -1,0 +1,12 @@
+id: electron-chrome-extension
+name: electron-chrome-extension
+category: Self-hosted
+repo: https://github.com/getstation/electron-chrome-extension
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/getstation/electron-chrome-extension/blob/HEAD/index.js
+notes: Extension update checks for installed extensions (Chrome Web Store), not self. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

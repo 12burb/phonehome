@@ -1,0 +1,21 @@
+id: appduo
+name: AppDuo
+category: Utilities
+repo: https://github.com/tamia6/AppDuo
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/tamia6/AppDuo/blob/HEAD/Sources/AppDuo/App/AppUpdater.swift
+notes: macOS app; Sparkle feed served from GitHub releases. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

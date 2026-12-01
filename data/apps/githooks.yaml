@@ -1,0 +1,21 @@
+id: githooks
+name: githooks
+category: Development
+repo: https://github.com/gabyx/githooks
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Git fetch of the githooks release clone (IP only)
+  frequency: at most daily, during hook runs
+  optout:
+    config:
+    - git config githooks.updateCheckEnabled false
+  sources:
+  - https://github.com/gabyx/githooks/blob/HEAD/githooks/apps/runner/runner.go
+notes: Git hooks manager; checks for its own updates during hooks. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

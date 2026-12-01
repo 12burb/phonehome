@@ -1,0 +1,11 @@
+id: in-memoria
+name: In-Memoria
+category: Self-hosted
+repo: https://github.com/pi22by7/In-Memoria
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pi22by7/In-Memoria/blob/HEAD/package.json
+notes: Build version check only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

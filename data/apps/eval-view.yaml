@@ -1,0 +1,22 @@
+id: eval-view
+name: eval-view
+category: AI
+repo: https://github.com/hidai25/eval-view
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog events with a vendor key (built-in labels, environment metadata, measurements)
+  frequency: per run
+  optout:
+    env:
+    - EVALVIEW_TELEMETRY_DISABLED=1
+  sources:
+  - https://github.com/hidai25/eval-view/blob/HEAD/evalview/telemetry/client.py
+  - https://github.com/hidai25/eval-view/blob/HEAD/evalview/commands/demo_cmd.py
+  block: false
+notes: Eval CLI; vendor PostHog key in source. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: verifyfetch
+name: verifyfetch
+category: Self-hosted
+repo: https://github.com/hamzaydia/verifyfetch
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/hamzaydia/verifyfetch/blob/HEAD/package.json
+notes: UI labels only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

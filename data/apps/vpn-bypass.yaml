@@ -1,0 +1,11 @@
+id: vpn-bypass
+name: VPN-Bypass
+category: Self-hosted
+repo: https://github.com/GeiserX/VPN-Bypass
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/GeiserX/VPN-Bypass/blob/HEAD/Package.swift
+notes: Downloads geo rule sets from GitHub releases. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

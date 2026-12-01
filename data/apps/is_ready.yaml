@@ -1,0 +1,11 @@
+id: is_ready
+name: is_ready
+category: Self-hosted
+repo: https://github.com/Stavrospanakakis/is_ready
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Stavrospanakakis/is_ready/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
