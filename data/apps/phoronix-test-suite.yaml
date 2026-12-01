@@ -1,0 +1,11 @@
+id: phoronix-test-suite
+name: Phoronix-Test-Suite
+category: Self-hosted
+repo: https://github.com/phoronix-test-suite/phoronix-test-suite
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/phoronix-test-suite/phoronix-test-suite/blob/HEAD/pts-core/web-interface/index.php
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

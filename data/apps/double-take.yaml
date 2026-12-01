@@ -1,0 +1,21 @@
+id: double-take
+name: double-take
+category: Home Automation
+repo: https://github.com/skrashevich/double-take
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - double-take.peacedata.business
+  sends: Heartbeat with version and configuration summary when telemetry is enabled
+  frequency: periodic when enabled
+  optout:
+    config:
+    - 'telemetry: false (default)'
+  sources:
+  - https://github.com/skrashevich/double-take/blob/HEAD/api/src/constants/defaults.js
+  - https://github.com/skrashevich/double-take/blob/HEAD/api/src/util/heartbeat.util.js
+notes: Opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

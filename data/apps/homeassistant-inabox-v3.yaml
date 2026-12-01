@@ -1,0 +1,11 @@
+id: homeassistant-inabox-v3
+name: HomeAssistant_inabox_v3
+category: Self-hosted
+repo: https://github.com/SpaceinvaderOne/Home_Assistant_inabox
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/SpaceinvaderOne/Home_Assistant_inabox/blob/HEAD/pyproject.toml
+notes: GitHub releases are fetched to install HAOS (app purpose). No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

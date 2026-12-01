@@ -1,0 +1,11 @@
+id: xteve-g2g-owi
+name: xteve_g2g_owi
+category: Self-hosted
+repo: https://github.com/alturismo/xteve_g2g_owi
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/alturismo/xteve_g2g_owi/blob/HEAD/index.php
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: venstar2mqtt
+name: venstar2mqtt
+category: Self-hosted
+repo: https://github.com/terafin/mqtt-venstar-bridge
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/terafin/mqtt-venstar-bridge/blob/HEAD/index.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: mqttexplorer
+name: MQTTExplorer
+category: Self-hosted
+repo: https://github.com/Smeagolworms4/MQTT-Explorer
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Smeagolworms4/MQTT-Explorer/blob/HEAD/package.json
+notes: electron-telemetry is only used by the desktop build. No telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

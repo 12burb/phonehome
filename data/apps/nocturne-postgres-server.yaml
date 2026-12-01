@@ -1,0 +1,11 @@
+id: nocturne-postgres-server
+name: nocturne-postgres-server
+category: Self-hosted
+repo: https://github.com/nightscout/nocturne
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/nightscout/nocturne/blob/HEAD/e2e/package.json
+notes: Page-count telemetry is env-gated. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

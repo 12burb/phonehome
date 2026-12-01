@@ -1,0 +1,21 @@
+id: cloudflaredtunnel
+name: CloudflaredTunnel
+category: Networking
+repo: https://github.com/cloudflare/cloudflared
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - sentry.io
+  sends: Panics and errors from the cloudflared access subcommands to the vendor's Sentry project (hard-coded DSN)
+  frequency: on error
+  optout:
+    config:
+    - none found
+  block: false
+  sources:
+  - https://github.com/cloudflare/cloudflared/blob/HEAD/cmd/cloudflared/access/cmd.go
+notes: The tunnel daemon itself talks to Cloudflare's edge by design. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

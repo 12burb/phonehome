@@ -1,0 +1,11 @@
+id: rcon-webadmin
+name: RCON-WebAdmin
+category: Self-hosted
+repo: https://github.com/rcon-web-admin/rcon-web-admin
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rcon-web-admin/rcon-web-admin/blob/HEAD/src/main.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

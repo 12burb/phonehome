@@ -1,0 +1,11 @@
+id: factorioservermanager
+name: FactorioServerManager
+category: Self-hosted
+repo: https://github.com/OpenFactorioServerManager/factorio-server-manager
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/OpenFactorioServerManager/factorio-server-manager/blob/HEAD/src/go.mod
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

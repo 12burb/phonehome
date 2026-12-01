@@ -1,0 +1,22 @@
+id: fdm-monster
+name: FDM-Monster
+category: 3D Printing
+repo: https://github.com/fdm-monster/fdm-monster
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'off'
+  destinations:
+  - o4503975545733120.ingest.sentry.io
+  sends: Errors to the vendor's Sentry project (DSN shipped in the default config) once diagnostics are enabled
+  frequency: on error when enabled
+  optout:
+    ui:
+    - Settings > Sentry diagnostics off (default)
+  sources:
+  - https://github.com/fdm-monster/fdm-monster/blob/HEAD/src/constants/server-settings.constants.ts
+  - https://github.com/fdm-monster/fdm-monster/blob/HEAD/src/server.env.ts
+  - https://github.com/fdm-monster/fdm-monster/blob/HEAD/.env.template
+notes: Opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.
