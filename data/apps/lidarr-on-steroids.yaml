@@ -1,0 +1,11 @@
+id: lidarr-on-steroids
+name: Lidarr on Steroids
+category: Self-hosted
+repo: https://github.com/youegraillot/lidarr-on-steroids
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/youegraillot/lidarr-on-steroids/blob/HEAD/Dockerfile
+notes: Setup script downloads deemix from GitHub at container start. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

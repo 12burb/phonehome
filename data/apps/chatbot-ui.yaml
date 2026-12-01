@@ -1,0 +1,11 @@
+id: chatbot-ui
+name: ChatBot UI
+category: Self-hosted
+repo: https://github.com/mckaywrigley/chatbot-ui
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mckaywrigley/chatbot-ui/blob/HEAD/db/index.ts
+notes: '@vercel/analytics posts to the app''s own origin. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'

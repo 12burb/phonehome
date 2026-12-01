@@ -1,0 +1,12 @@
+id: element
+name: Element
+category: Self-hosted
+repo: https://github.com/vector-im/element-web
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/vector-im/element-web/blob/HEAD/package.json
+notes: PostHog analytics only run when posthog is set in config.json (not in config.sample.json). No telemetry or update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

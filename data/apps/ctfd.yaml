@@ -1,0 +1,22 @@
+id: ctfd
+name: CTFd
+category: Education
+repo: https://github.com/CTFd/CTFd
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - versioning.ctfd.io
+  sends: Hashed CTF name, version, Python/DB driver, challenge/user/team counts, user mode, theme, upload provider
+  frequency: every 12 hours (server may set the next check)
+  optout:
+    config:
+    - UPDATE_CHECK=false in CTFd/config.ini
+  sources:
+  - https://github.com/CTFd/CTFd/blob/HEAD/CTFd/utils/updates/__init__.py
+  - https://github.com/CTFd/CTFd/blob/HEAD/CTFd/config.ini
+  - https://github.com/CTFd/CTFd/blob/HEAD/CTFd/config.py
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

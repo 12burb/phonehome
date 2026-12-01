@@ -1,0 +1,23 @@
+id: remmina
+name: Remmina
+category: Remote Access
+repo: https://gitlab.com/Remmina/Remmina
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - info.remmina.org
+  sends: Usage statistics POST to upload_stats plus a handshake carrying the news/stats consent flags
+  frequency: daily after consent
+  optout:
+    ui:
+    - 'Preferences > Statistics: do not share'
+    config:
+    - periodic_usage_stats_permitted=false in remmina.pref
+  sources:
+  - https://gitlab.com/Remmina/Remmina/-/blob/HEAD/src/remmina_info.c
+  - https://gitlab.com/Remmina/Remmina/-/blob/HEAD/src/remmina_pref.c
+notes: info_disable_stats defaults to 1; the app asks the user at first start. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

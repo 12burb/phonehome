@@ -1,0 +1,11 @@
+id: firefly-iii-data-importer
+name: Firefly III Data Importer
+category: Self-hosted
+repo: https://github.com/firefly-iii/data-importer
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/firefly-iii/data-importer/blob/HEAD/package.json
+notes: Matomo only with TRACKER_SITE_ID/TRACKER_URL. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

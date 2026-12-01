@@ -1,0 +1,37 @@
+id: lnbits
+name: LNbits
+category: Finance
+repo: https://github.com/lnbits/lnbits-legend
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - price.lnbits.com
+  sends: Fiat exchange-rate lookups through the vendor price aggregator
+  frequency: on rate lookups
+  optout:
+    ui:
+    - Admin > Exchange providers > price aggregator off
+    config:
+    - lnbits_price_aggregator_enabled=false
+  sources:
+  - https://github.com/lnbits/lnbits-legend/blob/HEAD/lnbits/settings.py
+  - https://github.com/lnbits/lnbits-legend/blob/HEAD/lnbits/utils/exchange_rates.py
+  - https://github.com/lnbits/lnbits-legend/blob/HEAD/lnbits/core/tasks.py
+- type: external_asset
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: Extension manifests fetched from the vendor GitHub repos when extensions are listed
+  frequency: admin extension pages
+  optout:
+    config:
+    - lnbits_extensions_manifests=[]
+  sources:
+  - https://github.com/lnbits/lnbits-legend/blob/HEAD/lnbits/settings.py
+  - https://github.com/lnbits/lnbits-legend/blob/HEAD/lnbits/core/models/extensions.py
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

@@ -1,0 +1,12 @@
+id: btc-rpc-explorer
+name: BTC RPC Explorer
+category: Self-hosted
+repo: https://github.com/janoside/btc-rpc-explorer
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/janoside/btc-rpc-explorer/blob/HEAD/app.js
+notes: Google Analytics and Sentry only with BTCEXP_GANALYTICS_TRACKING / BTCEXP_SENTRY_URL. No telemetry or update check
+  found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

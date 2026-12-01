@@ -1,0 +1,11 @@
+id: bleskomat-server
+name: Bleskomat Server
+category: Self-hosted
+repo: https://github.com/samotari/bleskomat-server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/samotari/bleskomat-server/blob/HEAD/index.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

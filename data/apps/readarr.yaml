@@ -1,0 +1,36 @@
+id: readarr
+name: Readarr
+category: Media
+repo: https://github.com/Readarr/Readarr
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - sentry.servarr.com
+  sends: Exceptions and error logs with the built-in Sentry DSN, filtered when Analytics is off
+  frequency: on error
+  optout:
+    ui:
+    - Settings > General > Analytics > Send Anonymous Usage Data off
+    config:
+    - <AnalyticsEnabled>False</AnalyticsEnabled> in config.xml
+  sources:
+  - https://github.com/Readarr/Readarr/blob/HEAD/src/NzbDrone.Common/Instrumentation/NzbDroneLogger.cs
+  - https://github.com/Readarr/Readarr/blob/HEAD/src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs
+  - https://github.com/Readarr/Readarr/blob/HEAD/src/NzbDrone.Core/Configuration/ConfigFileProvider.cs
+- type: update_check
+  default: 'on'
+  destinations:
+  - readarr.servarr.com
+  sends: Update and metadata requests to the vendor services API (version, OS, branch)
+  frequency: every 6 hours and on demand
+  optout:
+    config:
+    - none for the services API; updates can be set to not auto-apply
+  sources:
+  - https://github.com/Readarr/Readarr/blob/HEAD/src/NzbDrone.Common/Cloud/ReadarrCloudRequestBuilder.cs
+notes: AnalyticsEnabled defaults to true (ConfigFileProvider.cs). Sentry reports are suppressed when analytics is disabled.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

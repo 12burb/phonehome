@@ -1,0 +1,11 @@
+id: palmr
+name: Palmr
+category: Self-hosted
+repo: https://github.com/kyantech/Palmr
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kyantech/Palmr/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,12 @@
+id: cheshire-cat-ai
+name: Cheshire Cat AI
+category: Self-hosted
+repo: https://github.com/cheshire-cat-ai/core
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/cheshire-cat-ai/core/blob/HEAD/pyproject.toml
+notes: TELEMETRY=True exists in defaults.py but no sender or destination is present in the source. No telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.
