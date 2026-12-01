@@ -1,0 +1,11 @@
+id: spritefusion-pixel-snapper
+name: spritefusion-pixel-snapper
+category: Self-hosted
+repo: https://github.com/Hugo-Dz/spritefusion-pixel-snapper
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Hugo-Dz/spritefusion-pixel-snapper/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

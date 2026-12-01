@@ -1,0 +1,21 @@
+id: cocoa-rest-client
+name: cocoa-rest-client
+category: Development
+repo: https://github.com/mmattozzi/cocoa-rest-client
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - mmattozzi.github.io
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/mmattozzi/cocoa-rest-client/blob/HEAD/CocoaRestClient-Info.plist
+notes: REST client (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

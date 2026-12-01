@@ -252,3 +252,6 @@ NotchMuse (first-party analytics proxy), devie-ai-quota-tracker (PostHog EU); Sp
 
 ## New84 (>=60 star looser-filter remainder batch 1, 200 -> 9289)
 SpiceDB (telemetry.authzed.com on), Turborepo (telemetry.vercel.com, TURBO_TELEMETRY_DISABLED), Rerun (PostHog analytics after notice + startup update check), recon-ng (GA per command), Angry IP Scanner (GA), Embedchain CLI (PostHog key), Manifest gateway; Sequel Ace prompts for Firebase analytics. Update checks: Wireshark (www.wireshark.org daily), Sparkle feeds (Mos, DevToys, Sequel Pro, Xcodes, Applite, VoiceInk, Mac Mouse Fix), GitHub checks (feroxbuster, Finicky, k9s, lazygit, Loop, LuLu, Pearcleaner, PureMac, sherlock, rayhunter), electron-updater (Vesktop, escrcpy, Boostnote).
+
+## New85 (>=60 star looser-filter remainder batch 2, 200 -> 9380)
+Sentry DSNs in SelfControl, Mentat (with persistent user id) and Damus; git-ai IntelliJ plugin and agent-teams-ai (PostHog keys); ArcherySec GA in a vendored template asset. Sparkle feeds (Cakebrew, CocoaRestClient, MongoHub daily, SpechtLite, Purge, Pika, Kaset, Input Source Pro, SelfControl), Tauri (compressO), electron-updater (Ferdium), GitHub checks (antimicrox, SkyTube, yovoice, doctl, MacClean).

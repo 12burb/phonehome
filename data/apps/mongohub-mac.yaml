@@ -1,0 +1,21 @@
+id: mongohub-mac
+name: MongoHub-Mac
+category: Database
+repo: https://github.com/fotonauts/MongoHub-Mac
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - mongohub.s3.amazonaws.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/fotonauts/MongoHub-Mac/blob/HEAD/Resources/MongoHub-Info.plist
+notes: MongoDB client (macOS); daily check. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

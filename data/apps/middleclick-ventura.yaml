@@ -1,0 +1,11 @@
+id: middleclick-ventura
+name: MiddleClick-Ventura
+category: Utilities
+repo: https://github.com/artginzburg/MiddleClick-Ventura
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/artginzburg/MiddleClick-Ventura/blob/HEAD/MoreTouch/Package.swift
+notes: macOS utility. Sparkle wired; feed set at build time. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

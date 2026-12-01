@@ -1,0 +1,21 @@
+id: archerysec
+name: archerysec
+category: Security
+repo: https://github.com/archerysec/archerysec
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.google-analytics.com
+  block: false
+  sends: Legacy GA snippet (UA-36251023-1) inside a bundled admin-template asset
+  frequency: per page view where loaded
+  optout:
+    config:
+    - remove the snippet from the template asset
+  sources:
+  - https://github.com/archerysec/archerysec/blob/HEAD/templates/static/matrix-admin-bt4/assets/extra-libs/multicheck/datatable-checkbox-init.js
+notes: Vulnerability management; GA in a vendored template asset. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

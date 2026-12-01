@@ -1,0 +1,32 @@
+id: selfcontrol
+name: selfcontrol
+category: Productivity
+repo: https://github.com/SelfControlApp/selfcontrol
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - selfcontrolapp.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/SelfControlApp/selfcontrol/blob/HEAD/Info.plist
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o504820.ingest.sentry.io
+  sends: Crash/error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/SelfControlApp/selfcontrol/blob/HEAD/Common/SCSentry.m
+notes: Website blocker (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.
