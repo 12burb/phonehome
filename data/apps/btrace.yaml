@@ -1,0 +1,21 @@
+id: btrace
+name: btrace
+category: Developer tools
+repo: https://github.com/btraceio/btrace
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - eu.posthog.com
+  sends: Agent version/mode event to PostHog with a vendor key when btrace.telemetry is true
+  frequency: at agent start
+  optout:
+    config:
+    - leave btrace.telemetry unset (default off)
+  sources:
+  - https://github.com/btraceio/btrace/blob/HEAD/btrace-agent/src/main/java/io/btrace/agent/Telemetry.java
+  - https://github.com/btraceio/btrace/blob/HEAD/btrace-agent/src/main/java/io/btrace/agent/Main.java
+notes: Opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

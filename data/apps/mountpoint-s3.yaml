@@ -1,0 +1,11 @@
+id: mountpoint-s3
+name: mountpoint-s3
+category: Self-hosted
+repo: https://github.com/awslabs/mountpoint-s3
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/awslabs/mountpoint-s3/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,20 @@
+id: tdengine
+name: TDengine
+category: Database
+repo: https://github.com/taosdata/TDengine
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.tdengine.com
+  sends: Daily telemetry report from community builds (telemetryReporting defaults to 1 outside enterprise builds)
+  frequency: daily
+  optout:
+    config:
+    - telemetryReporting 0 in taos.cfg
+  sources:
+  - https://github.com/taosdata/TDengine/blob/HEAD/source/common/src/tglobal.c
+notes: Community builds only. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

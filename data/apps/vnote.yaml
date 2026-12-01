@@ -1,0 +1,22 @@
+id: vnote
+name: vnote
+category: Notes
+repo: https://github.com/vnotex/vnote
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: GET releases page (IP only)
+  frequency: on demand / at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/vnotex/vnote/blob/HEAD/src/core/services/updateservice.cpp
+  - https://github.com/vnotex/vnote/blob/HEAD/src/controllers/updatecontroller.cpp
+notes: Desktop app; checks the GitHub releases page. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

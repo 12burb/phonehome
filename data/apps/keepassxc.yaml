@@ -1,0 +1,22 @@
+id: keepassxc
+name: keepassxc
+category: Password manager
+repo: https://github.com/keepassxreboot/keepassxc
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: every 7 days (checked hourly)
+  optout:
+    ui:
+    - Settings > General > Check for updates
+  sources:
+  - https://github.com/keepassxreboot/keepassxc/blob/HEAD/src/core/Config.cpp
+  - https://github.com/keepassxreboot/keepassxc/blob/HEAD/src/gui/MainWindow.cpp
+notes: Desktop app; GUI/CheckForUpdates defaults true, builds can drop it with KPXC_FEATURE_UPDATES=OFF. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

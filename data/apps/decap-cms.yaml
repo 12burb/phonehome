@@ -1,0 +1,11 @@
+id: decap-cms
+name: decap-cms
+category: Self-hosted
+repo: https://github.com/decaporg/decap-cms
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/decaporg/decap-cms/blob/HEAD/package.json
+notes: Cypress fixtures only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

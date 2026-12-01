@@ -1,0 +1,21 @@
+id: netnewswire
+name: NetNewsWire
+category: Media
+repo: https://github.com/Ranchero-Software/NetNewsWire
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - ranchero.com
+  block: false
+  sends: Sparkle appcast fetch (IP, OS/app version)
+  frequency: periodic
+  optout:
+    ui:
+    - Preferences > check for updates
+  sources:
+  - https://github.com/Ranchero-Software/NetNewsWire/blob/HEAD/Mac/Resources/Info.plist
+notes: macOS app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

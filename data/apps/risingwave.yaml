@@ -1,0 +1,24 @@
+id: risingwave
+name: risingwave
+category: Database
+repo: https://github.com/risingwavelabs/risingwave
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.risingwave.dev
+  sends: Cluster telemetry report; server.telemetry_enabled defaults to true
+  frequency: periodic
+  optout:
+    env:
+    - ENABLE_TELEMETRY=false
+    config:
+    - '[server] telemetry_enabled = false'
+  sources:
+  - https://github.com/risingwavelabs/risingwave/blob/HEAD/src/common/telemetry_event/src/lib.rs
+  - https://github.com/risingwavelabs/risingwave/blob/HEAD/src/common/src/config/server.rs
+  - https://github.com/risingwavelabs/risingwave/blob/HEAD/src/common/src/telemetry/mod.rs
+notes: On by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

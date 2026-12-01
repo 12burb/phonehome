@@ -1,0 +1,12 @@
+id: pixie
+name: pixie
+category: Self-hosted
+repo: https://github.com/pixie-io/pixie
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pixie-io/pixie/blob/HEAD/go.mod
+notes: CLI analytics key is fetched from the configured Pixie Cloud; honours do_not_track. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

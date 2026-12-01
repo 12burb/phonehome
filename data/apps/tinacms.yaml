@@ -1,0 +1,20 @@
+id: tinacms
+name: tinacms
+category: CMS
+repo: https://github.com/tinacms/tinacms
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - metrics.tina.io
+  sends: CLI usage metrics unless NO_TELEMETRY is set
+  frequency: per command
+  optout:
+    env:
+    - NO_TELEMETRY=1
+  sources:
+  - https://github.com/tinacms/tinacms/blob/HEAD/packages/@tinacms/metrics/src/telemetry/telemetry.ts
+notes: On by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.
