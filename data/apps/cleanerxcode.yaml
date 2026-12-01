@@ -1,0 +1,11 @@
+id: cleanerxcode
+name: CleanerXcode
+category: Development
+repo: https://github.com/didisouzacosta/CleanerXcode
+images: []
+verified: '2026-11-30'
+calls: []
+notes: Xcode cache cleaner (macOS). Sparkle appcast URL is injected from a build-time
+  xcconfig secret (SUFeedURL = $(SPARKLE_FEED_URL)); no shipped feed host.
+sources:
+- https://github.com/didisouzacosta/CleanerXcode/blob/HEAD/CleanerXcode/Info.plist

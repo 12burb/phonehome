@@ -1,0 +1,21 @@
+id: design-os-studio
+name: design-os-studio
+category: Development
+repo: https://github.com/jangtrinh/design-os-studio
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - releases.designos.dev
+  block: true
+  sends: Update manifest fetch (IP, channel)
+  frequency: at start and on demand
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/jangtrinh/design-os-studio/blob/HEAD/crates/designos-app/src/updater.rs
+notes: Design desktop app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

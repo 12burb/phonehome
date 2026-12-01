@@ -225,3 +225,6 @@ docker-controller-bot (telemetry.dgongut.com, TELEMETRY=0), stik (PostHog EU), P
 
 ## New75 (120-300 star tier batch 2, 200 -> 8337)
 faucet (PostHog key in release builds, FAUCET_TELEMETRY=0), eval-view and cerulion (PostHog US), piia-engram (telemetry.piia-engram.com, DO_NOT_TRACK), nostr.directory (vendor Plausible default), pilotprotocol (consent-gated); Sparkle feeds (cctop, MakLock, Predator, Reframed, Shotnix, Imark, Logue, AppDuo, oh-my-android), Tauri/electron feeds (Aster Mail, NexQ, friday-code, Lydie, thehumanbox, ItsyConnect via update.electronjs.org), hop (hop.tools hourly), CapyBar, defang (DEFANG_HIDE_UPDATE), ostent, opentaint, githooks, toaster; manual update commands (gravitybox, supercov, agenttrace).
+
+## New76 (60-120 star tier batch 1, 200 -> 8502)
+glimpse (PostHog key in official builds), autodoc (consent-gated PostHog + electron-updater), domoticz-android (Firebase Analytics); vendor update endpoints (codealong, DesignOS releases.designos.dev); Sparkle feeds (Berthly, Downright, Dusty, Fader, CleanerXcode, Blurt); GitHub checks (fort, bulchimbeon, double-shot, claude-god, devrag, codemcp CKB_NO_UPDATE_CHECK, dotpals, bgg-mcp, FinderRight, dart-pdf, Drifting, appubot, gitwarren); npm check (agent-search-mcp); manual (bigtext, better-bear).

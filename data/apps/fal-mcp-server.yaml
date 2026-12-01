@@ -1,0 +1,11 @@
+id: fal-mcp-server
+name: fal-mcp-server
+category: Self-hosted
+repo: https://github.com/raveenb/fal-mcp-server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/raveenb/fal-mcp-server/blob/HEAD/docs/Gemfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

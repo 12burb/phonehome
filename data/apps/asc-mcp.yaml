@@ -1,0 +1,11 @@
+id: asc-mcp
+name: asc-mcp
+category: Self-hosted
+repo: https://github.com/zelentsov-dev/asc-mcp
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/zelentsov-dev/asc-mcp/blob/HEAD/Package.swift
+notes: Coverage inventory text. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

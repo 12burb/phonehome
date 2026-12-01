@@ -1,0 +1,34 @@
+id: autodoc
+name: AutoDoc
+category: Development
+repo: https://github.com/DuetDisplay/AutoDoc
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - us.i.posthog.com
+  block: false
+  sends: PostHog product analytics after consent (host from build env)
+  frequency: per event
+  optout:
+    ui:
+    - Analytics consent prompt / Settings
+  sources:
+  - https://github.com/DuetDisplay/AutoDoc/blob/HEAD/src/main/index.ts
+  - https://github.com/DuetDisplay/AutoDoc/blob/HEAD/.env.example
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/DuetDisplay/AutoDoc/blob/HEAD/package.json
+notes: Documentation desktop app; analytics consent-gated. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.
