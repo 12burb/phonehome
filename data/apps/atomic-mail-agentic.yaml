@@ -1,0 +1,11 @@
+id: atomic-mail-agentic
+name: atomic-mail-agentic
+category: Self-hosted
+repo: https://github.com/Atomic-Mail/atomic-mail-agentic
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Atomic-Mail/atomic-mail-agentic/blob/HEAD/package.json
+notes: GA only in docs. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

@@ -219,3 +219,6 @@ Atticus (PostHog default key), next-devtools-mcp (telemetry.nextjs.org), GA tags
 
 ## New73 (awesome-list batch 8, 200 -> 8084)
 Sentry DSNs compiled into WebDB, metriql, fazm, Upcount; Sparkle feeds (Catch, fazm vendor host, Peninsula, strata-files, SuperCorners, Usage4Claude, Warden, ReqRes); Tauri/electron-updater GitHub feeds (Upcount, SQLKit, Pomodoro, crypto-bar, Ostara, SpaceEye, weftcut, dorothy); GitHub checks (Buffer, MirrorProxy daily, dockmate, localix, swiftGuard); ai-gateway model catalog fetch; ArrowDL corrected to its daily GitHub check.
+
+## New74 (120-300 star tier batch 1, 200 -> 8198)
+docker-controller-bot (telemetry.dgongut.com, TELEMETRY=0), stik (PostHog EU), Plug and GatewayD (Sentry DSNs), HA Grafana add-on (inherits stats.grafana.org reporting + version check); Sparkle feeds (Doughnut, Edmund, MaCursor, MiddleDrag, Clipbara), Tauri/electron feeds (Blink Eye, toolport, SocAI on Alibaba OSS, Tunnet, Hatoba, Remocn, whale, yana), GitHub checks (Albatross, Equibles, MacSift, reminal, Claudoscope, md-preview); manual update commands (llmtrim, uteke, sage, mynav).

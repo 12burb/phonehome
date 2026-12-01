@@ -1,0 +1,20 @@
+id: plug
+name: Plug
+category: Media
+repo: https://github.com/wulkano/Plug
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o116098.ingest.sentry.io
+  sends: Crash/error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/wulkano/Plug/blob/HEAD/Plug/AppDelegate.swift
+notes: Hype Machine client (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

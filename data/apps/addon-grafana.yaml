@@ -1,0 +1,32 @@
+id: addon-grafana
+name: addon-grafana
+category: Monitoring
+repo: https://github.com/hassio-addons/addon-grafana
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.grafana.org
+  sends: Grafana usage counters (reporting_enabled = true in the bundled grafana.ini)
+  frequency: every 24 h
+  optout:
+    config:
+    - reporting_enabled = false via add-on config/ini override
+  sources:
+  - https://github.com/hassio-addons/addon-grafana/blob/HEAD/grafana/rootfs/etc/grafana/grafana.ini
+- type: update_check
+  default: 'on'
+  destinations:
+  - grafana.com
+  block: false
+  sends: Grafana version check (check_for_updates = true)
+  frequency: every 10 min (Grafana default)
+  optout:
+    config:
+    - check_for_updates = false
+  sources:
+  - https://github.com/hassio-addons/addon-grafana/blob/HEAD/grafana/rootfs/etc/grafana/grafana.ini
+notes: Home Assistant Grafana add-on; inherits Grafana's phone-home defaults. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

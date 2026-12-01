@@ -1,0 +1,23 @@
+id: gatewayd
+name: gatewayd
+category: Database
+repo: https://github.com/gatewayd-io/gatewayd
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4504550475038720.ingest.sentry.io
+  sends: Error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - 'sentry: false in gatewayd.yaml'
+    cli:
+    - gatewayd run --sentry=false
+  sources:
+  - https://github.com/gatewayd-io/gatewayd/blob/HEAD/cmd/dsn.go
+  - https://github.com/gatewayd-io/gatewayd/blob/HEAD/cmd/config_init.go
+notes: Database gateway. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.
