@@ -1,0 +1,21 @@
+id: show-me-the-story
+name: show-me-the-story
+category: Media
+repo: https://github.com/Nigh/show-me-the-story
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Browser fetches the latest release from the GitHub API (user IP)
+  frequency: per page load (browser-side)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Nigh/show-me-the-story/blob/HEAD/frontend/src/App.svelte
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

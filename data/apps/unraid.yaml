@@ -1,0 +1,11 @@
+id: unraid
+name: unraid
+category: Self-hosted
+repo: https://github.com/dinglebear-ai/unraid
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dinglebear-ai/unraid/blob/HEAD/Cargo.toml
+notes: GitHub lookup installs the Codex CLI in a plugin container. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

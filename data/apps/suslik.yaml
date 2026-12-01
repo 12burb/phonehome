@@ -1,0 +1,11 @@
+id: suslik
+name: suslik
+category: Self-hosted
+repo: https://github.com/BennoBaer-dev/suslik
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/BennoBaer-dev/suslik/blob/HEAD/webui/app.js
+notes: Release lookup is on-demand in the verifier script. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

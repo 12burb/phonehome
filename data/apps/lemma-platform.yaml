@@ -1,0 +1,11 @@
+id: lemma-platform
+name: lemma-platform
+category: Self-hosted
+repo: https://github.com/lemma-work/lemma-platform
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/lemma-work/lemma-platform/blob/HEAD/desktop/Cargo.toml
+notes: telemetryLoaded is a UI flag. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

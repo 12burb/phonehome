@@ -1,0 +1,11 @@
+id: fail2ban-report
+name: Fail2Ban-Report
+category: Self-hosted
+repo: https://github.com/SubleXBle/Fail2Ban-Report
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/SubleXBle/Fail2Ban-Report/blob/HEAD/Web-UI/index.php
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

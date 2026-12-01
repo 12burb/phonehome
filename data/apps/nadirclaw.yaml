@@ -1,0 +1,23 @@
+id: nadirclaw
+name: NadirClaw
+category: AI
+repo: https://github.com/NadirRouter/NadirClaw
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: Anonymous CLI usage analytics (no prompts, keys, paths or hostnames per the source)
+  frequency: per event
+  optout:
+    env:
+    - NADIRCLAW_TELEMETRY=0
+    - DO_NOT_TRACK=1
+    cli:
+    - nadirclaw telemetry off
+  sources:
+  - https://github.com/NadirRouter/NadirClaw/blob/HEAD/nadirclaw/analytics.py
+notes: On by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

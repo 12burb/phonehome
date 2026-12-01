@@ -1,0 +1,11 @@
+id: nixflix
+name: nixflix
+category: Self-hosted
+repo: https://github.com/kiriwalawren/nixflix
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kiriwalawren/nixflix/blob/HEAD/pkgs/caddy-replace-response/src/go.mod
+notes: GitHub lookup is in a package update script. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

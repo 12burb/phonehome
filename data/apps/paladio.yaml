@@ -1,0 +1,11 @@
+id: paladio
+name: paladio
+category: Self-hosted
+repo: https://github.com/Leandro-Juan/paladio
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Leandro-Juan/paladio/blob/HEAD/backend/app/main.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

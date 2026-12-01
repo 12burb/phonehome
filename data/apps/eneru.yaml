@@ -1,0 +1,11 @@
+id: eneru
+name: Eneru
+category: Self-hosted
+repo: https://github.com/m4r1k/Eneru
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/m4r1k/Eneru/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

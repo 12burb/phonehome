@@ -1,0 +1,21 @@
+id: ptah-server
+name: ptah-server
+category: Self-hosted
+repo: https://github.com/ptah-sh/ptah-server
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest ptah-agent release (IP only)
+  frequency: scheduled job
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/ptah-sh/ptah-server/blob/HEAD/app/Jobs/CheckAgentUpdates.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

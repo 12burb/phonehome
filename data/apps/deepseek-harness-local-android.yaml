@@ -1,0 +1,11 @@
+id: deepseek-harness-local-android
+name: Deepseek-Harness-Local-Android
+category: Self-hosted
+repo: https://github.com/Soodok/Deepseek-Harness-Local-Android
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Soodok/Deepseek-Harness-Local-Android/blob/HEAD/app/src/main/cpp/CMakeLists.txt
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

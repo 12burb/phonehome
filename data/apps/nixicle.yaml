@@ -1,0 +1,11 @@
+id: nixicle
+name: nixicle
+category: Self-hosted
+repo: https://github.com/hmajid2301/nixicle
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/hmajid2301/nixicle/blob/HEAD/modules/aspects/ai/pig/extensions/go.mod
+notes: Disables Umami telemetry in its module. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
