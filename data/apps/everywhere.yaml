@@ -1,0 +1,22 @@
+id: everywhere
+name: Everywhere
+category: AI
+repo: https://github.com/Sylinko/Everywhere
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - download.sylinko.com
+  block: false
+  sends: Release manifest fetch (platform, version)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/Sylinko/Everywhere/blob/HEAD/src/Everywhere.Core/Common/Runtime/RuntimeManager.cs
+notes: Desktop AI assistant. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

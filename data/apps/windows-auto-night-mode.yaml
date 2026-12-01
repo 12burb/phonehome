@@ -1,0 +1,11 @@
+id: windows-auto-night-mode
+name: Windows-Auto-Night-Mode
+category: Self-hosted
+repo: https://github.com/AutoDarkMode/Windows-Auto-Night-Mode
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/blob/HEAD/adm-updater-rs/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

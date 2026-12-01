@@ -1,0 +1,23 @@
+id: garden
+name: garden
+category: DevOps
+repo: https://github.com/garden-io/garden
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - api.segment.io
+  sends: Segment analytics events with a built-in write key
+  frequency: per command
+  optout:
+    env:
+    - GARDEN_DISABLE_ANALYTICS=true
+    cli:
+    - garden config analytics-enabled false
+  sources:
+  - https://github.com/garden-io/garden/blob/HEAD/core/src/analytics/analytics.ts
+  block: false
+notes: Garden CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

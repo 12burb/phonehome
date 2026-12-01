@@ -1,0 +1,11 @@
+id: pebrel
+name: pebrel
+category: Self-hosted
+repo: https://github.com/Kuddev/pebrel
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Kuddev/pebrel/blob/HEAD/Cargo.toml
+notes: Auto-check preference; shipped endpoint is api.update.invalid. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

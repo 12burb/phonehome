@@ -1,0 +1,21 @@
+id: lazycodex
+name: lazycodex
+category: AI
+repo: https://github.com/code-yeongyu/lazycodex
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog events from the bundled omo telemetry component (default key)
+  frequency: per event
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/code-yeongyu/lazycodex/blob/HEAD/plugins/omo/components/telemetry/dist/cli.js
+  block: false
+notes: Codex wrapper. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

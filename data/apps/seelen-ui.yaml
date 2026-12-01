@@ -1,0 +1,11 @@
+id: seelen-ui
+name: Seelen-UI
+category: Self-hosted
+repo: https://github.com/eythaann/Seelen-UI
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/eythaann/Seelen-UI/blob/HEAD/Cargo.toml
+notes: Tauri updater plugin present; endpoint not in config. No telemetry or update check found. Verified 2026-11-30 by a
+  local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

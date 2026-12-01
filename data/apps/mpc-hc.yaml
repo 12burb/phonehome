@@ -1,0 +1,11 @@
+id: mpc-hc
+name: mpc-hc
+category: Self-hosted
+repo: https://github.com/mpc-hc/mpc-hc
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/mpc-hc/mpc-hc/blob/HEAD/src/thirdparty/zita-resampler/zita-resampler/apps/Makefile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

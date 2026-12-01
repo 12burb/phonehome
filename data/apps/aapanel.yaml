@@ -1,0 +1,21 @@
+id: aapanel
+name: aaPanel
+category: Self-hosted
+repo: https://github.com/aaPanel/aaPanel
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - www.bt.cn
+  block: false
+  sends: Panel update API request (panel version, OS)
+  frequency: periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/aaPanel/aaPanel/blob/HEAD/class_v2/btdockerModelV2/setupModel.py
+notes: Server panel; update API at bt.cn. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

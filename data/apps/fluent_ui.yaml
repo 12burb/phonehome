@@ -1,0 +1,11 @@
+id: fluent_ui
+name: fluent_ui
+category: Self-hosted
+repo: https://github.com/bdlukaa/fluent_ui
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/bdlukaa/fluent_ui/blob/HEAD/example/linux/CMakeLists.txt
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

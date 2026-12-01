@@ -1,0 +1,11 @@
+id: innertune
+name: InnerTune
+category: Self-hosted
+repo: https://github.com/z-huang/InnerTune
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/z-huang/InnerTune/blob/HEAD/app/CMakeLists.txt
+notes: Release link only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: claude-scholar
+name: claude-scholar
+category: Self-hosted
+repo: https://github.com/Galaxy-Dawn/claude-scholar
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Galaxy-Dawn/claude-scholar/blob/HEAD/skills/ml-paper-writing/templates/neurips2025/Makefile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

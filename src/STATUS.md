@@ -267,3 +267,6 @@ mac-tv (TelemetryDeck app id shipped), nim extension (GA); Sparkle (Aris, iChm, 
 
 ## New89 (desktop/productivity topic pool batch 1, 200 -> 9811)
 DVC (analytics.dvc.org + updater.dvc.org), refine CLI (telemetry.refine.dev), FiftyOne (GA4 key), Archon/phone-harness/potpie (PostHog), Skaffold (update check + prompted metrics), Tuist analytics; Sentry DSNs in 1Remote, Gifski, jkvideo. Sparkle (OpenSCAD files.openscad.org, Ice, DigUp, FineTune, Port Killer, MiaoYan, Quotio, LyricsX), Tauri (EcoPaste releases.ecopaste.cn, Clash Nyanpasu, BongoCat, DevPod, BoxPlayer), electron-updater (AlgerMusicPlayer, Heynote, Manta, Pomatez, ...), GitHub/vendor checks (Captura, Flow Launcher, ImageGlass, PixiEditor, Harmonoid, Stellarium, Kazumi, Everywhere, ...).
+
+## New90 (desktop/productivity topic pool batch 2, 200 -> 10035; also completes New89)
+CML (telemetry.cml.dev), Garden (Segment key), Devon and lazycodex (PostHog keys), prompttools (Sentry, SENTRY_OPT_OUT), iTorrent (Firebase Analytics), aaPanel (bt.cn update API); Sparkle (CodeIsland, MiniSim, Petdex petdex.dev, Sol), Tauri (Spyglass update.spyglass.fyi, Project Graph, Clypra), electron-updater (Antares, Boostnote, Raven Reader, Claude devtools, Compozy, ...), GitHub/vendor checks (Corestrap, Sqlectron, GoldenDict-ng, Freeplane, Cairo Shell WinSparkle, mlx-serve daily, ...).

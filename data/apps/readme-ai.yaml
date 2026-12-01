@@ -1,0 +1,11 @@
+id: readme-ai
+name: readme-ai
+category: Self-hosted
+repo: https://github.com/eli64s/readme-ai
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/eli64s/readme-ai/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

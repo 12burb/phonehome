@@ -1,0 +1,21 @@
+id: imageglass
+name: ImageGlass
+category: Media
+repo: https://github.com/d2phap/ImageGlass
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - imageglass.org
+  block: false
+  sends: Silent update check (version)
+  frequency: at start
+  optout:
+    ui:
+    - Settings > General > Check for update
+  sources:
+  - https://github.com/d2phap/ImageGlass/blob/HEAD/source/ImageGlass.Lib/App.axaml.cs
+notes: Image viewer (Windows). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.
