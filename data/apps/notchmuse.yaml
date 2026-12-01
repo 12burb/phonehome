@@ -1,0 +1,33 @@
+id: notchmuse
+name: NotchMuse
+category: Media
+repo: https://github.com/Xiye88/NotchMuse
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - notchmuse.com
+  block: false
+  sends: Anonymous analytics events (PostHog key proxied through notchmuse.com)
+  frequency: per event
+  optout:
+    ui:
+    - Settings > Anonymous analytics
+  sources:
+  - https://github.com/Xiye88/NotchMuse/blob/HEAD/MenuBarLyrics/Sources/MenuBarLyrics/App/AppAnalytics.swift
+- type: update_check
+  default: 'on'
+  destinations:
+  - notchmuse.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/Xiye88/NotchMuse/blob/HEAD/MenuBarLyrics/Sources/MenuBarLyrics/App/UpdateController.swift
+notes: Lyrics menu bar (macOS). Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

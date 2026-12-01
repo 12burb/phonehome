@@ -1,0 +1,21 @@
+id: batteryhog
+name: BatteryHog
+category: Monitoring
+repo: https://github.com/luke-fairbanks/BatteryHog
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release when the dashboard button is clicked
+  frequency: on demand
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/luke-fairbanks/BatteryHog/blob/HEAD/dashboard.html
+notes: Battery dashboard. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,22 @@
+id: slidescroll
+name: SlideScroll
+category: Utilities
+repo: https://github.com/majnioui/SlideScroll
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: at launch
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/majnioui/SlideScroll/blob/HEAD/Sources/SlideScroll/Update.swift
+notes: macOS app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

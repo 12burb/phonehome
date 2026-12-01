@@ -1,0 +1,11 @@
+id: louppe-media-culler
+name: louppe-media-culler
+category: Self-hosted
+repo: https://github.com/murlexander/louppe-media-culler
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/murlexander/louppe-media-culler/blob/HEAD/Package.swift
+notes: GA only in archived website evidence. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

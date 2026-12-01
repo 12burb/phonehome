@@ -1,0 +1,21 @@
+id: sanehosts
+name: SaneHosts
+category: Utilities
+repo: https://github.com/sane-apps/SaneHosts
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - sanehosts.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/sane-apps/SaneHosts/blob/HEAD/SaneHosts/Info.plist
+notes: Hosts editor (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,22 @@
+id: p-pass
+name: P-Pass
+category: Security
+repo: https://github.com/hawkeye-xb/P-Pass
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Update manifest from GitHub releases (IP only)
+  frequency: at start
+  optout:
+    ui:
+    - Settings > Check for updates
+  sources:
+  - https://github.com/hawkeye-xb/P-Pass/blob/HEAD/apps/android/app/src/main/java/com/hawkeyexb/ppass/update/UpdateChecker.kt
+  - https://github.com/hawkeye-xb/P-Pass/blob/HEAD/apps/android/app/src/main/java/com/hawkeyexb/ppass/update/UpdateSource.kt
+notes: Password manager (Android). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: slim-display-manager
+name: slim-display-manager
+category: Self-hosted
+repo: https://github.com/gsingh93/slim-display-manager
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/gsingh93/slim-display-manager/blob/HEAD/main.cpp
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

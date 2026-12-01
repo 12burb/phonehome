@@ -246,3 +246,6 @@ MenuTube (GA UA + GitHub check), hardwarevisualizer (opt-in analytics.hardviz.co
 
 ## New82 (30-60 star app-like tier, 100 -> 9080)
 Shark (Firebase Analytics on by default), sikemux (PostHog EU compiled in); Sparkle feeds (Claude Statistics, Seshka, StockDock, TinyRecorder, monny, Vespertine, SaneClip, Candela, LightTable, LanGuard, Lunavect, menew, ...), Tauri (Caprock, Mac Classic Player, FlipFile, reado), electron-updater (Clave, cyberdog, Lumovi), GitHub checks (Claude Usage Monitor, Toma, Muster, Stelix, VoxFlow, Whisk, ClipHistory, icanhazmusic, Deploylight); manual (bosun, focusd).
+
+## New83 (10-30 star app-like tier, 153 -> 9213)
+NotchMuse (first-party analytics proxy), devie-ai-quota-tracker (PostHog EU); Sparkle feeds (PSIBar, SaneHosts, sigstop, Smorza, SpotAsk, Notch So Good, Songtide, CrocApp, ...), Tauri (Lumela, bitspring, OmegaStar), ~30 GitHub checks (Archivator, ClipHat, Convertino, Cursor Voice, DockLens, Filetor, flue, Garmin Local Archive, Kipimo, Konverter, LumaView, Mystral, neatly, Proton VPN menubar, OpenGestures, RunoutBar, SlideScroll, spyhop, Stage Manager, macmemorymonitor, gas, jdsp4mac, OpusBar, P-Pass, solenta); manual (cohors, razify, retrova, BatteryHog).

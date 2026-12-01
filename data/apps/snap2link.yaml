@@ -1,0 +1,11 @@
+id: snap2link
+name: Snap2Link
+category: Self-hosted
+repo: https://github.com/amys94fr/Snap2Link
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/amys94fr/Snap2Link/blob/HEAD/package.json
+notes: Tauri updater present; endpoint not in config. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

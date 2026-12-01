@@ -1,0 +1,11 @@
+id: registryo
+name: registryo
+category: Self-hosted
+repo: https://github.com/inmagik/registryo
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/inmagik/registryo/blob/HEAD/backend/manage.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

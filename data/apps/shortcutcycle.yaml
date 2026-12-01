@@ -1,0 +1,11 @@
+id: shortcutcycle
+name: ShortcutCycle
+category: Self-hosted
+repo: https://github.com/xcv58/ShortcutCycle
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/xcv58/ShortcutCycle/blob/HEAD/ShortcutCycle/Package.swift
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.
