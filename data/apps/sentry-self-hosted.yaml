@@ -1,0 +1,22 @@
+id: sentry-self-hosted
+name: Sentry Self-Hosted
+category: Monitoring
+repo: https://github.com/getsentry/sentry
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - sentry.io
+  sends: Beacon with persistent install id, Sentry version, Docker flag, Python version, user/project/team/organization counts,
+    optional CPU/RAM usage; admin email and name unless beacon.anonymous is set
+  frequency: hourly
+  optout:
+    config:
+    - SENTRY_BEACON = False in sentry.conf.py
+  sources:
+  - https://github.com/getsentry/sentry/blob/HEAD/src/sentry/tasks/beacon.py
+  - https://github.com/getsentry/sentry/blob/HEAD/src/sentry/conf/server.py
+notes: Self-hosted Sentry phones home hourly by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

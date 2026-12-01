@@ -1,0 +1,11 @@
+id: pocketpaw
+name: pocketpaw
+category: Self-hosted
+repo: https://github.com/pocketpaw/pocketpaw
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pocketpaw/pocketpaw/blob/HEAD/pyproject.toml
+notes: GitHub API call downloads uv at install. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

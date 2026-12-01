@@ -1,0 +1,11 @@
+id: web-archive
+name: web-archive
+category: Self-hosted
+repo: https://github.com/Ray-D-Song/web-archive
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Ray-D-Song/web-archive/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

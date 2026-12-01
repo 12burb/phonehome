@@ -1,0 +1,22 @@
+id: sessy
+name: sessy
+category: Business
+repo: https://github.com/marckohlbrugge/sessy
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (compares the running revision with the branch head)
+  frequency: every 24 h (cached)
+  optout:
+    env:
+    - DISABLE_UPDATE_CHECKS=true
+  sources:
+  - https://github.com/marckohlbrugge/sessy/blob/HEAD/app/models/update_check.rb
+  - https://github.com/marckohlbrugge/sessy/blob/HEAD/app/helpers/application_helper.rb
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

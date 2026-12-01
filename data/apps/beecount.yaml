@@ -1,0 +1,11 @@
+id: beecount
+name: BeeCount
+category: Self-hosted
+repo: https://github.com/TNT-Likely/BeeCount
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/TNT-Likely/BeeCount/blob/HEAD/android/build.gradle
+notes: Mobile app update checker only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

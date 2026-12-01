@@ -1,0 +1,11 @@
+id: sacdfs
+name: sacdfs
+category: Self-hosted
+repo: https://github.com/aclater/sacdfs
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/aclater/sacdfs/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

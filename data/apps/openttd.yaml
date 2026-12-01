@@ -1,0 +1,24 @@
+id: openttd
+name: OpenTTD
+category: Gaming
+repo: https://github.com/OpenTTD/OpenTTD
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - survey.openttd.org
+  sends: Automated survey with game settings, hardware/OS info and play-time statistics, sent at the end of a game
+  frequency: per game session once accepted
+  optout:
+    config:
+    - network.participate_survey = no
+    ui:
+    - answer No to the survey prompt
+  sources:
+  - https://github.com/OpenTTD/OpenTTD/blob/HEAD/src/network/network_survey.cpp
+  - https://github.com/OpenTTD/OpenTTD/blob/HEAD/src/table/settings/network_private_settings.ini
+  - https://github.com/OpenTTD/OpenTTD/blob/HEAD/src/network/core/config.h
+notes: Survey participation defaults to 'ask'. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

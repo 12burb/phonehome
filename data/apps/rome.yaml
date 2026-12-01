@@ -1,0 +1,11 @@
+id: rome
+name: rome
+category: Self-hosted
+repo: https://github.com/rome-os/rome
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/rome-os/rome/blob/HEAD/package.json
+notes: Local telemetry is stored in-process. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
+  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

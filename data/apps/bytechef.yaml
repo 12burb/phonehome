@@ -1,0 +1,23 @@
+id: bytechef
+name: bytechef
+category: Self-hosted
+repo: https://github.com/bytechefhq/bytechef
+images: []
+verified: '2026-12-01'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.posthog.com
+  sends: PostHog analytics with a vendor API key, enabled in the shipped prod profile
+  frequency: per event
+  optout:
+    config:
+    - bytechef.analytics.enabled=false (BYTECHEF_ANALYTICS_ENABLED=false)
+  sources:
+  - https://github.com/bytechefhq/bytechef/blob/HEAD/server/apps/server-app/src/main/resources/config/application-prod.yml
+  - https://github.com/bytechefhq/bytechef/blob/HEAD/server/apps/server-app/src/main/resources/config/application.yml
+sources:
+- https://github.com/bytechefhq/bytechef/blob/HEAD/server/apps/server-app/src/main/resources/config/application-prod.yml
+- https://github.com/bytechefhq/bytechef/blob/HEAD/server/apps/server-app/src/main/resources/config/application.yml
+notes: Default profile has analytics disabled; the prod profile used by the images enables it.

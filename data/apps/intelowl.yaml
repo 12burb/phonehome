@@ -1,0 +1,11 @@
+id: intelowl
+name: IntelOwl
+category: Self-hosted
+repo: https://github.com/intelowlproject/IntelOwl
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/intelowlproject/IntelOwl/blob/HEAD/manage.py
+notes: GitHub API fetch downloads analyzer signatures on demand. No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

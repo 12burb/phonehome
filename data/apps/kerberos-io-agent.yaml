@@ -1,0 +1,11 @@
+id: kerberos-io-agent
+name: Kerberos.io Agent
+category: Self-hosted
+repo: https://github.com/kerberos-io/agent
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/kerberos-io/agent/blob/HEAD/ui/package.json
+notes: OpenTelemetry endpoint is operator-configured. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

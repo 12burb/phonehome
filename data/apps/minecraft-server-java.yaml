@@ -1,0 +1,12 @@
+id: minecraft-server-java
+name: Minecraft Server (Java)
+category: Self-hosted
+repo: https://github.com/itzg/docker-minecraft-server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/itzg/docker-minecraft-server/blob/HEAD/Dockerfile
+notes: Downloads server jars/modpacks from Mojang/CurseForge/Modrinth as its purpose. No telemetry or update check found.
+  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
+  capture.

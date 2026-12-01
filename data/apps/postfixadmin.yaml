@@ -1,0 +1,21 @@
+id: postfixadmin
+name: PostfixAdmin
+category: Email
+repo: https://github.com/postfixadmin/postfixadmin
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (release list)
+  frequency: when a global admin opens the update-check page
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/postfixadmin/postfixadmin/blob/HEAD/public/update-check.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

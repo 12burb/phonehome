@@ -1,0 +1,11 @@
+id: awl
+name: awl
+category: Self-hosted
+repo: https://github.com/anywherelan/awl
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/anywherelan/awl/blob/HEAD/go.mod
+notes: GitHub API call is in install.sh. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: crawel4ai
+name: Crawl4AI
+category: Self-hosted
+repo: https://github.com/unclecode/crawl4ai
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/unclecode/crawl4ai/blob/HEAD/setup.py
+notes: Blocks analytics domains when crawling. No telemetry or update check found. Verified 2026-11-30 by a local grep of
+  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

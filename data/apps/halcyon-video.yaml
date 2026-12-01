@@ -1,0 +1,11 @@
+id: halcyon-video
+name: halcyon-video
+category: Self-hosted
+repo: https://github.com/halcyon-video/halcyon-video
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/halcyon-video/halcyon-video/blob/HEAD/src/main.ts
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

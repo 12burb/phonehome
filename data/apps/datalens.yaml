@@ -1,0 +1,11 @@
+id: datalens
+name: DataLens
+category: Self-hosted
+repo: https://github.com/datalens-tech/datalens
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/datalens-tech/datalens/blob/HEAD/.github/workflows/scripts/changelog/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

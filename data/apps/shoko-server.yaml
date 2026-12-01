@@ -1,0 +1,23 @@
+id: shoko-server
+name: Shoko Server
+category: Media
+repo: https://github.com/ShokoAnime/ShokoServer
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - shokoanime.com
+  sends: Fetches the core plugin manifest (IP only); community manifest is off by default; auto-upgrade off
+  frequency: every 6 h
+  optout:
+    ui:
+    - Settings > Actions > Check Plugin Updates (disable trigger)
+    - Settings > Plugins > repositories
+  sources:
+  - https://github.com/ShokoAnime/ShokoServer/blob/HEAD/Shoko.Server/Plugin/PluginPackageManager.cs
+  - https://github.com/ShokoAnime/ShokoServer/blob/HEAD/Shoko.Server/Actions/Maintenance/CheckPluginUpdatesAction.cs
+  - https://github.com/ShokoAnime/ShokoServer/blob/HEAD/Shoko.Server/Settings/PluginSettings.cs
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

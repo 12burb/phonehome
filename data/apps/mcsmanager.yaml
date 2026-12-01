@@ -1,0 +1,22 @@
+id: mcsmanager
+name: MCSManager
+category: Gaming
+repo: https://github.com/MCSManager/MCSManager
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'off'
+  destinations:
+  - github.com
+  - mcsmanager.com
+  sends: Fetches the update manifest only when an operator triggers a daemon upgrade from the web UI
+  frequency: manual
+  optout:
+    ui:
+    - do not trigger Upgrade
+  sources:
+  - https://github.com/MCSManager/MCSManager/blob/HEAD/common/src/upgrade.ts
+  - https://github.com/MCSManager/MCSManager/blob/HEAD/daemon/src/service/upgrade_service.ts
+notes: No automatic phone-home found; upgrade check is operator-triggered. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

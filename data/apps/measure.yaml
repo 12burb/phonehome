@@ -1,0 +1,11 @@
+id: measure
+name: measure
+category: Self-hosted
+repo: https://github.com/measure-sh/measure
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/measure-sh/measure/blob/HEAD/package.json
+notes: PostHog is sent only when POSTHOG_API_KEY is set. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

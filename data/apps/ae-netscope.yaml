@@ -1,0 +1,21 @@
+id: ae-netscope
+name: AE NetScope
+category: Networking
+repo: https://github.com/WhiteAssassins/AE-NetScope
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: when the dashboard asks (10 min cache)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/WhiteAssassins/AE-NetScope/blob/HEAD/api/app/api/routes/version.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

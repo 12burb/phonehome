@@ -1,0 +1,21 @@
+id: pipelex
+name: pipelex
+category: AI
+repo: https://github.com/Pipelex/pipelex
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.i.posthog.com
+  sends: Usage statistics events with a vendor PostHog token and a local distinct id
+  frequency: per event
+  optout:
+    config:
+    - usage stats 'off_by' setting via the pipelex CLI
+  sources:
+  - https://github.com/Pipelex/pipelex/blob/HEAD/pipelex/system/usage_stats/usage_stats_core.py
+  - https://github.com/Pipelex/pipelex/blob/HEAD/pipelex/system/usage_stats/usage_stats_client.py
+notes: On unless switched off; a notice is recorded. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of
+  hard-coded external URLs; source reading, not a network capture.

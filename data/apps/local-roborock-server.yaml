@@ -1,0 +1,11 @@
+id: local-roborock-server
+name: local_roborock_server
+category: Self-hosted
+repo: https://github.com/Python-roborock/local_roborock_server
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Python-roborock/local_roborock_server/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

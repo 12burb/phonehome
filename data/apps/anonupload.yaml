@@ -1,0 +1,20 @@
+id: anonupload
+name: AnonUpload
+category: File sharing
+repo: https://github.com/supernova3339/anonupload
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  sends: Fetches a version file from the project's GitHub raw content when the admin dashboard is opened
+  frequency: per admin dashboard view
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/supernova3339/anonupload/blob/HEAD/admin/dashboard/index.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

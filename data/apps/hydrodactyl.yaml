@@ -1,0 +1,11 @@
+id: hydrodactyl
+name: Hydrodactyl
+category: Self-hosted
+repo: https://github.com/blueprintframework/hydrodactyl
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/blueprintframework/hydrodactyl/blob/HEAD/package.json
+notes: Pterodactyl telemetry collector not present. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

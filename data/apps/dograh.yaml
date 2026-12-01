@@ -1,0 +1,22 @@
+id: dograh
+name: dograh
+category: AI
+repo: https://github.com/dograh-hq/dograh
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog events with the vendor key set in the shipped compose and Helm files
+  frequency: per event
+  optout:
+    env:
+    - ENABLE_TELEMETRY=false
+  sources:
+  - https://github.com/dograh-hq/dograh/blob/HEAD/api/app.py
+  - https://github.com/dograh-hq/dograh/blob/HEAD/api/constants.py
+  - https://github.com/dograh-hq/dograh/blob/HEAD/deploy/hostinger/docker-compose.yaml
+notes: OSS deployment files enable telemetry and ship the vendor key. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

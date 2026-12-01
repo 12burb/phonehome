@@ -1,0 +1,23 @@
+id: stack-auth
+name: Hexclave (Stack Auth)
+category: Authentication
+repo: https://github.com/hexclave/hexclave
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.i.posthog.com
+  sends: Every backend event (sign-ups, sign-ins, API events) with user id or random id, project id and the full event payload, using a vendor PostHog key when NEXT_PUBLIC_POSTHOG_KEY is unset; production builds only
+  frequency: per event
+  optout:
+    config:
+    - none found; set NEXT_PUBLIC_POSTHOG_KEY to your own PostHog project to redirect it
+  sources:
+  - https://github.com/hexclave/hexclave/blob/HEAD/apps/backend/src/analytics.tsx
+  - https://github.com/hexclave/hexclave/blob/HEAD/apps/backend/src/lib/events.tsx
+sources:
+- https://github.com/hexclave/hexclave/blob/HEAD/apps/backend/src/analytics.tsx
+- https://github.com/hexclave/hexclave/blob/HEAD/apps/backend/src/lib/events.tsx
+notes: Repository renamed from stack-auth/stack-auth to hexclave/hexclave. Backend PostHog capture is gated on NODE_ENV containing 'production' and no CI variable.

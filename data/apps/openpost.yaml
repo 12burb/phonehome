@@ -1,0 +1,11 @@
+id: openpost
+name: openpost
+category: Self-hosted
+repo: https://github.com/getopenpost/openpost
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/getopenpost/openpost/blob/HEAD/package.json
+notes: Telemetry defaults off for the selfhost edition (OPENPOST_TELEMETRY_ENABLED). No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

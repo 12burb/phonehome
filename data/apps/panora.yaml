@@ -1,0 +1,25 @@
+id: panora
+name: Panora
+category: Self-hosted
+repo: https://github.com/panoratech/Panora
+images: []
+verified: '2026-12-01'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog events from the API and web app with the vendor key set in the shipped docker-compose files
+  frequency: per event
+  optout:
+    config:
+    - remove POSTHOG_KEY / NEXT_PUBLIC_POSTHOG_KEY from docker-compose.yml
+  sources:
+  - https://github.com/panoratech/Panora/blob/HEAD/docker-compose.yml
+  - https://github.com/panoratech/Panora/blob/HEAD/apps/webapp/src/lib/config.ts
+  - https://github.com/panoratech/Panora/blob/HEAD/packages/api/src/@core/@core-services/environment/environment.service.ts
+sources:
+- https://github.com/panoratech/Panora/blob/HEAD/apps/webapp/src/lib/config.ts
+- https://github.com/panoratech/Panora/blob/HEAD/docker-compose.yml
+- https://github.com/panoratech/Panora/blob/HEAD/packages/api/src/@core/@core-services/environment/environment.service.ts
+notes: Key comes from the deployment files, not the code.

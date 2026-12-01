@@ -1,0 +1,11 @@
+id: clouds-against-humanity
+name: Clouds-Against-Humanity
+category: Self-hosted
+repo: https://github.com/ChiefGyk3D/Clouds-Against-Humanity
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/HEAD/labs/wordpress-at-scale/app/app.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: doublezero
+name: Double Zero
+category: Self-hosted
+repo: https://github.com/technomancy-dev/00
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/technomancy-dev/00/blob/HEAD/mix.exs
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

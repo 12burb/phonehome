@@ -1,0 +1,21 @@
+id: onionshare
+name: OnionShare
+category: Self-hosted
+repo: https://github.com/onionshare/onionshare
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - lldan5gahapx5k7iafb3s4ikijc4ni7gx5iywdflkba5y2ezyg6sjgyd.onion
+  sends: Desktop app fetches the latest version over Tor from the vendor onion service; the request path carries the OnionShare and Tor versions
+  frequency: daily (desktop app only)
+  optout:
+    config:
+    - 'use_autoupdate: false in settings.json'
+  sources: &id001
+  - https://github.com/onionshare/onionshare/blob/HEAD/desktop/onionshare/update_checker.py
+  - https://github.com/onionshare/onionshare/blob/HEAD/cli/onionshare_cli/settings.py
+sources: *id001
+notes: CLI has no update check.

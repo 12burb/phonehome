@@ -1,0 +1,11 @@
+id: webvideo2nas
+name: WebVideo2NAS
+category: Self-hosted
+repo: https://github.com/asdfghj1237890/WebVideo2NAS
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/asdfghj1237890/WebVideo2NAS/blob/HEAD/chrome-extension/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

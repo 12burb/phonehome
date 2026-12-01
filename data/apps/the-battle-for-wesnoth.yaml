@@ -1,0 +1,11 @@
+id: the-battle-for-wesnoth
+name: The Battle for Wesnoth
+category: Self-hosted
+repo: https://github.com/wesnoth/wesnoth
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/wesnoth/wesnoth/blob/HEAD/CMakeLists.txt
+notes: add-ons.wesnoth.org is contacted only when the user opens the add-on manager. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

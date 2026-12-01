@@ -1,0 +1,22 @@
+id: gowa
+name: gowa
+category: Communication
+repo: https://github.com/aldinokemal/go-whatsapp-web-multidevice
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - api.github.com
+  - github.com
+  block: false
+  sends: Downloads the web UI bundle from GitHub releases when not present (IP only)
+  frequency: at start when assets are missing
+  optout:
+    config:
+    - ship the UI assets in the image
+  sources:
+  - https://github.com/aldinokemal/go-whatsapp-web-multidevice/blob/HEAD/src/infrastructure/uiasset/github.go
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: cloudroom
+name: cloudroom
+category: Self-hosted
+repo: https://github.com/davidondrej/cloudroom
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/davidondrej/cloudroom/blob/HEAD/core/Cargo.toml
+notes: time-in-app sharing defaults on but only to the configured cloudroom relay. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: arcreel
+name: ArcReel
+category: Self-hosted
+repo: https://github.com/ArcReel/ArcReel
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ArcReel/ArcReel/blob/HEAD/server/app.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

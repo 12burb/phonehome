@@ -1,0 +1,11 @@
+id: openclaw-nerve
+name: openclaw-nerve
+category: Self-hosted
+repo: https://github.com/daggerhashimoto/openclaw-nerve
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/daggerhashimoto/openclaw-nerve/blob/HEAD/package.json
+notes: Release source lookups are the product's own update feature. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

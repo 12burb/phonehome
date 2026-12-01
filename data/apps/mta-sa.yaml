@@ -1,0 +1,21 @@
+id: mta-sa
+name: MTA:SA
+category: Gaming
+repo: https://github.com/multitheftauto/mtasa-blue
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - updatesa.multitheftauto.com
+  sends: Server 'HQ comms' poll with server version and status information
+  frequency: hourly (server-adjustable, min 5 min)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/multitheftauto/mtasa-blue/blob/HEAD/Server/mods/deathmatch/utils/CHqComms.h
+  - https://github.com/multitheftauto/mtasa-blue/blob/HEAD/Server/mods/deathmatch/Config.h
+notes: Dedicated server polls the vendor hourly. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: open-terminal
+name: Open Terminal
+category: Self-hosted
+repo: https://github.com/open-webui/open-terminal
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/open-webui/open-terminal/blob/HEAD/pyproject.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

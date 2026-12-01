@@ -1,0 +1,23 @@
+id: dietpi
+name: DietPi
+category: Operating system
+repo: https://github.com/MichaIng/DietPi
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: prompt
+  destinations:
+  - ssh.dietpi.com
+  sends: 'Survey upload over SSH: hardware model, installed software, locale and benchmark data'
+  frequency: daily cron once opted in
+  optout:
+    config:
+    - SURVEY_OPTED_IN=0 in dietpi.txt
+    cli:
+    - dietpi-survey
+  sources:
+  - https://github.com/MichaIng/DietPi/blob/HEAD/dietpi/dietpi-survey
+  - https://github.com/MichaIng/DietPi/blob/HEAD/dietpi.txt
+notes: Survey defaults to 'ask' (SURVEY_OPTED_IN=-1). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

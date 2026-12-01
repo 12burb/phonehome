@@ -1,0 +1,11 @@
+id: open-agent-connector
+name: open-agent-connector
+category: Self-hosted
+repo: https://github.com/Anil-matcha/open-agent-connector
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Anil-matcha/open-agent-connector/blob/HEAD/server/main.py
+notes: Segment is a connector. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

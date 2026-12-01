@@ -1,0 +1,11 @@
+id: terarouter
+name: Tera Router
+category: Self-hosted
+repo: https://github.com/montara-project/tera-router
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/montara-project/tera-router/blob/HEAD/package.json
+notes: Umami script is in the main-web marketing app only. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

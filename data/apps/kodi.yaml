@@ -1,0 +1,22 @@
+id: kodi
+name: Kodi
+category: Media
+repo: https://github.com/xbmc/xbmc
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - mirrors.kodi.tv
+  sends: Fetches the official add-on repository index to check and auto-install add-on updates (IP only)
+  frequency: at start and periodically
+  optout:
+    ui:
+    - 'Settings > System > Add-ons > Updates: Never check for updates'
+  sources:
+  - https://github.com/xbmc/xbmc/blob/HEAD/addons/repository.xbmc.org/addon.xml
+  - https://github.com/xbmc/xbmc/blob/HEAD/xbmc/addons/RepositoryUpdater.cpp
+  - https://github.com/xbmc/xbmc/blob/HEAD/system/settings/settings.xml
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

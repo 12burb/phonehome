@@ -1,0 +1,10 @@
+id: simstudio
+name: SimStudio AI
+category: Self-hosted
+repo: https://github.com/simstudioai/sim
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/simstudioai/sim/blob/HEAD/package.json
+notes: PostHog only with an operator NEXT_PUBLIC_POSTHOG_KEY; GA consent script applies to the hosted edition. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: musikcube
+name: musikcube
+category: Media
+repo: https://github.com/clangen/musikcube
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - musikcube.com
+  sends: GET /version (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/clangen/musikcube/blob/HEAD/src/musikcube/app/util/UpdateCheck.cpp
+  - https://github.com/clangen/musikcube/blob/HEAD/src/musikcube/app/layout/MainLayout.cpp
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

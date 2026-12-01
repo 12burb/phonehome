@@ -1,0 +1,25 @@
+id: wondarr
+name: Wondarr
+category: Media
+repo: https://github.com/wulfftech/wondarr
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (release list, 30 entries)
+  frequency: every 12 h (2 min after start)
+  optout:
+    ui:
+    - Settings > General > Update checks
+    config:
+    - update.check_enabled=false
+  sources:
+  - https://github.com/wulfftech/wondarr/blob/HEAD/src/Wondarr.Core/Updates/UpdateCheckService.cs
+  - https://github.com/wulfftech/wondarr/blob/HEAD/src/Wondarr.Core/Jobs/ScheduledTaskCatalog.cs
+  - https://github.com/wulfftech/wondarr/blob/HEAD/src/Wondarr.Core/Updates/UpdateOptions.cs
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

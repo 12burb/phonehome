@@ -1,0 +1,21 @@
+id: faraday
+name: Faraday
+category: Self-hosted
+repo: https://github.com/infobyte/faraday
+images: []
+verified: '2026-12-01'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o440166.ingest.sentry.io
+  sends: Browser-side Sentry error reports from the bundled web UI (vendor DSN baked into the built JavaScript); a GA key is embedded as well
+  frequency: on errors
+  optout:
+    config:
+    - none found (built frontend)
+  sources:
+  - https://github.com/infobyte/faraday/blob/HEAD/faraday/server/www/static/js/main.ec6783b6.js
+sources:
+- https://github.com/infobyte/faraday/blob/HEAD/faraday/server/www/static/js/main.ec6783b6.js
+notes: Server-side Python has no telemetry; frontend is shipped pre-built.

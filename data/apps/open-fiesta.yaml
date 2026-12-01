@@ -1,0 +1,12 @@
+id: open-fiesta
+name: Open Fiesta
+category: Self-hosted
+repo: https://github.com/jaainil/open-fiesta
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/jaainil/open-fiesta/blob/HEAD/package.json
+notes: '@vercel/analytics only reports when hosted on Vercel; GitHub stars route is server-side on demand. No telemetry or
+  update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.'

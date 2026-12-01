@@ -1,0 +1,24 @@
+id: dcm
+name: DCM
+category: Self-hosted
+repo: https://github.com/ajnart/dcm
+images: []
+verified: '2026-12-01'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - hog.ajnart.dev
+  sends: PostHog events via the vendor's proxy; key is injected at build time in official releases
+  frequency: per event
+  optout:
+    env:
+    - SELF_HOST_NO_TELEMETRY=1
+    - DO_NOT_TRACK=1
+  sources:
+  - https://github.com/ajnart/dcm/blob/HEAD/internal/telemetry/telemetry.go
+  - https://github.com/ajnart/dcm/blob/HEAD/.goreleaser.yaml
+sources:
+- https://github.com/ajnart/dcm/blob/HEAD/.goreleaser.yaml
+- https://github.com/ajnart/dcm/blob/HEAD/internal/telemetry/telemetry.go
+notes: Source builds without the ldflag send nothing.

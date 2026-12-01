@@ -1,0 +1,22 @@
+id: struxa
+name: Struxa
+category: Gaming
+repo: https://github.com/struxadotcloud/struxa
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (Wings release)
+  frequency: when an admin opens node setup/onboarding pages
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/struxadotcloud/struxa/blob/HEAD/packages/api/src/routers/nodes.ts
+  - https://github.com/struxadotcloud/struxa/blob/HEAD/packages/api/src/routers/onboarding.ts
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

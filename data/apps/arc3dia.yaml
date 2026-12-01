@@ -1,0 +1,11 @@
+id: arc3dia
+name: Arc3dia
+category: Self-hosted
+repo: https://github.com/wanjohiryan/Arc3dia
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/wanjohiryan/Arc3dia/blob/HEAD/go.mod
+notes: GitHub API call is in the Dockerfile build. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

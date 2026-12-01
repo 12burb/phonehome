@@ -1,0 +1,11 @@
+id: codync
+name: Codync
+category: Self-hosted
+repo: https://github.com/leepokai/Codync
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/leepokai/Codync/blob/HEAD/host/Cargo.toml
+notes: PostHog key is in the desktop/mobile clients, not the server. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

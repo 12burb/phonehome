@@ -1,0 +1,11 @@
+id: dnote
+name: Dnote
+category: Self-hosted
+repo: https://github.com/dnote/dnote
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/dnote/dnote/blob/HEAD/go.mod
+notes: Update check lives in the CLI, not the server. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

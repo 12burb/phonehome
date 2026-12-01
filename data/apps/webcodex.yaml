@@ -1,0 +1,11 @@
+id: webcodex
+name: webcodex
+category: Self-hosted
+repo: https://github.com/yyjeqhc/webcodex
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/yyjeqhc/webcodex/blob/HEAD/Cargo.toml
+notes: Desktop app update check only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
+  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

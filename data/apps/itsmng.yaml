@@ -1,0 +1,22 @@
+id: itsmng
+name: ITSM-NG
+category: IT management
+repo: https://github.com/itsmng/itsm-ng
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - telemetry.glpi-project.org
+  sends: 'GLPI-style telemetry: versions, plugin list, user/computer counts (inherited from GLPI)'
+  frequency: monthly cron task, disabled by default
+  optout:
+    ui:
+    - Setup > Automatic actions > telemetry (keep disabled)
+  sources:
+  - https://github.com/itsmng/itsm-ng/blob/HEAD/inc/telemetry.class.php
+  - https://github.com/itsmng/itsm-ng/blob/HEAD/install/update_91_92.php
+  - https://github.com/itsmng/itsm-ng/blob/HEAD/inc/based_config.php
+notes: Telemetry cron task is created disabled. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: artifact-keeper
+name: artifact-keeper
+category: Self-hosted
+repo: https://github.com/artifact-keeper/artifact-keeper
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/artifact-keeper/artifact-keeper/blob/HEAD/Cargo.toml
+notes: GitHub API calls are in a red-team Dockerfile. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

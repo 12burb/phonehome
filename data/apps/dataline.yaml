@@ -1,0 +1,25 @@
+id: dataline
+name: Dataline
+category: Self-hosted
+repo: https://github.com/ramiawar/dataline
+images: []
+verified: '2026-12-01'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.i.posthog.com
+  sends: PostHog events (user_logged_in, connection_created, query events) with a vendor project key; skipped in development mode
+  frequency: per event
+  optout:
+    ui:
+    - Settings > disable analytics (analytics_enabled)
+  sources:
+  - https://github.com/ramiawar/dataline/blob/HEAD/backend/dataline/utils/posthog.py
+  - https://github.com/ramiawar/dataline/blob/HEAD/backend/dataline/api/connection/router.py
+  - https://github.com/ramiawar/dataline/blob/HEAD/backend/dataline/models/user/model.py
+sources:
+- https://github.com/ramiawar/dataline/blob/HEAD/backend/dataline/api/connection/router.py
+- https://github.com/ramiawar/dataline/blob/HEAD/backend/dataline/models/user/model.py
+- https://github.com/ramiawar/dataline/blob/HEAD/backend/dataline/utils/posthog.py
+notes: analytics_enabled defaults to true for the local user.

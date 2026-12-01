@@ -1,0 +1,25 @@
+id: komiser
+name: Komiser
+category: Self-hosted
+repo: https://github.com/tailwarden/komiser
+images: []
+verified: '2026-12-01'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o1267000.ingest.sentry.io
+  sends: Sentry error reports with a vendor DSN from the server; the dashboard build also embeds a Sentry DSN and GA id
+  frequency: on errors
+  optout:
+    cli:
+    - komiser start --telemetry=false
+  sources:
+  - https://github.com/tailwarden/komiser/blob/HEAD/utils/analytics.go
+  - https://github.com/tailwarden/komiser/blob/HEAD/cmd/start.go
+  - https://github.com/tailwarden/komiser/blob/HEAD/dashboard/environments/environment-production.ts
+sources:
+- https://github.com/tailwarden/komiser/blob/HEAD/cmd/start.go
+- https://github.com/tailwarden/komiser/blob/HEAD/dashboard/environments/environment-production.ts
+- https://github.com/tailwarden/komiser/blob/HEAD/utils/analytics.go
+notes: Segment events are only sent when SEGMENT_WRITE_KEY is set by the operator.

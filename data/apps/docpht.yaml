@@ -1,0 +1,21 @@
+id: docpht
+name: DocPHT
+category: Documentation
+repo: https://github.com/docpht/docpht
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - docpht.com
+  sends: Latest-version request with a baked-in vendor token (IP only)
+  frequency: on admin page loads
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/docpht/docpht/blob/HEAD/src/core/NewAppVersion.php
+  - https://github.com/docpht/docpht/blob/HEAD/src/controller/AdminController.php
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

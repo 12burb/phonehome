@@ -1,0 +1,11 @@
+id: freehire
+name: freehire
+category: Self-hosted
+repo: https://github.com/strelov1/freehire
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/strelov1/freehire/blob/HEAD/go.mod
+notes: Web client has a GA id and PostHog hooks; initialisation path not resolved. No telemetry or update check found. Verified
+  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

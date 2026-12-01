@@ -1,0 +1,32 @@
+id: sandboxd
+name: sandboxd
+category: Development
+repo: https://github.com/tastyeffectco/sandboxd
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: Daily PostHog report with a locally generated id, build and settings (no hostnames/IPs/paths per the source comment)
+  frequency: every 24 h
+  optout:
+    env:
+    - SANDBOXD_TELEMETRY=off
+  sources:
+  - https://github.com/tastyeffectco/sandboxd/blob/HEAD/control-plane/internal/telemetry/telemetry.go
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP only)
+  frequency: periodic
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/tastyeffectco/sandboxd/blob/HEAD/control-plane/internal/telemetry/update.go
+notes: Also checks GitHub releases for updates. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

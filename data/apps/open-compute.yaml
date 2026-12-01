@@ -1,0 +1,11 @@
+id: open-compute
+name: open-compute
+category: Self-hosted
+repo: https://github.com/elliothux/open-compute
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/elliothux/open-compute/blob/HEAD/Cargo.toml
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

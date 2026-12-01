@@ -1,0 +1,19 @@
+id: aisoc
+name: AiSOC
+category: Security
+repo: https://github.com/beenuar/AiSOC
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'off'
+  destinations:
+  - telemetry.tryaisoc.com
+  sends: Run counts and verdict-band aggregates
+  frequency: when enabled
+  optout:
+    config:
+    - AISOC_TELEMETRY unset (default)
+  sources:
+  - https://github.com/beenuar/AiSOC/blob/HEAD/packages/aisoc-lite/src/telemetry.ts
+notes: Telemetry is opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

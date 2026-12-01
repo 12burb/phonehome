@@ -1,0 +1,11 @@
+id: ph7-social-dating-cms
+name: pH7-Social-Dating-CMS
+category: Self-hosted
+repo: https://github.com/pH7Software/pH7-Social-Dating-CMS
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/HEAD/index.php
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

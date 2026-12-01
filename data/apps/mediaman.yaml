@@ -1,0 +1,11 @@
+id: mediaman
+name: MediaMan
+category: Self-hosted
+repo: https://github.com/MJWaters1985/MediaMan
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/MJWaters1985/MediaMan/blob/HEAD/app/main.py
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

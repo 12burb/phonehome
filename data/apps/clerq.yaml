@@ -1,0 +1,21 @@
+id: clerq
+name: Clerq
+category: Business
+repo: https://github.com/punterdigital/clerq
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - ghcr.io
+  sends: Lists image tags on GitHub Container Registry (IP only); owner/admin sessions only
+  frequency: every 6 h
+  optout:
+    ui:
+    - Settings > System > Update checks
+  sources:
+  - https://github.com/punterdigital/clerq/blob/HEAD/server/updates.ts
+  - https://github.com/punterdigital/clerq/blob/HEAD/app/(app)/settings/system-admin-form.tsx
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

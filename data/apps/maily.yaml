@@ -1,0 +1,23 @@
+id: maily
+name: Maily
+category: Self-hosted
+repo: https://github.com/stormsia/maily
+images: []
+verified: '2026-12-01'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog usage events with a vendor project token
+  frequency: per event
+  optout:
+    env:
+    - MAILY_TELEMETRY_ENABLED=false
+  sources:
+  - https://github.com/stormsia/maily/blob/HEAD/src/maily/settings.py
+  - https://github.com/stormsia/maily/blob/HEAD/src/maily/telemetry/posthog.py
+sources:
+- https://github.com/stormsia/maily/blob/HEAD/src/maily/settings.py
+- https://github.com/stormsia/maily/blob/HEAD/src/maily/telemetry/posthog.py
+notes: Telemetry is opt-out.

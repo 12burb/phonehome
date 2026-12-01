@@ -1,0 +1,24 @@
+id: hivemq-ce
+name: HiveMQ Community Edition
+category: IoT
+repo: https://github.com/hivemq/hivemq-community-edition
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - analytics.hivemq.com
+  sends: 'Anonymous usage statistics: broker id, HiveMQ version, uptime, connected clients, extension counts, listener counts,
+    queue/keepalive/expiry settings, JVM and OS details'
+  frequency: every 24 h
+  optout:
+    config:
+    - <anonymous-usage-statistics><enabled>false</enabled></anonymous-usage-statistics> in config.xml
+  sources:
+  - https://github.com/hivemq/hivemq-community-edition/blob/HEAD/src/main/java/com/hivemq/statistics/UsageStatistics.java
+  - https://github.com/hivemq/hivemq-community-edition/blob/HEAD/src/main/java/com/hivemq/statistics/UsageStatisticsSenderImpl.java
+  - https://github.com/hivemq/hivemq-community-edition/blob/HEAD/src/main/java/com/hivemq/statistics/entity/Statistic.java
+  - https://github.com/hivemq/hivemq-community-edition/blob/HEAD/src/main/resources/config.xml
+notes: Shipped config.xml enables anonymous usage statistics. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.
