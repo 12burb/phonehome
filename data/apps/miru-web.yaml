@@ -1,0 +1,22 @@
+id: miru-web
+name: miru-web
+category: Business
+repo: https://github.com/saeloun/miru-web
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.googletagmanager.com
+  sends: Google Analytics (react-ga4) with a vendor measurement id
+  frequency: per page view
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/saeloun/miru-web/blob/HEAD/app/javascript/src/constants/index.tsx
+  - https://github.com/saeloun/miru-web/blob/HEAD/app/javascript/src/utils/googleAnalytics.ts
+  block: false
+notes: Browser-side GA. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

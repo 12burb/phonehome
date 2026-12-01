@@ -1,0 +1,21 @@
+id: siglens
+name: siglens
+category: Logging
+repo: https://github.com/siglens/siglens
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.googletagmanager.com
+  sends: Google Analytics tag in the bundled UI pages with a vendor id
+  frequency: per page view
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/siglens/siglens/blob/HEAD/static/alert.html
+  block: false
+notes: Install scripts also post a Segment event. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: helpdesk
+name: helpdesk
+category: Self-hosted
+repo: https://github.com/frappe/helpdesk
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/frappe/helpdesk/blob/HEAD/package.json
+notes: Telemetry module is operator/site-config keyed. No telemetry or update check found. Verified 2026-11-30 by a local
+  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

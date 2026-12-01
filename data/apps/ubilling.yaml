@@ -1,0 +1,21 @@
+id: ubilling
+name: Ubilling
+category: Business
+repo: https://github.com/nightflyza/Ubilling
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - ubilling.net.ua
+  - snaps.ubilling.net.ua
+  sends: GET RELEASE file (IP only)
+  frequency: when the updates page is opened
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/nightflyza/Ubilling/blob/HEAD/api/libs/api.updates.php
+notes: ISP billing. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

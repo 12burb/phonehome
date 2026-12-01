@@ -183,3 +183,6 @@ Default-on: Primo (PostHog server+client), zpan (12h PostHog instance telemetry)
 
 ## New60 (service topics tail, 100 -> 6733)
 Default-on: Infrahub (telemetry.opsmill.cloud, INFRAHUB_TELEMETRY_OPTOUT), Agent Pilot (PostHog EU), Yona (GA4 tag, send.yona.usage). Update checks: tock (weekly), Clippi (daily), CrossMacro, AWTRIX-NG web UI. ~90 clean. cands2 topic list exhausted.
+
+## New61 (new GitHub topics, 88 -> 6814)
+Default-on: Graylog (telemetry.graylog.cloud, telemetry_enabled true), werf CLI (telemetry.werf.io, WERF_TELEMETRY=0), SigLens/Miru/reel-sync GA tags, habitus and telsavideo Sentry DSNs. Update checks: enola (12h), TagStudio, Parson, Ubilling. ~75 clean.

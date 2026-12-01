@@ -1,0 +1,11 @@
+id: locallens
+name: LocalLens
+category: Self-hosted
+repo: https://github.com/ashesbloom/LocalLens
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/ashesbloom/LocalLens/blob/HEAD/backend/main.py
+notes: Update link only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a
+  sweep of hard-coded external URLs; source reading, not a network capture.

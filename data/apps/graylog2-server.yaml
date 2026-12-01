@@ -1,0 +1,23 @@
+id: graylog2-server
+name: graylog2-server
+category: Logging
+repo: https://github.com/Graylog2/graylog2-server
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.graylog.cloud
+  sends: Usage telemetry to PostHog-style endpoint with a vendor API key; telemetry_enabled defaults true
+  frequency: periodic
+  optout:
+    config:
+    - telemetry_enabled = false in graylog.conf
+    ui:
+    - System > Telemetry opt-out
+  sources:
+  - https://github.com/Graylog2/graylog2-server/blob/HEAD/graylog2-server/src/main/java/org/graylog2/configuration/TelemetryConfiguration.java
+  - https://github.com/Graylog2/graylog2-server/blob/HEAD/graylog2-server/src/main/java/org/graylog2/telemetry/client/TelemetryClient.java
+notes: On by default. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

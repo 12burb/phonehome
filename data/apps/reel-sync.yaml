@@ -1,0 +1,21 @@
+id: reel-sync
+name: reel-sync
+category: Media
+repo: https://github.com/kev1nweng/reel-sync
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.googletagmanager.com
+  sends: Google Analytics tag in index.html
+  frequency: per page view
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/kev1nweng/reel-sync/blob/HEAD/index.html
+  block: false
+notes: Static web app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

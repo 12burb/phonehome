@@ -1,0 +1,21 @@
+id: enola
+name: enola
+category: DevOps
+repo: https://github.com/enola-labs/enola
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: GET release manifest version.json (IP only)
+  frequency: every 12 h
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/enola-labs/enola/blob/HEAD/internal/updatecheck/updatecheck.go
+notes: Release manifest from GitHub; env switch disables checks. Verified 2026-11-30 by a local grep of a shallow clone plus
+  a sweep of hard-coded external URLs; source reading, not a network capture.
