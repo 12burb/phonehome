@@ -1,0 +1,11 @@
+id: lancache-prefill
+name: LANCache-Prefill
+category: Self-hosted
+repo: https://github.com/tpill90/steam-lancache-prefill
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/tpill90/steam-lancache-prefill/blob/HEAD/Dockerfile
+notes: CLI update checker runs on the user's machine, not the server. No telemetry or update check found. Verified 2026-11-30
+  by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

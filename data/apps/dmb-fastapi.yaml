@@ -1,0 +1,21 @@
+id: dmb-fastapi
+name: dmb-fastapi
+category: Media
+repo: https://github.com/I-am-PUID-0/DMB
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (component auto-update)
+  frequency: every 24 hours (configurable auto-update)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/I-am-PUID-0/DMB/blob/HEAD/utils/auto_update.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

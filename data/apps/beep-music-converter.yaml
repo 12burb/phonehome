@@ -1,0 +1,11 @@
+id: beep-music-converter
+name: beep_music_converter
+category: Self-hosted
+repo: https://github.com/SpaceinvaderOne/Beep-Music-Converter
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/SpaceinvaderOne/Beep-Music-Converter/blob/HEAD/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

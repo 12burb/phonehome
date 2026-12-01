@@ -1,0 +1,11 @@
+id: openvpn-aio-client-torless
+name: OpenVPN-AIO-Client-Torless
+category: Self-hosted
+repo: https://github.com/testdasi/openvpn-client-aio
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/testdasi/openvpn-client-aio/blob/HEAD/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

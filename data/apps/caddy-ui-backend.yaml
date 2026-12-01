@@ -1,0 +1,21 @@
+id: caddy-ui-backend
+name: caddy-ui-backend
+category: Networking
+repo: https://github.com/zackwag/caddy-ui
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  sends: Fetches a versions.json manifest from the vendor's GitHub branch (IP only)
+  frequency: hourly
+  optout:
+    env:
+    - CADDY_UI_UPDATE_CHECK=false
+  block: false
+  sources:
+  - https://github.com/zackwag/caddy-ui/blob/HEAD/src/backend/src/updateCheck.js
+notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.'

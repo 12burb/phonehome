@@ -1,0 +1,11 @@
+id: hrconvert2
+name: HRConvert2
+category: Self-hosted
+repo: https://github.com/zelon88/HRConvert2
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/zelon88/HRConvert2/blob/HEAD/Documentation/Build/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

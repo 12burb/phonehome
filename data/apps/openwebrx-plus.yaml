@@ -1,0 +1,12 @@
+id: openwebrx-plus
+name: OpenWebRX-Plus
+category: Self-hosted
+repo: https://github.com/luarvique/openwebrx
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/luarvique/openwebrx/blob/HEAD/setup.py
+notes: Spot reporting to PSKReporter/WSPRnet/SondeHub is an opt-in radio feature, not vendor telemetry. No telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

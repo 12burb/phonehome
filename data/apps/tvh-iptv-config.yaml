@@ -1,0 +1,11 @@
+id: tvh-iptv-config
+name: tvh-iptv-config
+category: Self-hosted
+repo: https://github.com/Josh5/TVH-IPTV-Config
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Josh5/TVH-IPTV-Config/blob/HEAD/frontend/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

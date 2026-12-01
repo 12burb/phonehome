@@ -15,7 +15,7 @@ calls:
   optout:
     ui: Settings > System > Analytics
   sources:
-  - https://www.home-assistant.io/integrations/analytics/
+  - https://github.com/home-assistant/core/blob/HEAD/homeassistant/components/analytics/const.py
 notes: Opt-in during onboarding. Version and alert checks still contact version.home-assistant.io and alerts.home-assistant.io
   unless those integrations are removed from default_config.
 verified: '2026-11-14'

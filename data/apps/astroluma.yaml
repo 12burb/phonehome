@@ -1,0 +1,11 @@
+id: astroluma
+name: Astroluma
+category: Self-hosted
+repo: https://github.com/Sanjeet990/Astroluma
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Sanjeet990/Astroluma/blob/HEAD/package.json
+notes: GitHub API calls implement the GitHub widget. No telemetry or update check found. Verified 2026-11-30 by a local grep
+  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

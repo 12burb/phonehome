@@ -1,0 +1,22 @@
+id: dumb
+name: DUMB
+category: Media
+repo: https://github.com/I-am-PUID-0/DUMB
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (latest commit per component)
+  frequency: periodic (configurable)
+  optout:
+    config:
+    - 'update_check_enabled: false'
+  sources:
+  - https://github.com/I-am-PUID-0/DUMB/blob/HEAD/utils/versions.py
+  - https://github.com/I-am-PUID-0/DUMB/blob/HEAD/api/api_state.py
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

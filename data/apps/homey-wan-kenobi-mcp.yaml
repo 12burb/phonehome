@@ -1,0 +1,11 @@
+id: homey-wan-kenobi-mcp
+name: Homey-Wan-Kenobi-MCP
+category: Self-hosted
+repo: https://github.com/Ringosystems/Homey-Wan-Kenobi-MCP
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Ringosystems/Homey-Wan-Kenobi-MCP/blob/HEAD/package.json
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

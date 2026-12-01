@@ -1,0 +1,20 @@
+id: questarr
+name: Questarr
+category: Media
+repo: https://github.com/Doezer/Questarr
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'off'
+  destinations: []
+  sends: Error reports, only after the user enables automatic telemetry (telemetryEnabled defaults to false)
+  frequency: on error when enabled
+  optout:
+    ui:
+    - Settings > automatic error telemetry off (default)
+  sources:
+  - https://github.com/Doezer/Questarr/blob/HEAD/server/error-telemetry.ts
+  - https://github.com/Doezer/Questarr/blob/HEAD/shared/schema.ts
+notes: Opt-in. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

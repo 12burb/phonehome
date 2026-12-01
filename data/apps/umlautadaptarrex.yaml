@@ -1,0 +1,12 @@
+id: umlautadaptarrex
+name: UmlautAdaptarrEX
+category: Self-hosted
+repo: https://github.com/xpsony/UmlautAdaptarrEX
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/xpsony/UmlautAdaptarrEX/blob/HEAD/package.json
+notes: Vendored Proxmox community scripts carry their own telemetry helper; the app does not call it. No telemetry or update
+  check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
+  not a network capture.

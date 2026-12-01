@@ -1,0 +1,22 @@
+id: hyperion
+name: Hyperion
+category: Home Automation
+repo: https://github.com/hyperion-project/hyperion.ng
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only) (releases list)
+  frequency: web UI load (browser)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/hyperion-project/hyperion.ng/blob/HEAD/assets/webconfig/js/hyperion.js
+  - https://github.com/hyperion-project/hyperion.ng/blob/HEAD/assets/webconfig/js/ui_utils.js
+notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

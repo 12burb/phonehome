@@ -1,0 +1,11 @@
+id: plex-discord-role-management
+name: plex_discord_role_management
+category: Self-hosted
+repo: https://github.com/CyaOnDaNet/plex_discord_role_management
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/CyaOnDaNet/plex_discord_role_management/blob/HEAD/index.js
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

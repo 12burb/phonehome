@@ -1,0 +1,11 @@
+id: adguardhome-lancache-dns
+name: adguardhome-lancache-dns
+category: Self-hosted
+repo: https://github.com/sq4ind/adguardhome-lancache-dns
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/sq4ind/adguardhome-lancache-dns/blob/HEAD/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

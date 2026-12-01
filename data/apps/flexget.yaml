@@ -1,0 +1,11 @@
+id: flexget
+name: flexget
+category: Self-hosted
+repo: https://github.com/Flexget/Flexget
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Flexget/Flexget/blob/HEAD/pyproject.toml
+notes: GitHub lookup is for the autodl tracker list (feature). No telemetry or update check found. Verified 2026-11-30 by
+  a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: develancacheui-frontend
+name: develancacheui_frontend
+category: Self-hosted
+repo: https://github.com/devedse/DeveLanCacheUI_Frontend
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/devedse/DeveLanCacheUI_Frontend/blob/HEAD/DeveLanCacheUI_Frontend/Dockerfile
+notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

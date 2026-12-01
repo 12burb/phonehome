@@ -1,11 +1,11 @@
 id: bitcoin-knots
 name: Bitcoin Knots
 category: Self-hosted
-repo: https://github.com/bitcoinknots/bitcoin.git
+repo: https://github.com/bitcoinknots/bitcoin
 images: []
 verified: '2026-11-30'
 calls: []
 sources:
-- https://github.com/bitcoinknots/bitcoin.git/blob/HEAD/CMakeLists.txt
+- https://github.com/bitcoinknots/bitcoin/blob/HEAD/CMakeLists.txt
 notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
   external URLs; source reading, not a network capture.
