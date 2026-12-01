@@ -1,0 +1,21 @@
+id: uptimepage
+name: uptimepage
+category: Monitoring
+repo: https://github.com/uptimepage/uptimepage
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - analytics.uptimepage.dev
+  block: true
+  sends: Umami analytics from every visitor's browser
+  frequency: per page view
+  optout:
+    config:
+    - remove the Umami snippet
+  sources:
+  - https://github.com/uptimepage/uptimepage/blob/HEAD/assets/js/_source.js
+notes: Status page generator. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,11 @@
+id: pgxcli
+name: pgxcli
+category: Self-hosted
+repo: https://github.com/Balaji01-4D/pgxcli
+images: []
+verified: '2026-11-30'
+calls: []
+sources:
+- https://github.com/Balaji01-4D/pgxcli/blob/HEAD/go.mod
+notes: Docs only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

@@ -8,4 +8,4 @@ calls: []
 notes: Tauri updater present but no update endpoint located in source; vendor links
   only.
 sources:
-- https://github.com/mountain-loop/yaak/blob/HEAD/src-tauri/tauri.conf.json
+- https://github.com/mountain-loop/yaak/blob/HEAD/crates-tauri/yaak-app-client/tauri.conf.json

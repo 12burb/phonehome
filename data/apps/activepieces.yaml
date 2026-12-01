@@ -19,5 +19,9 @@ calls:
     - Platform Admin > Account > Configurations > product analytics (after first start)
   sources:
   - https://www.activepieces.com/docs/install/configuration/environment-variables
+  - https://github.com/activepieces/activepieces/blob/HEAD/packages/server/api/src/app/helper/telemetry.utils.ts
 verified: '2026-11-14'
-notes: Docs (2026-11) state AP_TELEMETRY_ENABLED is only the starting value; each platform's setting is created from it on first read.
+notes: Docs (2026-11) state AP_TELEMETRY_ENABLED is only the starting value; each
+  platform's setting is created from it on first read.
+sources:
+- https://github.com/activepieces/activepieces/blob/HEAD/packages/server/api/src/app/helper/telemetry.utils.ts

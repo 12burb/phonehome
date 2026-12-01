@@ -1,0 +1,21 @@
+id: screentranslate
+name: screenTranslate
+category: Productivity
+repo: https://github.com/hcmhcs/screenTranslate
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - objectstorage.ap-chuncheon-1.oraclecloud.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/hcmhcs/screenTranslate/blob/HEAD/ScreenTranslate/Info.plist
+notes: Screen translator (macOS); appcast on Oracle object storage. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: tunnelite
+name: tunnelite
+category: Networking
+repo: https://github.com/cristipufu/tunnelite
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - plausible.io
+  block: false
+  sends: Plausible page views from the server's landing page (data-domain tunnelite.com)
+  frequency: per page view
+  optout:
+    config:
+    - remove the script from wwwroot/index.html
+  sources:
+  - https://github.com/cristipufu/tunnelite/blob/HEAD/src/Tunnelite.Server/wwwroot/index.html
+notes: Tunnel server; vendor analytics in the bundled landing page. Verified 2026-11-30 by a local grep of a shallow clone
+  plus a sweep of hard-coded external URLs; source reading, not a network capture.

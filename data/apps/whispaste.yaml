@@ -1,0 +1,20 @@
+id: whispaste
+name: whispaste
+category: Productivity
+repo: https://github.com/whispaste/whispaste
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4511065943441408.ingest.de.sentry.io
+  sends: Crash/error reports via a hard-coded Sentry DSN (Flutter)
+  frequency: on errors
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/whispaste/whispaste/blob/HEAD/lib/core/logging/app_monitoring.dart
+notes: Dictation app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

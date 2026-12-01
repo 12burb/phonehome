@@ -1,0 +1,21 @@
+id: velesdb
+name: VelesDB
+category: Database
+repo: https://github.com/cyberlife-coder/VelesDB
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP, version); periodic heartbeat re-check
+  frequency: at start, then periodic
+  optout:
+    env:
+    - VELESDB_NO_UPDATE_CHECK=1
+  sources:
+  - https://github.com/cyberlife-coder/VelesDB/blob/HEAD/crates/velesdb-core/src/update_check/check.rs
+notes: Vector database. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

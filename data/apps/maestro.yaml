@@ -1,11 +1,65 @@
 id: maestro
 name: Maestro
 category: Self-hosted
-repo: https://github.com/pedramamini/Maestro
+repo: https://github.com/RunMaestro/Maestro
 images: []
-verified: '2026-11-30'
-calls: []
+verified: '2026-12-01'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - runmaestro.ai
+  block: false
+  sends: 'Install check-in: persistent anonymous install UUID, app version, platform,
+    theme (alongside the update check)'
+  frequency: at start
+  optout:
+    ui:
+    - Settings > opt out of anonymous usage check-in
+  sources:
+  - https://github.com/RunMaestro/Maestro/blob/HEAD/src/main/checkin.ts
+- type: telemetry
+  default: 'off'
+  destinations:
+  - runmaestro.ai
+  block: false
+  sends: Cue automation stats batches (Encore feature, shares the stats opt-out)
+  frequency: periodic flush
+  optout:
+    env:
+    - MAESTRO_DISABLE_CUE_TELEMETRY=1
+  sources:
+  - https://github.com/RunMaestro/Maestro/blob/HEAD/src/main/cue/cue-telemetry.ts
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/RunMaestro/Maestro/blob/HEAD/src/main/auto-updater.ts
+  - https://github.com/RunMaestro/Maestro/blob/HEAD/package.json
+- type: crash_report
+  default: 'on'
+  destinations:
+  - sentry.io
+  block: false
+  sends: Crash reports via a Sentry DSN injected into release builds (MAESTRO_SENTRY_DSN
+    secret); source builds carry none
+  frequency: on errors
+  optout:
+    env:
+    - MAESTRO_SENTRY_DSN=
+  sources:
+  - https://github.com/RunMaestro/Maestro/blob/HEAD/src/main/index.ts
+  - https://github.com/RunMaestro/Maestro/blob/HEAD/.github/workflows/release.yml
 sources:
-- https://github.com/pedramamini/Maestro/blob/HEAD/build.gradle
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/RunMaestro/Maestro/blob/HEAD/src/main/checkin.ts
+- https://github.com/RunMaestro/Maestro/blob/HEAD/src/main/auto-updater.ts
+notes: 'Maestro (agent orchestration desktop app; repo moved from pedramamini/Maestro
+  to RunMaestro/Maestro). Re-verified from a shallow clone: check-in POST with a persistent
+  UUID, cue stats, electron-updater and build-time Sentry.'

@@ -1,0 +1,22 @@
+id: quickwords
+name: quickwords
+category: Utilities
+repo: https://github.com/quickwords/quickwords
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP only)
+  frequency: at start (autoUpdate pref)
+  optout:
+    ui:
+    - Preferences > Auto update
+  sources:
+  - https://github.com/quickwords/quickwords/blob/HEAD/src/main/modules/PreferencesManager.js
+  - https://github.com/quickwords/quickwords/blob/HEAD/src/main/index.js
+notes: Text expander (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

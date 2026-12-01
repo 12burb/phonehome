@@ -1,0 +1,22 @@
+id: ytunnel
+name: ytunnel
+category: Networking
+repo: https://github.com/yetidevworks/ytunnel
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release (IP only)
+  frequency: periodic hint (cached)
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/yetidevworks/ytunnel/blob/HEAD/src/update.rs
+  - https://github.com/yetidevworks/ytunnel/blob/HEAD/src/main.rs
+notes: Tunnel CLI; update hint after commands. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
+  external URLs; source reading, not a network capture.

@@ -1,0 +1,22 @@
+id: terraphim-ai
+name: terraphim-ai
+category: AI
+repo: https://github.com/terraphim/terraphim-ai
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET latest release from the GitHub API (IP only)
+  frequency: periodic (auto_update_check_interval)
+  optout:
+    config:
+    - auto_update_enabled false
+  sources:
+  - https://github.com/terraphim/terraphim-ai/blob/HEAD/crates/terraphim_update/src/config.rs
+  - https://github.com/terraphim/terraphim-ai/blob/HEAD/crates/terraphim_agent/src/repl/handler.rs
+notes: AI assistant. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

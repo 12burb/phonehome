@@ -1,0 +1,21 @@
+id: servus
+name: servus
+category: Social
+repo: https://github.com/ibz/servus
+images: []
+verified: '2026-11-30'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Downloads the themes bundle from GitHub releases
+  frequency: at start when themes are missing
+  optout:
+    config:
+    - provide themes locally
+  sources:
+  - https://github.com/ibz/servus/blob/HEAD/src/main.rs
+notes: Nostr-based site server. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
+  URLs; source reading, not a network capture.

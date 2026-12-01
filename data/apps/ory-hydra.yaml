@@ -11,8 +11,9 @@ calls:
   destinations:
   - api.segment.io
   block: false
-  sends: '"Software quality assurance" usage via Segment with an embedded write key (h8dRH3kV...): hashed network/deployment
-    id, version/build hash, request counts for whitelisted OAuth2/consent/JWK/client API paths with response codes; automatically
+  sends: '"Software quality assurance" usage via Segment with an embedded write key
+    (h8dRH3kV...): hashed network/deployment id, version/build hash, request counts
+    for whitelisted OAuth2/consent/JWK/client API paths with response codes; automatically
     disabled when DSN is memory or the issuer URL is empty or contains localhost'
   frequency: continuous (batched by the Segment client while serving)
   optout:
@@ -26,6 +27,6 @@ calls:
   - https://raw.githubusercontent.com/ory/hydra/master/cmd/server/handler.go
   - https://raw.githubusercontent.com/ory/hydra/master/.schema/config.schema.json
   - https://raw.githubusercontent.com/ory/x/master/metricsx/middleware.go
-  - https://www.ory.com/docs/ecosystem/sqa
-notes: Same ory/x metricsx package as Ory Kratos; the config schema documents sqa.opt_out with default false. Findings are
-  from source reading, not a packet capture.
+  - https://www.ory.com/docs/oss/telemetry
+notes: Same ory/x metricsx package as Ory Kratos; the config schema documents sqa.opt_out
+  with default false. Findings are from source reading, not a packet capture.
