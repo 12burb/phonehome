@@ -1,0 +1,21 @@
+id: port-killer
+name: port-killer
+category: Development
+repo: https://github.com/productdevbook/port-killer
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/productdevbook/port-killer/blob/HEAD/platforms/macos/Resources/Info.plist
+notes: Port killer (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

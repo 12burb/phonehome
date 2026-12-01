@@ -1,0 +1,21 @@
+id: manta
+name: Manta
+category: Finance
+repo: https://github.com/hql287/Manta
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: electron-updater GitHub release feed (IP only)
+  frequency: at start
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/hql287/Manta/blob/HEAD/app.js
+notes: Invoicing app. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

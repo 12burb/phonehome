@@ -1,0 +1,20 @@
+id: gifski
+name: Gifski
+category: Media
+repo: https://github.com/sindresorhus/Gifski
+images: []
+verified: '2026-11-30'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o844094.ingest.sentry.io
+  sends: Crash/error reports via a compiled-in Sentry DSN
+  frequency: on errors
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/sindresorhus/Gifski/blob/HEAD/Gifski/App.swift
+notes: GIF encoder (macOS). Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

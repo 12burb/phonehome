@@ -1,0 +1,33 @@
+id: skaffold
+name: skaffold
+category: DevOps
+repo: https://github.com/GoogleContainerTools/skaffold
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - storage.googleapis.com
+  block: false
+  sends: Latest-version lookup (IP only)
+  frequency: per run
+  optout:
+    env:
+    - SKAFFOLD_UPDATE_CHECK=false
+  sources:
+  - https://github.com/GoogleContainerTools/skaffold/blob/HEAD/pkg/skaffold/update/update.go
+- type: telemetry
+  default: prompt
+  destinations:
+  - cloudmonitoring.googleapis.com
+  block: false
+  sends: Usage metrics exported to Google Cloud Monitoring after the user opts in on first run
+  frequency: per run when enabled
+  optout:
+    cli:
+    - skaffold config set --global collect-metrics false
+  sources:
+  - https://github.com/GoogleContainerTools/skaffold/blob/HEAD/pkg/skaffold/instrumentation/export.go
+notes: Kubernetes dev tool. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  source reading, not a network capture.

@@ -1,0 +1,21 @@
+id: archon
+name: Archon
+category: AI
+repo: https://github.com/coleam00/Archon
+images: []
+verified: '2026-11-30'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - us.i.posthog.com
+  sends: PostHog CLI usage events
+  frequency: per command
+  optout:
+    env:
+    - ARCHON_TELEMETRY_DISABLED=1
+  sources:
+  - https://github.com/coleam00/Archon/blob/HEAD/packages/cli/src/commands/doctor-install.ts
+  block: false
+notes: Archon CLI. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
+  reading, not a network capture.

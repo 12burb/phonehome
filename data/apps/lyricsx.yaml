@@ -1,0 +1,21 @@
+id: lyricsx
+name: LyricsX
+category: Media
+repo: https://github.com/ddddxxx/LyricsX
+images: []
+verified: '2026-11-30'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - ddddxxx.github.io
+  block: false
+  sends: Sparkle appcast fetch (app and OS versions)
+  frequency: periodic (Sparkle)
+  optout:
+    ui:
+    - Preferences > Automatically check for updates
+  sources:
+  - https://github.com/ddddxxx/LyricsX/blob/HEAD/LyricsX/Component/AppDelegate.swift
+notes: Lyrics app (macOS); background check at launch. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep
+  of hard-coded external URLs; source reading, not a network capture.

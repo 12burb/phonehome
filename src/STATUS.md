@@ -264,3 +264,6 @@ Mozilla VPN client (Glean on), vscode-ros (extension telemetry key), gopherize.m
 
 ## New88 (>=60 star looser-filter remainder batch 5, 236 -> 9765; broad pool exhausted)
 mac-tv (TelemetryDeck app id shipped), nim extension (GA); Sparkle (Aris, iChm, Lockpaw, Switzy, WiFi Lens, Starcat starcat.ink, vsux), Tauri (Synkopa), electron-updater (Botark, rockboxd, Translatium), GitHub checks (CablePeek, Poirot, obituary, Hyperspeedcube); manual (vibecheck, qduo).
+
+## New89 (desktop/productivity topic pool batch 1, 200 -> 9811)
+DVC (analytics.dvc.org + updater.dvc.org), refine CLI (telemetry.refine.dev), FiftyOne (GA4 key), Archon/phone-harness/potpie (PostHog), Skaffold (update check + prompted metrics), Tuist analytics; Sentry DSNs in 1Remote, Gifski, jkvideo. Sparkle (OpenSCAD files.openscad.org, Ice, DigUp, FineTune, Port Killer, MiaoYan, Quotio, LyricsX), Tauri (EcoPaste releases.ecopaste.cn, Clash Nyanpasu, BongoCat, DevPod, BoxPlayer), electron-updater (AlgerMusicPlayer, Heynote, Manta, Pomatez, ...), GitHub/vendor checks (Captura, Flow Launcher, ImageGlass, PixiEditor, Harmonoid, Stellarium, Kazumi, Everywhere, ...).
