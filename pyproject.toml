@@ -19,7 +19,8 @@ phonehome = "phonehome.cli:main"
 phonehome-mcp = "phonehome.mcp_server:main"
 
 [project.urls]
-Homepage = "https://github.com/12burb/phonehome"
+Homepage = "https://12burb.github.io/phonehome/"
+Source = "https://github.com/12burb/phonehome"
 
 [tool.setuptools]
 packages = ["phonehome"]
