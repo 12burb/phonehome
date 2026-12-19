@@ -1,15 +1,17 @@
 # phonehome — does your self-hosted app phone home?
 
-A verified registry of **what self-hosted apps send out of your network by default** — usage telemetry, crash reports, update checks and third-party requests — with the **exact switch that turns each one off**. Every entry links to the source code or documentation it was checked against.
+A registry of **what self-hosted apps send out of your network by default** — usage telemetry, crash reports, update checks and third-party requests — with the **exact switch that turns each one off**. Every entry links to the source code or documentation it was checked against. The registry covers more than 10,000 projects; see [How entries are checked](#how-entries-are-checked) for what an entry does and does not prove.
+
+**Live site:** <https://12burb.github.io/phonehome/> (GitHub Pages) · mirror and hosted MCP server: <https://phonehome-nine.vercel.app>
 
 It ships as:
 
-- **Website** — searchable list with per-app opt-outs (built from `data/apps/`, published with GitHub Pages).
-- **Blocklists** — `dist/blocklists/telemetry.{hosts,adguard.txt,domains.txt}` for Pi-hole, AdGuard Home, Blocky, Technitium, uBlock, `/etc/hosts`. A second set also blocks update-check hosts.
+- **Website** — searchable list with per-app opt-outs, built from `data/apps/` by `python -m phonehome.build`. CI publishes it to GitHub Pages on every push to `main`; the same build is also deployed to Vercel (`vercel.json`).
+- **Blocklists** — `blocklists/telemetry.{hosts,adguard.txt,domains.txt}` on the site, for Pi-hole, AdGuard Home, Blocky, Technitium, uBlock and `/etc/hosts`. A second set, `telemetry-and-updates.*`, also blocks update-check hosts.
 - **JSON API** — `https://12burb.github.io/phonehome/api/v1/` (static, CORS-open, OpenAPI described) for scripts, dashboards and bots.
 - **MCP server** — `phonehome-mcp` gives Claude Desktop / Cursor / any MCP client tools to look up apps, audit a compose file and identify hosts.
 - **CLI** — `phonehome audit docker-compose.yml` matches your service images against the registry and prints the opt-out variables you are missing.
-- **Data** — `dist/apps.json`, one JSON array for anyone to reuse.
+- **Data** — `apps.json` at the site root (`dist/apps.json` in a local build), one JSON array for anyone to reuse.
 
 Why: self-hosting is about control, yet many popular apps ship with analytics on, and the flag to disable it is buried in a config reference. This project is the shared fact base so nobody has to grep the source again.
 
@@ -40,7 +42,7 @@ meili  (Meilisearch, Telemetry on by default)
 
 Exit code `2` means at least one default-on call has no opt-out in your compose file, so it works as a CI gate.
 
-Blocklists: point your DNS filter at `blocklists/telemetry.domains.txt` (plain domains) or `telemetry.adguard.txt`. Only dedicated telemetry hostnames are listed; shared hosts like `sentry.io` or `api.github.com` are never included unless an entry explicitly marks them blockable. Prefer the opt-out switch — some apps log errors or retry when DNS is blocked.
+Blocklists: point your DNS filter at `https://12burb.github.io/phonehome/blocklists/telemetry.domains.txt` (plain domains) or `.../blocklists/telemetry.adguard.txt`. Only dedicated telemetry hostnames are listed; shared hosts like `sentry.io` or `api.github.com` are never included unless an entry explicitly marks them blockable. Prefer the opt-out switch — some apps log errors or retry when DNS is blocked.
 
 ## JSON API
 
@@ -56,7 +58,7 @@ Everything the site shows is also plain JSON on GitHub Pages — no key, no rate
 | `/api/v1/blocklist.json` | safe-to-block hosts as JSON (text lists live under `/blocklists/`) |
 | `/api/v1/openapi.json` | OpenAPI 3.1 description of the above |
 
-Base URL: `https://12burb.github.io/phonehome/api/v1`. Files are regenerated on every push to `main` and after the monthly re-check.
+Base URL: `https://12burb.github.io/phonehome/api/v1` (also served at `https://phonehome-nine.vercel.app/api/v1`). Files are regenerated on every push to `main`.
 
 ```bash
 curl -s https://12burb.github.io/phonehome/api/v1/apps/meilisearch.json | jq '.env_optouts'
@@ -68,14 +70,14 @@ curl -s https://12burb.github.io/phonehome/api/v1/apps/meilisearch.json | jq '.e
 audit a compose file you paste, or explain a domain from your Pi-hole log. Tools: `lookup_app`, `search_apps`, `lookup_host`,
 `audit_compose`, `blocklist`, `registry_summary`, `refresh_registry`.
 
-**Hosted (nothing to install):** `https://phonehome-12burbs-projects.vercel.app/mcp` — streamable HTTP, no auth, redeployed from `main` on every push.
+**Hosted (nothing to install):** `https://phonehome-nine.vercel.app/mcp` — streamable HTTP, no auth, deployed to Vercel from `main` (`api/mcp.py`).
 
 ```bash
-claude mcp add --transport http phonehome https://phonehome-12burbs-projects.vercel.app/mcp
+claude mcp add --transport http phonehome https://phonehome-nine.vercel.app/mcp
 ```
 
 ```json
-{ "mcpServers": { "phonehome": { "url": "https://phonehome-12burbs-projects.vercel.app/mcp" } } }
+{ "mcpServers": { "phonehome": { "url": "https://phonehome-nine.vercel.app/mcp" } } }
 ```
 
 The same host also mirrors the site, the JSON API (`/api/v1/`) and the blocklists (`/blocklists/`).
@@ -146,13 +148,35 @@ notes: optional free text
 
 Rules enforced by `phonehome validate` (and CI): every call needs a source URL and a description of what is sent; every default-on or prompt call needs an opt-out; env opt-outs must be `NAME=value`.
 
+## How entries are checked
+
+Each entry records the source files or documentation pages it was checked against, and its `notes` field says how. Earlier entries were researched one at a time from config references and source code. Most of the long tail was checked by searching a shallow clone of the project's repository for telemetry, analytics and update-check code plus a sweep of hard-coded external URLs; those entries say so in their notes ("source reading, not a network capture").
+
+What that means in practice:
+
+- "No outbound calls found" means nothing was found in the files searched, not that the app was observed on the network.
+- Defaults describe the upstream code or image at the `verified` date. Behaviour can change between releases; the monthly re-check (below) flags sources whose telemetry-related text changed.
+- Coverage goes beyond server apps: some entries are desktop apps, CLI tools, MCP servers or libraries, and many use the catch-all category `Self-hosted`.
+
+Corrections are welcome; see [Contributing](#contributing).
+
+## Monthly re-check
+
+`.github/workflows/recheck.yml` runs `python -m phonehome.recheck --update` on the 1st of every month. It fetches every source URL, fingerprints only the telemetry-related lines, and compares them with `data/source_hashes.json`. When anything changed or could not be fetched it:
+
+- uploads the full Markdown report as the `recheck-report` workflow artifact,
+- opens an issue labelled `needs-verification` with a summary and as much of the report as fits,
+- commits the refreshed fingerprints to `main`.
+
+Run it locally with `python -m phonehome.recheck` (writes `recheck-report.md`, which is git-ignored; add `--update` to rewrite the fingerprints).
+
 ## Contributing
 
 1. Add or edit `data/apps/<id>.yaml`. Cite the config reference, `.env.example`, or the source file that proves the default and the switch — not a blog post.
 2. Run `phonehome validate && pytest -q`.
 3. Open a pull request. Corrections from maintainers of the listed projects are especially welcome; if we got your project wrong, tell us and we will fix it fast.
 
-Things we want next: more apps (the long tail of r/selfhosted), a GitHub Action that re-verifies sources, and a `check` subcommand that inspects a running container's environment.
+Things we want next: more hand-verified entries for popular apps, and a `check` subcommand that inspects a running container's environment.
 
 ## Development
 
@@ -162,6 +186,18 @@ pytest -q
 python -m phonehome.build dist     # site + blocklists + apps.json
 python -m http.server -d dist 8000
 ```
+
+## Repository layout
+
+| Path | What it is |
+| --- | --- |
+| `data/apps/*.yaml` | the registry, one file per app |
+| `data/source_hashes.json` | fingerprints used by the monthly re-check |
+| `phonehome/` | Python package: CLI (`cli.py`), validator (`registry.py`), site and API build (`build.py`, `site.py`), MCP server (`mcp_server.py`), re-check (`recheck.py`) |
+| `api/mcp.py` | Vercel function that serves the MCP server at `/mcp` |
+| `tests/` | pytest suite (dataset validity, status rules, audit, build) |
+| `.github/workflows/` | CI + GitHub Pages deploy, monthly re-check |
+| `src/` | research notes and helper scripts used while building the dataset; not needed to use the project (see [`src/README.md`](src/README.md)) |
 
 ## License
 
