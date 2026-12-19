@@ -6,12 +6,15 @@ on:
 permissions:
   contents: write
   issues: write
+concurrency:
+  group: monthly-recheck
+  cancel-in-progress: false
 jobs:
   recheck:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install -e .
@@ -20,17 +23,41 @@ jobs:
           set +e
           python -m phonehome.recheck --update
           echo "changed=$?" >> "$GITHUB_OUTPUT"
+
+      # The full report can be far larger than an issue body allows, so keep it as an artifact.
+      - name: Upload full report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: recheck-report
+          path: recheck-report.md
+          if-no-files-found: warn
+          retention-days: 90
+
       - name: Open issue when sources changed
-        if: steps.recheck.outputs.changed != '0'
+        if: ${{ !cancelled() && steps.recheck.outputs.changed != '0' }}
         env:
           GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          gh issue create --title "Monthly re-check: sources changed ($(date -u +%Y-%m))" \
-            --body-file recheck-report.md --label needs-verification || \
-          gh issue create --title "Monthly re-check: sources changed ($(date -u +%Y-%m))" --body-file recheck-report.md
+          python3 .github/scripts/issue_body.py recheck-report.md issue-body.md "$RUN_URL"
+          title="Monthly re-check: sources changed ($(date -u +%Y-%m))"
+          gh label create needs-verification --force --color FBCA04 \
+            --description "Sources changed; entries need re-verification" || true
+          gh issue create --title "$title" --body-file issue-body.md --label needs-verification || \
+            gh issue create --title "$title" --body-file issue-body.md
+
+      # Runs even when opening the issue failed, so refreshed fingerprints are not lost.
       - name: Commit refreshed hashes
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/source_hashes.json
-          git diff --cached --quiet || (git commit -m "chore: refresh source fingerprints" && git push)
+          if git diff --cached --quiet; then
+            echo "No fingerprint changes."
+            exit 0
+          fi
+          git commit -m "chore: refresh source fingerprints"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
