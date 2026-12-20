@@ -5,20 +5,23 @@ repo: https://github.com/TriliumNext/Trilium
 images:
 - zadam/trilium
 - triliumnext/notes
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
   destinations:
   - api.github.com
   block: false
-  sends: Client-side GET https://api.github.com/repos/TriliumNext/Trilium/releases/latest (client IP only)
-  frequency: when the client UI loads, while 'Check for updates' is on (default)
+  sends: Server-side GET https://api.github.com/repos/TriliumNext/Trilium/releases/latest (server IP only); a newer release
+    is shown as a transient notification
+  frequency: at server start and every 8 hours, while 'Check for updates' is on (default)
   optout:
     ui:
     - Options > Other > untick 'Check for updates' (checkForUpdates)
   sources:
-  - https://github.com/TriliumNext/Trilium/blob/HEAD/apps/client/src/widgets/buttons/global_menu.tsx
+  - https://github.com/TriliumNext/Trilium/blob/HEAD/apps/server/src/services/software_update.ts
+  - https://github.com/TriliumNext/Trilium/blob/HEAD/apps/server/src/app.ts
   - https://github.com/TriliumNext/Trilium/blob/HEAD/packages/trilium-core/src/services/options_init.ts
-notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found. Source reading,
-  not a network capture.
+notes: No telemetry found. In December 2026 the update check moved from the browser client (global_menu.tsx, on UI load) to
+  the server (apps/server/src/services/software_update.ts), which polls every 8 hours and posts a notification. Re-verified
+  2026-12-20 from source; source reading, not a network capture.

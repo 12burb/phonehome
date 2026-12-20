@@ -4,7 +4,7 @@ category: Networking
 repo: https://github.com/fosrl/pangolin
 images:
 - fosrl/pangolin
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

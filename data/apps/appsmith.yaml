@@ -19,4 +19,4 @@ calls:
     ui: Admin Settings > General > Share anonymous usage data
   sources:
   - https://docs.appsmith.com/getting-started/setup/environment-variables
-verified: '2026-11-14'
+verified: '2026-12-20'

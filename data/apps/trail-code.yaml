@@ -3,9 +3,44 @@ name: trail-code
 category: Self-hosted
 repo: https://github.com/trailhq/Trail-Code
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/trailhq/Trail-Code/blob/HEAD/package.json
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - events.nanonets.com
+  sends: 'Anonymous PostHog events from an allowlist (install, first_run, init_completed, build_completed/failed, query,
+    skill and learning events, hook timings, ...): app version, OS, arch, Node major, agent host, CLI name, random install
+    and repo UUIDs, bucketed counts and fixed-set labels; no code, paths, repo names or prompts'
+  frequency: queued locally and posted at most once a day by a detached process; the install event is sent right after
+    npm postinstall
+  optout:
+    cli:
+    - trail telemetry disable
+    ui:
+    - Untick "anonymous usage stats" in the trail init picker
+    env:
+    - DO_NOT_TRACK=1
+  sources:
+  - https://github.com/trailhq/Trail-Code/blob/HEAD/TELEMETRY.md
+  - https://github.com/trailhq/Trail-Code/blob/HEAD/src/telemetry/gate.ts
+  - https://github.com/trailhq/Trail-Code/blob/HEAD/src/telemetry/key.ts
+  - https://github.com/trailhq/Trail-Code/blob/HEAD/scripts/stamp-telemetry-key.mjs
+  - https://github.com/trailhq/Trail-Code/blob/HEAD/package.json
+- type: update_check
+  default: 'on'
+  destinations:
+  - registry.npmjs.org
+  sends: Runs `npm view <package> version` against your npm registry (registry.npmjs.org unless configured otherwise)
+  frequency: at most once a day, from a detached child of a CLI command or MCP server start
+  optout:
+    env:
+    - DO_NOT_TRACK=1
+  sources:
+  - https://github.com/trailhq/Trail-Code/blob/HEAD/src/upkeep.ts
+  - https://github.com/trailhq/Trail-Code/blob/HEAD/src/cli-meta.ts
+notes: The PostHog key is stamped into the published npm package only (scripts/stamp-telemetry-key.mjs); a clone or local
+  build has an empty key and sends no telemetry, and CI environment variables also turn it off. Both calls already existed
+  when the entry was last checked and were missed then; the December 2026 package.json change only added a contributor
+  message to prepare. A Trail workspace you connect (team.trailhq.com) is a separate opt-in feature. Source reading, not a
+  network capture.

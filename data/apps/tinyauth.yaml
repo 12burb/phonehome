@@ -4,7 +4,7 @@ category: Auth
 repo: https://github.com/tinyauthapp/tinyauth
 images:
 - ghcr.io/steveiliop56/tinyauth
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

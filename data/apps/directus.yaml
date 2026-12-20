@@ -9,12 +9,22 @@ calls:
   default: 'on'
   destinations:
   - telemetry.directus.com
-  sends: Usage data about the environment (installation count, version, size of user base)
-  frequency: periodic
+  sends: 'Usage report POSTed to /v1/metrics: the project''s public URL, version, database client and size, user counts by
+    type, counts of roles, flows, dashboards, extensions, collections, fields, items and files, file size totals, API request
+    counts and some settings'
+  frequency: at startup and every 6 hours
   optout:
     env:
-    - TELEMETRY=false
+    - TELEMETRY=false (ignored when the licence requires telemetry)
   sources:
-  - https://docs.directus.io/self-hosted/config-options.html
-notes: Docs state whether telemetry can be disabled depends on your license.
-verified: '2026-11-14'
+  - https://raw.githubusercontent.com/directus/directus/main/api/src/schedules/telemetry.ts
+  - https://raw.githubusercontent.com/directus/directus/main/api/src/telemetry/lib/send-report.ts
+  - https://raw.githubusercontent.com/directus/directus/main/api/src/telemetry/types/report.ts
+  - https://raw.githubusercontent.com/directus/directus/main/packages/env/src/constants/defaults.ts
+  - https://directus.com/docs/configuration/general
+notes: TELEMETRY=false only takes effect when the licence does not carry the telemetry_required entitlement ("whether it can
+  be disabled depends on your license"). TELEMETRY_URL (default https://telemetry.directus.com) and TELEMETRY_AUTHORIZATION
+  can redirect the report. The project-owner details entered at setup go to COMPLIANCE_URL (same host) unless
+  PROJECT_OWNER_ENABLED=false. The docs now live at directus.com/docs. Re-verified 2026-12-20 from source and
+  docs; source reading, not a network capture.
+verified: '2026-12-20'

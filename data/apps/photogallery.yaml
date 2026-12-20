@@ -3,7 +3,7 @@ name: photogallery
 category: Self-hosted
 repo: https://github.com/Darroll/PhotoGallery
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/Darroll/PhotoGallery/blob/HEAD/src/wwwroot/app.js

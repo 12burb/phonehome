@@ -3,7 +3,7 @@ name: RelayTV
 category: Media
 repo: https://github.com/mcgeezy/relaytv
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/mcgeezy/relaytv/blob/HEAD/app/relaytv_app/container_entrypoint.py

@@ -3,9 +3,11 @@ name: youtube-automation-agent
 category: Self-hosted
 repo: https://github.com/darkzOGx/youtube-automation-agent
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/darkzOGx/youtube-automation-agent/blob/HEAD/index.js
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/darkzOGx/youtube-automation-agent/blob/HEAD/utils/anonymous-telemetry.js
+notes: Anonymous milestone telemetry (utils/anonymous-telemetry.js) is opt-in and has no built-in destination; it sends only
+  when ANONYMOUS_TELEMETRY_ENABLED=true and ANONYMOUS_TELEMETRY_ENDPOINT is set to an https URL you choose. No telemetry or
+  update check found by default. Source reading, not a network capture.

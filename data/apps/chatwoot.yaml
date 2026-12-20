@@ -17,4 +17,4 @@ calls:
     - DISABLE_TELEMETRY=true
   sources:
   - https://developers.chatwoot.com/self-hosted/telemetry
-verified: '2026-11-14'
+verified: '2026-12-20'

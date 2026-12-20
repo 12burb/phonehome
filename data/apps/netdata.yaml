@@ -5,19 +5,62 @@ repo: https://github.com/netdata/netdata
 images:
 - netdata/netdata
 calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - agent-events.netdata.cloud
+  sends: 'Status report on daemon start about how the previous run ended (restart or crash): version, install type, exit reason,
+    crash signal/location/stack trace, OS, kernel, container, cloud provider/region, hardware, node and metric counts, machine
+    GUID, machine/boot IDs, system UUID and Cloud claim/node IDs; never metric samples'
+  frequency: on each daemon start (deduplicated for up to 23 hours)
+  optout:
+    env:
+    - DISABLE_TELEMETRY=1
+    - DO_NOT_TRACK=1 (Docker and installer scripts)
+    config:
+    - crash reports = off in the [global] section of netdata.conf (works even on claimed Agents)
+    - Create the file .opt-out-from-anonymous-statistics in the Netdata config directory (e.g. /etc/netdata)
+    cli:
+    - netdata-installer.sh --disable-telemetry
+  sources:
+  - https://raw.githubusercontent.com/netdata/netdata/master/src/daemon/status-file.c
+  - https://raw.githubusercontent.com/netdata/netdata/master/src/daemon/telemetry-optout.c
+  - https://raw.githubusercontent.com/netdata/netdata/master/docs/netdata-agent/configuration/anonymous-telemetry-events.md
 - type: telemetry
   default: 'on'
   destinations:
   - app.posthog.com
   - posthog.netdata.cloud
-  sends: Start/stop/crash/fatal events with version, build info, OS, kernel, container info; dashboard product-usage events
-    via PostHog
-  frequency: on start, stop, fatal; dashboard interactions
+  sends: The local dashboard loads PostHog, Google Tag Manager, Reo.dev and Sentry in the browser for product-usage events and
+    error reports (tied to the Netdata Cloud account after sign-in)
+  frequency: on dashboard use
   optout:
     env:
-    - DO_NOT_TRACK=1
-    config: Create the file .opt-out-from-anonymous-statistics in the Netdata config directory (e.g. /etc/netdata)
-    cli: netdata-installer.sh --disable-telemetry
+    - DISABLE_TELEMETRY=1
+    - DO_NOT_TRACK=1 (Docker and installer scripts)
+    config:
+    - Create the file .opt-out-from-anonymous-statistics in the Netdata config directory (e.g. /etc/netdata)
+    cli:
+    - netdata-installer.sh --disable-telemetry
   sources:
-  - https://learn.netdata.cloud/docs/netdata-agent/configuration/anonymous-telemetry-events
-verified: '2026-11-14'
+  - https://raw.githubusercontent.com/netdata/netdata/master/docs/netdata-agent/configuration/anonymous-telemetry-events.md
+  - https://raw.githubusercontent.com/netdata/netdata/master/docs/netdata-agent/configure-netdata-for-cybersecurity-platforms.md
+- type: update_check
+  default: 'on'
+  destinations:
+  - repository.netdata.cloud
+  block: false
+  sends: Package downloads and automatic updates by netdata-updater.sh
+  frequency: scheduled updater runs, on online installs
+  optout:
+    cli:
+    - kickstart.sh --no-updates at install, or disable netdata-updater.sh
+  sources:
+  - https://raw.githubusercontent.com/netdata/netdata/master/docs/netdata-agent/configure-netdata-for-cybersecurity-platforms.md
+notes: The December 2026 docs make DISABLE_TELEMETRY=1 the main switch (DO_NOT_TRACK=1 as an alternative) and describe the
+  daemon's reports as restart/crash status posts to agent-events.netdata.cloud (previously listed here as PostHog events), which
+  the crash reports option controls and which stay on for claimed Agents unless set to off. Builds with Sentry send crashes to their build-time DSN host (not
+  fixed). The dashboard's Google Tag Manager, Reo.dev and Sentry hosts are not named in the docs; the PostHog hosts are from
+  the earlier entry. kickstart.sh posts install events to us-east1-netdata-analytics-bi.cloudfunctions.net at install time.
+  Re-verified 2026-12-20 from source and docs; source reading, not a network capture.
+verified: '2026-12-20'

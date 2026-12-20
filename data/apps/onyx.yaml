@@ -5,7 +5,7 @@ repo: https://github.com/onyx-dot-app/onyx
 images:
 - onyxdotapp/onyx-backend
 - onyxdotapp/onyx-web-server
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

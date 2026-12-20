@@ -3,7 +3,7 @@ name: VeneraX
 category: Media
 repo: https://github.com/Kyosee/VeneraX
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

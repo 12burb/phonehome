@@ -4,7 +4,7 @@ category: CMS
 repo: https://github.com/TryGhost/Ghost
 images:
 - ghost
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
@@ -12,25 +12,50 @@ calls:
   - updates.ghost.org
   sends: Ghost version (GET ?ghost_version=) to fetch release and security notifications; the code states no site data is
     collected
-  frequency: daily
+  frequency: daily at a random time (production and development environments)
   optout:
-    config: '"privacy": {"useUpdateCheck": false} in config.*.json'
+    config:
+    - '"updateCheck": {"enabled": false} in config.*.json'
     env:
-    - privacy__useUpdateCheck=false
+    - updateCheck__enabled=false
   sources:
+  - https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/server/services/update-check/index.js
   - https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/server/services/update-check/update-check-service.js
   - https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/shared/config/defaults.json
-  - https://docs.ghost.org/config#privacy
+  - https://docs.ghost.org/config
 - type: external_asset
   default: 'on'
   destinations:
-  - gravatar.com
+  - www.gravatar.com
   block: false
   sends: Staff email hashes to fetch Gravatar profile images
   frequency: on profile load
   optout:
-    config: '"privacy": {"useGravatar": false}'
+    config:
+    - '"privacy": {"useGravatar": false}'
     env:
     - privacy__useGravatar=false
   sources:
+  - https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/server/lib/image/gravatar.js
+  - https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/shared/config/defaults.json
   - https://docs.ghost.org/config#privacy
+- type: cloud_feature
+  default: 'on'
+  destinations:
+  - api.indexnow.org
+  block: false
+  sends: The URL of each newly published or SEO-changed post, the site's IndexNow key and key-file URL
+  frequency: on post publish/update (not pages, private sites or development)
+  optout:
+    config:
+    - '"privacy": {"useIndexNow": false}'
+    env:
+    - privacy__useIndexNow=false
+  sources:
+  - https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/server/services/indexnow-ping/indexnow-ping-service.ts
+  - https://raw.githubusercontent.com/TryGhost/Ghost/main/ghost/core/server/services/indexnow-ping/constants.ts
+  - https://docs.ghost.org/config#privacy
+notes: In December 2026 the update check moved from privacy.useUpdateCheck (no longer read) to updateCheck.enabled, and an
+  IndexNow ping on publish (privacy.useIndexNow) is documented and on by default. privacy.useTinfoil=true turns off the privacy
+  features (Gravatar, IndexNow) but not the update check. Re-verified 2026-12-20 from source; source reading, not a network
+  capture.

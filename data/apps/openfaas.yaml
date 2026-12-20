@@ -3,7 +3,7 @@ name: OpenFaaS
 category: Serverless
 repo: https://github.com/openfaas/faas
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/openfaas/faas/blob/HEAD/gateway/main.go

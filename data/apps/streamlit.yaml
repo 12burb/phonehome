@@ -3,7 +3,7 @@ name: Streamlit
 category: Data apps
 repo: https://github.com/streamlit/streamlit
 images: []
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

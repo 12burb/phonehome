@@ -3,7 +3,7 @@ name: ludusavi
 category: Gaming
 repo: https://github.com/mtkennerly/ludusavi
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

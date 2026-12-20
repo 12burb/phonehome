@@ -5,7 +5,7 @@ repo: https://github.com/temporalio/temporal
 images:
 - temporalio/server
 - temporalio/auto-setup
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

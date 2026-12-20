@@ -10,11 +10,35 @@ calls:
   default: 'on'
   destinations:
   - telemetry.weaviate.io
-  sends: Telemetry UPDATE payload (version, object counts, modules); also fetches the startup banner from weaviate.io
-  frequency: every 24h
+  sends: Telemetry INIT/UPDATE/TERMINATE payloads (version, object counts, modules, cluster id, cloud provider/region from the
+    instance metadata service)
+  frequency: every 24h (TELEMETRY_PUSH_INTERVAL)
   optout:
     env:
     - DISABLE_TELEMETRY=true
   sources:
-  - https://weaviate.io/developers/weaviate/config-refs/env-vars
-verified: '2026-11-14'
+  - https://raw.githubusercontent.com/weaviate/weaviate/main/usecases/telemetry/telemetry.go
+  - https://raw.githubusercontent.com/weaviate/weaviate/main/usecases/telemetry/cloud_info.go
+  - https://raw.githubusercontent.com/weaviate/weaviate/main/usecases/config/environment.go
+  - https://docs.weaviate.io/deploy/configuration/env-vars
+- type: external_asset
+  default: 'on'
+  destinations:
+  - weaviate.io
+  block: false
+  sends: GET of the startup banner art (https://weaviate.io/banner/v1.json; IP only); the logged banner links to the docs with
+    the cluster id
+  frequency: at startup and every 24h (BANNER_INTERVAL, minimum 1h)
+  optout:
+    env:
+    - DISABLE_TELEMETRY=true
+    - DISABLE_STARTUP_BANNER=true
+  sources:
+  - https://raw.githubusercontent.com/weaviate/weaviate/main/usecases/banner/banner.go
+  - https://raw.githubusercontent.com/weaviate/weaviate/main/adapters/handlers/rest/configure_api.go
+  - https://docs.weaviate.io/deploy/configuration/env-vars
+notes: DISABLE_TELEMETRY=true also stops the cloud metadata lookups (local 169.254.169.254 / metadata.google.internal), the banner
+  fetch and the cluster id in doc links. TELEMETRY_URL overrides the destination. The env-var docs now live at
+  docs.weaviate.io; the banner fetch is now listed as its own call. Re-verified 2026-12-20 from source and docs; source
+  reading, not a network capture.
+verified: '2026-12-20'

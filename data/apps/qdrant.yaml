@@ -9,13 +9,22 @@ calls:
   default: 'on'
   destinations:
   - telemetry.qdrant.io
-  sends: Usage statistics (version, collection/vector counts, hardware)
-  frequency: periodic
+  sends: Anonymized usage statistics (version, collection/vector counts, hardware) with a random reporting id; panic messages
+    and backtraces are reported to the same host
+  frequency: hourly; on panics
   optout:
     env:
     - QDRANT__TELEMETRY_DISABLED=true
-    config: 'telemetry_disabled: true in config.yaml'
+    config:
+    - 'telemetry_disabled: true in config.yaml'
+    cli:
+    - qdrant --disable-telemetry
   sources:
   - https://raw.githubusercontent.com/qdrant/qdrant/master/config/config.yaml
+  - https://raw.githubusercontent.com/qdrant/qdrant/master/src/main.rs
+  - https://raw.githubusercontent.com/qdrant/qdrant/master/src/common/telemetry_reporting.rs
+  - https://raw.githubusercontent.com/qdrant/qdrant/master/src/common/error_reporting.rs
   - https://qdrant.tech/documentation/guides/telemetry/
-verified: '2026-11-14'
+notes: The --disable-telemetry flag is now documented alongside the config/env switch; any of them also stops the panic reports.
+  Re-verified 2026-12-20 from source and docs; source reading, not a network capture.
+verified: '2026-12-20'

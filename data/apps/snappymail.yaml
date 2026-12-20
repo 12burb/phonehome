@@ -4,7 +4,7 @@ category: Email
 repo: https://github.com/the-djmaze/snappymail
 images:
 - djmaze/snappymail
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

@@ -3,7 +3,7 @@ name: Databasus
 category: Backup
 repo: https://github.com/databasus/databasus
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/databasus/databasus/blob/HEAD/backend/go.mod

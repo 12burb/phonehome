@@ -3,7 +3,7 @@ name: mcp-memory-service
 category: Self-hosted
 repo: https://github.com/doobidoo/mcp-memory-service
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/doobidoo/mcp-memory-service/blob/HEAD/pyproject.toml

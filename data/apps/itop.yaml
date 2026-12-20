@@ -3,7 +3,7 @@ name: iTop
 category: ITSM
 repo: https://github.com/Combodo/iTop
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/Combodo/iTop/blob/HEAD/core/config.class.inc.php

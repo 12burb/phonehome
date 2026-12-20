@@ -3,9 +3,45 @@ name: World Monitor
 category: Dashboard
 repo: https://github.com/koala73/worldmonitor
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/koala73/worldmonitor/blob/HEAD/src/App.ts
-notes: api.worldmonitor.app is the app's own backend/feeds. No telemetry or update check found. Verified 2026-11-30 by a local
-  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - abacus.worldmonitor.app
+  - maps.worldmonitor.app
+  - tiles.openfreemap.org
+  - basemaps.cartocdn.com
+  sends: 'Each visitor''s browser loads the Umami analytics script from abacus.worldmonitor.app (it sends no events on hosts
+    outside the worldmonitor.app list), country boundary overrides from maps.worldmonitor.app and basemap tiles from OpenFreeMap
+    (CARTO styles as fallback); IP address, user agent and referrer go with each request'
+  frequency: on every dashboard page load
+  optout:
+    env:
+    - VITE_ANALYTICS_ENABLED=false
+    - VITE_COUNTRY_OVERRIDES_URL=/data/country-boundary-overrides.geojson
+    - VITE_PMTILES_URL=<your PMTiles URL>
+  sources:
+  - https://github.com/koala73/worldmonitor/blob/HEAD/SELF_HOSTING.md
+  - https://github.com/koala73/worldmonitor/blob/HEAD/src/services/analytics.ts
+  - https://github.com/koala73/worldmonitor/blob/HEAD/src/config/basemap.ts
+  - https://github.com/koala73/worldmonitor/blob/HEAD/src/config/basemap-styles.ts
+  - https://github.com/koala73/worldmonitor/blob/HEAD/.env.example
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.worldmonitor.app
+  sends: GET https://api.worldmonitor.app/api/version, compared with the installed version
+  frequency: 5 s after start, then every 6 hours; Tauri desktop app only
+  optout:
+    ui:
+    - none found (an update notice can only be dismissed per version)
+  sources:
+  - https://github.com/koala73/worldmonitor/blob/HEAD/src/app/desktop-updater.ts
+  - https://github.com/koala73/worldmonitor/blob/HEAD/src/App.ts
+notes: The VITE_* switches are Docker build arguments; the published images keep the defaults, so turning these off needs
+  your own build. With VITE_PMTILES_URL set, map labels and icons still load from protomaps.github.io. The Live News and Live
+  Webcams panels, on by default, embed YouTube and HLS streams (VITE_LIVE_MEDIA_PANELS_ENABLED=false ships them off); layers
+  a visitor turns on fetch from their providers. Sentry only with your own VITE_SENTRY_DSN. December 2026 only changed the
+  desktop update check to load lazily; the update check and the Umami script load were already present and were missed in
+  the earlier entry. Source reading, not a network capture.

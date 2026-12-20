@@ -3,10 +3,36 @@ name: openagents
 category: Self-hosted
 repo: https://github.com/openagents-org/openagents
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/openagents-org/openagents/blob/HEAD/pyproject.toml
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of
-  a shallow clone plus a sweep of hard-coded external URLs; source reading, not a
-  network capture.
+verified: '2026-12-20'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - d.openagents.org
+  sends: 'PostHog product analytics from the desktop Launcher with a built-in project key: app_opened at start, tab switches
+    as $pageview, and funnel events such as sign_in/sign_up, onboarding steps, agent installed/started/stopped, credential_saved
+    and workspace_connected, grouped by workspace slug (autocapture and session recording off)'
+  frequency: at Launcher start and on those UI actions; not in development or test builds
+  optout:
+    ui:
+    - none found in the Launcher; block d.openagents.org
+  sources:
+  - https://github.com/openagents-org/openagents/blob/HEAD/packages/launcher/src/renderer/lib/analytics.ts
+  - https://github.com/openagents-org/openagents/blob/HEAD/packages/launcher/src/renderer/main.tsx
+- type: update_check
+  default: 'on'
+  destinations:
+  - dl.openagents.org
+  sends: electron-updater feed request to https://dl.openagents.org/launcher/stable (current version, platform)
+  frequency: about 20 s after Launcher start (retries with backoff), then at most every 30 minutes
+  optout:
+    ui:
+    - none for the check; Settings > Updates "Automatic updates" off only stops the background download
+  sources:
+  - https://github.com/openagents-org/openagents/blob/HEAD/packages/launcher/src/main/updater.ts
+  - https://github.com/openagents-org/openagents/blob/HEAD/packages/launcher/src/main/index.ts
+  - https://github.com/openagents-org/openagents/blob/HEAD/packages/launcher/src/main/mirror.ts
+notes: In December 2026 the repo stopped holding the Python package (root pyproject.toml removed; the SDK now lives in
+  openagents-org/openagents-sdk) and now holds the Electron Launcher (packages/launcher), the agent connector and the
+  self-hostable Workspace (workspace/). The calls above are the Launcher's; no analytics was found in the self-hosted Workspace
+  backend or frontend. Re-verified 2026-12-20 from source; source reading, not a network capture.

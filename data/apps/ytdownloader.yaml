@@ -3,9 +3,36 @@ name: ytdownloader
 category: Self-hosted
 repo: https://github.com/aandrew-me/ytdownloader
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/aandrew-me/ytdownloader/blob/HEAD/main.js
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  sends: electron-updater looks up the latest aandrew-me/ytDownloader GitHub release (stable or beta channel); downloads only
+    after you confirm
+  frequency: on every start (about 1 s after launch); packaged builds with app-update.yml only, not Windows Store builds
+  optout:
+    ui:
+    - Preferences, turn on "Disable auto updates"
+    env:
+    - YTDOWNLOADER_AUTO_UPDATES=0
+  sources:
+  - https://github.com/aandrew-me/ytdownloader/blob/HEAD/main.js
+  - https://github.com/aandrew-me/ytdownloader/blob/HEAD/src/renderer.js
+  - https://github.com/aandrew-me/ytdownloader/blob/HEAD/package.json
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: Runs yt-dlp's own self-update (--update, or --update-to nightly for the app-managed copy; brew upgrade yt-dlp for
+    a Homebrew install), which looks up the latest yt-dlp release on GitHub and replaces the binary when newer
+  frequency: on every start, once the yt-dlp binary is resolved; skipped when the binary or its folder is not writable
+  optout:
+    ui:
+    - none found (pointing the app at a read-only yt-dlp skips it)
+  sources:
+  - https://github.com/aandrew-me/ytdownloader/blob/HEAD/src/renderer.js
+notes: Both checks were already present when the entry was last checked and were missed then; December 2026 only made the
+  app updater load lazily (getAutoUpdater) and start about 1 s after launch. Source reading, not a network capture.

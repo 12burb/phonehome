@@ -4,7 +4,7 @@ category: Wiki
 repo: https://github.com/wikimedia/mediawiki
 images:
 - mediawiki
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'off'

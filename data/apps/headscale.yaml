@@ -4,23 +4,43 @@ category: Networking
 repo: https://github.com/juanfont/headscale
 images:
 - headscale/headscale
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
   destinations:
   - api.github.com
   block: false
-  sends: GitHub tag lookup for juanfont/headscale (IP address only) to print an 'update available' notice
-  frequency: on each headscale CLI invocation, on Linux/macOS release builds
+  sends: GitHub tag lookup for juanfont/headscale (IP address only) to log or print an 'update available' notice
+  frequency: when `headscale serve` or `headscale version` starts, on release builds
   optout:
     config:
-    - 'disable_check_updates: true in config.yaml'
+    - 'check_updates: false in config.yaml'
     env:
-    - HEADSCALE_DISABLE_CHECK_UPDATES=true
+    - HEADSCALE_CHECK_UPDATES=false
   sources:
-  - https://github.com/juanfont/headscale/blob/HEAD/cmd/headscale/cli/root.go
+  - https://github.com/juanfont/headscale/blob/HEAD/cmd/headscale/headscale.go
+  - https://github.com/juanfont/headscale/blob/HEAD/cmd/headscale/cli/serve.go
+  - https://github.com/juanfont/headscale/blob/HEAD/cmd/headscale/cli/version.go
   - https://github.com/juanfont/headscale/blob/HEAD/docs/ref/config-example.yaml
-notes: Corrects an earlier 'clean' entry after a local grep of a shallow clone on 2026-11-30. No telemetry found in the Go
-  server. DERP map updates fetch controlplane.tailscale.com/derpmap/default unless you change derp.urls. Source reading, not
-  a network capture.
+- type: update_check
+  default: 'on'
+  destinations:
+  - pkgs.tailscale.com
+  block: false
+  sends: Reads the newest stable Tailscale client version (IP address only) to fill each node's updateAvailable in the API
+  frequency: at start and every six hours
+  optout:
+    config:
+    - 'auto_update.check_client_versions: false in config.yaml'
+    env:
+    - HEADSCALE_AUTO_UPDATE_CHECK_CLIENT_VERSIONS=false
+  sources:
+  - https://github.com/juanfont/headscale/blob/HEAD/hscontrol/state/client_versions.go
+  - https://github.com/juanfont/headscale/blob/HEAD/hscontrol/tasks.go
+  - https://github.com/juanfont/headscale/blob/HEAD/docs/ref/config-example.yaml
+notes: No telemetry found in the Go server. In December 2026 (0.30.0-alpha) disable_check_updates was renamed to
+  check_updates (opposite value, default true), the check moved from every CLI invocation to `serve` and `version`, and
+  a new client-version check against pkgs.tailscale.com was added; releases up to 0.29.x still use disable_check_updates
+  set to true. DERP map updates fetch controlplane.tailscale.com/derpmap/default every 3 hours unless you change
+  derp.urls. Re-verified 2026-12-20 from source; source reading, not a network capture.

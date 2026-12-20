@@ -3,7 +3,7 @@ name: Medusa (commerce backend)
 category: E-commerce
 repo: https://github.com/medusajs/medusa
 images: []
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

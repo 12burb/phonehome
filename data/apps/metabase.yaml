@@ -4,7 +4,7 @@ category: BI
 repo: https://github.com/metabase/metabase
 images:
 - metabase/metabase
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

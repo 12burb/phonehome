@@ -11,11 +11,14 @@ calls:
   destinations:
   - updates.nextcloud.com
   - apps.nextcloud.com
-  sends: Version and PHP/DB info to the updater server; app store catalogue fetch
+  sends: Current version, PHP version, installation and last update time and release channel to the updater server; app store
+    catalogue fetch
   frequency: periodic
   optout:
-    config: '''updatechecker'' => false, ''appstoreenabled'' => false, or ''has_internet_connection'' => false in config.php'
+    config:
+    - '''updatechecker'' => false, ''appstoreenabled'' => false, or ''has_internet_connection'' => false in config.php'
   sources:
+  - https://raw.githubusercontent.com/nextcloud/server/master/config/config.sample.php
   - https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html
   block: false
 - type: cloud_feature
@@ -27,9 +30,28 @@ calls:
     used
   frequency: on use
   optout:
-    config: '''lookup_server'' => '''' in config.php'
+    config:
+    - '''lookup_server'' => '''' in config.php'
   sources:
+  - https://raw.githubusercontent.com/nextcloud/server/master/config/config.sample.php
   - https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html
   block: false
-notes: No usage telemetry; the Survey app is opt-in.
-verified: '2026-11-14'
+- type: external_asset
+  default: 'on'
+  destinations:
+  - www.nextcloud.com
+  - www.startpage.com
+  - www.eff.org
+  - www.edri.org
+  block: false
+  sends: Plain requests to check that the server has an Internet connection (IP only)
+  frequency: when the admin overview runs its setup checks
+  optout:
+    config:
+    - '''connectivity_check_domains'' => [] in config.php'
+  sources:
+  - https://raw.githubusercontent.com/nextcloud/server/master/config/config.sample.php
+notes: No usage telemetry; the Survey app is opt-in. The config.sample.php parameters (updatechecker, appstoreenabled,
+  has_internet_connection, lookup_server) are unchanged; the default connectivity-check hosts are now listed as their own call.
+  Re-verified 2026-12-20 from source; source reading, not a network capture.
+verified: '2026-12-20'

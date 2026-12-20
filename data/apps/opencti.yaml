@@ -4,7 +4,7 @@ category: Security
 repo: https://github.com/OpenCTI-Platform/opencti
 images:
 - opencti/platform
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'
@@ -21,7 +21,9 @@ calls:
     - 'telemetry_manager:enabled: false'
   sources:
   - https://github.com/OpenCTI-Platform/opencti/blob/HEAD/opencti-platform/opencti-graphql/src/manager/telemetryManager.ts
-  - https://github.com/OpenCTI-Platform/opencti/blob/HEAD/docs/docs/reference/usage-telemetry.md
+  - https://github.com/OpenCTI-Platform/docs/blob/HEAD/docs/reference/usage-telemetry.md
 notes: Documented by the vendor as anonymous product analytics; the same metrics are also written to local telemetry logs.
-  Operational OTel tracing/metrics (app:telemetry) are off by default and operator-configured. Verified 2026-11-30 by a local
-  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+  Operational OTel tracing/metrics (app:telemetry) are off by default and operator-configured. The usage-telemetry page now lives in the
+  separate OpenCTI-Platform/docs repo (the docs/ folder is no longer in the main repo as of December 2026). Re-verified 2026-12-20 against
+  telemetryManager.ts (telemetry_manager:enabled default true, 6-hour export, start-up probe); source reading, not a network
+  capture.

@@ -4,7 +4,7 @@ category: Reverse proxy
 repo: https://github.com/caddyserver/caddy
 images:
 - caddy
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/caddyserver/caddy/blob/HEAD/go.mod

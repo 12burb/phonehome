@@ -20,4 +20,4 @@ calls:
   sources:
   - https://raw.githubusercontent.com/navidrome/navidrome/master/conf/configuration.go
   - https://github.com/navidrome/navidrome/blob/master/consts/consts.go
-verified: '2026-11-14'
+verified: '2026-12-20'

@@ -3,9 +3,14 @@ name: solidping
 category: Self-hosted
 repo: https://github.com/fclairamb/solidping
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/fclairamb/solidping/blob/HEAD/server/go.mod
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/fclairamb/solidping/blob/HEAD/server/internal/config/config.go
+- https://github.com/fclairamb/solidping/blob/HEAD/.env.example
+notes: PostHog product analytics only when SP_POSTHOG_PROJECT_API_KEY is set (empty by default); Sentry only with your own
+  sentry.dsn; OpenTelemetry exporters go to your own collector. A remote agent asked to upgrade by your own server may download
+  the release binary from GitHub releases (SP_AGENT_SELF_UPDATE, added December 2026); that is not a periodic check. The December
+  2026 go.mod change only bumped SDK versions. No telemetry or update check found by default. Source reading, not a network
+  capture.

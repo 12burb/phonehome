@@ -17,4 +17,4 @@ calls:
     ui: Stack Management > Advanced Settings > Usage collection
   sources:
   - https://www.elastic.co/guide/en/kibana/current/telemetry-settings-kbn.html
-verified: '2026-11-14'
+verified: '2026-12-20'

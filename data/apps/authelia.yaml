@@ -5,7 +5,7 @@ repo: https://github.com/authelia/authelia
 images:
 - authelia/authelia
 - ghcr.io/authelia/authelia
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://raw.githubusercontent.com/authelia/authelia/master/config.template.yml

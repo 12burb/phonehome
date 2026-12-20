@@ -3,9 +3,22 @@ name: PrintStash
 category: Self-hosted
 repo: https://github.com/xiao-villamor/PrintStash
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/xiao-villamor/PrintStash/blob/HEAD/package.json
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET https://api.github.com/repos/xiao-villamor/PrintStash/releases/latest with a PrintStash/<version> User-Agent
+  frequency: when an admin (superuser) opens Settings; the answer is cached for 6 hours unless they press Check for updates
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/xiao-villamor/PrintStash/blob/HEAD/backend/app/modules/administration/release_check.py
+  - https://github.com/xiao-villamor/PrintStash/blob/HEAD/backend/app/api/v1/health.py
+  - https://github.com/xiao-villamor/PrintStash/blob/HEAD/frontend/src/components/settings-panel.tsx
+notes: The root package.json is gone; the repo is now a Python backend, a frontend/ app and a browser extension, and the
+  backend now has the release check above. No telemetry or analytics SDK found; model sites (Printables, MakerWorld and
+  others) are contacted only for imports you start. Re-verified 2026-12-20 from source; source reading, not a network capture.

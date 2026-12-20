@@ -3,7 +3,7 @@ name: Forward Email
 category: Email
 repo: https://github.com/forwardemail/forwardemail.net
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/forwardemail/forwardemail.net/blob/HEAD/config/index.js

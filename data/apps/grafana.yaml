@@ -33,4 +33,4 @@ calls:
   sources:
   - https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/#analytics
   block: false
-verified: '2026-11-14'
+verified: '2026-12-20'

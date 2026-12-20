@@ -4,7 +4,7 @@ category: Media
 repo: https://github.com/henriquesebastiao/downtify
 images:
 - henriquesebastiao/downtify
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
@@ -12,14 +12,27 @@ calls:
   - api.github.com
   block: false
   sends: GET the latest release from the GitHub API (server IP only)
-  frequency: hourly
+  frequency: at startup, then hourly
   optout:
     config:
     - none found
   sources:
-  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/update_check.py
-  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/api.py
-notes: Previously recorded as clean; corrected after a local source audit. Deezer/Spotify APIs are the app's purpose. Verified
-  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
-  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
-  a network capture.
+  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/core/update_check.py
+  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/web/app.py
+- type: update_check
+  default: 'on'
+  destinations:
+  - pypi.org
+  - files.pythonhosted.org
+  block: false
+  sends: Asks PyPI for the newest yt-dlp (and yt-dlp-ejs) release and downloads its wheel to update yt-dlp in the data folder
+  frequency: daily (within two hours while YouTube downloads keep failing)
+  optout:
+    ui:
+    - Settings > Sources > YouTube > yt-dlp > 'Update yt-dlp by itself'
+  sources:
+  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/sources/ytdlp/update.py
+  - https://github.com/henriquesebastiao/downtify/blob/HEAD/downtify/sources/ytdlp/boot.py
+  - https://github.com/henriquesebastiao/downtify/blob/HEAD/docs/features/updates.md
+notes: Deezer/Spotify/YouTube requests are the app's purpose. December 2026 re-check; the update check moved to downtify/core/update_check.py,
+  and a yt-dlp self-updater (on by default unless switched off; its module docstring still says off) was added.

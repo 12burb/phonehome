@@ -4,7 +4,7 @@ category: Monitoring
 repo: https://github.com/rustrak/rustrak
 images:
 - ghcr.io/rustrak/rustrak
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

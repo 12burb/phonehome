@@ -3,7 +3,7 @@ name: actors-mcp-server
 category: AI
 repo: https://github.com/apify/actors-mcp-server
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: crash_report
   default: 'on'

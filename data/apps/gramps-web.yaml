@@ -4,7 +4,7 @@ category: Genealogy
 repo: https://github.com/gramps-project/gramps-web-api
 images:
 - ghcr.io/gramps-project/grampsweb
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

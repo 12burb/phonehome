@@ -3,7 +3,7 @@ name: LND
 category: Self-hosted
 repo: https://github.com/lightningnetwork/lnd
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/lightningnetwork/lnd/blob/HEAD/go.mod

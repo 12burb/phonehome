@@ -4,7 +4,7 @@ category: Workflow
 repo: https://github.com/triggerdotdev/trigger.dev
 images:
 - ghcr.io/triggerdotdev/trigger.dev
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

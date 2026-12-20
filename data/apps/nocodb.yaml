@@ -15,4 +15,4 @@ calls:
     - NC_DISABLE_TELE=true
   sources:
   - https://nocodb.com/docs/self-hosting/environment-variables
-verified: '2026-11-14'
+verified: '2026-12-20'

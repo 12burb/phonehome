@@ -3,9 +3,29 @@ name: SculptForge
 category: Self-hosted
 repo: https://github.com/islandmed/SculptForge
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/islandmed/SculptForge/blob/HEAD/CMakeLists.txt
-notes: Asset download on demand. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone
-  plus a sweep of hard-coded external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - sculptforge.app
+  - islandmed.github.io
+  sends: GET of https://sculptforge.app/latest.json (falls back to the islandmed.github.io copy); nothing about the user or
+    their work
+  frequency: at most once a day (kUpdateCheckInterval 24 h)
+  optout:
+    ui:
+    - Edit > Preferences > Updates, untick "Check for updates once a day" (also a page in the Windows installer)
+    env:
+    - SF_NO_UPDATE_CHECK=1
+    config:
+    - '"check_updates": false in the app preferences'
+  sources:
+  - https://github.com/islandmed/SculptForge/blob/HEAD/src/core/UpdateCheck.h
+  - https://github.com/islandmed/SculptForge/blob/HEAD/src/app/PanelProject.cpp
+  - https://github.com/islandmed/SculptForge/blob/HEAD/packaging/windows/update-check.nsh
+  - https://github.com/islandmed/SculptForge/blob/HEAD/CMakeLists.txt
+notes: The check is compiled in by default (SCULPTFORGE_UPDATE_CHECK ON); package-manager and store builds may build with
+  it OFF, and the iPad build forces it OFF (December 2026 CMakeLists change). The daily check already existed when the entry
+  was last checked and was missed then. AI and asset downloads happen only when you use those features. Source reading,
+  not a network capture.

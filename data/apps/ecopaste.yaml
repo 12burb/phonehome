@@ -3,19 +3,23 @@ name: EcoPaste
 category: Productivity
 repo: https://github.com/EcoPasteHub/EcoPaste
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
   destinations:
-  - releases.ecopaste.cn
-  block: true
-  sends: Tauri updater request (version, target, arch)
-  frequency: at start
+  - github.com
+  block: false
+  sends: NSGo built-in updater reads the signed release manifest (nsgo-update.yaml) from the project's GitHub releases (IP,
+    app version); a found update is offered in an alert, then downloaded and installed if accepted
+  frequency: daily, at start and when the app becomes active
   optout:
     config:
-    - none found
+    - none found in the app (nsgo.yaml sets updates.automatic true; no in-app switch for automatic checks)
   sources:
-  - https://github.com/EcoPasteHub/EcoPaste/blob/HEAD/src-tauri/tauri.conf.json
-notes: Clipboard manager. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
-  source reading, not a network capture.
+  - https://github.com/EcoPasteHub/EcoPaste/blob/HEAD/cmd/ecopaste/nsgo.yaml
+  - https://github.com/EcoPasteHub/EcoPaste/blob/HEAD/internal/update/update.go
+  - https://github.com/EcoPasteHub/EcoPaste/blob/HEAD/docs/nsgo-migration/25-updater-signing-migration.md
+notes: Clipboard manager, now a macOS-only Go app built with NSGo. December 2026 re-check; the Tauri build (src-tauri/tauri.conf.json,
+  updater at releases.ecopaste.cn) was replaced by NSGo's built-in updater with the default GitHub feed (release.github ayangweb/EcoPaste);
+  v2.0.0 Sparkle clients still read legacy appcasts on GitHub releases.

@@ -3,9 +3,12 @@ name: sealskin
 category: Self-hosted
 repo: https://github.com/selkies-project/sealskin
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
-- https://github.com/selkies-project/sealskin/blob/HEAD/server/main.py
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/selkies-project/sealskin/blob/HEAD/crates/sealskin/src/main.rs
+- https://github.com/selkies-project/sealskin/blob/HEAD/crates/sealskin/src/settings.rs
+notes: No telemetry or update check of SealSkin itself found. In December 2026 the Python server (server/main.py) was
+  replaced by a Rust port (crates/sealskin). As before, the app store reads its catalogue from app_resource_path (default the
+  linuxserver sealskin-apps list on raw.githubusercontent.com) and, with auto_update_apps (default true), refreshes it and
+  checks installed app images for updates hourly. Re-verified 2026-12-20 from source; source reading, not a network capture.

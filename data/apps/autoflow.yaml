@@ -3,10 +3,10 @@ name: autoflow
 category: Self-hosted
 repo: https://github.com/pingcap/autoflow
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/pingcap/autoflow/blob/HEAD/backend/main.py
 notes: GA events only when a gtag id is configured; widget demo points at a vendor host. No telemetry or update check found.
-  Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network
-  capture.
+  December 2026 moved Sentry setup to app/security/telemetry.py (configure_sentry); it still starts only when the operator
+  sets SENTRY_DSN (default None) and scrubs events. Source reading, not a network capture.

@@ -4,7 +4,7 @@ category: AI
 repo: https://github.com/vllm-project/vllm
 images:
 - vllm/vllm-openai
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

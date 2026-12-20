@@ -5,7 +5,7 @@ repo: https://github.com/nautobot/nautobot
 images:
 - networktocode/nautobot
 - ghcr.io/nautobot/nautobot
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

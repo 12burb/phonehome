@@ -3,7 +3,7 @@ name: electronic-wechat
 category: Communication
 repo: https://github.com/geeeeeeeeek/electronic-wechat
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

@@ -5,7 +5,7 @@ repo: https://github.com/ClickHouse/ClickHouse
 images:
 - clickhouse/clickhouse-server
 - clickhouse
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: crash_report
   default: 'on'

@@ -17,4 +17,4 @@ calls:
   - https://raw.githubusercontent.com/getsentry/sentry/master/src/sentry/conf/server.py
   - https://develop.sentry.dev/self-hosted/configuration/
   block: false
-verified: '2026-11-14'
+verified: '2026-12-20'

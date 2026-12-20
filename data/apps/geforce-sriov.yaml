@@ -3,9 +3,10 @@ name: geforce-sriov
 category: Self-hosted
 repo: https://github.com/noon-at-cgn/geforce-sriov
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
-- https://github.com/noon-at-cgn/geforce-sriov/blob/HEAD/src/main.c
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/noon-at-cgn/geforce-sriov/blob/HEAD/cmd/geforce-sriov/main.go
+- https://github.com/noon-at-cgn/geforce-sriov/blob/HEAD/kernel-plm/main.c
+notes: No telemetry or update check found. Downloads of NVIDIA and kernel sources happen only during install/build (app purpose).
+  December 2026 re-check; the tool is now a Go CLI plus kernel-plm module (src/main.c is gone).

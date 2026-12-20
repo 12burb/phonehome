@@ -3,7 +3,7 @@ name: Telegraf
 category: Monitoring
 repo: https://github.com/influxdata/telegraf
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/influxdata/telegraf/blob/HEAD/go.mod

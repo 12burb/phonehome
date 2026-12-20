@@ -3,7 +3,7 @@ name: gas
 category: Utilities
 repo: https://github.com/gilador/gas
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
@@ -11,12 +11,34 @@ calls:
   - api.github.com
   - github.com
   block: false
-  sends: GET latest release from the GitHub API (IP only)
-  frequency: at start
+  sends: GET latest release from the GitHub API (IP only); downloads the release package and checksum from GitHub when updating
+  frequency: one minute after start, then every six hours
   optout:
-    config:
-    - none found
+    ui:
+    - Preferences > 'Check for updates automatically' (checkForUpdates)
   sources:
-  - https://github.com/gilador/gas/blob/HEAD/App/PreferencesView.swift
-notes: macOS app; auto check pref true. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+  - https://github.com/gilador/gas/blob/HEAD/Mac/App/PreferencesView.swift
+  - https://github.com/gilador/gas/blob/HEAD/Sources/UsageCore/Update/ReleaseClient.swift
+  - https://github.com/gilador/gas/blob/HEAD/Sources/UsageEngine/Updates.swift
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.i.posthog.com
+  block: false
+  sends: Daily gas_active check-in (app version, macOS version, random install ID); opt-in gas_details adds enabled providers,
+    error categories, UI counters and setting values
+  frequency: at most once a day (after the first-run privacy popup is answered; release builds only)
+  optout:
+    env:
+    - DO_NOT_TRACK=1
+    ui:
+    - Settings > Privacy > daily check-in
+    config:
+    - defaults write com.gilad.agentusage analyticsDisabled -bool true
+  sources:
+  - https://github.com/gilador/gas/blob/HEAD/Mac/App/AnalyticsService.swift
+  - https://github.com/gilador/gas/blob/HEAD/Sources/UsageCore/Analytics/AnalyticsClient.swift
+  - https://github.com/gilador/gas/blob/HEAD/docs/telemetry.md
+notes: macOS menu-bar app (a Windows build also exists). December 2026 re-check; sources moved under Mac/App/, the update check
+  gained a 'Check for updates automatically' switch, and anonymous PostHog analytics (key injected into release builds only)
+  were added.

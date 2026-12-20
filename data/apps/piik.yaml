@@ -3,9 +3,26 @@ name: Piik
 category: Self-hosted
 repo: https://github.com/TNTcraftHIM/Piik
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/TNTcraftHIM/Piik/blob/HEAD/go.mod
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - api.atomgit.com
+  block: false
+  sends: GET the latest Piik release from the GitHub API (IP only); the web UI falls back to the AtomGit mirror's release list
+    when GitHub does not answer. Only prints or shows a notice; never installs.
+  frequency: once at server start on release builds; in the browser each time the app launcher or connection button loads
+    for a connected Piik App build
+  optout:
+    config:
+    - none found
+  sources:
+  - https://github.com/TNTcraftHIM/Piik/blob/HEAD/crates/server/src/release.rs
+  - https://github.com/TNTcraftHIM/Piik/blob/HEAD/crates/server/src/main.rs
+  - https://github.com/TNTcraftHIM/Piik/blob/HEAD/src/client/lib/release-update.ts
+  - https://github.com/TNTcraftHIM/Piik/blob/HEAD/src/client/lib/use-release-update.ts
+notes: In December 2026 the Go server (go.mod removed) was replaced by a Rust workspace (crates/server and others), which
+  adds the release check above; no telemetry or analytics SDK found. Re-verified 2026-12-20 from source; source reading, not
+  a network capture.

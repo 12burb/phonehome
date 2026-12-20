@@ -5,7 +5,7 @@ repo: https://github.com/FreshRSS/FreshRSS
 images:
 - freshrss/freshrss
 - linuxserver/freshrss
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

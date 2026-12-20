@@ -3,7 +3,7 @@ name: Decred Pulse
 category: Self-hosted
 repo: https://github.com/karamble/dcrpulse
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/karamble/dcrpulse/blob/HEAD/dashboard/go.mod

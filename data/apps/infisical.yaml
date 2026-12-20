@@ -4,7 +4,7 @@ category: Secrets
 repo: https://github.com/Infisical/infisical
 images:
 - infisical/infisical
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

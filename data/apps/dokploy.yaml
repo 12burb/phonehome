@@ -4,13 +4,12 @@ category: PaaS
 repo: https://github.com/Dokploy/dokploy
 images:
 - dokploy/dokploy
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://raw.githubusercontent.com/Dokploy/dokploy/canary/packages/server/src/utils/tracking/posthog.ts
 - https://github.com/Dokploy/dokploy/blob/HEAD/packages/server/src/utils/tracking/posthog.ts
-- https://github.com/Dokploy/dokploy/blob/HEAD/apps/dokploy/components/shared/analytics.tsx
-notes: PostHog key is only used when IS_CLOUD is set; self-hosted instances send nothing (getPostHogKey returns null). The
-  hard-coded PostHog key is only used when IS_CLOUD is set (Dokploy Cloud); self-hosted builds do not initialise PostHog.
-  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
-  a network capture.
+- https://github.com/Dokploy/dokploy/blob/HEAD/apps/dokploy/src/components/shared/analytics.tsx
+notes: The hard-coded PostHog key is only used when IS_CLOUD is set (Dokploy Cloud); getPostHogKey returns null otherwise.
+  Google Tag Manager, HubSpot and PostHog in the browser also load only on the cloud version. December 2026 re-check; the
+  analytics component moved to apps/dokploy/src/components/shared/.

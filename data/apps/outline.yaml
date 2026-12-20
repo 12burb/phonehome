@@ -17,4 +17,4 @@ calls:
     - ENABLE_UPDATES=false
   sources:
   - https://raw.githubusercontent.com/outline/outline/main/.env.sample
-verified: '2026-11-14'
+verified: '2026-12-20'
