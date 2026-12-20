@@ -3,7 +3,7 @@ name: kube-state-metrics
 category: Self-hosted
 repo: https://github.com/kubernetes/kube-state-metrics
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/kubernetes/kube-state-metrics/blob/HEAD/go.mod

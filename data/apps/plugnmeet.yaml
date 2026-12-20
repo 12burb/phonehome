@@ -4,7 +4,7 @@ category: Communication
 repo: https://github.com/mynaparrot/plugNmeet-server
 images:
 - mynaparrot/plugnmeet-server
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/mynaparrot/plugNmeet-server/blob/HEAD/config_sample.yaml

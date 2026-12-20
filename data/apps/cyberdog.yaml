@@ -3,19 +3,22 @@ name: cyberdog
 category: Security
 repo: https://github.com/pickywawa/cyberdog
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
   destinations:
+  - api.github.com
   - github.com
   block: false
-  sends: electron-updater GitHub release feed (IP only)
-  frequency: at start
+  sends: GET https://api.github.com/repos/pickywawa/cyberdog/releases/latest (IP, User-Agent Cyberdog); when a newer release
+    exists, electron-updater reads the GitHub release feed
+  frequency: when the window loads, then every six hours (packaged builds)
   optout:
     config:
-    - none found
+    - none found (autoDownload, off by default, only controls downloading)
   sources:
-  - https://github.com/pickywawa/cyberdog/blob/HEAD/src/updater.js
-notes: Security tool; GitHub-edition self-update. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+  - https://github.com/pickywawa/cyberdog/blob/HEAD/src/main/features/updates/updater.ts
+  - https://github.com/pickywawa/cyberdog/blob/HEAD/src/main/app.ts
+notes: Security tool; GitHub-edition self-update. The Mac App Store edition stubs the updater out. December 2026 re-check;
+  src/updater.js moved to src/main/features/updates/updater.ts and now queries the GitHub API before electron-updater.

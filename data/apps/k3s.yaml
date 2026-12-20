@@ -4,7 +4,7 @@ category: Infrastructure
 repo: https://github.com/k3s-io/k3s
 images:
 - rancher/k3s
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/k3s-io/k3s/blob/HEAD/go.mod

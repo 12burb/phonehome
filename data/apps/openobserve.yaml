@@ -5,7 +5,7 @@ repo: https://github.com/openobserve/openobserve
 images:
 - public.ecr.aws/zinclabs/openobserve
 - openobserve/openobserve
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'
@@ -18,3 +18,7 @@ calls:
     - ZO_TELEMETRY=false
   sources:
   - https://raw.githubusercontent.com/openobserve/openobserve/main/src/config/src/config/mod.rs
+  - https://github.com/openobserve/openobserve/blob/HEAD/src/common/src/meta/telemetry.rs
+notes: ZO_KEYEVENT_TELEMETRY_URL is empty by default, so key-event telemetry is off unless you set it. The settings now
+  live in src/config/src/config/mod.rs (was config.rs). The Telemetry Advisor added by December 2026 analyses your own ingested
+  data; no outbound URL was found in it. Heartbeat switch, default and destination are unchanged. Source reading, not a network capture.

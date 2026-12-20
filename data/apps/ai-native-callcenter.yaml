@@ -3,7 +3,7 @@ name: ai-native-callcenter
 category: Self-hosted
 repo: https://github.com/rasonyang/ai-native-callcenter
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/rasonyang/ai-native-callcenter/blob/HEAD/go.mod

@@ -3,7 +3,7 @@ name: rustyfiles
 category: Utilities
 repo: https://github.com/gelenmedya/rustyfiles
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

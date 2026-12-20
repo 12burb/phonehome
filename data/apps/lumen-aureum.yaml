@@ -3,9 +3,23 @@ name: Lumen Aureum
 category: Self-hosted
 repo: https://github.com/lumenaureum/lumenaureum
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/lumenaureum/lumenaureum/blob/HEAD/app.py
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: prompt
+  destinations:
+  - github.com
+  - lumenaureum.org
+  block: false
+  sends: GET of the plugin catalog.json (newest core version and plugins) from GitHub releases, lumenaureum.org as fallback;
+    IP only
+  frequency: once a week (retried a day after a failure), only after an admin answers Yes
+  optout:
+    ui:
+    - Answer No to 'Check for new versions once a week?' on Today, or Settings > Updates > Turn it off
+  sources:
+  - https://github.com/lumenaureum/lumenaureum/blob/HEAD/app.py
+  - https://github.com/lumenaureum/lumenaureum/blob/HEAD/updates.py
+  - https://github.com/lumenaureum/lumenaureum/blob/HEAD/plugin_catalog.py
+notes: December 2026 added a weekly version check that is off until an admin says yes to the question on the Today page
+  after setup. No telemetry found. Source reading, not a network capture.

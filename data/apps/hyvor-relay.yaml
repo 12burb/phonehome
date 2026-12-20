@@ -3,7 +3,7 @@ name: Hyvor Relay
 category: Email
 repo: https://github.com/hyvor/relay
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'
@@ -19,5 +19,5 @@ calls:
   sources:
   - https://github.com/hyvor/relay/blob/HEAD/backend/src/Service/SelfHosted/RelayTelemetryProvider.php
   - https://github.com/hyvor/relay/blob/HEAD/backend/.env
-notes: ' Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading,
-  not a network capture.'
+notes: December 2026 added SENTRY_DSN to backend/.env, empty by default, so error tracking runs only with an operator DSN.
+  Telemetry switch unchanged. Source reading, not a network capture.

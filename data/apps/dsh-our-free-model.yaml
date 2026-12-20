@@ -3,9 +3,40 @@ name: dsh-our-free-model
 category: Self-hosted
 repo: https://github.com/Ebony-Vinyl/dsh-our-free-model
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/HEAD/index.js
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  - raw.githubusercontent.com
+  - cdn.jsdelivr.net
+  - gcore.jsdelivr.net
+  - gh-proxy.com
+  block: false
+  sends: GETs of the latest GitHub release and the signed stable-channel manifest (mirrors tried in turn); IP only
+  frequency: about 40 s after boot, then every 6 hours (updateCheckHours)
+  optout:
+    config:
+    - updateCheckHours set to 0 in the plugin settings
+  sources:
+  - https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/HEAD/index.js
+  - https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/HEAD/src/updater.js
+- type: update_check
+  default: 'on'
+  destinations:
+  - raw.githubusercontent.com
+  - cdn.jsdelivr.net
+  - gh-proxy.com
+  block: false
+  sends: GET of the project's announcements.json feed (mirrors tried in turn); IP only
+  frequency: every 30 minutes (feedPollMinutes, at least 5)
+  optout:
+    config:
+    - none found (feedUrl only points it at another https feed)
+  sources:
+  - https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/HEAD/index.js
+  - https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/HEAD/src/feed.js
+notes: Both checks were already present at the November check and are now listed; installs managed by a pack poll neither.
+  December 2026 only reworked the update-check scheduling (first check waits for boot). No telemetry found. Source reading,
+  not a network capture.

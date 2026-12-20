@@ -3,7 +3,7 @@ name: cairoshell
 category: Utilities
 repo: https://github.com/cairoshell/cairoshell
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

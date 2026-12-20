@@ -3,7 +3,7 @@ name: gitlab-mr-mcp
 category: Self-hosted
 repo: https://github.com/kopfrechner/gitlab-mr-mcp
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/kopfrechner/gitlab-mr-mcp/-/blob/HEAD/index.js

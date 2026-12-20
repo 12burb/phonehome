@@ -18,4 +18,4 @@ calls:
     config: 'telemetry.enable: false'
   sources:
   - https://coder.com/docs/reference/cli/server
-verified: '2026-11-14'
+verified: '2026-12-20'

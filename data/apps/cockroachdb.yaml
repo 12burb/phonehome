@@ -9,13 +9,32 @@ calls:
   default: 'on'
   destinations:
   - register.cockroachdb.com
-  sends: 'Diagnostics: cluster/node metadata, scrubbed statements, feature usage'
+  sends: 'Diagnostics: cluster/node metadata, licence type and id, scrubbed statements, feature usage; the same host serves
+    the version-update check'
   frequency: hourly
   optout:
     env:
     - COCKROACH_SKIP_ENABLING_DIAGNOSTIC_REPORTING=true (at init)
-    config: SET CLUSTER SETTING diagnostics.reporting.enabled = false;
+    config:
+    - SET CLUSTER SETTING diagnostics.reporting.enabled = false; (ignored on Enterprise Trial / Enterprise Free licences)
   sources:
-  - https://www.cockroachlabs.com/docs/stable/diagnostics-reporting
-notes: Cannot be disabled on Enterprise Trial / Enterprise Free licenses.
-verified: '2026-11-14'
+  - https://raw.githubusercontent.com/cockroachdb/cockroach/master/pkg/server/diagnostics/diagnostics.go
+  - https://raw.githubusercontent.com/cockroachdb/cockroach/master/pkg/util/log/logcrash/crash_reporting.go
+  - https://docs.cockroachlabs.com/docs/stable/diagnostics-reporting
+- type: crash_report
+  default: 'on'
+  destinations:
+  - errors.cockroachdb.com
+  sends: Crash, panic and assertion-failure reports via Sentry
+  frequency: on crashes and failed assertions
+  optout:
+    env:
+    - COCKROACH_CRASH_REPORTS= (empty; also covers server startup)
+    config:
+    - SET CLUSTER SETTING diagnostics.reporting.send_crash_reports.enabled = false; (or diagnostics.reporting.enabled = false)
+  sources:
+  - https://raw.githubusercontent.com/cockroachdb/cockroach/master/pkg/util/log/logcrash/crash_reporting.go
+notes: The diagnostics.reporting.enabled setting is ignored for Enterprise Trial and Enterprise Free licences, so reporting
+  cannot be turned off there. The docs page now lives at docs.cockroachlabs.com; crash reporting added to the entry. Re-verified 2026-12-20 from source
+  and docs; source reading, not a network capture.
+verified: '2026-12-20'

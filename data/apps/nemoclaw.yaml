@@ -3,9 +3,27 @@ name: nemoclaw
 category: Self-hosted
 repo: https://github.com/NVIDIA/NemoClaw
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/NVIDIA/NemoClaw/blob/HEAD/package.json
-notes: Installer telemetry flag only in install.sh. No telemetry or update check found. Verified 2026-11-30 by a local grep
-  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - events.telemetry.data.nvidia.com
+  sends: 'One usage record (event nemoclaw_deployment_finished, schema 6.0) with a random install ID kept in telemetry.json,
+    first-run flag, version and previous version, build kind, the command, its outcome, effect, failure stage and duration,
+    OS, arch, host context, deployment source, cloud, hardware vendor/product, harness IDs, model names, inference endpoint
+    domains, compute driver, sandbox and agent counts, and whether web search and MCP are configured'
+  frequency: once when `nemoclaw apply` or `nemoclaw destroy` finishes, or when `nemoclaw onboard` writes the configuration;
+    not sent when common CI variables (CI, GITHUB_ACTIONS and others) are set
+  optout:
+    env:
+    - NEMOCLAW_DISABLE_TELEMETRY=1
+  sources:
+  - https://github.com/NVIDIA/NemoClaw/blob/HEAD/crates/nemoclaw-cli/src/telemetry/send.rs
+  - https://github.com/NVIDIA/NemoClaw/blob/HEAD/crates/nemoclaw-cli/src/telemetry/gate.rs
+  - https://github.com/NVIDIA/NemoClaw/blob/HEAD/crates/nemoclaw-sdk/src/telemetry.rs
+  - https://github.com/NVIDIA/NemoClaw/blob/HEAD/docs/security/security.md
+notes: In December 2026 NemoClaw v1 replaced the Node.js package (root package.json removed) with a Rust CLI that sends a
+  default-on usage record to NVIDIA without prompting; the earlier entry found only an installer telemetry flag. The OpenShell
+  gateway has its own telemetry; for a gateway NemoClaw manages it follows the same switch and CI variables. Re-verified
+  2026-12-20 from source and the project's security docs; source reading, not a network capture.

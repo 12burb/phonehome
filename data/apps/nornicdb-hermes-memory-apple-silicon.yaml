@@ -3,7 +3,7 @@ name: nornicdb-hermes-memory-apple-silicon
 category: Self-hosted
 repo: https://github.com/orneryd/NornicDB
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/orneryd/NornicDB/blob/HEAD/go.mod

@@ -5,7 +5,7 @@ repo: https://github.com/duplicati/duplicati
 images:
 - lscr.io/linuxserver/duplicati
 - duplicati/duplicati
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

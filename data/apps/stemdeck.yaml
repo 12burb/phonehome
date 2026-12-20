@@ -3,7 +3,7 @@ name: StemDeck
 category: Self-hosted
 repo: https://github.com/stemdeckapp/stemdeck
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/stemdeckapp/stemdeck/blob/HEAD/app/main.py

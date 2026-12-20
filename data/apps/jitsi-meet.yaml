@@ -7,7 +7,7 @@ images:
 - jitsi/prosody
 - jitsi/jicofo
 - jitsi/jvb
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: external_asset
   default: 'on'

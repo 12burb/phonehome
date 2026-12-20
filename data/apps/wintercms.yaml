@@ -3,7 +3,7 @@ name: Winter CMS
 category: CMS
 repo: https://github.com/wintercms/winter
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

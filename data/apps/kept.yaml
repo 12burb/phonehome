@@ -4,7 +4,7 @@ category: Notes
 repo: https://github.com/ericerkz/kept
 images:
 - ericerkz/kept
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

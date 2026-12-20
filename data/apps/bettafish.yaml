@@ -3,9 +3,9 @@ name: bettafish
 category: Self-hosted
 repo: https://github.com/666ghj/BettaFish
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
-- https://github.com/666ghj/BettaFish/blob/HEAD/app.py
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/666ghj/BettaFish/blob/HEAD/README.md
+notes: As of December 2026 the default branch holds only a README; the code (including app.py) was removed pending a rewrite
+  announced on 2026-12-04. Nothing at HEAD makes outbound calls. Earlier versions had no telemetry or update check found.

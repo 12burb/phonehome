@@ -3,9 +3,43 @@ name: ovis
 category: Self-hosted
 repo: https://github.com/devswha/ovis
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/devswha/ovis/blob/HEAD/tui/main.ts
-notes: Desktop app update check only. No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow
-  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - herdr-web-ui-telemetry.devswha.workers.dev
+  sends: 'Anonymous usage counts with a random install ID: an install/update event (version, previous version, OS, arch,
+    how it is started, terminal runtime, an allowlisted settings snapshot), a daily active message (kinds of screen and ways
+    in, kinds of coding agents and their pane counts and versions, prompt-answer and alert counts) and a daily counts message
+    of fixed UI controls used, bucketed'
+  frequency: once per install and per new version, plus at most daily active and counts messages; only after the app has
+    shown its one-time notice (and a 10-minute grace period); never in CI
+  optout:
+    env:
+    - OVIS_TELEMETRY=0
+    - DO_NOT_TRACK=1
+    ui:
+    - Settings > About > Anonymous usage counts
+  sources:
+  - https://github.com/devswha/ovis/blob/HEAD/apps/host/services/telemetry.ts
+  - https://github.com/devswha/ovis/blob/HEAD/apps/host/services/telemetry-records.ts
+  - https://github.com/devswha/ovis/blob/HEAD/packages/protocol/telemetry.ts
+  - https://github.com/devswha/ovis/blob/HEAD/docs/guide.md
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  block: false
+  sends: Lists the release tags of github.com/ovis-sh/ovis (git ls-remote, or a tag fetch in a source checkout); IP only
+  frequency: 10 seconds after start, then every 5 minutes (one-line install on Linux/macOS and `bun run start`)
+  optout:
+    config:
+    - none found for the check; OVIS_AUTO_UPDATE (default 0) only controls installing without asking
+  sources:
+  - https://github.com/devswha/ovis/blob/HEAD/apps/host/services/updates/updater.ts
+  - https://github.com/devswha/ovis/blob/HEAD/apps/host/services/updates/binary-updates.ts
+  - https://github.com/devswha/ovis/blob/HEAD/docs/guide.md
+notes: The earlier entry pointed at tui/main.ts, now apps/tui/main.ts in a monorepo (apps/host, apps/web, apps/desktop,
+  apps/mobile, apps/telemetry). On 2026-12-20 the host server sends default-on anonymous usage counts and checks GitHub for
+  releases every 5 minutes; the README and updater now name the repo ovis-sh/ovis. Re-verified 2026-12-20 from source and docs/guide.md; source reading, not a network capture.

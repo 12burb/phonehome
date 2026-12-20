@@ -3,9 +3,22 @@ name: deepaudit
 category: Self-hosted
 repo: https://github.com/lintsinghua/DeepAudit
 images: []
-verified: '2026-11-30'
-calls: []
+verified: '2026-12-20'
+calls:
+- type: external_asset
+  default: 'on'
+  destinations:
+  - fonts.googleapis.com
+  - fonts.gstatic.com
+  block: false
+  sends: Browsers load JetBrains Mono, Orbitron, Rajdhani and Inter from Google Fonts (browser IP, User-Agent, Referer)
+  frequency: every time the web UI is loaded
+  optout:
+    config:
+    - none found (linked from frontend/index.html)
+  sources:
+  - https://github.com/lintsinghua/DeepAudit/blob/HEAD/frontend/index.html
 sources:
-- https://github.com/lintsinghua/DeepAudit/blob/HEAD/backend/main.py
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/lintsinghua/DeepAudit/blob/HEAD/backend/app/main.py
+notes: No telemetry or update check found; GitHub/GitLab API requests fetch repositories the user asks to audit (app purpose).
+  December 2026 re-check; backend/main.py moved to backend/app/main.py, and the Google Fonts link in the web UI is now recorded.

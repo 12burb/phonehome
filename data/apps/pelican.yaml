@@ -4,7 +4,7 @@ category: Game servers
 repo: https://github.com/pelican/panel
 images:
 - ghcr.io/pelican-dev/panel
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

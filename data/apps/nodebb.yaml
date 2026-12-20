@@ -4,7 +4,7 @@ category: Forum
 repo: https://github.com/NodeBB/NodeBB
 images:
 - ghcr.io/nodebb/nodebb
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

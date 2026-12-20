@@ -3,18 +3,23 @@ name: IPTV-Gateway
 category: Media
 repo: https://github.com/IPTVGateway/IPTVGateway
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
   destinations:
   - github.com
   sends: Downloads version.json from the GitHub release assets (IP only)
-  frequency: daily
+  frequency: daily (retried after an hour on failure)
   optout:
     config:
-    - none found
+    - '"updateCheck": false in config.json'
+    ui:
+    - Settings → Updates
   sources:
   - https://github.com/IPTVGateway/IPTVGateway/blob/HEAD/backend/src/core/app/IPTV.App.UpdateCheck.pas
-notes: No telemetry found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
-  source reading, not a network capture.
+  - https://github.com/IPTVGateway/IPTVGateway/blob/HEAD/backend/src/core/app/IPTV.App.Config.pas
+  - https://github.com/mvanrijnen/mvrCommon/blob/HEAD/src/core/mvr.Core.UpdateCheck.pas
+notes: No telemetry found. In December 2026 the GitHub host constant moved into the mvrCommon submodule (TUpdateCheck.scGitHubHost
+  = github.com) and an opt-out was added (config.json updateCheck, or Settings). Re-verified 2026-12-20 from source; source
+  reading, not a network capture.

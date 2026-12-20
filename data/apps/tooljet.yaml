@@ -16,4 +16,4 @@ calls:
     - DISABLE_TOOLJET_TELEMETRY=true
   sources:
   - https://docs.tooljet.com/docs/setup/env-vars
-verified: '2026-11-14'
+verified: '2026-12-20'

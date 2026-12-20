@@ -3,7 +3,7 @@ name: Haystack (deepset)
 category: AI
 repo: https://github.com/deepset-ai/haystack
 images: []
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

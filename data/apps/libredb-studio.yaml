@@ -3,7 +3,7 @@ name: LibreDB Studio
 category: Database
 repo: https://github.com/libredb/libredb-studio
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/libredb/libredb-studio/blob/HEAD/distribution/channels.yaml

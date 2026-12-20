@@ -5,7 +5,7 @@ repo: https://github.com/discourse/discourse
 images:
 - discourse/base
 - bitnami/discourse
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

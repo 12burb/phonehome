@@ -3,7 +3,7 @@ name: AssetCatalogTinkerer
 category: Development
 repo: https://github.com/insidegui/AssetCatalogTinkerer
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

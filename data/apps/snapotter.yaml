@@ -4,7 +4,7 @@ category: Media
 repo: https://github.com/snapotter-hq/snapotter
 images:
 - ghcr.io/snapotter-hq/snapotter
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

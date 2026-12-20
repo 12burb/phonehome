@@ -5,7 +5,7 @@ repo: https://github.com/mudler/LocalAI
 images:
 - localai/localai
 - quay.io/go-skynet/local-ai
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/mudler/LocalAI/blob/HEAD/go.mod

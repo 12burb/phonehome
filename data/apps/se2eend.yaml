@@ -3,9 +3,9 @@ name: sE2EEnd
 category: Self-hosted
 repo: https://github.com/sE2EEnd/sE2EEnd
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
-- https://github.com/sE2EEnd/sE2EEnd/blob/HEAD/pom.xml
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/sE2EEnd/sE2EEnd/blob/HEAD/backend/pom.xml
+notes: No telemetry or update check found. The Maven build moved from the root pom.xml to backend/pom.xml; a 2026-12-20
+  re-check of backend/ and frontend/ found only example identity-provider URLs. Source reading, not a network capture.

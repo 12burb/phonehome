@@ -3,7 +3,7 @@ name: qwen-audio-agent
 category: AI
 repo: https://github.com/QwenAudio/qwen-audio-agent
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'

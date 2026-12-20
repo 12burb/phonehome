@@ -12,8 +12,14 @@ calls:
   sends: 'Anonymous usage: job counts, user counts, workspace counts, version'
   frequency: daily
   optout:
-    ui: Instance settings > Disable telemetry
+    ui:
+    - Instance settings > Telemetry > Disable telemetry (disable_stats; shown as 'Minimal telemetry' on Enterprise Edition)
   sources:
   - https://www.windmill.dev/docs/advanced/instance_settings
-notes: Enterprise Edition requires telemetry for license compliance (can only be minimised).
-verified: '2026-11-14'
+  - https://github.com/windmill-labs/windmill/blob/HEAD/frontend/src/lib/components/InstanceSetting.svelte
+  - https://github.com/windmill-labs/windmill/blob/HEAD/backend/windmill-common/src/stats_oss.rs
+notes: The switch turns telemetry off entirely only on Community Edition; with an Enterprise licence it becomes 'Minimal telemetry',
+  which still sends what is needed for licence compliance (no job usage data). The stats sender is closed source (stats_oss.rs
+  is a stub), so the payload and host come from the docs. Re-verified 2026-12-20 from source and docs; source reading, not a
+  network capture.
+verified: '2026-12-20'

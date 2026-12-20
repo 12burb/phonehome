@@ -3,9 +3,11 @@ name: telescope
 category: Self-hosted
 repo: https://github.com/iamtelescope/telescope
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
-- https://github.com/iamtelescope/telescope/blob/HEAD/backend/app.py
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+- https://github.com/iamtelescope/telescope/blob/HEAD/server/cmd/telescope/main.go
+- https://github.com/iamtelescope/telescope/blob/HEAD/server/internal/observability/observability.go
+notes: No telemetry or update check found. In December 2026 the Python backend (backend/app.py) was replaced by a Go server
+  (server/); its OpenTelemetry tracing exports only when OTEL_EXPORTER_OTLP_ENDPOINT is set. Re-verified 2026-12-20 from
+  source; source reading, not a network capture.

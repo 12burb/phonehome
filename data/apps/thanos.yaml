@@ -5,7 +5,7 @@ repo: https://github.com/thanos-io/thanos
 images:
 - quay.io/thanos/thanos
 - thanosio/thanos
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/thanos-io/thanos/blob/HEAD/go.mod

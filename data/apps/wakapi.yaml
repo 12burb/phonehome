@@ -4,7 +4,7 @@ category: Time tracking
 repo: https://github.com/muety/wakapi
 images:
 - ghcr.io/muety/wakapi
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/muety/wakapi/blob/HEAD/config/config.go

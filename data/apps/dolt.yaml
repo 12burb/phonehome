@@ -5,7 +5,7 @@ repo: https://github.com/dolthub/dolt
 images:
 - dolthub/dolt-sql-server
 - dolthub/dolt
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

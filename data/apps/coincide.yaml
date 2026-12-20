@@ -3,19 +3,24 @@ name: coincide
 category: Utilities
 repo: https://github.com/apoorvdarshan/coincide
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
   destinations:
+  - coincide.dev
+  - api.github.com
   - github.com
   block: false
-  sends: GET latest release from the GitHub API (IP only)
-  frequency: when the npm launcher runs
+  sends: GET https://coincide.dev/latest.json (falls back to the GitHub API latest release, User-Agent Coincide-Updater);
+    downloads and installs a newer signed release from GitHub
+  frequency: at launch, then every six hours
   optout:
-    config:
-    - none found
+    ui:
+    - Settings > General > Updates > 'Install updates automatically' (autoUpdate)
   sources:
-  - https://github.com/apoorvdarshan/coincide/blob/HEAD/npm/bin/coincide-dev.mjs
-notes: Dev launcher. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source
-  reading, not a network capture.
+  - https://github.com/apoorvdarshan/coincide/blob/HEAD/App/Updater.swift
+  - https://github.com/apoorvdarshan/coincide/blob/HEAD/App/GeneralView.swift
+notes: macOS Apple Mail spam filter; AI provider calls are the app's purpose. December 2026 re-check; the npm dev launcher
+  (npm/bin/coincide-dev.mjs) is gone. The npm package now only installs the app (npm/bin/coincide-mail.js), and the update
+  check lives in the app's updater, which first reads coincide.dev/latest.json.

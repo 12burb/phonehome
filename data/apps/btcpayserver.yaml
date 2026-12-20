@@ -4,7 +4,7 @@ category: Finance
 repo: https://github.com/btcpayserver/btcpayserver
 images:
 - btcpayserver/btcpayserver
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 notes: 'No vendor telemetry found. The daily new-version check (User-Agent ''BTCPayServer/NewVersionChecker'') runs only when
   you pass --updateurl / BTCPAY_UPDATEURL (default: empty) and the server policy to check for new versions is enabled; the

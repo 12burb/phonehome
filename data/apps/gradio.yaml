@@ -3,7 +3,7 @@ name: Gradio
 category: AI
 repo: https://github.com/gradio-app/gradio
 images: []
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

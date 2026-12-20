@@ -6,8 +6,39 @@ images:
 - reallibrephotos/librephotos
 - reallibrephotos/librephotos-frontend
 - reallibrephotos/librephotos-proxy
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.librephotos.app
+  sends: The daily update check asks the project's stats server for the release list, with a random instance id (UPDATE_CHECK_ID),
+    the LibrePhotos version and install type, so active servers can be counted
+  frequency: once a day
+  optout:
+    env:
+    - UPDATE_CHECK_COUNT=false (the check then asks github.com without them)
+    - UPDATE_CHECK=false
+    config:
+    - Turn off the UPDATE_CHECK_COUNT site setting
+  sources:
+  - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/librephotos/settings/production.py
+  - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/api/updates/check.py
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET of the GitHub releases list (IP only); used when release counting is off or stats.librephotos.app fails
+  frequency: once a day
+  optout:
+    env:
+    - UPDATE_CHECK=false
+    config:
+    - Turn off the UPDATE_CHECK site setting
+  sources:
+  - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/librephotos/settings/production.py
+  - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/api/updates/check.py
 - type: crash_report
   default: 'off'
   destinations:
@@ -27,6 +58,7 @@ calls:
   - https://raw.githubusercontent.com/LibrePhotos/librephotos/dev/apps/backend/api/error_reports/capture.py
 sources:
 - https://github.com/LibrePhotos/librephotos/blob/HEAD/package.json
-notes: 'No analytics found (posthog: 0). Face/geo/caption models are downloaded on first use from the project''s own hosting
-  as part of normal operation. Findings are from source reading, not a packet capture. Re-verified 2026-11-30 by a local grep
-  of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.'
+notes: 'December 2026 routed the daily update check through stats.librephotos.app with a random id, version and install type
+  (UPDATE_CHECK_COUNT, on by default); the plain GitHub release check was already present and is now listed too. No analytics
+  found. Face/geo/caption models are downloaded on first use from the project''s own hosting as part of normal operation.
+  Source reading, not a packet capture.'

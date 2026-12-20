@@ -3,9 +3,24 @@ name: ROMarrNG
 category: Self-hosted
 repo: https://github.com/snapetech-org/ROMarrNG
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/snapetech-org/ROMarrNG/blob/HEAD/romarr/app.py
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET of the latest GitHub release of snapetech-org/ROMarrNG (the Nightly channel compares the running commit with main
+    through the GitHub API instead)
+  frequency: daily (scheduled task UpdateCheck, every 86400 s)
+  optout:
+    ui:
+    - Settings, turn off "Daily update check" (Check github.com daily for a newer ROMarr)
+    config:
+    - 'update_check: false in settings'
+  sources:
+  - https://github.com/snapetech-org/ROMarrNG/blob/HEAD/romarr/app.py
+  - https://github.com/snapetech-org/ROMarrNG/blob/HEAD/romarr/locales/en.json
+notes: The daily release check was already present (default on) when the entry was last checked and was missed then. A daily
+  ROM Hub plugin update check (PluginUpdateCheck, added by December 2026) only contacts plugin source hosts when plugins
+  are installed; none are by default. Source reading, not a network capture.

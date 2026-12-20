@@ -3,9 +3,43 @@ name: opentakeoff
 category: Self-hosted
 repo: https://github.com/Kentucky-ai/opentakeoff
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/mcp/server.ts
-notes: No telemetry or update check found. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: update_check
+  default: 'on'
+  destinations:
+  - github.com
+  - app.kentucky-ai.com
+  block: false
+  sends: 'Desktop app only: Tauri updater manifest request (target, arch, current version) to GitHub releases (latest.json);
+    at most once a day the Kentucky AI platform is asked first with an anonymous random install ID in the X-OT-Install header'
+  frequency: 30 s after the desktop app starts, then every 6 hours (platform at most daily)
+  optout:
+    ui:
+    - Settings > Account & AI > What OpenTakeoff sends (off stops the install ID and the platform request; the GitHub check
+      still runs)
+  sources:
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/desktop/src-tauri/src/updates.rs
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/desktop/src-tauri/src/shell.rs
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/desktop/src-tauri/tauri.conf.json
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/README.md
+- type: telemetry
+  default: 'on'
+  destinations:
+  - app.kentucky-ai.com
+  sends: 'Desktop app only: anonymous product events (first_launch, signed_in, project_created, first_takeoff, measured,
+    estimate_exported, paywall_shown and similar) and in-app activity events with fixed bucketed properties, keyed by the
+    install ID and, when signed in, the Kentucky AI token; an estimate total rounded to the nearest $1,000 is the one money figure'
+  frequency: queued and sent a few seconds after each event; some once per install, others at most daily
+  optout:
+    ui:
+    - Settings > Account & AI > What OpenTakeoff sends
+  sources:
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/backend/app_events.py
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/backend/desktop_usage_api.py
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/desktop/src-tauri/src/paths.rs
+  - https://github.com/Kentucky-ai/opentakeoff/blob/HEAD/backend/kentucky_link.py
+notes: The MCP server moved from mcp/server.ts to mcp/app/server.js. On 2026-12-20 the repo also ships a desktop app
+  (Tauri) whose update check and product events above are on by default; a browser or server install (no OTP_DESKTOP_SETTINGS)
+  sends neither, and the open-source build's /api/analytics/config answers that it has no analytics. Re-verified 2026-12-20
+  from source; source reading, not a network capture.

@@ -5,7 +5,7 @@ repo: https://github.com/langfuse/langfuse
 images:
 - langfuse/langfuse
 - langfuse/langfuse-worker
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

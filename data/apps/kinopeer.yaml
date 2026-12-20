@@ -3,9 +3,59 @@ name: kinopeer
 category: Self-hosted
 repo: https://github.com/kinopeer/kinopeer
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/kinopeer/kinopeer/blob/HEAD/e2e/app.ts
-notes: PWA update checks hit your own origin. No telemetry or update check found. Verified 2026-11-30 by a local grep of a
-  shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o4512551511916544.ingest.de.sentry.io
+  - relay.kinopeer.com
+  sends: Scrubbed Sentry error reports, request-tracing spans and speed metrics with a random install ID, sent from the server
+    and the browser through Kinopeer's relay (the server's /relay route; relay.kinopeer.com for the WebUI build) to the
+    project's built-in Sentry DSN (EU region)
+  frequency: on error, once the install was shown the telemetry notice
+  optout:
+    env:
+    - KINOPEER_ERROR_REPORTS=off
+    ui:
+    - Settings > Privacy > error reports switch
+  sources:
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/server/telemetry.ts
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/src/logic/telemetryConfig.ts
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/docs/TELEMETRY_LAW.md
+- type: telemetry
+  default: 'on'
+  destinations:
+  - eu.i.posthog.com
+  - relay.kinopeer.com
+  block: false
+  sends: PostHog usage statistics (heartbeat, how the install is set up and used) with a random install ID and a built-in
+    project key, through Kinopeer's relay; nothing about what is downloaded
+  frequency: daily heartbeat plus usage events, once the install was shown the telemetry notice
+  optout:
+    env:
+    - KINOPEER_USAGE_STATISTICS=off
+    ui:
+    - Settings > Privacy > usage statistics switch
+  sources:
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/server/telemetry.ts
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/src/logic/telemetryConfig.ts
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/e2e/app.ts
+- type: update_check
+  default: 'on'
+  destinations:
+  - api.github.com
+  block: false
+  sends: GET of the latest-release endpoint of the GitHub API with a plain 'Kinopeer' user agent (IP only)
+  frequency: at start, then once a day (retried hourly after a failure); only for the image on its own or Docker Compose
+  optout:
+    env:
+    - KINOPEER_UPDATE_CHECK=off
+    ui:
+    - Settings > About > update check switch
+  sources:
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/server/updateCheck.ts
+  - https://github.com/kinopeer/kinopeer/blob/HEAD/src/logic/releaseVersion.ts
+notes: Added in December 2026 (issues 641, 642, 715). Both telemetry switches are on by default; nothing is sent until a first-run
+  screen or the Downloads sheet has told the install about telemetry. The server relays events and drops browser IPs, but
+  Sentry and PostHog see the server's public IP. PWA update checks hit your own origin. Source reading, not a network capture.

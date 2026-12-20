@@ -17,4 +17,4 @@ calls:
     config: server.analytics_enabled = false
   sources:
   - https://docs.prefect.io/v3/develop/settings-ref
-verified: '2026-11-14'
+verified: '2026-12-20'

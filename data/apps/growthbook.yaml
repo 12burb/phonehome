@@ -4,7 +4,7 @@ category: Feature flags
 repo: https://github.com/growthbook/growthbook
 images:
 - growthbook/growthbook
-verified: '2026-11-20'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'

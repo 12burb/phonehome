@@ -33,4 +33,4 @@ calls:
     config: 'ServiceSettings.EnableSecurityFixAlert: false'
   sources:
   - https://raw.githubusercontent.com/mattermost/mattermost/master/server/public/model/config.go
-verified: '2026-11-14'
+verified: '2026-12-20'

@@ -9,12 +9,20 @@ calls:
   default: 'on'
   destinations:
   - app.posthog.com
-  sends: Anonymous usage telemetry (PostHog)
-  frequency: continuous
+  sends: Anonymous usage events (PostHog, vendor write-only key) with a random telemetry_id and runtime; chat and document
+    events are debounced
+  frequency: on tracked events
   optout:
     env:
     - DISABLE_TELEMETRY=true
+    ui:
+    - Sidebar > Privacy > disable telemetry
   sources:
+  - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/server/models/telemetry.js
+  - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/README.md
   - https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/docker/.env.example
-  - https://docs.anythingllm.com/configuration
-verified: '2026-11-14'
+notes: The docs.anythingllm.com configuration page no longer mentions telemetry; the switch is still DISABLE_TELEMETRY in
+  server/models/telemetry.js and the README. PostHog host is the posthog-node 3.x default. The README lists cdn.anythingllm.com
+  (model mirror) and GitHub raw files as other outbound connections. Re-verified 2026-12-20 from source; source reading, not a
+  network capture.
+verified: '2026-12-20'

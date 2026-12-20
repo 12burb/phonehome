@@ -4,7 +4,8 @@ category: Analytics
 repo: https://github.com/openreplay/openreplay
 images:
 - public.ecr.aws/p1t3u8a3/chalice
-verified: '2026-11-30'
+- public.ecr.aws/p1t3u8a3/tasks
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'
@@ -13,15 +14,21 @@ calls:
   block: false
   sends: Daily POST to /os/telemetry with edition, version, tenant_key (as user_id), counts of users, projects, sessions and
     integrations; unless opt_out is set it also includes the owner's email and organisation name. On first tenant creation
-    a /os/signup POST sends the same fields.
-  frequency: daily (APScheduler CronTrigger) from the API/chalice service; once at signup
+    the API (chalice) sends a /os/signup POST with the same fields.
+  frequency: daily at midnight (telemetry_cron in the Go tasks service); once at signup
   optout:
+    env:
+    - CRON_DISABLED=telemetry_cron
     config:
-    - Set opt_out = true on the tenants row in PostgreSQL (removes email/name but the daily stats call still runs); block
-      api.openreplay.com to stop it entirely
+    - Set opt_out = true on the tenants row in PostgreSQL (removes email/name but the daily stats call still runs)
   sources:
+  - https://github.com/openreplay/openreplay/blob/main/backend/pkg/telemetry/job.go
+  - https://github.com/openreplay/openreplay/blob/main/backend/pkg/telemetry/model.go
+  - https://github.com/openreplay/openreplay/blob/main/backend/internal/tasks/service.go
+  - https://github.com/openreplay/openreplay/blob/main/backend/internal/config/tasks/config.go
   - https://github.com/openreplay/openreplay/blob/main/api/chalicelib/core/telemetry.py
-  - https://github.com/openreplay/openreplay/blob/main/api/crons/core_dynamic_crons.py
   - https://github.com/openreplay/openreplay/blob/main/scripts/schema/db/init_dbs/postgresql/init_schema.sql
-notes: No separate off switch for the daily stats call was found in source. Session recordings stay on your deployment; only
-  the aggregate counts above leave. Findings are from source reading, not a network capture.
+notes: In December 2026 the daily telemetry cron moved from the Python API (api/crons/core_dynamic_crons.py, removed) to the
+  Go tasks service, which can disable any cron by name with CRON_DISABLED; TELEMETRY_URL overrides the endpoint. The signup
+  POST stays in the API and has no switch. Session recordings stay on your deployment; only the aggregate counts above leave.
+  Re-verified 2026-12-20 from source; source reading, not a network capture.

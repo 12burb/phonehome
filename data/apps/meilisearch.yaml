@@ -18,4 +18,4 @@ calls:
     cli: --no-analytics
   sources:
   - https://www.meilisearch.com/docs/learn/resources/telemetry
-verified: '2026-11-14'
+verified: '2026-12-20'

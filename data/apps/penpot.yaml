@@ -17,4 +17,4 @@ calls:
   sources:
   - https://help.penpot.app/technical-guide/configuration/
 notes: 'Opt-in: the official docker-compose example adds enable-telemetry to PENPOT_FLAGS, so check your compose file.'
-verified: '2026-11-14'
+verified: '2026-12-20'

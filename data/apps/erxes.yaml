@@ -3,35 +3,23 @@ name: erxes
 category: CRM
 repo: https://github.com/erxes/erxes
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: external_asset
   default: 'on'
   destinations:
-  - plugins.erxes.io
+  - fonts.googleapis.com
+  - fonts.gstatic.com
   block: false
-  sends: Browsers load each enabled plugin's UI bundle (remoteEntry.js) from https://plugins.erxes.io/<release>/<plugin>_ui/
-    (browser IP, User-Agent)
-  frequency: every time the web UI is loaded, for plugins without their own UI_ENTRY_URL
+  sends: Browsers load the Inter and Roboto Mono web fonts from Google Fonts (browser IP, User-Agent, Referer)
+  frequency: every time the web UI is loaded
   optout:
     config:
-    - serve the plugin UI yourself and register UI_ENTRY_URL for the plugin
+    - none found (erxes-ui/fonts.css is imported by the web bootstrap)
   sources:
-  - https://github.com/erxes/erxes/blob/HEAD/backend/core-api/src/modules/organization/routes.ts
-- type: cloud_feature
-  default: 'off'
-  destinations:
-  - erxes.io
-  block: false
-  sends: 'Only if the ''subscribe'' box is ticked when the first owner account is created: POST https://erxes.io/subscribe
-    with email, first and last name and stated purpose'
-  frequency: once, at owner creation, production builds only
-  optout:
-    ui:
-    - Leave 'subscribe' unticked on the create-owner form (default unticked)
-  sources:
-  - https://github.com/erxes/erxes/blob/HEAD/backend/core-api/src/modules/organization/team-member/graphql/mutations.ts
-  - https://github.com/erxes/erxes/blob/HEAD/frontend/core-ui/src/modules/organization/owner/hooks/useCreateOwnerForm.ts
-notes: Sentry is only initialised if SENTRY_DSN is set (commented out in .env.sample). The gateway calls erxes.io/check-website
-  only for requests carrying an erxes-core-token header (vendor hosted-core integration). No usage telemetry found. Verified
-  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+  - https://github.com/erxes/erxes/blob/HEAD/packages/ui/src/fonts.css
+  - https://github.com/erxes/erxes/blob/HEAD/apps/web/src/bootstrap.tsx
+notes: December 2026 re-check; erxes was rewritten (apps/api, apps/web, packages/*). The plugins.erxes.io UI bundles and the
+  owner-creation 'subscribe' POST to erxes.io are gone; plugin UIs come from each plugin's manifest or PUBLIC_PLUGINS. The
+  daily license fetch from erxes.io runs only when ERXES_ACTIVATION_KEY is set, SaaS calls only with SAAS, and OTLP export
+  only with OTEL_EXPORTER_OTLP_ENDPOINT. No usage telemetry found.

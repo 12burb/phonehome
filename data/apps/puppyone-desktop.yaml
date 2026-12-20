@@ -3,9 +3,40 @@ name: puppyone-desktop
 category: Self-hosted
 repo: https://github.com/puppyone-ai/puppyone-desktop
 images: []
-verified: '2026-11-30'
-calls: []
-sources:
-- https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/package.json
-notes: Electron updater; provider configured at runtime. No telemetry or update check found. Verified 2026-11-30 by a local
-  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+verified: '2026-12-20'
+calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - telemetry.puppyone.ai
+  sends: 'Basic product analytics, two events only: desktop_first_run (once per fresh install) and desktop_daily_active
+    (once per UTC day while foregrounded); UTC day, app version, OS family and major version, CPU arch, notice version, a
+    monthly rotating pseudonymous install ID and a first-100-days retention ID'
+  frequency: at most once per UTC day while the app is in the foreground; only packaged Stable builds, after the privacy
+    notice has been shown
+  optout:
+    ui:
+    - Settings > Privacy, turn product analytics off
+  sources:
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/core/platform/src/platform/telemetry/contract.rs
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/core/platform/src/platform/telemetry/service.rs
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/desktop/app/src/features/telemetry.rs
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/PRIVACY.md
+- type: update_check
+  default: 'on'
+  destinations:
+  - updates.puppyone.ai
+  sends: Fetches the channel's update feed (<channel>-mac.yml / stable.yml) for the current platform
+  frequency: 15 s after start, then every 6 hours; packaged, signed release builds only
+  optout:
+    ui:
+    - none found for the check; Settings "Download updates automatically" off only stops the automatic download
+  sources:
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/core/platform/src/platform/updates/mod.rs
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/core/platform/src/platform/updates/preferences.rs
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/desktop/app/src/features/updates.rs
+  - https://github.com/puppyone-ai/puppyone-desktop/blob/HEAD/.github/workflows/desktop-stable-release.yml
+notes: The update feed URL is compiled in at packaging time (PUPPYONE_UPDATE_FEED_URL); source and Development builds have
+  no feed and send no analytics. The telemetry ingest Worker (cloudflare/desktop-telemetry) is the vendor's own backend. December
+  2026 re-check found the analytics and update check (already present in the Electron app the earlier entry missed) now
+  in the Rust desktop rewrite. Source reading, not a network capture.

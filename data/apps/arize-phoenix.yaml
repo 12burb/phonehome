@@ -4,8 +4,23 @@ category: AI
 repo: https://github.com/Arize-ai/phoenix
 images:
 - arizephoenix/phoenix
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
+- type: telemetry
+  default: 'on'
+  destinations:
+  - static.scarf.sh
+  - static.reo.dev
+  sends: 'Browser-side: the web UI loads a Scarf pixel (built-in phoenix-app pixel id) and the Reo.dev script with a built-in
+    client id (e465671c1b14374); both see the browser''s IP, user agent and page'
+  frequency: per UI page load
+  optout:
+    env:
+    - PHOENIX_TELEMETRY_ENABLED=False
+    - PHOENIX_ALLOW_EXTERNAL_RESOURCES=False
+  sources:
+  - https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/config.py
+  - https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/server/templates/index.html
 - type: external_asset
   default: 'on'
   destinations:
@@ -22,5 +37,6 @@ calls:
   sources:
   - https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/config.py
   - https://raw.githubusercontent.com/Arize-ai/phoenix/main/src/phoenix/server/templates/index.html
-notes: FullStory and Scarf pixels are only injected when PHOENIX_FULLSTORY_ORG / PHOENIX_SCARF_SH_PIXEL_ID are set (PHOENIX_TELEMETRY_ENABLED=False
-  is the master switch); no usage report is sent otherwise.
+notes: The Scarf pixel uses a built-in pixel id unless PHOENIX_SCARF_SH_PIXEL_ID overrides it; FullStory loads only when PHOENIX_FULLSTORY_ORG
+  is set. PHOENIX_TELEMETRY_ENABLED=False is the master switch for all three. December 2026 added the Reo.dev script with a
+  hard-coded client id, on by default.

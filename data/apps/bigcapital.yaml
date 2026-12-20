@@ -3,11 +3,10 @@ name: Bigcapital
 category: Finance
 repo: https://github.com/bigcapitalhq/bigcapital
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/bigcapitalhq/bigcapital/blob/HEAD/.env.example
-notes: PostHog is inactive unless POSTHOG_API_KEY/POSTHOG_HOST are set (empty in .env.example); no update check found. Verified
-  2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
-  Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not
-  a network capture.
+notes: PostHog is inactive unless POSTHOG_API_KEY is set (empty in .env.example; POSTHOG_HOST only picks the ingest host).
+  The New Relic agent added in December 2026 starts only with NEW_RELIC_LICENSE_KEY set (empty by default). No update check
+  found. Source reading, not a network capture.

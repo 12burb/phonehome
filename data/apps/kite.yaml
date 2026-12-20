@@ -3,7 +3,7 @@ name: Kite
 category: Kubernetes
 repo: https://github.com/kite-org/kite
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'off'

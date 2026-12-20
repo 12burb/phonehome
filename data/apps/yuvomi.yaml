@@ -3,7 +3,7 @@ name: Yuvomi
 category: Self-hosted
 repo: https://github.com/ulsklyc/yuvomi
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/ulsklyc/yuvomi/blob/HEAD/package.json

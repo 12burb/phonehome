@@ -4,7 +4,7 @@ category: Notifications
 repo: https://github.com/binwiederhier/ntfy
 images:
 - binwiederhier/ntfy
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://raw.githubusercontent.com/binwiederhier/ntfy/main/server/server.yml

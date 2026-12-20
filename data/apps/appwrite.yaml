@@ -4,7 +4,7 @@ category: Backend
 repo: https://github.com/appwrite/appwrite
 images:
 - appwrite/appwrite
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://raw.githubusercontent.com/appwrite/appwrite/main/.env

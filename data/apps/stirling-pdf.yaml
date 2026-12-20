@@ -5,7 +5,7 @@ repo: https://github.com/Stirling-Tools/Stirling-PDF
 images:
 - stirlingtools/stirling-pdf
 - frooodle/s-pdf
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: prompt

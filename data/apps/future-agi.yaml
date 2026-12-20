@@ -3,22 +3,26 @@ name: future-agi
 category: AI
 repo: https://github.com/future-agi/future-agi
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
-  default: 'on'
+  default: 'off'
   destinations:
   - api.futureagi.com
-  sends: Deployment registration and heartbeats (instance id, version, deployment counts); on unless disabled
-  frequency: periodic
+  sends: Deployment registration and heartbeats (instance id, version, deployment counts); only after opt-in
+  frequency: every 6 hours once opted in
   optout:
     env:
     - FUTURE_AGI_TELEMETRY_DISABLED=true
+    - DO_NOT_TRACK=1
     cli:
     - ./bin/install --no-telemetry
   sources:
   - https://github.com/future-agi/future-agi/blob/HEAD/futureagi/tfc/deployment_telemetry/config.py
-  - https://github.com/future-agi/future-agi/blob/HEAD/.env.example
+  - https://github.com/future-agi/future-agi/blob/HEAD/deploy/env-reference.toml
+  - https://github.com/future-agi/future-agi/blob/HEAD/bin/install
   block: false
-notes: Shared vendor API host. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external
-  URLs; source reading, not a network capture.
+notes: Shared vendor API host. December 2026 made deployment telemetry opt-in (config.py telemetry_is_disabled); nothing is sent
+  unless FUTURE_AGI_ANALYTICS=true (Helm config.telemetry=true), and DO_NOT_TRACK or FUTURE_AGI_TELEMETRY_DISABLED=true
+  keep it off. The .env.example comment still says it is on; the code, installer and env reference say off. Source reading,
+  not a network capture.

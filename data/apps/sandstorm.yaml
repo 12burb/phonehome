@@ -3,13 +3,14 @@ name: Sandstorm
 category: PaaS
 repo: https://github.com/sandstorm-io/sandstorm
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: prompt
   destinations:
-  - alpha-api.sandstorm.io
-  sends: Daily usage statistics (user/grain/app counts) after the admin accepts the 'report stats' notification
+  - api-0b4662b1cc55f9fcc89c6a095344e2b9.oasis.sandstorm.org
+  sends: Daily usage statistics (user/grain/app counts, server age, official build number and update channel, plan counts)
+    after the admin accepts the 'report stats' notification; up to 14 unsent reports are retried
   frequency: daily when accepted
   optout:
     ui:
@@ -17,5 +18,7 @@ calls:
   sources:
   - https://github.com/sandstorm-io/sandstorm/blob/HEAD/shell/imports/server/stats-server.js
   - https://github.com/sandstorm-io/sandstorm/blob/HEAD/shell/imports/client/admin/stats-client.js
-notes: install.sh also talks to alpha-api.sandstorm.io during installation. Verified 2026-11-30 by a local grep of a shallow
-  clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+  - https://github.com/sandstorm-io/sandstorm/blob/HEAD/shell/imports/server/stats-report-retry.js
+notes: In December 2026 the stats collector moved from alpha-api.sandstorm.io to a Sandstorm-hosted oasis.sandstorm.org grain
+  API, with a retry queue for unsent reports. install.sh offers (prompt, REPORT=no skips) to send a failure code to another
+  oasis.sandstorm.org API endpoint. Re-verified 2026-12-20 from source; source reading, not a network capture.

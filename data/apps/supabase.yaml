@@ -7,7 +7,7 @@ images:
 - supabase/postgres
 - supabase/gotrue
 - postgrest/postgrest
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://raw.githubusercontent.com/supabase/supabase/master/apps/studio/lib/telemetry.tsx
@@ -16,5 +16,5 @@ sources:
 - https://github.com/supabase/supabase/blob/HEAD/packages/common/telemetry-constants.ts
 notes: Studio PostHog/Sentry telemetry is gated on NEXT_PUBLIC_IS_PLATFORM=true, which the self-hosted compose does not set.
   The "analytics" service in the compose is Logflare for your own logs. telemetry-constants belong to Studio's PostHog, which
-  only sends when the key is configured. Re-verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+  only sends when the key is configured. December 2026 changes only added shared Studio event properties
+  and opt-in mutation events; the PostHog provider is still enabled={IS_PLATFORM}. Source reading, not a network capture.

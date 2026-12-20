@@ -4,7 +4,7 @@ category: AI
 repo: https://github.com/LibreChat-AI/LibreChat
 images:
 - ghcr.io/danny-avila/librechat
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://raw.githubusercontent.com/LibreChat-AI/LibreChat/main/librechat.example.yaml

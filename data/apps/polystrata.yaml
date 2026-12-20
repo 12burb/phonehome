@@ -3,7 +3,7 @@ name: PolyStrata
 category: Self-hosted
 repo: https://github.com/simplexai-labs/PolyStrata
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://github.com/simplexai-labs/PolyStrata/blob/HEAD/terminal/setup.py

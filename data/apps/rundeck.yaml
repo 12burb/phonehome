@@ -4,7 +4,7 @@ category: Automation
 repo: https://github.com/rundeck/rundeck
 images:
 - rundeck/rundeck
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
 - https://raw.githubusercontent.com/rundeck/rundeck/main/rundeckapp/grails-app/conf/application.yml

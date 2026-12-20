@@ -16,4 +16,4 @@ calls:
     - DO_NOT_TRACK=true
   sources:
   - https://docs.langflow.org/environment-variables
-verified: '2026-11-14'
+verified: '2026-12-20'

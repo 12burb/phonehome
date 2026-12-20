@@ -29,4 +29,4 @@ calls:
   sources:
   - https://raw.githubusercontent.com/go-gitea/gitea/main/custom/conf/app.example.ini
 notes: No usage telemetry. Forgejo shares the same settings.
-verified: '2026-11-14'
+verified: '2026-12-20'

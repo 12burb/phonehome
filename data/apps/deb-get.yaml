@@ -3,9 +3,9 @@ name: deb-get
 category: Self-hosted
 repo: https://github.com/wimpysworld/deb-get
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls: []
 sources:
-- https://github.com/wimpysworld/deb-get/blob/HEAD/docs/Makefile
-notes: Fetches package releases on demand (app purpose). No telemetry or update check found. Verified 2026-11-30 by a local
-  grep of a shallow clone plus a sweep of hard-coded external URLs; source reading, not a network capture.
+- https://github.com/wimpysworld/deb-get/blob/HEAD/deb-get
+notes: Fetches package releases (including GitHub API release lookups) on demand, which is the app's purpose. No telemetry
+  or update check found. December 2026 re-check; docs/Makefile is gone, so the deb-get script itself is cited.

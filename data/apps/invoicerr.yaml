@@ -3,7 +3,7 @@ name: Invoicerr
 category: Finance
 repo: https://github.com/invoicerr-app/invoicerr
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: update_check
   default: 'on'
@@ -18,5 +18,5 @@ calls:
   sources:
   - https://github.com/invoicerr-app/invoicerr/blob/HEAD/backend/src/modules/version/github-release-client.ts
   - https://github.com/invoicerr-app/invoicerr/blob/HEAD/backend/.env.example
-notes: Sentry only with SENTRY_DSN set. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded
-  external URLs; source reading, not a network capture.
+notes: Sentry only with an operator SENTRY_DSN / SENTRY_FRONTEND_DSN; since December 2026 it also reports nothing about a
+  user until that user says yes. Update check unchanged. Source reading, not a network capture.

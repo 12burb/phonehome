@@ -4,7 +4,7 @@ category: AI
 repo: https://github.com/comet-ml/opik
 images:
 - ghcr.io/comet-ml/opik/opik-backend
-verified: '2026-11-29'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'
@@ -19,4 +19,41 @@ calls:
   sources:
   - https://www.comet.com/docs/opik/self-host/configure/anonymous_usage_statistics.md
   - https://raw.githubusercontent.com/comet-ml/opik/main/apps/opik-backend/config.yml
-notes: The destination is configurable with OPIK_USAGE_REPORT_URL. Comet's docs say no user data or PII is included.
+- type: telemetry
+  default: 'on'
+  destinations:
+  - stats.comet.com
+  sends: 'MCP server tool usage: tool and operation, failure type, duration, answer size, server version, agent app name, workspace
+    name (default) and the installation''s anonymous id; no trace, span or prompt content'
+  frequency: per MCP tool call (only when the MCP server runs; ./opik.sh starts it by default, the Helm chart does not)
+  optout:
+    env:
+    - OPIK_USAGE_REPORT_ENABLED=false (Docker Compose)
+    - OPIK_MCP_ANALYTICS_ENABLED=false (Helm opik-mcp.env)
+    cli:
+    - ./opik.sh --no-mcp
+  sources:
+  - https://www.comet.com/docs/opik/self-host/configure/anonymous_usage_statistics.md
+  - https://raw.githubusercontent.com/comet-ml/opik/main/deployment/docker-compose/docker-compose.yaml
+  - https://raw.githubusercontent.com/comet-ml/opik-mcp/main/src/opik_mcp/config.py
+- type: crash_report
+  default: 'on'
+  destinations:
+  - o168229.ingest.us.sentry.io
+  sends: MCP server error reports with error type and stack trace (vendor Sentry DSN, not overridable)
+  frequency: on errors (only when the MCP server runs)
+  optout:
+    env:
+    - OPIK_USAGE_REPORT_ENABLED=false (Docker Compose)
+    - OPIK_MCP_SENTRY_ENABLED=false (Helm opik-mcp.env)
+    cli:
+    - ./opik.sh --no-mcp
+  sources:
+  - https://www.comet.com/docs/opik/self-host/configure/anonymous_usage_statistics.md
+  - https://raw.githubusercontent.com/comet-ml/opik/main/deployment/docker-compose/docker-compose.yaml
+  - https://raw.githubusercontent.com/comet-ml/opik-mcp/main/src/opik_mcp/config.py
+  - https://raw.githubusercontent.com/comet-ml/opik-mcp/main/src/opik_mcp/error_tracking.py
+notes: The destination is configurable with OPIK_USAGE_REPORT_URL. Comet's docs say no user data or PII is included. In December
+  2026 the docs added the bundled MCP server's analytics and Sentry error reports; in Docker Compose both follow
+  OPIK_USAGE_REPORT_ENABLED, and the Helm chart refuses to install with them on when the backend report is off. Re-verified
+  2026-12-20 from source and docs; source reading, not a network capture.
