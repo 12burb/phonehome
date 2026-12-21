@@ -3,20 +3,34 @@ name: browseros
 category: Browser
 repo: https://github.com/browseros-ai/BrowserOS
 images: []
-verified: '2026-11-30'
+verified: '2026-12-20'
 calls:
 - type: telemetry
   default: 'on'
   destinations:
   - us.i.posthog.com
-  - o4510545525932032.ingest.us.sentry.io
-  sends: PostHog metrics and Sentry crash reports compiled into the Chromium fork
-  frequency: per event
+  sends: PostHog usage metrics from the bundled agent server (aggregated tool and feature events, sampled captures) under
+    a project key inlined into release builds
+  frequency: batched, flushed on a timer
   optout:
     config:
-    - none found in the patch set
+    - none found in the public agent server code
   sources:
-  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/packages/browseros/chromium_patches/chrome/browser/browseros/metrics/browseros_metrics_service.cc
-  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/packages/browseros/chromium_patches/chrome/browser/browseros/core/browseros_constants.h
-notes: Desktop browser build. Verified 2026-11-30 by a local grep of a shallow clone plus a sweep of hard-coded external URLs;
+  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/agent/apps/server/src/lib/metrics.ts
+  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/agent/apps/server/src/env.ts
+  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/agent/packages/shared/src/constants/urls.ts
+- type: crash_report
+  default: 'on'
+  sends: Sentry error reports from the agent server with sendDefaultPii enabled, to a DSN inlined into release builds (the
+    host is not in public source)
+  frequency: on error
+  optout:
+    config:
+    - none found in the public agent server code
+  sources:
+  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/agent/apps/server/src/lib/sentry.ts
+  - https://github.com/browseros-ai/BrowserOS/blob/HEAD/agent/apps/server/src/env.ts
+notes: Desktop browser build. In December 2026 the Chromium patches that held the browser's own PostHog and Sentry code moved
+  to a private repo, so this entry now covers the public agent server bundled with the browser, which requires both keys
+  for production builds. The separate BrowserClaw app in the same repo has its own analytics switch. Re-verified 2026-12-20;
   source reading, not a network capture.
