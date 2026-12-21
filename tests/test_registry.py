@@ -174,3 +174,10 @@ def test_cli_audit_handles_non_mapping_compose(tmp_path):
     compose.write_text("services:\n  s:\n    image: getmeili/meilisearch\n    env_file: [{path: .env}, 5]\n")
     (tmp_path / ".env").write_text("MEILI_NO_ANALYTICS=true\n")
     assert audit(str(compose), APPS) == 0
+
+
+def test_load_apps_reports_empty_file(tmp_path):
+    from phonehome import registry
+    (tmp_path / "empty.yaml").write_text("")
+    with pytest.raises(ValueError, match="empty.yaml"):
+        registry.load_apps(str(tmp_path))

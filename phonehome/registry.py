@@ -11,6 +11,9 @@ STATUS_LABEL = {
     "opt-in": "Telemetry is opt-in",
     "clean": "No outbound calls found",
 }
+# libyaml's loader parses the ~10k registry files several times faster than the pure-Python one
+# (it matters for serverless cold starts); both are "safe" loaders and produce identical data.
+_Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 HOST_RE = re.compile(r"^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$")
 
 
@@ -36,7 +39,9 @@ def load_apps(path=None):
     apps = []
     for f in sorted(glob.glob(os.path.join(path, "*.yaml"))):
         with open(f, encoding="utf-8") as fh:
-            app = yaml.safe_load(fh)
+            app = yaml.load(fh, Loader=_Loader)  # noqa: S506 - a safe loader
+        if not isinstance(app, dict):
+            raise ValueError(f"{f}: expected a YAML mapping (one app record), got {type(app).__name__}")
         app["_file"] = os.path.basename(f)
         apps.append(app)
     return apps
