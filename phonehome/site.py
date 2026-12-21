@@ -32,6 +32,7 @@ const apps = JSON.parse(document.getElementById('data').textContent);
 const LABEL = __LABELS__;
 const TYPE = {telemetry:'Usage telemetry',crash_report:'Crash / error reports',update_check:'Update check',external_asset:'Third-party asset',cloud_feature:'Vendor cloud feature'};
 const DEF = {on:'on by default',off:'off by default (opt-in)',prompt:'asked on first run'};
+const dec = s => { try { return decodeURIComponent(s); } catch (e) { return s; } };
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let status='all', q='', cat='all';
 function optout(o){ if(!o) return ''; let h='';
@@ -49,7 +50,7 @@ function card(a){
   const envs=(a.env_optouts||[]).map(e=>e.name+'='+e.value);
   return `<article class="card ${a.status}" id="${esc(a.id)}"><h2>${esc(a.name)} <span class="badge ${a.status}">${esc(a.status_label)}</span> <small>${esc(a.category)} · <a href="${esc(a.repo)}" target="_blank" rel="noopener">repo</a> · verified ${esc(a.verified)}</small></h2>
     ${envs.length?'<div class="d" style="margin-top:6px">Quick opt-out: <code>'+envs.map(esc).join('</code> <code>')+'</code><button class="copy" data-c="'+esc(envs.join('\n'))+'">copy</button></div>':''}
-    ${calls||'<div class="notes">No outbound calls recorded.'+((a.sources&&a.sources.length)?' Checked: '+a.sources.map(s=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">'+esc(decodeURIComponent(s).replace(/^https?:\/\//,''))+'</a>').join(' · '):'')+'</div>'}
+    ${calls||'<div class="notes">No outbound calls recorded.'+((a.sources&&a.sources.length)?' Checked: '+a.sources.map(s=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">'+esc(dec(s).replace(/^https?:\/\//,''))+'</a>').join(' · '):'')+'</div>'}
     ${a.notes?'<div class="notes">'+esc(a.notes)+'</div>':''}</article>`; }
 function render(){
   const list=document.getElementById('list'); const qq=q.trim().toLowerCase();
@@ -63,7 +64,7 @@ document.querySelectorAll('.stat').forEach(s=>s.onclick=()=>{status=s.dataset.s;
 document.getElementById('q').oninput=e=>{q=e.target.value;render();};
 document.getElementById('cat').onchange=e=>{cat=e.target.value;render();};
 render();
-if(location.hash){const el=document.querySelector(location.hash);if(el)el.scrollIntoView();}
+if(location.hash){const el=document.getElementById(dec(location.hash.slice(1)));if(el)el.scrollIntoView();}
 """
 
 def render(apps):
