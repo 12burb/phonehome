@@ -181,3 +181,29 @@ def test_load_apps_reports_empty_file(tmp_path):
     (tmp_path / "empty.yaml").write_text("")
     with pytest.raises(ValueError, match="empty.yaml"):
         registry.load_apps(str(tmp_path))
+
+
+def _good_app(**over):
+    app = {"_file": "x.yaml", "id": "x", "name": "X", "category": "misc", "repo": "https://github.com/a/x",
+           "verified": "2026-12-01", "calls": [{"type": "telemetry", "default": "on", "destinations": ["t.x.io"],
+                                                "sends": "usage", "sources": ["https://github.com/a/x/blob/HEAD/a b.go"],
+                                                "optout": {"env": ["X_TELEMETRY=false"]}}]}
+    app.update(over)
+    return app
+
+
+def test_validate_rejects_non_http_links():
+    assert validate(_good_app()) == []
+    assert any("repo must be an http(s) URL" in e for e in validate(_good_app(repo="javascript:alert(1)")))
+    bad_call = dict(_good_app()["calls"][0], sources=["javascript:alert(1)"])
+    assert any("sources must be an http(s) URL" in e for e in validate(_good_app(calls=[bad_call])))
+    assert any("sources must be an http(s) URL" in e for e in validate(_good_app(calls=[], sources=["data:text/html,x"])))
+
+
+def test_validate_reports_wrong_types_instead_of_crashing():
+    assert validate(_good_app(calls={"type": "telemetry"})) == ["x.yaml: calls must be a list of mappings"]
+    assert any("images must be a list of strings" in e for e in validate(_good_app(images=[5])))
+    assert any("'category' must be a string" in e for e in validate(_good_app(category=None)))
+    call = dict(_good_app()["calls"][0], destinations=[8080], optout={"env": [1]})
+    errs = validate(_good_app(calls=[call]))
+    assert any("bad hostname" in e for e in errs) and any("NAME=value" in e for e in errs)

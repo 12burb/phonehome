@@ -15,6 +15,7 @@ STATUS_LABEL = {
 # (it matters for serverless cold starts); both are "safe" loaders and produce identical data.
 _Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 HOST_RE = re.compile(r"^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$")
+URL_RE = re.compile(r"^https?://[^\s/]", re.I)
 
 
 def data_dir():
@@ -47,38 +48,63 @@ def load_apps(path=None):
     return apps
 
 
+def _url_errs(where, field, urls):
+    """repo/source links are rendered as <a href> on the site, so only http(s) URLs are accepted."""
+    return [f"{where}: {field} must be an http(s) URL, got {u!r}" for u in urls if not (isinstance(u, str) and URL_RE.match(u))]
+
+
 def validate(app):
     errs = []
     fid = app.get("_file", "?")
     for k in ("id", "name", "category", "repo", "verified", "calls"):
         if k not in app:
             errs.append(f"{fid}: missing '{k}'")
-    if "id" in app and app.get("_file") and app["_file"] != app["id"] + ".yaml":
+    for k in ("id", "name", "category", "notes"):
+        if k in app and not isinstance(app[k], str):
+            errs.append(f"{fid}: '{k}' must be a string")
+    if "id" in app and app.get("_file") and app["_file"] != f"{app['id']}.yaml":
         errs.append(f"{fid}: file name must match id '{app['id']}'")
-    if not (app.get("calls") or []) and not app.get("sources"):
+    if "repo" in app:
+        errs += _url_errs(fid, "repo", [app["repo"]])
+    if not isinstance(app.get("sources") or [], list):
+        errs.append(f"{fid}: sources must be a list")
+    else:
+        errs += _url_errs(fid, "sources", app.get("sources") or [])
+    calls = app.get("calls") or []
+    if not isinstance(calls, list) or not all(isinstance(c, dict) for c in calls):
+        return errs + [f"{fid}: calls must be a list of mappings"]
+    if not calls and not app.get("sources"):
         errs.append(f"{fid}: an app with no calls needs top-level 'sources' showing where you looked")
-    if not isinstance(app.get("images", []), list):
-        errs.append(f"{fid}: images must be a list")
-    for i, c in enumerate(app.get("calls") or []):
+    images = app.get("images", [])
+    if not isinstance(images, list) or not all(isinstance(i, str) for i in images):
+        errs.append(f"{fid}: images must be a list of strings")
+    for i, c in enumerate(calls):
         where = f"{fid} calls[{i}]"
         if c.get("type") not in CALL_TYPES:
             errs.append(f"{where}: type must be one of {sorted(CALL_TYPES)}")
         if c.get("default") not in DEFAULTS:
             errs.append(f"{where}: default must be one of {sorted(DEFAULTS)}")
         for h in c.get("destinations") or []:
-            if not HOST_RE.match(h):
+            if not (isinstance(h, str) and HOST_RE.match(h)):
                 errs.append(f"{where}: bad hostname '{h}'")
         if not c.get("sources"):
             errs.append(f"{where}: needs at least one source URL")
+        elif not isinstance(c["sources"], list):
+            errs.append(f"{where}: sources must be a list")
+        else:
+            errs += _url_errs(where, "sources", c["sources"])
         if not c.get("sends"):
             errs.append(f"{where}: needs 'sends'")
         if "block" in c and not isinstance(c["block"], bool):
             errs.append(f"{where}: block must be true/false")
         oo = c.get("optout") or {}
+        if not isinstance(oo, dict):
+            errs.append(f"{where}: optout must be a mapping")
+            continue
         if c.get("default") != "off" and not any(oo.get(k) for k in ("env", "config", "ui", "cli")):
             errs.append(f"{where}: default-on/prompt call needs an optout (env/config/ui/cli)")
         for e in oo.get("env") or []:
-            if "=" not in e:
+            if not (isinstance(e, str) and "=" in e):
                 errs.append(f"{where}: env opt-out '{e}' must look like NAME=value")
     return errs
 
