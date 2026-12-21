@@ -121,3 +121,13 @@ def test_mcp_tools():
     assert "api.github.com" not in m.blocklist(include_update_checks=True)["by_host"]
     assert m.audit_compose("services:\n  g:\n    image: grafana/grafana\n")["exit_code"] == 2
     assert m.audit_compose("services: [")["error"]
+
+
+def test_cli_reports_missing_file_and_unreachable_registry(tmp_path, monkeypatch, capsys):
+    from phonehome import cli, registry
+    assert cli.main(["audit", str(tmp_path / "nope.yml")]) == 1
+    assert "no such file" in capsys.readouterr().err
+    monkeypatch.setenv("PHONEHOME_DATA", str(tmp_path / "missing"))
+    monkeypatch.setattr(registry, "API_URL", (tmp_path / "missing.json").as_uri())
+    assert cli.main(["list"]) == 1
+    assert "PHONEHOME_DATA" in capsys.readouterr().err

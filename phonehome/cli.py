@@ -141,7 +141,16 @@ def main(argv=None):
     s.add_argument("id")
     sub.add_parser("validate", help="validate the dataset")
     args = p.parse_args(argv)
-    apps = load_apps()
+    if args.cmd == "audit" and not os.path.isfile(args.compose):
+        print(f"phonehome: {args.compose}: no such file (pass the path to your docker-compose.yml)", file=sys.stderr)
+        return 1
+    try:
+        apps = load_apps()
+    except OSError as e:  # no local data/ and the published API is unreachable
+        print(f"phonehome: could not load the registry: {e}\n"
+              "Set PHONEHOME_DATA to a local data/apps directory (e.g. a clone of the repo), "
+              "or PHONEHOME_API to a reachable apps.json URL.", file=sys.stderr)
+        return 1
     if args.cmd == "validate":
         errs = [e for app in apps for e in validate(app)]
         print("\n".join(errs) if errs else f"{len(apps)} apps OK")
@@ -159,5 +168,15 @@ def main(argv=None):
     if args.cmd == "audit":
         return audit(args.compose, apps, args.json)
 
+def run():
+    """Console-script entry point: exits quietly when output is piped into e.g. `head`."""
+    try:
+        code = main()
+        sys.stdout.flush()
+    except BrokenPipeError:
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
+        code = 0
+    sys.exit(code)
+
 if __name__ == "__main__":
-    sys.exit(main())
+    run()

@@ -15,7 +15,7 @@ dependencies = ["PyYAML>=6", "mcp>=1.2"]
 mcp = []  # kept for backwards compatibility; mcp is now a core dependency
 
 [project.scripts]
-phonehome = "phonehome.cli:main"
+phonehome = "phonehome.cli:run"
 phonehome-mcp = "phonehome.mcp_server:main"
 
 [project.urls]
