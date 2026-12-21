@@ -1,6 +1,6 @@
 """phonehome CLI: audit a docker-compose file, list apps, show one app."""
-import argparse, os, sys, json, re, yaml
-from .registry import load_apps, validate, status_of, env_optouts, STATUS_LABEL
+import argparse, os, sys, json, yaml
+from .registry import load_apps, validate, status_of, STATUS_LABEL
 
 def norm_image(img):
     img = str(img).strip().lower()

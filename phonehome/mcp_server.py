@@ -7,13 +7,13 @@ Data: the local data/apps/*.yaml if present, otherwise the published API
 """
 import argparse, io, yaml
 
-from .registry import load_apps, status_of, env_optouts, block_hosts, STATUS_LABEL, STATUS_ORDER
+from .registry import load_apps, status_of, block_hosts, public, STATUS_LABEL, STATUS_ORDER
 from .cli import audit_compose as _audit_compose, format_report, match_app
 
 try:  # mcp >= 2
     from mcp.server.mcpserver import MCPServer as _Server
 except ModuleNotFoundError:  # mcp 1.x
-    from mcp.server.fastmcp import FastMCP as _Server
+    from mcp.server.fastmcp import FastMCP as _Server  # type: ignore[attr-defined,no-redef]
 
 INSTRUCTIONS = (
     "phonehome is a source-verified registry of what self-hosted apps send out of the network by default "
@@ -24,7 +24,7 @@ INSTRUCTIONS = (
 )
 
 mcp = _Server("phonehome", instructions=INSTRUCTIONS)
-_apps = []
+_apps: list = []
 
 
 def apps():
@@ -34,16 +34,10 @@ def apps():
     return _apps
 
 
-def public(app):
-    a = {k: v for k, v in app.items() if not k.startswith("_")}
-    a["status"] = status_of(app)
-    a["status_label"] = STATUS_LABEL[a["status"]]
-    a["env_optouts"] = env_optouts(app)
-    return a
-
 
 def brief(app):
-    return {"id": app["id"], "name": app["name"], "status": status_of(app), "status_label": STATUS_LABEL[status_of(app)],
+    st = status_of(app)
+    return {"id": app["id"], "name": app["name"], "status": st, "status_label": STATUS_LABEL[st],
             "category": app.get("category"), "destinations": sorted({h for c in app.get("calls") or [] for h in c.get("destinations") or []})}
 
 
@@ -135,6 +129,8 @@ def blocklist(include_update_checks: bool = False, format: str = "domains") -> d
     """Hosts that can be blocked at the DNS level without breaking the apps (dedicated telemetry/crash hosts only;
     shared hosts like api.github.com are never included). `format`: domains | hosts | adguard. Set include_update_checks
     to also block version-check endpoints (you will stop seeing update notices)."""
+    if format not in ("hosts", "adguard"):
+        format = "domains"  # documented default; report what was actually produced
     hosts = block_hosts(apps(), include_update_checks=include_update_checks)
     lines = []
     for h in sorted(hosts):

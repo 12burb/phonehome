@@ -138,6 +138,15 @@ def env_optouts(app):
     return out
 
 
+def public(app):
+    """The published form of a record (API, site, MCP): drop internal _keys, add derived status and env opt-outs."""
+    a = {k: v for k, v in app.items() if not k.startswith("_")}
+    a["status"] = status_of(app)
+    a["status_label"] = STATUS_LABEL[a["status"]]
+    a["env_optouts"] = env_optouts(app)
+    return a
+
+
 def blockable(call, host):
     """A host goes on a blocklist only when blocking it cannot break unrelated things:
     an explicit `block: true` on the call, or a dedicated subdomain (3+ labels) unless `block: false`."""

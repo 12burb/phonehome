@@ -119,6 +119,8 @@ def test_mcp_tools():
     assert m.search_apps(status="clean")["count"] > 50
     assert m.lookup_host("udc.neo4j.com")["matches"][0]["app"] == "neo4j"
     assert "api.github.com" not in m.blocklist(include_update_checks=True)["by_host"]
+    assert m.blocklist(format="pihole")["format"] == "domains"
+    assert m.brief(m.apps()[0])["status_label"]
     assert m.audit_compose("services:\n  g:\n    image: grafana/grafana\n")["exit_code"] == 2
     assert m.audit_compose("services: [")["error"]
 
