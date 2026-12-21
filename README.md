@@ -17,15 +17,20 @@ Why: self-hosting is about control, yet many popular apps ship with analytics on
 
 ## Quick start
 
+No PyPI needed: run it straight from GitHub with [uv](https://docs.astral.sh/uv/), or install it with pipx.
+
 ```bash
-# no PyPI needed: install straight from GitHub (uvx or pipx)
+# one-off run, nothing installed
 uvx --from git+https://github.com/12burb/phonehome phonehome audit docker-compose.yml
-# or: pipx install git+https://github.com/12burb/phonehome
-phonehome list
-phonehome show grafana
+
+# or install the `phonehome` and `phonehome-mcp` commands
+pipx install git+https://github.com/12burb/phonehome
+phonehome audit docker-compose.yml        # add --json for machine-readable output
+phonehome list                            # every app and its status
+phonehome show grafana                    # one full record
 ```
 
-Installed without the `data/` directory (e.g. via uvx/pipx) the CLI and MCP server read the published API, so they are always as current as the site.
+Installed without the `data/` directory (e.g. via uvx/pipx) the CLI and MCP server read the published API, so they are always as current as the site. To work offline, point `PHONEHOME_DATA` at a local `data/apps` directory (for example in a clone of this repo); `PHONEHOME_API` overrides the URL of `apps.json`.
 
 Example output:
 
@@ -181,7 +186,10 @@ Things we want next: more hand-verified entries for popular apps, and a `check` 
 ## Development
 
 ```bash
+git clone https://github.com/12burb/phonehome && cd phonehome
+python3 -m venv .venv && . .venv/bin/activate   # Python 3.10+
 pip install -e . pytest
+phonehome validate
 pytest -q
 python -m phonehome.build dist     # site + blocklists + apps.json
 python -m http.server -d dist 8000
