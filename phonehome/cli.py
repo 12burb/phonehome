@@ -24,16 +24,30 @@ def match_app(image, apps):
                 return app
     return None
 
+_SCALARS = (str, int, float, bool)
+
+
+def _scalar(v):
+    """Compose values we compare must be plain scalars; nested (possibly aliased) YAML is ignored, never stringified."""
+    return isinstance(v, _SCALARS) or v is None
+
+
 def env_of(service, compose_dir):
+    """Environment of one service: env_file entries (read from compose_dir; skipped when compose_dir is None)
+    overridden by `environment`."""
     env = {}
     files = service.get("env_file") or []
     if isinstance(files, (str, dict)):
         files = [files]
+    if not isinstance(files, list) or compose_dir is None:
+        files = []
     for f in files:
-        path = f["path"] if isinstance(f, dict) else f
+        path = f.get("path") if isinstance(f, dict) else f
+        if not isinstance(path, str):
+            continue
         path = os.path.join(compose_dir, path)
-        if os.path.exists(path):
-            with open(path, encoding="utf-8") as fh:
+        if os.path.isfile(path):
+            with open(path, encoding="utf-8", errors="replace") as fh:
                 for line in fh:
                     line = line.strip()
                     if not line or line.startswith("#") or "=" not in line:
@@ -43,11 +57,14 @@ def env_of(service, compose_dir):
     e = service.get("environment") or {}
     if isinstance(e, list):
         for item in e:
-            k, _, v = str(item).partition("=")
+            if not isinstance(item, str):
+                continue
+            k, _, v = item.partition("=")
             env[k.strip()] = v.strip().strip('"').strip("'")
-    else:
+    elif isinstance(e, dict):
         for k, v in e.items():
-            env[str(k).strip()] = "" if v is None else str(v).strip()
+            if _scalar(k) and _scalar(v):
+                env[str(k).strip()] = "" if v is None else str(v).strip()
     return env
 
 def same_value(actual, wanted):
@@ -63,12 +80,18 @@ def same_value(actual, wanted):
     return False
 
 def audit_compose(compose, apps, compose_dir="."):
-    """Audit a parsed docker-compose mapping; returns a JSON-able report (one entry per service with an image)."""
-    services = (compose or {}).get("services") or {}
+    """Audit a parsed docker-compose mapping; returns a JSON-able report (one entry per service with an image).
+    compose_dir is where relative env_file paths are read from; pass None to never read env files
+    (e.g. when the compose text comes from an untrusted client)."""
+    services = compose.get("services") if isinstance(compose, dict) else None
+    if not isinstance(services, dict):
+        return []
     report = []
     for sname, svc in services.items():
-        image = (svc or {}).get("image")
-        if not image:
+        if not isinstance(svc, dict):
+            continue
+        image = svc.get("image")
+        if not image or not _scalar(image):
             continue
         app = match_app(image, apps)
         if not app:
@@ -76,6 +99,10 @@ def audit_compose(compose, apps, compose_dir="."):
             continue
         env = env_of(svc, compose_dir)
         findings = []
+        if compose_dir is None and svc.get("env_file"):
+            report_note = "env_file not read; put the opt-out under `environment` or audit locally with the CLI"
+        else:
+            report_note = None
         for call in app.get("calls") or []:
             if call.get("default") == "off":
                 continue
@@ -94,7 +121,10 @@ def audit_compose(compose, apps, compose_dir="."):
             else:
                 findings.append({"type": call["type"], "default": call["default"], "destinations": call.get("destinations") or [],
                                  "fixed": None, "fix_config": oo.get("config"), "fix_ui": oo.get("ui"), "fix_cli": oo.get("cli")})
-        report.append({"service": sname, "image": image, "app": app["id"], "name": app["name"], "status": status_of(app), "findings": findings})
+        entry = {"service": sname, "image": image, "app": app["id"], "name": app["name"], "status": status_of(app), "findings": findings}
+        if report_note:
+            entry["note"] = report_note
+        report.append(entry)
     return report
 
 def format_report(report):
@@ -105,6 +135,8 @@ def format_report(report):
             lines.append(f"  {r['service']:<22} {r['image']}  (not in registry)")
             continue
         lines.append(f"\n{r['service']}  ({r['name']}, {STATUS_LABEL[r['status']]})")
+        if r.get("note"):
+            lines.append(f"   note: {r['note']}")
         if not r["findings"]:
             lines.append("   no default-on outbound calls recorded")
         for f in r["findings"]:

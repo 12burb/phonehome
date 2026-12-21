@@ -5,10 +5,10 @@ Run:  phonehome-mcp                      (stdio, for desktop clients)
 Data: the local data/apps/*.yaml if present, otherwise the published API
       (override with PHONEHOME_API=<url to apps.json>).
 """
-import argparse, io, json, os, sys, yaml
+import argparse, io, yaml
 
 from .registry import load_apps, status_of, env_optouts, block_hosts, STATUS_LABEL, STATUS_ORDER
-from .cli import audit_compose, format_report, match_app
+from .cli import audit_compose as _audit_compose, format_report, match_app
 
 try:  # mcp >= 2
     from mcp.server.mcpserver import MCPServer as _Server
@@ -102,15 +102,23 @@ def lookup_host(host: str) -> dict:
     return {"host": h, "safe_to_block": h in safe, "matches": hits}
 
 
+MAX_COMPOSE_BYTES = 512 * 1024
+
+
 @mcp.tool()
 def audit_compose(compose_yaml: str) -> dict:
     """Audit a docker-compose.yml (pass the file contents). Matches each service image against the registry and reports,
     per default-on call, whether the opt-out env var is set ([ok]), missing ([MISS], with the exact line to add),
-    or only switchable via config/UI ([info]). exit_code 2 means at least one opt-out is missing."""
+    or only switchable via config/UI ([info]). exit_code 2 means at least one opt-out is missing.
+    Only the `environment` keys in the text are checked: env_file references are not read."""
+    if len(compose_yaml) > MAX_COMPOSE_BYTES:
+        return {"error": f"compose file too large (limit {MAX_COMPOSE_BYTES // 1024} KB)"}
     try:
-        compose = yaml.safe_load(io.StringIO(compose_yaml)) or {}
+        compose = yaml.safe_load(io.StringIO(compose_yaml))
     except yaml.YAMLError as e:
         return {"error": f"invalid YAML: {e}"}
+    if not isinstance(compose, dict) or not isinstance(compose.get("services"), dict):
+        return {"error": "not a docker-compose file: expected a mapping with a `services:` section"}
     report = audit_compose_report(compose)
     text, code = format_report(report)
     missing = [f"{r['service']}: {' or '.join(f['fix_env'])}" for r in report if r.get("app") for f in r["findings"] if f["fixed"] is False]
@@ -118,8 +126,8 @@ def audit_compose(compose_yaml: str) -> dict:
 
 
 def audit_compose_report(compose):
-    from .cli import audit_compose as _audit
-    return _audit(compose, apps(), os.getcwd())
+    # compose_dir=None: the text comes from the client, so never open env_file paths on this machine.
+    return _audit_compose(compose, apps(), None)
 
 
 @mcp.tool()
