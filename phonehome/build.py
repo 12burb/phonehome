@@ -1,15 +1,8 @@
 """Generate dist/: apps.json, blocklists and the static site."""
 import os, sys, json, datetime
-from .registry import load_apps, validate, status_of, env_optouts, block_hosts, STATUS_LABEL, STATUS_ORDER
+from .registry import load_apps, validate, block_hosts, public, STATUS_ORDER
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
-def public(app):
-    a = {k: v for k, v in app.items() if not k.startswith("_")}
-    a["status"] = status_of(app)
-    a["status_label"] = STATUS_LABEL[a["status"]]
-    a["env_optouts"] = env_optouts(app)
-    return a
 
 def write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)

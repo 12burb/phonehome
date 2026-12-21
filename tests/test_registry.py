@@ -119,6 +119,8 @@ def test_mcp_tools():
     assert m.search_apps(status="clean")["count"] > 50
     assert m.lookup_host("udc.neo4j.com")["matches"][0]["app"] == "neo4j"
     assert "api.github.com" not in m.blocklist(include_update_checks=True)["by_host"]
+    assert m.blocklist(format="pihole")["format"] == "domains"
+    assert m.brief(m.apps()[0])["status_label"]
     assert m.audit_compose("services:\n  g:\n    image: grafana/grafana\n")["exit_code"] == 2
     assert m.audit_compose("services: [")["error"]
 
@@ -131,3 +133,79 @@ def test_cli_reports_missing_file_and_unreachable_registry(tmp_path, monkeypatch
     monkeypatch.setattr(registry, "API_URL", (tmp_path / "missing.json").as_uri())
     assert cli.main(["list"]) == 1
     assert "PHONEHOME_DATA" in capsys.readouterr().err
+
+
+def test_mcp_audit_compose_never_reads_server_files(tmp_path, monkeypatch):
+    pytest.importorskip("mcp")
+    from phonehome import mcp_server as m
+    (tmp_path / "secret.env").write_text("MEILI_NO_ANALYTICS=true\n")
+    monkeypatch.chdir(tmp_path)
+    for ref in ("secret.env", str(tmp_path / "secret.env")):
+        r = m.audit_compose(f"services:\n  s:\n    image: getmeili/meilisearch\n    env_file: {ref}\n")
+        assert r["exit_code"] == 2  # the file was not read, so the opt-out counts as missing
+        assert "env_file not read" in r["report"][0]["note"]
+
+
+def test_mcp_audit_compose_rejects_bad_input():
+    pytest.importorskip("mcp")
+    from phonehome import mcp_server as m
+    assert m.audit_compose("- a\n- list\n")["error"]
+    assert m.audit_compose("services: 3\n")["error"]
+    assert m.audit_compose("x" * (m.MAX_COMPOSE_BYTES + 1))["error"]
+    ok = m.audit_compose("services:\n  a: just-a-string\n  b:\n    image: [1, 2]\n  g:\n    image: grafana/grafana\n")
+    assert ok["exit_code"] == 2 and [r["service"] for r in ok["report"]] == ["g"]
+
+
+def test_audit_ignores_nested_yaml_values():
+    """Aliased nested lists (a YAML 'billion laughs') must not be stringified."""
+    import yaml as _yaml
+    from phonehome.cli import audit_compose
+    lines = ["a0: &a0 [x, x, x, x, x, x, x, x, x, x]"]
+    for i in range(1, 9):
+        lines.append(f"a{i}: &a{i} [" + ", ".join([f"*a{i-1}"] * 10) + "]")
+    doc = "\n".join(lines) + ("\nservices:\n  m:\n    image: getmeili/meilisearch\n    environment:\n      - *a8\n"
+                              "  n:\n    image: getmeili/meilisearch\n    environment:\n      MEILI_NO_ANALYTICS: *a8\n")
+    report = audit_compose(_yaml.safe_load(doc), APPS, None)
+    assert [f["fixed"] for r in report for f in r["findings"]] == [False, False]
+
+
+def test_cli_audit_handles_non_mapping_compose(tmp_path):
+    compose = tmp_path / "docker-compose.yml"
+    compose.write_text("- not\n- a mapping\n")
+    assert audit(str(compose), APPS) == 0
+    compose.write_text("services:\n  s:\n    image: getmeili/meilisearch\n    env_file: [{path: .env}, 5]\n")
+    (tmp_path / ".env").write_text("MEILI_NO_ANALYTICS=true\n")
+    assert audit(str(compose), APPS) == 0
+
+
+def test_load_apps_reports_empty_file(tmp_path):
+    from phonehome import registry
+    (tmp_path / "empty.yaml").write_text("")
+    with pytest.raises(ValueError, match="empty.yaml"):
+        registry.load_apps(str(tmp_path))
+
+
+def _good_app(**over):
+    app = {"_file": "x.yaml", "id": "x", "name": "X", "category": "misc", "repo": "https://github.com/a/x",
+           "verified": "2026-12-01", "calls": [{"type": "telemetry", "default": "on", "destinations": ["t.x.io"],
+                                                "sends": "usage", "sources": ["https://github.com/a/x/blob/HEAD/a b.go"],
+                                                "optout": {"env": ["X_TELEMETRY=false"]}}]}
+    app.update(over)
+    return app
+
+
+def test_validate_rejects_non_http_links():
+    assert validate(_good_app()) == []
+    assert any("repo must be an http(s) URL" in e for e in validate(_good_app(repo="javascript:alert(1)")))
+    bad_call = dict(_good_app()["calls"][0], sources=["javascript:alert(1)"])
+    assert any("sources must be an http(s) URL" in e for e in validate(_good_app(calls=[bad_call])))
+    assert any("sources must be an http(s) URL" in e for e in validate(_good_app(calls=[], sources=["data:text/html,x"])))
+
+
+def test_validate_reports_wrong_types_instead_of_crashing():
+    assert validate(_good_app(calls={"type": "telemetry"})) == ["x.yaml: calls must be a list of mappings"]
+    assert any("images must be a list of strings" in e for e in validate(_good_app(images=[5])))
+    assert any("'category' must be a string" in e for e in validate(_good_app(category=None)))
+    call = dict(_good_app()["calls"][0], destinations=[8080], optout={"env": [1]})
+    errs = validate(_good_app(calls=[call]))
+    assert any("bad hostname" in e for e in errs) and any("NAME=value" in e for e in errs)
