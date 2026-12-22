@@ -20,6 +20,18 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+  hosted-mcp:
+    # Connects to the public address like any MCP client would and calls every tool.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -e . pytest
+      - run: pytest -q -s tests/test_hosted_mcp.py
+        env:
+          PHONEHOME_MCP_URL: https://phonehome-nine.vercel.app/mcp
   deploy:
     concurrency:
       group: pages

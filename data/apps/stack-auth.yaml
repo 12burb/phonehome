@@ -1,6 +1,6 @@
 id: stack-auth
 name: Hexclave (Stack Auth)
-category: Authentication
+category: Auth
 repo: https://github.com/hexclave/hexclave
 images: []
 verified: '2026-11-30'

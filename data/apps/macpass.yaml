@@ -9,7 +9,7 @@ calls:
   default: 'on'
   destinations:
   - raw.githubusercontent.com
-  block: true
+  block: false
   sends: Sparkle appcast fetch (app and OS versions)
   frequency: periodic (Sparkle)
   optout:

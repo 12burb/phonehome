@@ -1,6 +1,6 @@
 id: keepassxc
 name: keepassxc
-category: Password manager
+category: Passwords
 repo: https://github.com/keepassxreboot/keepassxc
 images: []
 verified: '2026-11-30'

@@ -16,11 +16,10 @@ calls:
   optout:
     cli: alloy run --disable-reporting
     config: --disable-reporting flag (set in the container command/args)
-  block: false
   sources:
   - https://raw.githubusercontent.com/grafana/alloy/main/docs/sources/data-collection.md
   - https://raw.githubusercontent.com/grafana/alloy/main/internal/usagestats/stats.go
   - https://raw.githubusercontent.com/grafana/alloy/main/internal/usagestats/reporter.go
   - https://raw.githubusercontent.com/grafana/alloy/main/internal/alloycli/cmd_run.go
-notes: stats.grafana.org is shared by Grafana, Loki, Mimir, Tempo, Pyroscope and OnCall; it is left off the blocklists because
-  the Grafana entry already documents the trade-off.
+notes: stats.grafana.org receives usage reports only, from several Grafana Labs projects, so blocking it breaks nothing.
+  Grafana, Loki, Mimir, Tempo, Pyroscope and OnCall report there too.

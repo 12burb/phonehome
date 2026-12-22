@@ -10,7 +10,6 @@ calls:
   default: 'on'
   destinations:
   - stats.grafana.org
-  block: false
   sends: 'Anonymous usage report: random cluster id and creation time, version, OS, arch, edition, deployment target, and
     aggregate metrics'
   frequency: every 4 hours
@@ -22,5 +21,4 @@ calls:
   - https://raw.githubusercontent.com/grafana/tempo/main/pkg/usagestats/config.go
   - https://raw.githubusercontent.com/grafana/tempo/main/pkg/usagestats/stats.go
   - https://raw.githubusercontent.com/grafana/tempo/main/cmd/tempo/app/config.go
-notes: Reports go to https://stats.grafana.org/tempo-usage-report; the host is shared across Grafana Labs projects, so it
-  is left off the generated blocklists.
+notes: Reports go to https://stats.grafana.org/tempo-usage-report. That host receives usage reports only, from several Grafana Labs projects, so blocking it breaks nothing.

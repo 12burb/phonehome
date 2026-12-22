@@ -1,6 +1,6 @@
 id: guacamole-server
 name: Apache Guacamole (guacd)
-category: Remote Access
+category: Remote access
 repo: https://github.com/apache/guacamole-server
 images:
 - guacamole/guacd

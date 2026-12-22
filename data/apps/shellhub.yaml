@@ -1,6 +1,6 @@
 id: shellhub
 name: ShellHub
-category: Remote Access
+category: Remote access
 repo: https://github.com/shellhub-io/shellhub
 images:
 - shellhubio/api

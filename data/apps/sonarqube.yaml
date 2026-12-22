@@ -1,6 +1,6 @@
 id: sonarqube
 name: SonarQube Server (Community Build)
-category: Dev tooling
+category: Developer Tools
 repo: https://github.com/SonarSource/sonarqube
 images:
 - sonarqube

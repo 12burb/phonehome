@@ -1,6 +1,6 @@
 id: code-server
 name: code-server
-category: Dev tooling
+category: Developer Tools
 repo: https://github.com/coder/code-server
 images:
 - codercom/code-server

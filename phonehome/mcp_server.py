@@ -6,6 +6,7 @@ Data: the local data/apps/*.yaml if present, otherwise the published API
       (override with PHONEHOME_API=<url to apps.json>).
 """
 import argparse, yaml
+from collections import Counter
 
 from .registry import load_apps, status_of, block_hosts, public, STATUS_LABEL, STATUS_ORDER
 from .cli import audit_compose as _audit_compose, format_report, load_compose, match_app
@@ -41,6 +42,10 @@ def brief(app):
             "category": app.get("category"), "destinations": sorted({h for c in app.get("calls") or [] for h in c.get("destinations") or []})}
 
 
+# An assistant reads every answer in full, so no tool may return the whole registry (10,000 apps) at once.
+MAX_PAGE = 200
+
+
 @mcp.tool()
 def lookup_app(app: str) -> dict:
     """Full registry record for one self-hosted app: every outbound call (type, default on/off/prompt,
@@ -58,10 +63,11 @@ def lookup_app(app: str) -> dict:
 
 
 @mcp.tool()
-def search_apps(query: str = "", status: str = "", category: str = "", limit: int = 50) -> dict:
+def search_apps(query: str = "", status: str = "", category: str = "", limit: int = 50, offset: int = 0) -> dict:
     """Search the registry. `query` matches id/name/category/notes/destination hosts (case-insensitive);
     `status` filters by one of telemetry-on, prompt, external, update-check, opt-in, clean;
-    `category` filters by category (e.g. monitoring, media, database). Returns brief records; use lookup_app for detail."""
+    `category` filters by category (e.g. monitoring, media, database). Returns `count` matches
+    in total and one page of brief records (`limit`, `offset`); use lookup_app for detail."""
     q, st, cat = query.strip().lower(), status.strip().lower(), category.strip().lower()
     if st and st not in STATUS_ORDER:
         return {"error": f"unknown status {status!r}", "valid": STATUS_ORDER}
@@ -76,13 +82,14 @@ def search_apps(query: str = "", status: str = "", category: str = "", limit: in
         if q and q not in hay:
             continue
         out.append(brief(a))
-    return {"count": len(out), "apps": out[:max(1, limit)]}
+    return {"count": len(out), "apps": out[max(0, offset):][:max(1, min(limit, MAX_PAGE))]}
 
 
 @mcp.tool()
-def lookup_host(host: str) -> dict:
+def lookup_host(host: str, limit: int = 25) -> dict:
     """Which registered apps contact this domain, for what (telemetry/crash_report/update_check/...), whether it is
-    on by default, and whether blocking it is considered safe. Useful for a hostname seen in Pi-hole/AdGuard logs."""
+    on by default, and whether blocking it is considered safe. Useful for a hostname seen in Pi-hole/AdGuard logs.
+    `count` is the number of matches; at most `limit` are listed, the ones that are on by default first."""
     h = host.strip().lower().rstrip(".")
     hits = []
     for a in apps():
@@ -93,7 +100,8 @@ def lookup_host(host: str) -> dict:
                     hits.append({"app": a["id"], "name": a["name"], "host": d, "type": c["type"], "default": c["default"],
                                  "sends": c.get("sends"), "optout": c.get("optout")})
     safe = set(block_hosts(apps(), include_update_checks=True))
-    return {"host": h, "safe_to_block": h in safe, "matches": hits}
+    hits.sort(key=lambda m: m["default"] != "on")
+    return {"host": h, "safe_to_block": h in safe, "count": len(hits), "matches": hits[:max(1, min(limit, MAX_PAGE))]}
 
 
 MAX_COMPOSE_BYTES = 512 * 1024
@@ -148,12 +156,14 @@ def blocklist(include_update_checks: bool = False, format: str = "domains") -> d
 
 @mcp.tool()
 def registry_summary() -> dict:
-    """Counts per status, data source, and the list of all app ids with status. Call this first to see what is covered."""
+    """How many apps are covered, per status and per category, and where the data is published. Call this first to see
+    what is covered, then use search_apps to list apps."""
     al = apps()
+    categories = Counter(str(a.get("category", "")) for a in al)
     counts = {s: sum(1 for a in al if status_of(a) == s) for s in STATUS_ORDER}
     return {"app_count": len(al), "counts": counts, "status_labels": STATUS_LABEL,
             "site": "https://12burb.github.io/phonehome/", "api": "https://12burb.github.io/phonehome/api/v1/index.json",
-            "apps": [{"id": a["id"], "name": a["name"], "status": status_of(a)} for a in sorted(al, key=lambda x: x["name"].lower())]}
+            "categories": dict(categories.most_common())}
 
 
 @mcp.tool()

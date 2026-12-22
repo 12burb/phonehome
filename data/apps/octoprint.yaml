@@ -1,6 +1,6 @@
 id: octoprint
 name: OctoPrint
-category: 3D printing
+category: 3D Printing
 repo: https://github.com/OctoPrint/OctoPrint
 images:
 - octoprint/octoprint

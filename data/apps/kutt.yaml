@@ -1,6 +1,6 @@
 id: kutt
 name: Kutt
-category: URL shortener
+category: URL Shortener
 repo: https://github.com/thedevs-network/kutt
 images:
 - kutt/kutt

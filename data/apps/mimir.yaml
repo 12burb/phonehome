@@ -10,7 +10,6 @@ calls:
   default: 'on'
   destinations:
   - stats.grafana.org
-  block: false
   sends: 'Anonymous usage report: random cluster id and creation time, version, OS, arch, edition, deployment target/mode,
     and aggregate metrics about configuration and cluster scale'
   frequency: every 4 hours
@@ -21,5 +20,4 @@ calls:
   - https://raw.githubusercontent.com/grafana/mimir/main/docs/sources/mimir/configure/about-anonymous-usage-statistics-reporting.md
   - https://raw.githubusercontent.com/grafana/mimir/main/pkg/usagestats/reporter.go
   - https://raw.githubusercontent.com/grafana/mimir/main/pkg/usagestats/report.go
-notes: Reports go to https://stats.grafana.org/mimir-usage-report. stats.grafana.org is shared by several Grafana Labs projects,
-  so it is left off the generated blocklists.
+notes: Reports go to https://stats.grafana.org/mimir-usage-report. That host receives usage reports only, from several Grafana Labs projects, so blocking it breaks nothing.

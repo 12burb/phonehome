@@ -1,6 +1,6 @@
 id: coder
 name: Coder
-category: Dev tooling
+category: Developer Tools
 repo: https://github.com/coder/coder
 images:
 - ghcr.io/coder/coder

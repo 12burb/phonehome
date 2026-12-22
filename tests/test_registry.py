@@ -10,6 +10,14 @@ def test_dataset_is_valid():
     errs = [e for a in APPS for e in validate(a)]
     assert errs == [], "\n".join(errs)
 
+def test_each_category_has_one_spelling():
+    """The site's category filter matches the exact name, so "Home automation" would hide "Home Automation"."""
+    seen = {}
+    for a in load_apps():
+        key = "".join(ch for ch in a["category"].lower() if ch.isalnum()).removesuffix("s")
+        assert seen.setdefault(key, a["category"]) == a["category"], f"{a['id']}: use {seen[key]!r}, not {a['category']!r}"
+
+
 def test_ids_unique():
     ids = [a["id"] for a in APPS]
     assert len(ids) == len(set(ids))
@@ -123,6 +131,26 @@ def test_mcp_tools():
     assert m.brief(m.apps()[0])["status_label"]
     assert m.audit_compose("services:\n  g:\n    image: grafana/grafana\n")["exit_code"] == 2
     assert m.audit_compose("services: [")["error"]
+
+
+def test_blocklists_never_break_package_installs_or_logins():
+    from phonehome.registry import SHARED_HOSTS
+    hosts = set(block_hosts(APPS, include_update_checks=True))
+    needed = {"api.crowdsec.net", "api.convex.dev", "accounts.cryptpad.fr", "app.kentucky-ai.com"}  # sign-in or core features
+    assert not hosts & (SHARED_HOSTS | needed)
+    assert "stats.grafana.org" in hosts
+
+
+def test_mcp_answers_fit_in_an_assistants_context():
+    pytest.importorskip("mcp")
+    from phonehome import mcp_server as m
+    shared = m.lookup_host("api.github.com")
+    assert shared["count"] > 500 and len(shared["matches"]) == 25 and shared["matches"][0]["default"] == "on"
+    for answer in (m.registry_summary(), shared, m.search_apps(), m.search_apps(limit=10**6), m.blocklist(include_update_checks=True)):
+        assert len(json.dumps(answer)) < 60_000
+    assert sum(m.registry_summary()["categories"].values()) == len(APPS)
+    first, second = m.search_apps(limit=5)["apps"], m.search_apps(limit=5, offset=5)["apps"]
+    assert len(first) == len(second) == 5 and first != second
 
 
 def test_cli_reports_missing_file_and_unreachable_registry(tmp_path, monkeypatch, capsys):

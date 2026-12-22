@@ -147,9 +147,23 @@ def public(app):
     return a
 
 
+# Everyday infrastructure that looks like a dedicated subdomain. Blocking one of these breaks package installs, container
+# pulls or downloads on the whole network, so no entry can put it on a blocklist.
+SHARED_HOSTS = {
+    "api.github.com", "codeload.github.com", "gist.githubusercontent.com", "objects.githubusercontent.com",
+    "raw.githubusercontent.com", "registry.npmjs.org", "registry.yarnpkg.com", "cdn.jsdelivr.net", "data.jsdelivr.com",
+    "files.pythonhosted.org", "proxy.golang.org", "static.crates.io", "index.crates.io", "repo1.maven.org",
+    "repo.packagist.org", "hub.docker.com", "auth.docker.io", "registry.hub.docker.com", "registry-1.docker.io",
+    "fonts.googleapis.com", "fonts.gstatic.com", "cdnjs.cloudflare.com",
+}
+
+
 def blockable(call, host):
     """A host goes on a blocklist only when blocking it cannot break unrelated things:
-    an explicit `block: true` on the call, or a dedicated subdomain (3+ labels) unless `block: false`."""
+    an explicit `block: true` on the call, or a dedicated subdomain (3+ labels) unless `block: false`.
+    Everyday infrastructure never does."""
+    if host in SHARED_HOSTS:
+        return False
     b = call.get("block")
     if b is False:
         return False

@@ -1,6 +1,6 @@
 id: yourls
 name: YOURLS
-category: URL shortener
+category: URL Shortener
 repo: https://github.com/YOURLS/YOURLS
 images:
 - yourls

@@ -1,6 +1,6 @@
 id: zwave-js-ui
 name: Z-Wave JS UI
-category: Home automation
+category: Home Automation
 repo: https://github.com/zwave-js/zwave-js-ui
 images:
 - zwavejs/zwave-js-ui

@@ -1,6 +1,6 @@
 id: remmina
 name: Remmina
-category: Remote Access
+category: Remote access
 repo: https://gitlab.com/Remmina/Remmina
 images: []
 verified: '2026-11-30'
