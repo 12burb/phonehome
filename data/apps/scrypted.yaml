@@ -1,6 +1,6 @@
 id: scrypted
 name: Scrypted
-category: Home automation
+category: Home Automation
 repo: https://github.com/koush/scrypted
 images:
 - ghcr.io/koush/scrypted

@@ -1,6 +1,6 @@
 id: jupyterhub
 name: JupyterHub
-category: Dev tools
+category: Developer Tools
 repo: https://github.com/jupyterhub/jupyterhub
 images:
 - quay.io/jupyterhub/jupyterhub

@@ -1,6 +1,6 @@
 id: opengist
 name: Opengist
-category: Dev tools
+category: Developer Tools
 repo: https://github.com/thomiceli/opengist
 images:
 - ghcr.io/thomiceli/opengist

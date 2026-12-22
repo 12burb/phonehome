@@ -1,6 +1,6 @@
 id: music-assistant
 name: Music Assistant server
-category: Home automation
+category: Home Automation
 repo: https://github.com/music-assistant/server
 images:
 - ghcr.io/music-assistant/server

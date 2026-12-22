@@ -1,6 +1,6 @@
 id: it-tools
 name: IT-Tools
-category: Dev tools
+category: Developer Tools
 repo: https://github.com/CorentinTh/it-tools
 images:
 - corentinth/it-tools

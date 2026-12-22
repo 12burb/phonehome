@@ -1,6 +1,6 @@
 id: organizr
 name: Organizr
-category: Dashboards
+category: Dashboard
 repo: https://github.com/causefx/Organizr
 images:
 - organizr/organizr

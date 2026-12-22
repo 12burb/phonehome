@@ -1,6 +1,6 @@
 id: homebridge
 name: Homebridge
-category: Home automation
+category: Home Automation
 repo: https://github.com/homebridge/homebridge
 images:
 - homebridge/homebridge

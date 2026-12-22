@@ -1,6 +1,6 @@
 id: zoneminder
 name: ZoneMinder
-category: Home automation
+category: Home Automation
 repo: https://github.com/ZoneMinder/zoneminder
 images:
 - zoneminderhq/zoneminder

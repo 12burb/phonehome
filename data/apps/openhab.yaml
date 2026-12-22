@@ -1,6 +1,6 @@
 id: openhab
 name: openHAB
-category: Home automation
+category: Home Automation
 repo: https://github.com/openhab/openhab-core
 images:
 - openhab/openhab

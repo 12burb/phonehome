@@ -1,6 +1,6 @@
 id: sshwifty
 name: Sshwifty
-category: Remote Access
+category: Remote access
 repo: https://github.com/nirui/sshwifty
 images:
 - niruix/sshwifty

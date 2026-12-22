@@ -1,6 +1,6 @@
 id: esphome
 name: ESPHome
-category: Home automation
+category: Home Automation
 repo: https://github.com/esphome/esphome
 images:
 - ghcr.io/esphome/esphome

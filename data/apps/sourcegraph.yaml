@@ -1,6 +1,6 @@
 id: sourcegraph
 name: Sourcegraph (self-hosted)
-category: Dev tooling
+category: Developer Tools
 repo: https://github.com/sourcegraph/sourcegraph-public-snapshot
 images:
 - sourcegraph/server

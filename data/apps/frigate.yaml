@@ -1,6 +1,6 @@
 id: frigate
 name: Frigate NVR
-category: Home automation
+category: Home Automation
 repo: https://github.com/blakeblackshear/frigate
 images:
 - ghcr.io/blakeblackshear/frigate

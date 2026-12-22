@@ -1,6 +1,6 @@
 id: home-assistant
 name: Home Assistant
-category: Home automation
+category: Home Automation
 repo: https://github.com/home-assistant/core
 images:
 - ghcr.io/home-assistant/home-assistant

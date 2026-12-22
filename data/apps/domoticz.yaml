@@ -1,6 +1,6 @@
 id: domoticz
 name: Domoticz
-category: Home automation
+category: Home Automation
 repo: https://github.com/domoticz/domoticz
 images:
 - domoticz/domoticz
