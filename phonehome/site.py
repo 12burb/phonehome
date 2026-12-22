@@ -12,14 +12,14 @@ header h1{margin:0 0 4px;font-size:28px}header p{margin:0;color:var(--mut)}
 .stat b{display:block;font-size:22px}.stat.active{outline:2px solid var(--link)}
 .controls{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 18px}input,select{font:inherit;padding:8px 10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
 input{flex:1;min-width:220px}
-.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:8px;padding:14px 16px;margin:10px 0}
+.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:8px;padding:14px 16px;margin:10px 0;overflow-wrap:anywhere}
 .card.telemetry-on{border-left-color:var(--on)}.card.prompt{border-left-color:var(--prompt)}.card.external{border-left-color:var(--ext)}.card.update-check{border-left-color:var(--upd)}.card.opt-in{border-left-color:var(--optin)}.card.clean{border-left-color:var(--clean)}
 .card h2{margin:0;font-size:18px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.card h2 small{color:var(--mut);font-weight:normal;font-size:13px}
 .badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
 .badge.telemetry-on{color:var(--on);border-color:var(--on)}.badge.prompt{color:var(--prompt);border-color:var(--prompt)}.badge.external{color:var(--ext);border-color:var(--ext)}.badge.update-check{color:var(--upd);border-color:var(--upd)}.badge.opt-in,.badge.clean{color:var(--clean);border-color:var(--clean)}
 .call{margin:10px 0 0;padding:10px 12px;border:1px solid var(--line);border-radius:6px}.call .t{font-weight:600}.call .d{color:var(--mut);font-size:13px}
 code,pre{font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:rgba(127,127,127,.12);border-radius:4px}code{padding:1px 5px}pre{padding:8px 10px;overflow:auto;margin:6px 0 0;white-space:pre-wrap}
-.row{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px}.row>div{flex:1;min-width:240px}
+.row{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px}.row>div{flex:1 1 240px;min-width:0}
 .srcs{font-size:12px;color:var(--mut);margin-top:6px;word-break:break-all}.notes{color:var(--mut);font-size:13px;margin-top:8px}
 .dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0}.dl a{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px;text-decoration:none;font-size:13px}
 footer{color:var(--mut);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
