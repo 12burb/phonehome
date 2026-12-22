@@ -10,6 +10,7 @@ calls:
   default: 'on'
   destinations:
   - api.crowdsec.net
+  block: false
   sends: Attack signals (attacker IP, scenario, timestamp) pushed to the Central API, which returns the community blocklist;
     package installs enroll automatically
   frequency: continuous

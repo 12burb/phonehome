@@ -9,6 +9,7 @@ calls:
   default: 'on'
   destinations:
   - api.convex.dev
+  block: false
   sends: Self-host beacon with database version and basic system information
   frequency: hourly
   optout:

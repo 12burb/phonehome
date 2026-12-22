@@ -27,6 +27,7 @@ calls:
   default: 'on'
   destinations:
   - app.kentucky-ai.com
+  block: false
   sends: 'Desktop app only: anonymous product events (first_launch, signed_in, project_created, first_takeoff, measured,
     estimate_exported, paywall_shown and similar) and in-app activity events with fixed bucketed properties, keyed by the
     install ID and, when signed in, the Kentucky AI token; an estimate total rounded to the nearest $1,000 is the one money figure'

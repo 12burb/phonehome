@@ -10,6 +10,7 @@ calls:
   default: 'on'
   destinations:
   - accounts.cryptpad.fr
+  block: false
   sends: POST https://accounts.cryptpad.fr/api/getauthorized with the CryptPad version, install method, your instance's domain/subdomain
     and both origins (httpUnsafeOrigin, httpSafeOrigin), instance purpose, and the admin email only if 'consent to contact'
     is set; if you opt in to listing or aggregate statistics it also sends instance name/description/limits and registered-user

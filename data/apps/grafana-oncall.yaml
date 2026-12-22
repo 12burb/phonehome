@@ -16,7 +16,6 @@ calls:
   optout:
     env:
     - SEND_ANONYMOUS_USAGE_STATS=false
-  block: false
   sources:
   - https://raw.githubusercontent.com/grafana-cold-storage/oncall/dev/engine/settings/base.py
   - https://raw.githubusercontent.com/grafana-cold-storage/oncall/dev/engine/apps/oss_installation/usage_stats.py

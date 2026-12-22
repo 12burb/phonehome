@@ -133,6 +133,14 @@ def test_mcp_tools():
     assert m.audit_compose("services: [")["error"]
 
 
+def test_blocklists_never_break_package_installs_or_logins():
+    from phonehome.registry import SHARED_HOSTS
+    hosts = set(block_hosts(APPS, include_update_checks=True))
+    needed = {"api.crowdsec.net", "api.convex.dev", "accounts.cryptpad.fr", "app.kentucky-ai.com"}  # sign-in or core features
+    assert not hosts & (SHARED_HOSTS | needed)
+    assert "stats.grafana.org" in hosts
+
+
 def test_mcp_answers_fit_in_an_assistants_context():
     pytest.importorskip("mcp")
     from phonehome import mcp_server as m
