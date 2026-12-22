@@ -4,13 +4,7 @@ category: Media
 repo: https://github.com/Sonarr/Sonarr
 images:
 - lscr.io/linuxserver/sonarr
-- lscr.io/linuxserver/radarr
-- lscr.io/linuxserver/lidarr
-- lscr.io/linuxserver/prowlarr
 - hotio/sonarr
-- hotio/radarr
-- lscr.io/linuxserver/whisparr
-- hotio/whisparr
 calls:
 - type: telemetry
   default: 'on'
@@ -29,10 +23,6 @@ calls:
     ui: Settings > General > Analytics > Send Anonymous Usage Data (off)
     env:
     - SONARR__LOG__ANALYTICSENABLED=false
-    - RADARR__LOG__ANALYTICSENABLED=false
-    - LIDARR__LOG__ANALYTICSENABLED=false
-    - PROWLARR__LOG__ANALYTICSENABLED=false
-    - WHISPARR__LOG__ANALYTICSENABLED=false
     config: <AnalyticsEnabled>False</AnalyticsEnabled> in config.xml
   sources:
   - https://wiki.servarr.com/sonarr/environment-variables

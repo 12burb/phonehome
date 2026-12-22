@@ -16,6 +16,8 @@ calls:
   optout:
     ui:
     - Settings > General > Analytics > Send Anonymous Usage Data off
+    env:
+    - LIDARR__LOG__ANALYTICSENABLED=false
     config:
     - <AnalyticsEnabled>False</AnalyticsEnabled> in config.xml
   sources:
