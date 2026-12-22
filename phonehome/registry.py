@@ -148,7 +148,7 @@ def public(app):
 
 
 # Everyday infrastructure that looks like a dedicated subdomain. Blocking one of these breaks package installs, container
-# pulls or downloads on the whole network, so no entry can put it on a blocklist by leaving out `block: false`.
+# pulls or downloads on the whole network, so no entry can put it on a blocklist.
 SHARED_HOSTS = {
     "api.github.com", "codeload.github.com", "gist.githubusercontent.com", "objects.githubusercontent.com",
     "raw.githubusercontent.com", "registry.npmjs.org", "registry.yarnpkg.com", "cdn.jsdelivr.net", "data.jsdelivr.com",
@@ -160,14 +160,16 @@ SHARED_HOSTS = {
 
 def blockable(call, host):
     """A host goes on a blocklist only when blocking it cannot break unrelated things:
-    an explicit `block: true` on the call, or a dedicated subdomain (3+ labels) that is not everyday
-    infrastructure, unless `block: false`."""
+    an explicit `block: true` on the call, or a dedicated subdomain (3+ labels) unless `block: false`.
+    Everyday infrastructure never does."""
+    if host in SHARED_HOSTS:
+        return False
     b = call.get("block")
     if b is False:
         return False
     if b is True:
         return True
-    return host.count(".") >= 2 and host not in SHARED_HOSTS
+    return host.count(".") >= 2
 
 
 def block_hosts(apps, include_update_checks=False):
