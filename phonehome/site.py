@@ -23,7 +23,7 @@ code,pre{font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;bac
 .srcs{font-size:12px;color:var(--mut);margin-top:6px;word-break:break-all}.notes{color:var(--mut);font-size:13px;margin-top:8px}
 .dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0}.dl a{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px;text-decoration:none;font-size:13px}
 footer{color:var(--mut);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
-.hidden{display:none}.empty{color:var(--mut);padding:20px;text-align:center}
+.hidden{display:none!important}#more{display:block;margin:18px auto;font:inherit;padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}.empty{color:var(--mut);padding:20px;text-align:center}
 .copy{font-size:12px;cursor:pointer;margin-left:6px;background:none;border:1px solid var(--line);color:var(--mut);border-radius:4px;padding:1px 6px}
 """
 
@@ -34,7 +34,8 @@ const TYPE = {telemetry:'Usage telemetry',crash_report:'Crash / error reports',u
 const DEF = {on:'on by default',off:'off by default (opt-in)',prompt:'asked on first run'};
 const dec = s => { try { return decodeURIComponent(s); } catch (e) { return s; } };
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let status='all', q='', cat='all';
+const PAGE = 100;  // drawing every app at once freezes the page
+let status='all', q='', cat='all', limit=PAGE;
 function optout(o){ if(!o) return ''; let h='';
   if(o.env&&o.env.length) h+='<div><div class="d">Environment</div><pre>'+o.env.map(esc).join('\n')+'</pre></div>';
   if(o.config) h+='<div><div class="d">Config</div><pre>'+esc(o.config)+'</pre></div>';
@@ -55,16 +56,23 @@ function card(a){
 function render(){
   const list=document.getElementById('list'); const qq=q.trim().toLowerCase();
   const shown=apps.filter(a=>(status==='all'||a.status===status)&&(cat==='all'||a.category===cat)&&(!qq||(a.name+' '+a.id+' '+(a.images||[]).join(' ')+' '+a.category).toLowerCase().includes(qq)));
-  list.innerHTML=shown.map(card).join('')||'<div class="empty">No apps match. Missing one? Open an issue or PR.</div>';
+  if(qq) shown.sort((a,b)=>(b.id===qq)-(a.id===qq));
+  list.innerHTML=shown.slice(0,limit).map(card).join('')||'<div class="empty">No apps match. Missing one? Open an issue or PR.</div>';
+  const more=document.getElementById('more'), left=shown.length-limit;
+  more.classList.toggle('hidden',left<=0); more.textContent='Show '+Math.min(PAGE,left)+' more';
   document.getElementById('count').textContent=shown.length+' of '+apps.length+' apps';
   document.querySelectorAll('.stat').forEach(s=>s.classList.toggle('active',s.dataset.s===status));
-  list.querySelectorAll('.copy').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.c);b.textContent='copied';setTimeout(()=>b.textContent='copy',1200);});
 }
-document.querySelectorAll('.stat').forEach(s=>s.onclick=()=>{status=s.dataset.s;render();});
-document.getElementById('q').oninput=e=>{q=e.target.value;render();};
-document.getElementById('cat').onchange=e=>{cat=e.target.value;render();};
-render();
-if(location.hash){const el=document.getElementById(dec(location.hash.slice(1)));if(el)el.scrollIntoView();}
+const fresh=()=>{limit=PAGE;render();};
+document.getElementById('list').onclick=e=>{const b=e.target.closest('.copy');if(!b)return;navigator.clipboard.writeText(b.dataset.c);b.textContent='copied';setTimeout(()=>b.textContent='copy',1200);};
+document.getElementById('more').onclick=()=>{const from=limit;limit+=PAGE;render();const next=document.getElementById('list').children[from];if(next){next.tabIndex=-1;next.focus({preventScroll:true});}};
+document.querySelectorAll('.stat').forEach(s=>s.onclick=()=>{status=s.dataset.s;fresh();});
+const box=document.getElementById('q');
+box.oninput=()=>{q=box.value;fresh();};
+document.getElementById('cat').onchange=e=>{cat=e.target.value;fresh();};
+function openHash(){const id=dec(location.hash.slice(1));if(!apps.some(a=>a.id===id))return false;q=box.value=id;status=cat='all';document.getElementById('cat').value='all';fresh();document.getElementById(id).scrollIntoView();return true;}
+window.onhashchange=openHash;
+if(!openHash()) render();
 """
 
 def render(apps):
@@ -86,5 +94,6 @@ def render(apps):
 <a href="blocklists/telemetry-and-updates.hosts">+update checks (hosts)</a><a href="blocklists/telemetry-and-updates.adguard.txt">+update checks (AdGuard)</a><a href="blocklists/telemetry-and-updates.domains.txt">+update checks (domains)</a><a href="apps.json">apps.json</a><a href="api/v1/index.json">JSON API</a><a href="https://github.com/12burb/phonehome#mcp-server-for-ai-assistants">MCP server</a></div>
 <p style="color:var(--mut);font-size:13px">Audit your own stack: <code>uvx --from git+https://github.com/12burb/phonehome phonehome audit docker-compose.yml</code> prints the opt-out variables your services are missing. Blocking telemetry hosts at DNS is a second layer; some apps retry or log errors when blocked, so prefer the opt-out switch.</p>
 <div id="list"></div>
+<button id="more" class="hidden" type="button"></button>
 <footer>Status is derived from the recorded calls: anything that sends usage or crash data without being asked is “telemetry on by default”; apps that only fetch version information are “update check only”; “third-party requests” covers things like Gravatar or vendor-hosted map tiles that leak metadata but are not usage telemetry. Entries describe defaults in the upstream Docker image or default config at the verified date; your distribution or Helm chart may differ. Corrections and additions: open a pull request against <code>data/apps/</code>. Not affiliated with any listed project.</footer>
 </main><script id="data" type="application/json">{data}</script><script>{js}</script></body></html>"""

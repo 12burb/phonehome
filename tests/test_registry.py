@@ -304,3 +304,11 @@ def test_site_never_suggests_a_pypi_package():
     """The project is not on PyPI, so `pipx run phonehome` would fail, or run whoever takes the name."""
     from phonehome.site import render
     assert "pipx run phonehome" not in render([])
+
+
+def test_site_draws_the_list_in_batches():
+    """Ten thousand cards at once froze the page; a link to one app must still find it."""
+    from phonehome.site import render
+    page = render([])
+    assert "shown.slice(0,limit)" in page and 'id="more"' in page
+    assert "onhashchange=openHash" in page
