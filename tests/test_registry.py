@@ -1,4 +1,4 @@
-import os, sys, json, subprocess, textwrap
+import os, re, sys, json, subprocess, textwrap
 import pytest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from phonehome.registry import load_apps, validate, status_of, env_optouts, block_hosts, blockable
@@ -340,3 +340,65 @@ def test_site_draws_the_list_in_batches():
     page = render([])
     assert "shown.slice(0,limit)" in page and 'id="more"' in page
     assert "onhashchange=openHash" in page
+
+
+def _site(tmp_path_factory, cache={}):
+    from phonehome import build
+    if "out" not in cache:
+        cache["out"] = tmp_path_factory.mktemp("site")
+        build.main(str(cache["out"]))
+    return cache["out"]
+
+
+def test_home_page_can_be_read_without_the_script(tmp_path_factory):
+    """Crawlers and assistants mostly read the raw HTML, and the page used to carry 6 MB of data and an empty list."""
+    page = (_site(tmp_path_factory) / "index.html").read_text()
+    assert len(page) < 300_000
+    assert page.split("<script>")[0].count('<article class="card') == 40 and "<h1>Does your self-hosted app phone home?</h1>" in page
+    assert '<link rel="canonical" href="https://phonehome-nine.vercel.app/">' in page
+    assert "fetch('apps.json')" in page
+
+
+def test_app_pages_match_the_registry(tmp_path_factory):
+    out = _site(tmp_path_factory)
+    apps = json.loads((out / "apps.json").read_text())
+    paged = {a["id"] for a in apps if "page" in a}
+    assert paged == {p.stem for p in (out / "apps").glob("*.html")}
+    page = (out / "apps" / "grafana.html").read_text()
+    assert "Does Grafana phone home?" in page and "GF_ANALYTICS_REPORTING_ENABLED" in page and "stats.grafana.org" in page
+    assert '<link rel="canonical" href="https://phonehome-nine.vercel.app/apps/grafana.html">' in page
+    # nothing recorded, or an update check nobody can switch off: no page, so no near-empty pages in search results
+    assert not any(a["status"] == "clean" and "page" in a for a in apps)
+    titles = set()
+    for p in (out / "apps").glob("*.html"):
+        text = p.read_text()
+        title = re.search(r"<title>(.*?)</title>", text).group(1)
+        assert title not in titles, title
+        titles.add(title)
+        assert len(re.search(r'name="description" content="(.*?)"', text).group(1)) >= 50, p
+        json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S).group(1))
+
+
+def test_every_app_page_is_linked_and_in_the_sitemap(tmp_path_factory):
+    out = _site(tmp_path_factory)
+    names = {p.name for p in (out / "apps").glob("*.html")}
+    assert set(re.findall(r'href="apps/([^"]+)"', (out / "all-apps.html").read_text())) == names
+    locs = re.findall(r"<loc>(.*?)</loc>", (out / "sitemap.xml").read_text())
+    assert {u.rsplit("/", 1)[1] for u in locs if "/apps/" in u} == names and "https://phonehome-nine.vercel.app/" in locs
+    for p in (out / "apps").glob("*.html"):  # the related links point at pages that exist
+        assert set(re.findall(r'<li><a href="([^"/]+\.html)"', p.read_text())) <= names
+    assert "Sitemap: https://phonehome-nine.vercel.app/sitemap.xml" in (out / "robots.txt").read_text()
+    assert "/mcp" in (out / "llms.txt").read_text()
+    assert (out / "og.png").exists()
+
+
+def test_app_page_escapes_and_says_when_there_is_no_switch():
+    from phonehome.registry import public, switches
+    from phonehome.site import render_app
+    app = {"id": "x", "name": "<b>X</b>", "category": "Media", "repo": "https://example.org/x", "verified": "2026-12-01", "notes": "</script><i>",
+           "calls": [{"type": "telemetry", "default": "on", "destinations": ["t.example.org"], "sends": "a & b", "optout": {"config": ["none found"]},
+                      "sources": ["https://example.org/s"]}]}
+    assert switches(app["calls"][0]) == ([], [("config", "none found")])
+    page = render_app(public(app), [])
+    assert "<b>X" not in page and "</script><i>" not in page
+    assert "No switch found." in page and "how to turn it off" not in page

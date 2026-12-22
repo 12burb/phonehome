@@ -1,6 +1,6 @@
 """Generate dist/: apps.json, blocklists and the static site."""
-import os, sys, json, datetime
-from .registry import load_apps, validate, block_hosts, public, STATUS_ORDER
+import os, sys, json, datetime, shutil
+from .registry import load_apps, validate, block_hosts, public, STATUS_ORDER, SITE_URL
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -82,6 +82,7 @@ def openapi(today):
                 "id": {"type": "string"}, "name": {"type": "string"}, "category": {"type": "string"}, "repo": {"type": "string"},
                 "images": {"type": "array", "items": {"type": "string"}}, "verified": {"type": "string", "format": "date"},
                 "status": {"type": "string", "enum": STATUS_ORDER}, "status_label": {"type": "string"},
+                "page": {"type": "string", "format": "uri", "description": "The app's page on the site; absent when there is nothing to act on"},
                 "env_optouts": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "value": {"type": "string"}, "type": {"type": "string"}}}},
                 "calls": {"type": "array", "items": {"$ref": "#/components/schemas/Call"}},
                 "sources": {"type": "array", "items": {"type": "string", "format": "uri"}}, "notes": {"type": "string"}}},
@@ -107,10 +108,20 @@ def main(out=None):
         write(os.path.join(out, "blocklists", f"{name}.hosts"), hosts_file(hosts, name + " (hosts format)", "hosts"))
         write(os.path.join(out, "blocklists", f"{name}.adguard.txt"), hosts_file(hosts, name + " (AdGuard Home / uBlock)", "adguard"))
         write(os.path.join(out, "blocklists", f"{name}.domains.txt"), hosts_file(hosts, name + " (plain domains for Pi-hole, Blocky, Technitium)", "domains"))
-    from .site import render
-    write(os.path.join(out, "index.html"), render(pub))
+    from . import site
+    write(os.path.join(out, "index.html"), site.render(pub))
+    write(os.path.join(out, "all-apps.html"), site.render_directory(pub))
+    paged = [a for a in pub if "page" in a]
+    for a in paged:
+        write(os.path.join(out, "apps", a["id"] + ".html"), site.render_app(a, paged))
+    write(os.path.join(out, "sitemap.xml"), site.sitemap(paged))
+    write(os.path.join(out, "robots.txt"), f"# Every page may be read, by search engines and by AI assistants.\nUser-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
+    write(os.path.join(out, "llms.txt"), site.llms_txt(pub, API_BASE))
+    og = os.path.join(ROOT, "assets", "og.png")
+    if os.path.exists(og):  # not shipped with the pip package
+        shutil.copy(og, os.path.join(out, "og.png"))
     counts = {s: sum(1 for a in pub if a["status"] == s) for s in STATUS_ORDER}
-    print(f"{len(pub)} apps, {len(tele)} telemetry hosts, {len(tele_upd)} incl. update hosts ->", out)
+    print(f"{len(pub)} apps, {len(paged)} with a page, {len(tele)} telemetry hosts, {len(tele_upd)} incl. update hosts ->", out)
     print(counts)
 
 if __name__ == "__main__":
