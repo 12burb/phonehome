@@ -1,12 +1,14 @@
 # phonehome — does your self-hosted app phone home?
 
-A registry of **what self-hosted apps send out of your network by default** — usage telemetry, crash reports, update checks and third-party requests — with the **exact switch that turns each one off**. Every entry links to the source code or documentation it was checked against. The registry covers more than 10,000 projects; see [How entries are checked](#how-entries-are-checked) for what an entry does and does not prove.
+**Find out which self-hosted apps send telemetry, and how to disable it.** phonehome is a registry of what self-hosted apps send out of your network by default (usage telemetry, crash reports, update checks and third-party requests), with the **exact switch that turns each one off**. Every entry links to the source code or documentation it was checked against. The registry covers more than 10,000 projects; see [How entries are checked](#how-entries-are-checked) for what an entry does and does not prove.
 
-**Live site:** <https://12burb.github.io/phonehome/> (GitHub Pages) · mirror and hosted MCP server: <https://phonehome-nine.vercel.app>
+**Live site and hosted MCP server:** <https://phonehome-nine.vercel.app> · the same files on GitHub Pages: <https://12burb.github.io/phonehome/>
+
+Examples: [Grafana](https://phonehome-nine.vercel.app/apps/grafana.html) · [n8n](https://phonehome-nine.vercel.app/apps/n8n.html) · [Meilisearch](https://phonehome-nine.vercel.app/apps/meilisearch.html) · [every app that phones home, by category](https://phonehome-nine.vercel.app/all-apps.html)
 
 It ships as:
 
-- **Website** — searchable list with per-app opt-outs, built from `data/apps/` by `python -m phonehome.build`. CI publishes it to GitHub Pages on every push to `main`; the same build is also deployed to Vercel (`vercel.json`).
+- **Website** — searchable list of every app, plus a page for each app that sends something out and gives you something to act on, built from `data/apps/` by `python -m phonehome.build`. The same build is deployed to Vercel (`vercel.json`) and to GitHub Pages on every push to `main`. Search engines are pointed at the Vercel address (`SITE_URL` in `phonehome/registry.py`), because a project page on GitHub Pages can't have its own `robots.txt`.
 - **Blocklists** — `blocklists/telemetry.{hosts,adguard.txt,domains.txt}` on the site, for Pi-hole, AdGuard Home, Blocky, Technitium, uBlock and `/etc/hosts`. A second set, `telemetry-and-updates.*`, also blocks update-check hosts.
 - **JSON API** — `https://12burb.github.io/phonehome/api/v1/` (static, CORS-open, OpenAPI described) for scripts, dashboards and bots.
 - **MCP server** — `phonehome-mcp` gives Claude Desktop / Cursor / any MCP client tools to look up apps, audit a compose file and identify hosts.
@@ -58,7 +60,7 @@ Everything the site shows is also plain JSON on GitHub Pages — no key, no rate
 | URL | Contents |
 |---|---|
 | `/api/v1/index.json` | counts, endpoint list, and id/name/status for every app |
-| `/api/v1/apps.json` | all apps with calls, destinations, payloads, opt-outs, sources |
+| `/api/v1/apps.json` | all apps with calls, destinations, payloads, opt-outs, sources, and `page` (the app's page on the site, if it has one) |
 | `/api/v1/apps/<id>.json` | one app, e.g. [`apps/grafana.json`](https://12burb.github.io/phonehome/api/v1/apps/grafana.json) |
 | `/api/v1/hosts.json` | destination host → which apps contact it and why |
 | `/api/v1/images.json` | container image → app id (for your own compose audits) |
@@ -205,6 +207,7 @@ python -m http.server -d dist 8000
 | `data/source_hashes.json` | fingerprints used by the monthly re-check |
 | `phonehome/` | Python package: CLI (`cli.py`), validator (`registry.py`), site and API build (`build.py`, `site.py`), MCP server (`mcp_server.py`), re-check (`recheck.py`) |
 | `api/mcp.py` | Vercel function that serves the MCP server at `/mcp` |
+| `assets/og.png` | link preview image |
 | `tests/` | pytest suite (dataset validity, status rules, audit, build) |
 | `.github/workflows/` | CI + GitHub Pages deploy, monthly re-check |
 | `src/` | research notes and helper scripts used while building the dataset; not needed to use the project (see [`src/README.md`](src/README.md)) |

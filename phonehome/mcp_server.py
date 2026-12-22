@@ -8,7 +8,7 @@ Data: the local data/apps/*.yaml if present, otherwise the published API
 import argparse, yaml
 from collections import Counter
 
-from .registry import load_apps, status_of, block_hosts, public, STATUS_LABEL, STATUS_ORDER
+from .registry import load_apps, status_of, block_hosts, public, STATUS_LABEL, STATUS_ORDER, SITE_URL
 from .cli import audit_compose as _audit_compose, format_report, load_compose, match_app
 
 try:  # mcp >= 2
@@ -162,7 +162,7 @@ def registry_summary() -> dict:
     categories = Counter(str(a.get("category", "")) for a in al)
     counts = {s: sum(1 for a in al if status_of(a) == s) for s in STATUS_ORDER}
     return {"app_count": len(al), "counts": counts, "status_labels": STATUS_LABEL,
-            "site": "https://12burb.github.io/phonehome/", "api": "https://12burb.github.io/phonehome/api/v1/index.json",
+            "site": SITE_URL, "api": "https://12burb.github.io/phonehome/api/v1/index.json",
             "categories": dict(categories.most_common())}
 
 

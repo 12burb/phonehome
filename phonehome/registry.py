@@ -18,6 +18,11 @@ HOST_RE = re.compile(r"^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0
 URL_RE = re.compile(r"^https?://[^\s/]", re.I)
 
 
+# The address search engines are told to index. GitHub Pages serves the same files, but a project page there cannot have
+# its own robots.txt (crawlers only read the one at the root of the host), so the Vercel copy is the main one.
+SITE_URL = "https://phonehome-nine.vercel.app/"
+
+
 def data_dir():
     return os.environ.get("PHONEHOME_DATA") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "apps")
 
@@ -138,12 +143,37 @@ def env_optouts(app):
     return out
 
 
+# Entries say "none found" (705 of them), "No switch found; block x.example" and so on where an app has no way to opt out.
+NO_SWITCH_RE = re.compile(r"\s*(none\b|no (dedicated |built-in )?(switch|setting)\b)", re.I)
+
+
+def switches(call):
+    """The call's opt-outs as (kind, text) pairs, split into real switches and "there is no switch" remarks."""
+    real, remarks = [], []
+    for kind in ("env", "config", "cli", "ui"):
+        v = (call.get("optout") or {}).get(kind) or []
+        for text in v if isinstance(v, list) else [v]:
+            (remarks if NO_SWITCH_RE.match(str(text)) else real).append((kind, str(text)))
+    return real, remarks
+
+
+def has_page(app):
+    """Whether the site gives the app a page of its own: only when there is something to read or do there.
+
+    An app with no recorded calls, or one that only checks for updates and offers no way to stop it, stays in the
+    searchable list and the API. Thousands of near-empty pages would help nobody."""
+    calls = app.get("calls") or []
+    return status_of(app) != "clean" and any(c.get("type") != "update_check" or switches(c)[0] for c in calls)
+
+
 def public(app):
-    """The published form of a record (API, site, MCP): drop internal _keys, add derived status and env opt-outs."""
+    """The published form of a record (API, site, MCP): drop internal _keys, add derived status, opt-outs and page."""
     a = {k: v for k, v in app.items() if not k.startswith("_")}
     a["status"] = status_of(app)
     a["status_label"] = STATUS_LABEL[a["status"]]
     a["env_optouts"] = env_optouts(app)
+    if has_page(app):
+        a["page"] = f"{SITE_URL}apps/{a['id']}.html"
     return a
 
 

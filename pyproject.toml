@@ -19,7 +19,7 @@ phonehome = "phonehome.cli:run"
 phonehome-mcp = "phonehome.mcp_server:main"
 
 [project.urls]
-Homepage = "https://12burb.github.io/phonehome/"
+Homepage = "https://phonehome-nine.vercel.app/"
 Source = "https://github.com/12burb/phonehome"
 
 [tool.setuptools]
