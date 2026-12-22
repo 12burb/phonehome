@@ -2,7 +2,9 @@ id: whisparr
 name: Whisparr
 category: Media
 repo: https://github.com/Whisparr/Whisparr
-images: []
+images:
+- linuxserver/whisparr
+- hotio/whisparr
 verified: '2026-11-30'
 calls:
 - type: crash_report
@@ -14,6 +16,8 @@ calls:
   optout:
     ui:
     - Settings > General > Analytics > Send Anonymous Usage Data off
+    env:
+    - WHISPARR__LOG__ANALYTICSENABLED=false (v3 only; v2 needs config.xml)
     config:
     - <AnalyticsEnabled>False</AnalyticsEnabled> in config.xml
   sources:

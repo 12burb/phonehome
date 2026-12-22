@@ -45,7 +45,9 @@ meili  (Meilisearch, Telemetry on by default)
           add: MEILI_NO_ANALYTICS=true
 ```
 
-Exit code `2` means at least one default-on call has no opt-out in your compose file, so it works as a CI gate.
+Exit code `2` means at least one default-on call has no opt-out in your compose file, so it works as a CI gate (also with `--json`). Exit code `1` means the audit could not run.
+
+`${VAR}` references are filled from your shell and the `.env` file next to the compose file, as `docker compose` does.
 
 Blocklists: point your DNS filter at `https://12burb.github.io/phonehome/blocklists/telemetry.domains.txt` (plain domains) or `.../blocklists/telemetry.adguard.txt`. Only dedicated telemetry hostnames are listed; shared hosts like `sentry.io` or `api.github.com` are never included unless an entry explicitly marks them blockable. Prefer the opt-out switch — some apps log errors or retry when DNS is blocked.
 

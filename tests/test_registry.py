@@ -169,10 +169,12 @@ def test_audit_ignores_nested_yaml_values():
     assert [f["fixed"] for r in report for f in r["findings"]] == [False, False]
 
 
-def test_cli_audit_handles_non_mapping_compose(tmp_path):
+def test_cli_audit_handles_non_mapping_compose(tmp_path, capsys):
     compose = tmp_path / "docker-compose.yml"
-    compose.write_text("- not\n- a mapping\n")
-    assert audit(str(compose), APPS) == 0
+    for text in ("- not\n- a mapping\n", "", "include: [other.yml]\n"):
+        compose.write_text(text)
+        assert audit(str(compose), APPS) == 1  # never a silent "all clear" in CI
+        assert "nothing to audit" in capsys.readouterr().err
     compose.write_text("services:\n  s:\n    image: getmeili/meilisearch\n    env_file: [{path: .env}, 5]\n")
     (tmp_path / ".env").write_text("MEILI_NO_ANALYTICS=true\n")
     assert audit(str(compose), APPS) == 0
@@ -209,3 +211,96 @@ def test_validate_reports_wrong_types_instead_of_crashing():
     call = dict(_good_app()["calls"][0], destinations=[8080], optout={"env": [1]})
     errs = validate(_good_app(calls=[call]))
     assert any("bad hostname" in e for e in errs) and any("NAME=value" in e for e in errs)
+
+
+def _fixed(report, call_type="telemetry"):
+    return [f["fixed"] for r in report for f in r["findings"] if f["type"] == call_type]
+
+
+def test_audit_matches_images_with_variables(tmp_path, monkeypatch):
+    """`image: name:${TAG:-latest}` is how many projects ship their compose file."""
+    from phonehome.cli import audit_compose
+    for name in ("REPO", "TAG", "MISSING"):
+        monkeypatch.delenv(name, raising=False)
+    (tmp_path / ".env").write_text("REPO=getmeili/meilisearch\n")
+    images = ["getmeili/meilisearch:${TAG:-latest}", "getmeili/meilisearch:$TAG", "getmeili/meilisearch:${TAG:?set it}",
+              "${REPO}:v1", "${MISSING:-${REPO:-x}}:v1"]
+    for image in images:
+        report = audit_compose({"services": {"m": {"image": image}}}, APPS, str(tmp_path))
+        assert report[0]["app"] == "meilisearch", image
+    # An untrusted client's text never sees this machine's .env or environment, only its own defaults.
+    monkeypatch.setenv("REPO", "getmeili/meilisearch")
+    assert audit_compose({"services": {"m": {"image": "${REPO}:v1"}}}, APPS, None)[0]["app"] is None
+    assert audit_compose({"services": {"m": {"image": images[0]}}}, APPS, None)[0]["app"] == "meilisearch"
+
+
+def test_audit_resolves_environment_variables(tmp_path, monkeypatch):
+    from phonehome.cli import audit_compose
+    for name in ("NO_ANALYTICS", "MEILI_NO_ANALYTICS", "X_UNSET"):
+        monkeypatch.delenv(name, raising=False)
+    (tmp_path / ".env").write_text("NO_ANALYTICS=true\n")
+
+    def check(environment):
+        svc = {"image": "getmeili/meilisearch", "environment": environment}
+        return _fixed(audit_compose({"services": {"m": svc}}, APPS, str(tmp_path)))
+
+    assert check({"MEILI_NO_ANALYTICS": "${X_UNSET:-true}"}) == [True]
+    assert check({"MEILI_NO_ANALYTICS": "${NO_ANALYTICS}"}) == [True]
+    assert check(["MEILI_NO_ANALYTICS=$NO_ANALYTICS"]) == [True]
+    assert check({"MEILI_NO_ANALYTICS": "${NO_ANALYTICS:-false}"}) == [True]
+    assert check({"MEILI_NO_ANALYTICS": "${X_UNSET}"}) == [False]
+    assert check(["MEILI_NO_ANALYTICS"]) == [False]
+    monkeypatch.setenv("MEILI_NO_ANALYTICS", "true")  # listed without a value: passed through from the shell
+    assert check(["MEILI_NO_ANALYTICS"]) == [True]
+    assert check({"MEILI_NO_ANALYTICS": None}) == [True]
+
+
+def test_interpolate():
+    from phonehome.cli import interpolate
+    v = {"A": "1", "E": ""}
+    cases = {"$A": "1", "${A}x": "1x", "${E:-d}": "d", "${E-d}": "", "${N-d}": "d", "${A:+y}": "y", "${N:+y}": "",
+             "$$A": "$A", "$${A}": "${A}", "${N:-${A}}": "1", "cost 5$": "cost 5$", "${broken": "${broken"}
+    assert {k: interpolate(k, v) for k in cases} == cases
+
+
+def test_env_file_comments_quotes_and_export(tmp_path):
+    from phonehome.cli import read_env_file
+    f = tmp_path / "a.env"
+    f.write_text("\ufeffexport A=true  # no telemetry\nB='x # y' # z\nC=a#b\nD=\n# E=1\n", encoding="utf-8")
+    assert read_env_file(str(f)) == {"A": "true", "B": "x # y", "C": "a#b", "D": ""}
+
+
+def test_match_app_prefers_the_exact_image():
+    apps = [{"id": "bundle", "images": ["org/tool"]}, {"id": "own", "images": ["reg.io/org/tool"]}]
+    assert match_app("reg.io/org/tool:1", apps)["id"] == "own"
+    assert match_app("other.io/org/tool:1", apps)["id"] == "bundle"
+    for app in ("radarr", "lidarr", "prowlarr", "whisparr", "sonarr"):
+        assert match_app(f"lscr.io/linuxserver/{app}:latest", APPS)["id"] == app
+
+
+def test_cli_audit_reports_unreadable_yaml(tmp_path, capsys):
+    compose = tmp_path / "docker-compose.yml"
+    for data in (b"services: {a: [}", b"\xff\xfe\x00"):
+        compose.write_bytes(data)
+        assert audit(str(compose), APPS) == 1
+        assert "could not read" in capsys.readouterr().err
+
+
+def test_audit_accepts_compose_merge_tags(tmp_path):
+    compose = tmp_path / "docker-compose.yml"
+    compose.write_text("services:\n  m:\n    image: getmeili/meilisearch\n    ports: !reset []\n"
+                       "    environment: !override\n      MEILI_NO_ANALYTICS: 'true'\n")
+    assert audit(str(compose), APPS) == 0
+
+
+def test_audit_json_keeps_the_exit_code(tmp_path, capsys):
+    compose = tmp_path / "docker-compose.yml"
+    compose.write_text("services:\n  m:\n    image: getmeili/meilisearch\n")
+    assert audit(str(compose), APPS, as_json=True) == 2
+    assert json.loads(capsys.readouterr().out)[0]["app"] == "meilisearch"
+
+
+def test_site_never_suggests_a_pypi_package():
+    """The project is not on PyPI, so `pipx run phonehome` would fail, or run whoever takes the name."""
+    from phonehome.site import render
+    assert "pipx run phonehome" not in render([])

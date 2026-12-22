@@ -1,5 +1,5 @@
 """phonehome CLI: audit a docker-compose file, list apps, show one app."""
-import argparse, os, sys, json, yaml
+import argparse, os, re, sys, json, yaml
 from .registry import load_apps, validate, status_of, STATUS_LABEL
 
 def norm_image(img):
@@ -16,13 +16,92 @@ def norm_image(img):
     return img
 
 def match_app(image, apps):
+    """The app whose image list names this image. An exact name wins over a match on the last path parts
+    (`quay.io/grafana/grafana` for `grafana/grafana`), whatever order the registry is in."""
     n = norm_image(image)
+    partial = None
     for app in apps:
         for pat in app.get("images") or []:
             p = norm_image(pat)
-            if n == p or n.endswith("/" + p) or (p.startswith("docker.io/") and n == p[10:]):
+            if n == p:
                 return app
-    return None
+            if partial is None and n.endswith("/" + p):
+                partial = app
+    return partial
+
+
+class _ComposeLoader(yaml.SafeLoader):
+    """SafeLoader that also accepts Compose's merge tags, which plain YAML loaders reject."""
+
+
+_ComposeLoader.add_constructor("!reset", lambda loader, node: None)
+
+
+def _override(loader, node):
+    if isinstance(node, yaml.MappingNode):
+        return loader.construct_mapping(node, deep=True)
+    if isinstance(node, yaml.SequenceNode):
+        return loader.construct_sequence(node, deep=True)
+    return loader.construct_scalar(node)
+
+
+_ComposeLoader.add_constructor("!override", _override)
+
+
+def load_compose(stream):
+    """Parse compose YAML text or an open file; raises yaml.YAMLError on bad input."""
+    return yaml.load(stream, Loader=_ComposeLoader)  # noqa: S506 - a SafeLoader subclass
+
+
+# ${NAME}, ${NAME:-default}, ${NAME-default}, ${NAME:?error}, ${NAME:+other}, $NAME and the $$ escape.
+# The braces form matches the innermost expression, so nested defaults resolve from the inside out.
+_VAR_RE = re.compile(r"\$\$|\$\{([A-Za-z_]\w*)(?:(:?[-?+])([^{}]*))?\}|\$([A-Za-z_]\w*)")
+_MAX_NESTING = 5
+
+
+def interpolate(value, variables):
+    """Substitute Compose variables the way `docker compose` does; an unset variable becomes an empty string."""
+    def sub(m):
+        if m.group(0) == "$$":
+            return m.group(0)  # unescaped once, at the end
+        name = m.group(1) or m.group(4)
+        op, arg = m.group(2) or "", m.group(3) or ""
+        current = variables.get(name)
+        present = bool(current) if op.startswith(":") else current is not None
+        if op.endswith("+"):
+            return arg if present else ""
+        if op.endswith("-"):
+            return current if present else arg
+        return current or ""
+
+    for _ in range(_MAX_NESTING):
+        new = _VAR_RE.sub(sub, value)
+        if new == value:
+            break
+        value = new
+    return value.replace("$$", "$")
+
+
+def _unquote_env(value):
+    """The value part of an env-file line: quotes removed, or an unquoted value without its trailing comment."""
+    value = value.strip()
+    if value[:1] in ("'", '"'):
+        end = value.find(value[0], 1)
+        return value[1:end] if end > 0 else value[1:]
+    return re.split(r"\s#", value, maxsplit=1)[0].strip()
+
+
+def read_env_file(path):
+    env = {}
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8-sig", errors="replace") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, _, v = line.partition("=")
+                env[re.sub(r"^export\s+", "", k).strip()] = _unquote_env(v)
+    return env
 
 _SCALARS = (str, int, float, bool)
 
@@ -32,9 +111,10 @@ def _scalar(v):
     return isinstance(v, _SCALARS) or v is None
 
 
-def env_of(service, compose_dir):
+def env_of(service, compose_dir, variables=None):
     """Environment of one service: env_file entries (read from compose_dir; skipped when compose_dir is None)
-    overridden by `environment`."""
+    overridden by `environment`. `variables` fills ${VAR} references and names listed without a value."""
+    variables = variables or {}
     env = {}
     files = service.get("env_file") or []
     if isinstance(files, (str, dict)):
@@ -45,26 +125,20 @@ def env_of(service, compose_dir):
         path = f.get("path") if isinstance(f, dict) else f
         if not isinstance(path, str):
             continue
-        path = os.path.join(compose_dir, path)
-        if os.path.isfile(path):
-            with open(path, encoding="utf-8", errors="replace") as fh:
-                for line in fh:
-                    line = line.strip()
-                    if not line or line.startswith("#") or "=" not in line:
-                        continue
-                    k, _, v = line.partition("=")
-                    env[k.strip()] = v.strip().strip('"').strip("'")
+        env.update(read_env_file(os.path.join(compose_dir, interpolate(path, variables))))
     e = service.get("environment") or {}
     if isinstance(e, list):
         for item in e:
             if not isinstance(item, str):
                 continue
-            k, _, v = item.partition("=")
+            k, sep, v = item.partition("=")
+            v = interpolate(v, variables) if sep else variables.get(k.strip(), "")
             env[k.strip()] = v.strip().strip('"').strip("'")
     elif isinstance(e, dict):
         for k, v in e.items():
             if _scalar(k) and _scalar(v):
-                env[str(k).strip()] = "" if v is None else str(v).strip()
+                k = str(k).strip()
+                env[k] = variables.get(k, "") if v is None else interpolate(str(v), variables).strip()
     return env
 
 def same_value(actual, wanted):
@@ -81,11 +155,14 @@ def same_value(actual, wanted):
 
 def audit_compose(compose, apps, compose_dir="."):
     """Audit a parsed docker-compose mapping; returns a JSON-able report (one entry per service with an image).
-    compose_dir is where relative env_file paths are read from; pass None to never read env files
-    (e.g. when the compose text comes from an untrusted client)."""
+    compose_dir is where env_file paths and the project's .env are read from; pass None to never read files or this
+    machine's environment (e.g. when the compose text comes from an untrusted client). ${VAR:-default} references
+    then resolve to their defaults."""
     services = compose.get("services") if isinstance(compose, dict) else None
     if not isinstance(services, dict):
         return []
+    # Same precedence as docker compose: the shell's environment, then the project's .env file.
+    variables = {} if compose_dir is None else {**read_env_file(os.path.join(compose_dir, ".env")), **os.environ}
     report = []
     for sname, svc in services.items():
         if not isinstance(svc, dict):
@@ -93,11 +170,11 @@ def audit_compose(compose, apps, compose_dir="."):
         image = svc.get("image")
         if not image or not _scalar(image):
             continue
-        app = match_app(image, apps)
+        app = match_app(interpolate(str(image), variables), apps)
         if not app:
             report.append({"service": sname, "image": image, "app": None})
             continue
-        env = env_of(svc, compose_dir)
+        env = env_of(svc, compose_dir, variables)
         findings = []
         if compose_dir is None and svc.get("env_file"):
             report_note = "env_file not read; put the opt-out under `environment` or audit locally with the CLI"
@@ -152,14 +229,19 @@ def format_report(report):
     return "\n".join(lines) + "\n", exit_code
 
 def audit(path, apps, as_json=False):
-    with open(path, encoding="utf-8") as fh:
-        compose = yaml.safe_load(fh) or {}
+    try:
+        with open(path, encoding="utf-8-sig") as fh:
+            compose = load_compose(fh)
+    except (OSError, UnicodeDecodeError, yaml.YAMLError) as e:
+        print(f"phonehome: could not read {path}: {e}", file=sys.stderr)
+        return 1
+    if not isinstance(compose, dict) or not isinstance(compose.get("services"), dict):
+        # An empty report would look like a clean bill of health.
+        print(f"phonehome: {path} has no `services:` section, so there is nothing to audit", file=sys.stderr)
+        return 1
     report = audit_compose(compose, apps, os.path.dirname(os.path.abspath(path)))
-    if as_json:
-        print(json.dumps(report, indent=1))
-        return 0
     text, code = format_report(report)
-    print(text)
+    print(json.dumps(report, indent=1) if as_json else text)
     return code
 
 def main(argv=None):

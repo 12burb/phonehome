@@ -5,10 +5,10 @@ Run:  phonehome-mcp                      (stdio, for desktop clients)
 Data: the local data/apps/*.yaml if present, otherwise the published API
       (override with PHONEHOME_API=<url to apps.json>).
 """
-import argparse, io, yaml
+import argparse, yaml
 
 from .registry import load_apps, status_of, block_hosts, public, STATUS_LABEL, STATUS_ORDER
-from .cli import audit_compose as _audit_compose, format_report, match_app
+from .cli import audit_compose as _audit_compose, format_report, load_compose, match_app
 
 try:  # mcp >= 2
     from mcp.server.mcpserver import MCPServer as _Server
@@ -104,11 +104,12 @@ def audit_compose(compose_yaml: str) -> dict:
     """Audit a docker-compose.yml (pass the file contents). Matches each service image against the registry and reports,
     per default-on call, whether the opt-out env var is set ([ok]), missing ([MISS], with the exact line to add),
     or only switchable via config/UI ([info]). exit_code 2 means at least one opt-out is missing.
-    Only the `environment` keys in the text are checked: env_file references are not read."""
+    Only the `environment` keys in the text are checked: env_file references are not read, and ${VAR:-default}
+    counts as its default."""
     if len(compose_yaml) > MAX_COMPOSE_BYTES:
         return {"error": f"compose file too large (limit {MAX_COMPOSE_BYTES // 1024} KB)"}
     try:
-        compose = yaml.safe_load(io.StringIO(compose_yaml))
+        compose = load_compose(compose_yaml)
     except yaml.YAMLError as e:
         return {"error": f"invalid YAML: {e}"}
     if not isinstance(compose, dict) or not isinstance(compose.get("services"), dict):
